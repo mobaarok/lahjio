@@ -1,0 +1,341 @@
+/*
+  The top bar and footer on the plain HTML pages (Learn articles, Learning
+  guide; the delete-account page gets the footer only). They copy the app's
+  Navbar and Footer (src/components/): paper top bar with an ink line and the
+  "lahjio." logo; dark ink footer with link columns and a lime "Need help?" box.
+  The HTML is written into each page by scripts/static-layout.mjs.
+*/
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;600;700&family=Hind+Siliguri:wght@400;600;700&display=swap");
+
+/* ---------- Top bar ---------- */
+
+.site-header {
+  --ink: #111014;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(251, 248, 243, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--ink);
+  font-family: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+}
+.site-header a {
+  text-decoration: none;
+}
+.sh-wrap {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.sh-logo {
+  flex: none;
+  font-family: "Bricolage Grotesque", "Hind Siliguri", sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+@media (min-width: 640px) {
+  .sh-logo {
+    font-size: 28px;
+  }
+}
+.sh-logo span {
+  color: #3a2ef0;
+}
+/* The main links show on wide screens; on phones the footer has them */
+.sh-links {
+  display: none;
+  align-items: center;
+  gap: 4px;
+}
+@media (min-width: 1024px) {
+  .sh-links {
+    display: flex;
+  }
+}
+.sh-links a {
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #3d3a44;
+  white-space: nowrap;
+}
+.sh-links a:hover {
+  background: #e7e2da;
+}
+/* This page's section: a black pill, as in the app */
+.sh-links a[aria-current="page"] {
+  background: var(--ink);
+  color: #fff;
+}
+.sh-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+@media (min-width: 640px) {
+  .sh-actions {
+    gap: 8px;
+  }
+}
+.sh-lang,
+.sh-login,
+.sh-start {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.sh-lang {
+  border: 2px solid var(--ink);
+  background: #fff;
+  color: var(--ink);
+  padding: 4px 14px;
+}
+.sh-lang:hover {
+  background: #d4f25c;
+}
+/* "Log in" is hidden on phones to save space, like in the app */
+.sh-login {
+  display: none;
+  color: var(--ink);
+  padding: 4px 12px;
+}
+@media (min-width: 640px) {
+  .sh-login {
+    display: inline-flex;
+  }
+}
+.sh-login:hover {
+  background: #e7e2da;
+}
+/* "Get started": the indigo pill that presses down */
+.sh-start {
+  background: #3a2ef0;
+  color: #fff;
+  border: 2px solid var(--ink);
+  padding: 4px 16px;
+  box-shadow: 0 3px 0 var(--ink);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+.sh-start:hover {
+  background: #2e23cc;
+}
+.sh-start:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  --ink: #111014;
+  --lime: #d4f25c;
+  background: var(--ink);
+  color: #d3cdc4;
+  font-family: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: left;
+}
+.site-footer * {
+  box-sizing: border-box;
+}
+.site-footer p {
+  margin: 0;
+  color: inherit;
+}
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.site-footer li {
+  margin: 0;
+  color: inherit;
+}
+.site-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+.site-footer a:hover {
+  color: var(--lime);
+}
+
+.sf-wrap {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 48px 16px;
+}
+
+/* Logo and two link columns; side by side on wider screens */
+.sf-grid {
+  display: grid;
+  gap: 32px;
+}
+@media (min-width: 640px) {
+  .sf-grid {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}
+.sf-about > * + * {
+  margin-top: 12px;
+}
+.sf-logo {
+  display: inline-block;
+  font-family: "Bricolage Grotesque", "Hind Siliguri", sans-serif;
+  font-weight: 800;
+  font-size: 44px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #fff !important;
+}
+.sf-logo span {
+  color: var(--lime);
+}
+.sf-title {
+  font-family: "Bricolage Grotesque", "Hind Siliguri", sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  color: #fff !important;
+}
+.sf-links {
+  margin-top: 12px !important;
+}
+.sf-links li + li {
+  margin-top: 8px;
+}
+
+/* Round social icons; faded until a page link exists */
+.sf-social {
+  display: flex;
+  gap: 8px;
+}
+.sf-social a,
+.sf-social span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+}
+.sf-social a {
+  color: var(--lime);
+}
+.sf-social a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.sf-social span {
+  color: rgba(255, 255, 255, 0.3);
+}
+.sf-social svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* "Need help?" box: lime, with WhatsApp and email buttons */
+.sf-help {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-radius: 24px;
+  background: var(--lime);
+  color: var(--ink);
+  padding: 24px;
+}
+@media (min-width: 640px) {
+  .sf-help {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+.sf-help-text {
+  flex: 1;
+}
+.sf-help-title {
+  font-family: "Bricolage Grotesque", "Hind Siliguri", sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--ink) !important;
+}
+.sf-help-text p + p {
+  margin-top: 4px;
+  color: #26242b;
+}
+.sf-help-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+@media (min-width: 640px) {
+  .sf-help-buttons {
+    flex-direction: row;
+  }
+}
+.sf-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.sf-button svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.sf-button.dark {
+  background: var(--ink);
+  color: #fff !important;
+}
+.sf-button.dark:hover {
+  background: #26242b;
+}
+.sf-button.light {
+  background: #fff;
+  color: var(--ink) !important;
+}
+.sf-button.light:hover {
+  background: #f3efe8;
+}
+.sf-button.light svg {
+  color: #3a2ef0;
+}
+.sf-number {
+  font-weight: 400;
+}
+
+.sf-notes {
+  margin-top: 32px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 16px;
+  font-size: 0.75rem;
+  color: #a29c94;
+}
+.sf-notes p + p {
+  margin-top: 4px;
+}
+.sf-copy {
+  margin-top: 24px !important;
+  font-size: 0.75rem;
+  color: #a29c94 !important;
+}
