@@ -136,6 +136,43 @@
   box-shadow: 0 1px 0 var(--ink);
 }
 
+/* ---------- Learn topic bar (Learn pages only) ---------- */
+
+/* A row of topic pills under the top bar; it scrolls sideways on phones */
+.sh-topics {
+  border-top: 1px solid #e7e2da;
+}
+.sh-topics-wrap {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 8px 16px;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.sh-topics-wrap::-webkit-scrollbar {
+  display: none;
+}
+.sh-topics a {
+  flex: none;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3d3a44;
+  white-space: nowrap;
+}
+.sh-topics a:hover {
+  background: #e7e2da;
+}
+/* This page's topic: a black pill, as in the app */
+.sh-topics a[aria-current="page"] {
+  background: var(--ink);
+  color: #fff;
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {

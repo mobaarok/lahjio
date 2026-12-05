@@ -22,7 +22,7 @@
     <loc>https://lahjio.com/guide/en/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
-  <!-- Learn articles: list each article in Bangla and English -->
+  <!-- Learn articles: made by scripts/make-learn-index.mjs from scripts/learn-articles.mjs -->
   <url>
     <loc>https://lahjio.com/learn/</loc>
     <lastmod>2026-12-05</lastmod>
@@ -32,27 +32,19 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://lahjio.com/learn/science-of-learning/</loc>
+    <loc>https://lahjio.com/learn/learn-saudi-arabic-beginners-guide/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://lahjio.com/learn/en/science-of-learning/</loc>
+    <loc>https://lahjio.com/learn/en/learn-saudi-arabic-beginners-guide/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://lahjio.com/learn/arabic-dialects/</loc>
+    <loc>https://lahjio.com/learn/50-phrases-before-flying/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://lahjio.com/learn/en/arabic-dialects/</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://lahjio.com/learn/arabic-for-drivers/</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://lahjio.com/learn/en/arabic-for-drivers/</loc>
+    <loc>https://lahjio.com/learn/en/50-phrases-before-flying/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
@@ -72,11 +64,35 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://lahjio.com/learn/saudi-polite-phrases/</loc>
+    <loc>https://lahjio.com/learn/arabic-for-shop-salesmen/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://lahjio.com/learn/en/saudi-polite-phrases/</loc>
+    <loc>https://lahjio.com/learn/en/arabic-for-shop-salesmen/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/arabic-for-drivers/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/arabic-for-drivers/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/whatsapp-arabic/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/whatsapp-arabic/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/how-much-in-saudi-arabic/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/how-much-in-saudi-arabic/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
@@ -85,6 +101,62 @@
   </url>
   <url>
     <loc>https://lahjio.com/learn/en/arabic-at-the-doctor/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/emergency-phrases/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/emergency-phrases/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/saudi-greetings-and-replies/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/saudi-greetings-and-replies/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/saudi-polite-phrases/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/saudi-polite-phrases/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/arabic-words-in-bangla/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/arabic-words-in-bangla/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/arabic-words-in-hindi-urdu/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/arabic-words-in-hindi-urdu/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/arabic-dialects/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/arabic-dialects/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/science-of-learning/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/science-of-learning/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>

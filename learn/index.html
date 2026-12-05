@@ -1,26 +1,28 @@
 <!doctype html>
 <!--
   List of all "Learn" articles, Bangla version (https://lahjio.com/learn/).
-  English list: public/learn/en/index.html
-  When you add an article: add it to both lists and to public/sitemap.xml.
+  Made by scripts/make-learn-index.mjs from scripts/learn-articles.mjs: don't edit here,
+  edit the list there and run npm run pages.
 -->
 <html lang="bn">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>সৌদি আরবি শেখার লেখা · Lahjio</title>
-    <meta name="description" content="সৌদি আরবি শেখা, কাজের বাক্য আর সৌদিতে জীবন নিয়ে বাংলায় সহজ লেখা।" />
-    <meta name="theme-color" content="#059669" />
+    <meta name="description" content="সৌদি আরবি শেখা, কাজের বাক্য আর সৌদিতে জীবন নিয়ে বাংলায় সহজ লেখা, অডিওসহ।" />
+    <meta name="theme-color" content="#3a2ef0" />
 
     <link rel="canonical" href="https://lahjio.com/learn/" />
     <link rel="alternate" hreflang="bn" href="https://lahjio.com/learn/" />
     <link rel="alternate" hreflang="en" href="https://lahjio.com/learn/en/" />
     <link rel="alternate" hreflang="x-default" href="https://lahjio.com/learn/" />
 
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="সৌদি আরবি শেখার লেখা" />
+    <meta property="og:description" content="সৌদি আরবি শেখা, কাজের বাক্য আর সৌদিতে জীবন নিয়ে বাংলায় সহজ লেখা, অডিওসহ।" />
+    <meta property="og:url" content="https://lahjio.com/learn/" />
+
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/learn/style.css" />
     <link rel="stylesheet" href="/site-layout.css" />
   </head>
@@ -29,70 +31,165 @@
     <header class="site-header">
       <nav class="sh-wrap">
         <a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a>
-        <div class="sh-links"><a href="/#/courses">কোর্স</a><a href="/#/words">শব্দ</a><a href="/#/practice">প্র্যাকটিস</a><a href="/#/quiz">কুইজ</a><a href="/guide/">শেখার গাইড</a><a href="/learn/" aria-current="page">শেখার টিপস ও লেখা</a></div>
         <div class="sh-actions">
           <a class="sh-lang" href="/learn/en/" hreflang="en" lang="en">English</a>
           <a class="sh-login" href="/#/login">লগইন</a>
           <a class="sh-start" href="/#/signup">শুরু করো</a>
         </div>
       </nav>
+      <nav class="sh-topics" aria-label="বিষয়">
+        <div class="sh-topics-wrap"><a href="/learn/" aria-current="page">শেখার টিপস ও লেখা</a><a href="/learn/#start">শুরু এখানে</a><a href="/learn/#jobs">কাজ অনুযায়ী আরবি</a><a href="/learn/#work">কাজের জায়গায়</a><a href="/learn/#life">দৈনন্দিন জীবন</a><a href="/learn/#official">জরুরি ও কাগজপত্র</a><a href="/learn/#culture">বাক্য ও আদব</a><a href="/learn/#language">ভাষা ও শেখা</a></div>
+      </nav>
     </header>
     <!-- /SITE HEADER -->
-    <main>
-
+    <main class="index">
       <h1>সৌদি আরবি শেখার লেখা</h1>
-      <p>কীভাবে ভালো শেখা যায়, কাজের বাক্য আর সৌদিতে জীবন নিয়ে সহজ লেখা।</p>
+      <p class="lead">কাজের আরবি, দৈনন্দিন জীবনের বাক্য আর সৌদিদের আদব। প্রতিটি বাক্যের অডিও আছে।</p>
 
-      <ul class="list">
-        <li>
-          <a href="/learn/arabic-letters/">
-            <span class="title">আরবি অক্ষর: ২৮টি হরফ সহজে চেনার উপায়</span>
-            <span class="desc">আরবির ২৮টি অক্ষর, কীভাবে জোড়া লাগে, আর বাংলাভাষীদের জন্য কঠিন শব্দগুলো, অডিওসহ।</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/arabic-numbers/">
-            <span class="title">আরবি সংখ্যা: ০ থেকে ১০০, আর দামের ট্যাগ পড়া</span>
-            <span class="desc">আরবি অঙ্ক চেনা, ০ থেকে ১০০ পর্যন্ত গোনা আর দামের ট্যাগ পড়া, অডিওসহ।</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/saudi-polite-phrases/">
-            <span class="title">সৌদিদের মতো ভদ্রভাবে কথা বলো: দোয়া, ধন্যবাদ আর প্রতিক্রিয়া</span>
-            <span class="desc">তাল উমরাক, মা গাসসারত, কাফু: সৌদিদের ধন্যবাদ, অনুরোধ আর প্রতিক্রিয়ার বাক্য।</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/arabic-at-the-doctor/">
-            <span class="title">ডাক্তার আর ফার্মেসিতে সৌদি আরবি: অসুখের কথা বলার বাক্য</span>
-            <span class="desc">ফার্মেসি, ক্লিনিক আর ইন্স্যুরেন্সে দরকারি বাক্য, ব্যথা আর জ্বরের কথা, অডিওসহ।</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/history-of-arabic/">
-            <span class="title">আরবি ভাষার ইতিহাস: মরুভূমির কবিতা থেকে কোটি মানুষের ভাষা</span>
-            <span class="desc">সেমিটিক ভাষা পরিবার, কুরআন, বাগদাদের বিজ্ঞান আর বাংলায় আরবি শব্দ।</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/arabic-for-drivers/">
-            <span class="title">ড্রাইভারদের জন্য সৌদি আরবি: ৩৫টি দরকারি বাক্য</span>
-            <span class="desc">পেট্রোল পাম্প, রাস্তা, কফিলের পরিবার আর পুলিশের সাথে দরকারি আরবি, অডিওসহ।</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/arabic-dialects/">
-            <span class="title">ফুসহা, সৌদি, মিশরীয়: আরবির কোন ভাষা শিখবে?</span>
-            <span class="desc">নাজদি, হিজাজি, গালফ আর মিশরীয় আরবির পার্থক্য, আর সৌদির "সাদা উপভাষা" কী।</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/science-of-learning/">
-            <span class="title">আরবি মনে রাখার বিজ্ঞান: ৫টি প্রমাণিত পদ্ধতি</span>
-            <span class="desc">শব্দ শিখে ভুলে যাও? গবেষণায় প্রমাণিত ৫টি উপায় আর প্রতিদিনের ১৫ মিনিটের রুটিন।</span>
-          </a>
-        </li>
-      </ul>
+      <section class="topic" id="start">
+        <h2>শুরু এখানে <span class="count">৪টি লেখা</span></h2>
+        <p>নতুন? এখান থেকে শুরু করো: প্রথম শব্দ, সংখ্যা, অক্ষর আর সৌদি যাওয়ার আগের প্রস্তুতি।</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/learn-saudi-arabic-beginners-guide/">
+              <span class="title">সৌদি আরবি শেখা: প্রবাসীদের জন্য শুরুর গাইড</span>
+              <span class="desc">কোথা থেকে শুরু করবে, প্রথম ২০টি বাক্য আর প্রতিদিনের সহজ রুটিন, অডিওসহ।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/50-phrases-before-flying/">
+              <span class="title">সৌদি যাওয়ার আগে শেখার ৫০টি বাক্য</span>
+              <span class="desc">বিমানবন্দর থেকে প্রথম কাজের দিন পর্যন্ত দরকারি ৫০টি বাক্য, অডিওসহ।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/arabic-letters/">
+              <span class="title">আরবি অক্ষর: ২৮টি হরফ সহজে চেনার উপায়</span>
+              <span class="desc">আরবির ২৮টি অক্ষর, কীভাবে জোড়া লাগে, আর বাংলাভাষীদের জন্য কঠিন শব্দগুলো, অডিওসহ।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/arabic-numbers/">
+              <span class="title">আরবি সংখ্যা: ০ থেকে ১০০, আর দামের ট্যাগ পড়া</span>
+              <span class="desc">আরবি অঙ্ক চেনা, ০ থেকে ১০০ পর্যন্ত গোনা আর দামের ট্যাগ পড়া, অডিওসহ।</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="jobs">
+        <h2>কাজ অনুযায়ী আরবি <span class="count">২টি লেখা</span></h2>
+        <p>তোমার কাজের জন্য দরকারি আরবি: দোকান, গাড়ি, রেস্টুরেন্ট, নির্মাণকাজ আর আরও।</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/arabic-for-shop-salesmen/">
+              <span class="title">দোকানের সেলসম্যানদের জন্য সৌদি আরবি: গ্রাহক সামলানোর ৩০টি বাক্য</span>
+              <span class="desc">স্বাগত জানানো, সাইজ আর রং, দাম, অফার, পেমেন্ট আর ফেরত, অডিওসহ।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/arabic-for-drivers/">
+              <span class="title">ড্রাইভারদের জন্য সৌদি আরবি: ৩৫টি দরকারি বাক্য</span>
+              <span class="desc">পেট্রোল পাম্প, রাস্তা, কফিলের পরিবার আর পুলিশের সাথে দরকারি আরবি, অডিওসহ।</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="work">
+        <h2>কাজের জায়গায় <span class="count">১টি লেখা</span></h2>
+        <p>বস, সহকর্মী আর গ্রাহকের সাথে কথা: বেতন, ছুটি, নির্দেশ আর ফোন।</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/whatsapp-arabic/">
+              <span class="title">হোয়াটসঅ্যাপের আরবি: ছোট মেসেজ আর ভয়েস নোটের বাক্য</span>
+              <span class="desc">তাম, আবশির, ওয়েনাক?: বস আর গ্রাহকের সাথে হোয়াটসঅ্যাপে দরকারি ছোট আরবি, অডিওসহ।</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="life">
+        <h2>দৈনন্দিন জীবন <span class="count">২টি লেখা</span></h2>
+        <p>দোকান, ট্যাক্সি, ব্যাংক আর ডাক্তার: প্রতিদিনের কাজে দরকারি আরবি।</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/how-much-in-saudi-arabic/">
+              <span class="title">সৌদি আরবিতে &quot;দাম কত?&quot; কীভাবে বলবে</span>
+              <span class="desc">বিকাম, কাম আস-সি'র, আখির সি'র: দাম জিজ্ঞেস করা, দামাদামি আর টাকা দেওয়া, অডিওসহ।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/arabic-at-the-doctor/">
+              <span class="title">ডাক্তার আর ফার্মেসিতে সৌদি আরবি: অসুখের কথা বলার বাক্য</span>
+              <span class="desc">ফার্মেসি, ক্লিনিক আর ইন্স্যুরেন্সে দরকারি বাক্য, ব্যথা আর জ্বরের কথা, অডিওসহ।</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="official">
+        <h2>জরুরি ও কাগজপত্র <span class="count">১টি লেখা</span></h2>
+        <p>পুলিশ, অ্যাম্বুলেন্স, দুর্ঘটনা আর ইকামার কাজে দরকারি শব্দ।</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/emergency-phrases/">
+              <span class="title">বিপদের সময়ের সৌদি আরবি: পুলিশ, অ্যাম্বুলেন্স আর আগুন</span>
+              <span class="desc">কোন নম্বরে ফোন করবে, কী হয়েছে আর কোথায় আছ কীভাবে বলবে, অডিওসহ।</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="culture">
+        <h2>বাক্য ও আদব <span class="count">২টি লেখা</span></h2>
+        <p>সালাম, ধন্যবাদ আর সৌদিদের আদব: কোন কথায় কী উত্তর দিতে হয়।</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/saudi-greetings-and-replies/">
+              <span class="title">সৌদি সালাম, আর কোন সালামের কী উত্তর</span>
+              <span class="desc">সালাম, হালা, সাবাহ আল-খের, কেফ হালাক: প্রতিটি সালাম আর তার সঠিক উত্তর, অডিওসহ।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/saudi-polite-phrases/">
+              <span class="title">সৌদিদের মতো ভদ্রভাবে কথা বলো: দোয়া, ধন্যবাদ আর প্রতিক্রিয়া</span>
+              <span class="desc">তাল উমরাক, মা গাসসারত, কাফু: সৌদিদের ধন্যবাদ, অনুরোধ আর প্রতিক্রিয়ার বাক্য।</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="language">
+        <h2>ভাষা ও শেখা <span class="count">৫টি লেখা</span></h2>
+        <p>কোন আরবি শিখবে, কীভাবে মনে রাখবে, আর আরবি ভাষার গল্প।</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/arabic-words-in-bangla/">
+              <span class="title">যে আরবি শব্দগুলো তুমি বাংলা থেকেই জানো</span>
+              <span class="desc">কিতাব, হিসাব, খবর, বাকি: একই মানের শব্দ, আর যেগুলোর মানে সৌদিতে আলাদা, অডিওসহ।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/arabic-words-in-hindi-urdu/">
+              <span class="title">যে আরবি শব্দগুলো তুমি হিন্দি আর উর্দু থেকে জানো</span>
+              <span class="desc">ওয়াক্ত, গলত, মুমকিন, জুকাম: যে শব্দগুলো সৌদিতে কাজে লাগে, আর যেগুলো নিয়ে সাবধান, অডিওসহ।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/arabic-dialects/">
+              <span class="title">ফুসহা, সৌদি, মিশরীয়: আরবির কোন ভাষা শিখবে?</span>
+              <span class="desc">নাজদি, হিজাজি, গালফ আর মিশরীয় আরবির পার্থক্য, আর সৌদির &quot;সাদা উপভাষা&quot; কী।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/science-of-learning/">
+              <span class="title">আরবি মনে রাখার বিজ্ঞান: ৫টি প্রমাণিত পদ্ধতি</span>
+              <span class="desc">শব্দ শিখে ভুলে যাও? গবেষণায় প্রমাণিত ৫টি উপায় আর প্রতিদিনের ১৫ মিনিটের রুটিন।</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/history-of-arabic/">
+              <span class="title">আরবি ভাষার ইতিহাস: মরুভূমির কবিতা থেকে কোটি মানুষের ভাষা</span>
+              <span class="desc">সেমিটিক ভাষা পরিবার, কুরআন, বাগদাদের বিজ্ঞান আর বাংলায় আরবি শব্দ।</span>
+            </a>
+          </li>
+        </ul>
+      </section>
     </main>
     <!-- SITE FOOTER: written by scripts/static-layout.mjs, don't edit here -->
     <footer class="site-footer">
