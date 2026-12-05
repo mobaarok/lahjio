@@ -196,6 +196,95 @@ td {
   color: var(--muted);
 }
 
+/* A wide table scrolls sideways on phones instead of breaking the page */
+.table-wrap {
+  overflow-x: auto;
+  margin: 12px 0;
+}
+.table-wrap table {
+  margin: 0;
+  min-width: 640px;
+}
+/* Arabic and pronunciation stacked in one table cell */
+.word [lang="ar"] {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--text);
+  text-align: left; /* line up with the pronunciation under it */
+  white-space: nowrap; /* keep a short phrase on one line */
+}
+.word .say {
+  display: block;
+  font-size: 0.85rem;
+}
+/* The column with what Lahjio teaches */
+td.ours,
+th.ours {
+  background: var(--green-soft);
+}
+
+/* ---------- Phrase list with play buttons (play.js) ---------- */
+
+.phrases {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.phrases li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 0;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--line);
+}
+.phrases li:last-child {
+  border-bottom: 0;
+}
+.play {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--green-soft);
+  color: var(--green-dark);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.play:hover,
+.play.playing {
+  background: var(--green);
+  color: #fff;
+}
+.phrase-text {
+  flex: 1;
+  min-width: 0;
+}
+.phrase-text .say {
+  display: block;
+  font-weight: 700;
+  color: var(--text);
+}
+.phrase-text .mean {
+  display: block;
+  color: var(--muted);
+}
+.phrase-text [lang="ar"] {
+  float: right;
+  margin-left: 8px;
+  font-size: 1.2rem;
+  color: var(--text);
+}
+.phrase-text .note {
+  display: block;
+  clear: both;
+  font-size: 0.875rem;
+  color: var(--amber);
+}
+
 /* Research sources at the end */
 .sources {
   font-size: 0.875rem;
