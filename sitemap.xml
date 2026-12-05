@@ -13,4 +13,21 @@
     <loc>https://lahjio.com/delete-account/</loc>
     <lastmod>2026-11-15</lastmod>
   </url>
+  <!-- Learn articles: list each article in Bangla and English -->
+  <url>
+    <loc>https://lahjio.com/learn/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/science-of-learning/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/learn/en/science-of-learning/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
 </urlset>

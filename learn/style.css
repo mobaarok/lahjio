@@ -1,0 +1,281 @@
+/*
+  Shared style for the "Learn" articles in public/learn/.
+  These are plain HTML pages (not React) so Google can read them at real
+  URLs such as https://lahjio.com/learn/science-of-learning/.
+  Colours match the app: emerald green on a light slate background.
+*/
+
+:root {
+  --green: #059669;
+  --green-dark: #047857;
+  --green-soft: #ecfdf5;
+  --amber-soft: #fffbeb;
+  --amber: #b45309;
+  --text: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --bg: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+/* Arabic words use the Arabic font and read right to left */
+[lang="ar"] {
+  font-family: "Noto Naskh Arabic", "Segoe UI", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+/* ---------- Top bar: logo and language switch ---------- */
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.top img {
+  width: 34px;
+  height: 34px;
+}
+.top .brand {
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+.lang-switch {
+  margin-left: auto;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--green-dark);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 999px;
+  padding: 4px 14px;
+}
+.lang-switch:hover {
+  border-color: var(--green);
+}
+
+/* ---------- Article ---------- */
+
+.crumbs {
+  font-size: 0.875rem;
+  margin: 0 0 8px;
+}
+.crumbs a {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+
+article {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px 22px;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  margin: 0 0 10px;
+}
+h2 {
+  font-size: 1.2rem;
+  line-height: 1.4;
+  margin: 32px 0 8px;
+}
+p,
+li {
+  color: var(--muted);
+}
+p {
+  margin: 10px 0;
+}
+ul,
+ol {
+  padding-left: 1.4em;
+}
+li {
+  margin: 4px 0;
+}
+strong {
+  color: var(--text);
+}
+.lead {
+  font-size: 1.1rem;
+  color: var(--text);
+}
+.meta {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* Numbered idea heading: a green circle with the number */
+.num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  margin-right: 8px;
+  border-radius: 999px;
+  background: var(--green);
+  color: #fff;
+  font-size: 0.95rem;
+  vertical-align: 2px;
+}
+
+/* "How Lahjio uses this" box under each idea */
+.in-app {
+  background: var(--green-soft);
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin: 12px 0;
+}
+.in-app p {
+  margin: 4px 0;
+  color: var(--text);
+}
+.in-app .label {
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+/* Tip box */
+.tip {
+  background: var(--amber-soft);
+  border-left: 4px solid var(--amber);
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin: 12px 0;
+}
+.tip p {
+  margin: 4px 0;
+  color: var(--text);
+}
+
+/* Small table for the daily plan */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.95rem;
+}
+th,
+td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th {
+  color: var(--text);
+  background: var(--bg);
+}
+td {
+  color: var(--muted);
+}
+
+/* Research sources at the end */
+.sources {
+  font-size: 0.875rem;
+}
+.sources li {
+  margin: 6px 0;
+}
+
+/* ---------- Call to action ---------- */
+
+.cta {
+  margin-top: 32px;
+  padding: 22px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--green), var(--green-dark));
+  color: #fff;
+  text-align: center;
+}
+.cta h2 {
+  margin: 0 0 6px;
+  color: #fff;
+}
+.cta p {
+  color: #d1fae5;
+  margin: 0 0 14px;
+}
+.cta a {
+  display: inline-block;
+  background: #fff;
+  color: var(--green-dark);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 10px 22px;
+}
+.cta a:hover {
+  background: var(--green-soft);
+}
+
+/* ---------- Article list (learn/index.html) ---------- */
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+.list li {
+  margin: 0 0 12px;
+}
+.list a {
+  display: block;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+  text-decoration: none;
+}
+.list a:hover {
+  border-color: var(--green);
+}
+.list .title {
+  display: block;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+.list .desc {
+  display: block;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-top: 24px;
+}
+footer a {
+  color: var(--green-dark);
+}
