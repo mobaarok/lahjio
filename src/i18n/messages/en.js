@@ -26,7 +26,7 @@ export default {
   "footer.deleteAccount": "Delete your account",
   "footer.feedback": "Send feedback",
   "footer.learn": "Learn",
-  "footer.articles": "Articles and tips",
+  "footer.articles": "Blog and tips",
   "footer.soon": "link coming soon",
   "footer.madeFor": "Made for expats living and working in the Kingdom",
   "footer.install": "Use it like an app: open your browser menu and tap \"Add to Home screen\".",

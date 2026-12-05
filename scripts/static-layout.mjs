@@ -168,7 +168,7 @@ function header(lang, current, langSwitch, topic) {
 function topicBar(lang, topic) {
   const index = `/${lang}/blog/`;
   const here = (on) => (on ? ' aria-current="page"' : "");
-  const all = escape(lang === "bn" ? bn["footer.articles"] : en["footer.articles"]);
+  const all = lang === "bn" ? "সব লেখা" : "All articles";
   const links = TOPICS.filter((x) => ARTICLES.some((a) => a.topic === x.id))
     .map((x) => `<a href="${index}#${x.id}"${here(x.id === topic)}>${escape(x[lang])}</a>`)
     .join("");
