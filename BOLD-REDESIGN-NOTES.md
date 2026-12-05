@@ -8,8 +8,10 @@ Rebuilding the learner app in the "Bold" look from the design canvas
 (https://claude.ai/artifact/P1hJ5e6qx6ivNZ4x19MPz8, page "Concept B: Bold"),
 on the `version2` branch only.
 
-- Deploy it: `git switch version2`, then `npm run deploy`.
-- Roll back: `git switch main`, then `npm run deploy`.
+- Live on lahjio.com since 2026-12-05 (commit 4b30097, with the Learn articles).
+  `main` was moved to the same commit, so `main` and `version2` match.
+- Roll back to the old design: `git switch version1` (0bda20f, the last
+  release before the redesign), then `npm run deploy`.
 
 ## Rules
 

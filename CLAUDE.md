@@ -201,7 +201,7 @@ The published rules in `lahjio` match this file (2026-11-14, with the is_deleted
 - They build step by step and like to test each step themselves before moving on.
 - Make code changes directly in the project, and explain what changed.
 - Ask before pushing, deploying, or writing to the real Firestore database.
-- Branches: new work goes on `main`. `version1` is the last known-good release (moved to match `main` on 2026-11-09), and the owner moves it forward when they ask. `gh-pages` is the published site, written only by `npm run deploy`.
+- Branches: new work goes on `main`. `version1` is the last known-good release (moved to match `main` on 2026-11-09), and the owner moves it forward when they ask. Since 2026-12-05 it is the rollback point to the old design (0bda20f): `main` and `version2` both hold the Bold redesign, which is live, and the owner chose to keep `version1` on the old design. `gh-pages` is the published site, written only by `npm run deploy`.
 - Never sign in to the real Firebase project with the owner's credentials. Use the local emulators for logged-in testing. When real data must be read or written, the owner signs in themselves (in the browser pane) and approves it.
 - The Firebase CLI in `tools/` is signed in as the owner. Use it only for what the owner asks (publishing rules, `auth:export`), and never read its stored tokens.
 - The browser pane can't open Google (Firebase Console) or GitHub settings pages, so the owner does Console and GitHub settings steps. `gh` (GitHub CLI) isn't installed.
