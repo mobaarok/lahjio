@@ -392,6 +392,31 @@ th.ours {
   white-space: nowrap;
 }
 
+/* ---------- Self-test: tap a question to see the answer ---------- */
+
+.recall {
+  margin: 10px 0;
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  background: #fff;
+  padding: 10px 16px;
+}
+.recall summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--ink);
+}
+.recall[open] {
+  background: var(--lime-soft);
+}
+.recall p {
+  margin: 8px 0 0;
+}
+.recall [lang="ar"] {
+  font-size: 1.2rem;
+  margin-right: 8px;
+}
+
 /* ---------- Sample conversation: chat bubbles ---------- */
 
 .dialogue {
