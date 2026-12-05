@@ -1,6 +1,12 @@
 // Builds the public Learning guide pages from the app's own guide text:
-//   public/guide/index.html     https://lahjio.com/guide/     (Bangla)
-//   public/guide/en/index.html  https://lahjio.com/guide/en/  (English)
+//   public/bn/learn/how-to-learn-arabic/index.html  https://lahjio.com/bn/learn/how-to-learn-arabic/  (Bangla)
+//   public/en/learn/how-to-learn-arabic/index.html  https://lahjio.com/en/learn/how-to-learn-arabic/  (English)
+// (Until 2026-12-06 they were at /guide/ and /guide/en/, and in the app at
+// /#/guide; those addresses now send visitors here.)
+// It also builds the "Learn" home pages that list the guides:
+//   public/bn/learn/index.html  https://lahjio.com/bn/learn/
+//   public/en/learn/index.html  https://lahjio.com/en/learn/
+// To add a guide later, add it to scripts/learn-guides.mjs.
 // Plain HTML with a clean address (no #), so it can be shared and Google can
 // read it. The text comes from src/i18n/messages/bn.js and en.js, the same
 // keys the in-app guide (src/pages/Guide.jsx) uses, so the two never differ.
@@ -11,6 +17,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import bn from "../src/i18n/messages/bn.js";
 import en from "../src/i18n/messages/en.js";
+import { GUIDES } from "./learn-guides.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://lahjio.com";
@@ -39,8 +46,8 @@ const extra = {
     ctaTitle: "আজ থেকেই শুরু করো, বিনামূল্যে",
     ctaText: "সারভাইভাল আরবি: ৭ দিনে সৌদিতে দরকারি প্রথম বাক্যগুলো।",
     ctaButton: "কোর্স দেখো",
-    surveyButton: "অ্যাপে মতামত দাও",
     locale: "bn_BD",
+    meta: "লাহজিও · পড়তে ৫ মিনিট",
   },
   en: {
     other: "বাংলা",
@@ -51,8 +58,8 @@ const extra = {
     ctaTitle: "Start today, for free",
     ctaText: "Survival Arabic: the first phrases you need in Saudi, in 7 days.",
     ctaButton: "See the courses",
-    surveyButton: "Answer in the app",
     locale: "en_US",
+    meta: "Lahjio · 5 min read",
   },
 };
 
@@ -65,8 +72,8 @@ function page(lang) {
   const t = (key) => escape((lang === "bn" ? bn : en)[key] ?? en[key]);
   const x = extra[lang];
   const num = (n) => (lang === "bn" ? bnDigits(n) : String(n));
-  const url = lang === "bn" ? `${SITE}/guide/` : `${SITE}/guide/en/`;
-  const otherUrl = lang === "bn" ? "/guide/en/" : "/guide/";
+  const url = `${SITE}/${lang}/learn/how-to-learn-arabic/`;
+  const otherUrl = `/${lang === "bn" ? "en" : "bn"}/learn/how-to-learn-arabic/`;
   const learnUrl = `/${lang}/blog/`;
 
   const tips = (part, list) =>
@@ -96,9 +103,9 @@ function page(lang) {
 
     <!-- The Bangla and English versions of this page, for Google -->
     <link rel="canonical" href="${url}" />
-    <link rel="alternate" hreflang="bn" href="${SITE}/guide/" />
-    <link rel="alternate" hreflang="en" href="${SITE}/guide/en/" />
-    <link rel="alternate" hreflang="x-default" href="${SITE}/guide/" />
+    <link rel="alternate" hreflang="bn" href="${SITE}/bn/learn/how-to-learn-arabic/" />
+    <link rel="alternate" hreflang="en" href="${SITE}/en/learn/how-to-learn-arabic/" />
+    <link rel="alternate" hreflang="x-default" href="${SITE}/bn/learn/how-to-learn-arabic/" />
 
     <!-- Preview card when the link is shared on Facebook or WhatsApp -->
     <meta property="og:type" content="article" />
@@ -124,8 +131,11 @@ function page(lang) {
         <a class="lang-switch" href="${otherUrl}" hreflang="${x.otherLang}" lang="${x.otherLang}">${x.other}</a>
       </header>
 
+      <p class="crumbs"><a href="/${lang}/learn/">← ${t("nav.learn")}</a></p>
+
       <article>
         <h1>${t("guide.title")}</h1>
+        <p class="meta">${x.meta}</p>
         <p class="lead">${t("guide.subtitle")}</p>
 ${section(1, "general", `
         <ul>${tips("general", generalTips)}
@@ -152,8 +162,6 @@ ${section(3, "app", `
           </ol>
           <p>${t("guide.routine.weekly")}</p>
         </div>`)}
-${section(4, "survey", `
-        <p><a href="/#/guide">${x.surveyButton} →</a></p>`)}
 
         <div class="cta">
           <h2>${x.ctaTitle}</h2>
@@ -171,9 +179,88 @@ ${section(4, "survey", `
 `;
 }
 
-for (const [lang, path] of [["bn", "public/guide/index.html"], ["en", "public/guide/en/index.html"]]) {
-  const file = join(ROOT, path);
-  mkdirSync(dirname(file), { recursive: true });
-  writeFileSync(file, page(lang));
-  console.log(`Wrote ${path}`);
+// ---------- The "Learn" home page: a list of the guides ----------
+
+
+const hubWords = {
+  bn: {
+    title: "শেখার গাইড",
+    intro: "সৌদি আরবি শেখার গাইড: কোথা থেকে শুরু করবে, কীভাবে মনে রাখবে, আর প্রতিদিন কী করবে।",
+    blog: "বাক্য আর কাজের আরবি নিয়ে আরও লেখা পাবে ব্লগে।",
+    blogLink: "ব্লগ দেখো →",
+  },
+  en: {
+    title: "Guides to learning Saudi Arabic",
+    intro: "Guides to learning Saudi Arabic: where to start, how to remember, and what to do each day.",
+    blog: "For phrases and Arabic for your job, see the blog.",
+    blogLink: "Go to the blog →",
+  },
+};
+
+function hub(lang) {
+  const w = hubWords[lang];
+  const x = extra[lang];
+  const other = lang === "bn" ? "en" : "bn";
+  const items = GUIDES.map(
+    (g) => `
+          <li>
+            <a href="/${lang}/learn/${g.slug}/">
+              <span class="title">${escape(g[lang].title)}</span>
+              <span class="desc">${escape(g[lang].desc)}</span>
+            </a>
+          </li>`
+  ).join("");
+  return `<!doctype html>
+<!--
+  The "Learn" home page, ${lang === "bn" ? "Bangla" : "English"} version: a list of the learning guides.
+  MADE BY scripts/make-guide-page.mjs: don't edit this file; change scripts/learn-guides.mjs and run npm run pages.
+-->
+<html lang="${lang}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>${escape(w.title)} · Lahjio</title>
+    <meta name="description" content="${escape(w.intro)}" />
+    <meta name="theme-color" content="#3a2ef0" />
+
+    <link rel="canonical" href="${SITE}/${lang}/learn/" />
+    <link rel="alternate" hreflang="bn" href="${SITE}/bn/learn/" />
+    <link rel="alternate" hreflang="en" href="${SITE}/en/learn/" />
+    <link rel="alternate" hreflang="x-default" href="${SITE}/bn/learn/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="${escape(w.title)} · Lahjio" />
+    <meta property="og:description" content="${escape(w.intro)}" />
+    <meta property="og:url" content="${SITE}/${lang}/learn/" />
+    <meta property="og:locale" content="${x.locale}" />
+
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="stylesheet" href="/blog/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="lang-switch" href="/${other}/learn/" hreflang="${other}" lang="${other}">${x.other}</a>
+    </header>
+    <main class="index">
+      <h1>${escape(w.title)}</h1>
+      <p class="lead">${escape(w.intro)}</p>
+      <ul class="list">${items}
+      </ul>
+      <p>${escape(w.blog)} <a href="/${lang}/blog/">${escape(w.blogLink)}</a></p>
+    </main>
+  </body>
+</html>
+`;
+}
+
+for (const lang of ["bn", "en"]) {
+  for (const [path, html] of [
+    [`public/${lang}/learn/how-to-learn-arabic/index.html`, page(lang)],
+    [`public/${lang}/learn/index.html`, hub(lang)],
+  ]) {
+    const file = join(ROOT, path);
+    mkdirSync(dirname(file), { recursive: true });
+    writeFileSync(file, html);
+    console.log(`Wrote ${path}`);
+  }
 }

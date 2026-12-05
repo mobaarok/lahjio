@@ -8,6 +8,7 @@ import { useNow } from "../hooks/useNow";
 import { useProgress } from "../hooks/useProgress";
 import { completedCount, courseToContinue, coursesForLocale, nextLesson } from "../lib/courses";
 import { DEFAULT_DAILY_GOAL, isDue, liveStreak, todayCount } from "../lib/progress";
+import { guideUrl } from "../lib/staticPages";
 import { buttonClass } from "../lib/styles";
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -42,7 +43,7 @@ export default function Dashboard({ user }) {
   const { content, loading, error } = useContent();
   const progressState = useProgress();
   const { progress, lessonProgress, profile } = progressState;
-  const { t, num, locale, meaningOf, pronunciationOf, localized } = useLocale();
+  const { t, num, locale, contentLocale, meaningOf, pronunciationOf, localized } = useLocale();
   const now = useNow();
 
   if (loading || progressState.loading) return <Spinner />;
@@ -229,9 +230,9 @@ export default function Dashboard({ user }) {
         </div>
       )}
 
-      {/* Link to the Learning guide (kept from the earlier design) */}
-      <Link
-        to="/guide"
+      {/* Link to the Learning guide, a static page (kept from the earlier design) */}
+      <a
+        href={guideUrl(contentLocale)}
         className="flex items-center gap-4 rounded-3xl bg-lilac p-5 transition hover:bg-emerald-100"
       >
         <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-ink text-lime">
@@ -242,7 +243,7 @@ export default function Dashboard({ user }) {
           <span className="block text-sm text-slate-700">{t("dashboard.guideText")}</span>
         </span>
         <Icon name="right" className="size-5 text-ink rtl:rotate-180" />
-      </Link>
+      </a>
     </div>
   );
 }

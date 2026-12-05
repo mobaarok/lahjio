@@ -3,6 +3,7 @@ import Icon from "./Icon";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Wordmark from "./Wordmark";
 import { useLocale } from "../hooks/useLocale";
+import { blogUrl, guideUrl } from "../lib/staticPages";
 
 // Worked out once when the app loads, not while rendering (React purity rule)
 const YEAR = new Date().getFullYear();
@@ -12,14 +13,15 @@ const learnLinks = [
   { to: "/words", key: "nav.words" },
   { to: "/practice", key: "nav.practice" },
   { to: "/quiz", key: "nav.quiz" },
-  { to: "/guide", key: "nav.guide" },
 ];
 
-// The articles are separate static pages (public/bn/blog/, public/en/blog/), so they use href.
-// Bangla learners get the Bangla list; everyone else (English, Hindi, Urdu)
-// gets the English list, the same way they get English lessons.
-function articlesLink(contentLocale) {
-  return { href: contentLocale === "bn" ? "./bn/blog/" : "./en/blog/", key: "footer.articles" };
+// The guide and the blog are separate static pages (src/lib/staticPages.js),
+// so they use href, in the learner's content language
+function staticLinks(contentLocale) {
+  return [
+    { href: guideUrl(contentLocale), key: "nav.guide" },
+    { href: blogUrl(contentLocale), key: "footer.articles" },
+  ];
 }
 
 const aboutLinks = [
@@ -182,7 +184,7 @@ export default function Footer() {
             <SocialLinks />
             <LanguageSwitcher onDark />
           </div>
-          <LinkColumn title={t("footer.learn")} links={[...learnLinks, articlesLink(contentLocale)]} />
+          <LinkColumn title={t("footer.learn")} links={[...learnLinks, ...staticLinks(contentLocale)]} />
           <LinkColumn title="Lahjio" links={aboutLinks} />
         </div>
 

@@ -6,6 +6,7 @@ import { useContent } from "../hooks/useContent";
 import { useLocale } from "../hooks/useLocale";
 import { LOCALES } from "../i18n/locales";
 import { coursesForLocale } from "../lib/courses";
+import { guideUrl } from "../lib/staticPages";
 import { buttonClass, cardClass } from "../lib/styles";
 
 // The public home page for visitors who are not logged in, built like the
@@ -72,7 +73,7 @@ function jobName(title) {
 }
 
 export default function Landing() {
-  const { t, num, locale, setLocale, localized, meaningOf, pronunciationOf } = useLocale();
+  const { t, num, locale, contentLocale, setLocale, localized, meaningOf, pronunciationOf } = useLocale();
   const { content } = useContent();
 
   // Real courses and numbers, once the content has loaded
@@ -345,9 +346,9 @@ export default function Landing() {
             <h2 className="text-2xl font-extrabold text-ink sm:text-3xl">{t("landing.guide.title")}</h2>
             <p className="mt-1 text-slate-700">{t("landing.guide.text")}</p>
           </div>
-          <Link to="/guide" className={buttonClass("primary", "lg", "shrink-0")}>
+          <a href={guideUrl(contentLocale)} className={buttonClass("primary", "lg", "shrink-0")}>
             {t("landing.guide.button")}
-          </Link>
+          </a>
         </div>
       </section>
 

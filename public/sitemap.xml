@@ -13,13 +13,21 @@
     <loc>https://lahjio.com/delete-account/</loc>
     <lastmod>2026-11-15</lastmod>
   </url>
-  <!-- Learning guide (made by scripts/make-guide-page.mjs) -->
+  <!-- Learn home pages and the Learning guide (made by scripts/make-guide-page.mjs) -->
   <url>
-    <loc>https://lahjio.com/guide/</loc>
+    <loc>https://lahjio.com/bn/learn/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/en/learn/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lahjio.com/bn/learn/how-to-learn-arabic/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://lahjio.com/guide/en/</loc>
+    <loc>https://lahjio.com/en/learn/how-to-learn-arabic/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
   <!-- Blog articles: made by scripts/make-blog-index.mjs from scripts/blog-articles.mjs -->

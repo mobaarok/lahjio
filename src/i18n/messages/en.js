@@ -328,6 +328,7 @@ export default {
 
   // Learning guide
   "nav.guide": "Learning guide",
+  "nav.learn": "Learn",
   "dashboard.guideText": "Tips for learning faster, and tell us which courses you want",
   "landing.guide.title": "New to learning Arabic?",
   "landing.guide.text": "Read our free guide: how to learn any language, how to learn Saudi Arabic as an expat, and how to get the most out of Lahjio.",

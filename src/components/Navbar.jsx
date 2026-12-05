@@ -7,6 +7,7 @@ import { useLocale } from "../hooks/useLocale";
 import { useNow } from "../hooks/useNow";
 import { useProgress } from "../hooks/useProgress";
 import { liveStreak } from "../lib/progress";
+import { learnUrl } from "../lib/staticPages";
 import { buttonClass } from "../lib/styles";
 
 // Desktop links (message keys). Phones use <BottomNav> instead.
@@ -28,7 +29,7 @@ const linkClass = ({ isActive }) =>
 export default function Navbar() {
   const { user, isAdmin } = useAuth();
   const { profile } = useProgress();
-  const { t, num } = useLocale();
+  const { t, num, contentLocale } = useLocale();
   const now = useNow();
   const streak = liveStreak(profile, now);
 
@@ -47,10 +48,20 @@ export default function Navbar() {
                 {t(l.key)}
               </NavLink>
             ))}
+            {/* The Learn pages are static pages outside the app, so a plain link */}
+            <a href={learnUrl(contentLocale)} className={linkClass({ isActive: false })}>
+              {t("nav.learn")}
+            </a>
           </div>
         )}
 
         <div className="flex items-center gap-1.5 sm:gap-2">
+          {/* Visitors who aren't logged in see "Learn" here, on every screen size */}
+          {!user && (
+            <a href={learnUrl(contentLocale)} className={linkClass({ isActive: false })}>
+              {t("nav.learn")}
+            </a>
+          )}
           <LanguageSwitcher compact />
           {user ? (
             <>

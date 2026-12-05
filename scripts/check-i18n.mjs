@@ -23,7 +23,7 @@ const dynamicKeys = [
   ...["free", "letters", "dialect", "phone", "time"].flatMap((k) => [`landing.faq.${k}Q`, `landing.faq.${k}A`]),
   ...["collect", "why", "where", "never", "delete", "contact"].flatMap((k) => [`privacy.${k}`, `privacy.${k}Text`]),
   ...["use", "content", "account", "free", "changes", "contact"].flatMap((k) => [`terms.${k}`, `terms.${k}Text`]),
-  // Learning guide (src/pages/Guide.jsx and src/components/GuideSurvey.jsx)
+  // Learning guide (static page made by scripts/make-guide-page.mjs; the survey keys are no longer shown)
   ...["general", "arabic", "app", "survey"].flatMap((k) => [`guide.${k}.short`, `guide.${k}.title`, `guide.${k}.intro`]),
   ...["little", "spaced", "aloud", "use", "mistakes"].flatMap((k) => [`guide.general.${k}`, `guide.general.${k}Text`]),
   ...["dialect", "phrases", "listen", "known", "script"].flatMap((k) => [`guide.arabic.${k}`, `guide.arabic.${k}Text`]),
