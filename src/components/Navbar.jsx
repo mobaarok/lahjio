@@ -55,12 +55,6 @@ export default function Navbar() {
         )}
 
         <div className="flex items-center gap-1.5 sm:gap-2">
-          {/* Visitors who aren't logged in see "Learn" here, on every screen size */}
-          {!user && (
-            <a href={learnUrl(contentLocale)} className={linkClass({ isActive: false })}>
-              {t("nav.learn")}
-            </a>
-          )}
           <LanguageSwitcher compact />
           {user ? (
             <>
