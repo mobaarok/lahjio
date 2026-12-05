@@ -131,6 +131,20 @@ export const ARTICLES = [
     },
   },
 
+  // ---------- At work ----------
+  {
+    slug: "whatsapp-arabic",
+    topic: "work",
+    bn: {
+      title: "হোয়াটসঅ্যাপের আরবি: ছোট মেসেজ আর ভয়েস নোটের বাক্য",
+      desc: "তাম, আবশির, ওয়েনাক?: বস আর গ্রাহকের সাথে হোয়াটসঅ্যাপে দরকারি ছোট আরবি, অডিওসহ।",
+    },
+    en: {
+      title: "WhatsApp Arabic: short messages and voice note phrases",
+      desc: "tamm, abshir, wēnak?: short Saudi Arabic for WhatsApp with your boss and customers, with audio.",
+    },
+  },
+
   // ---------- Daily life ----------
   {
     slug: "how-much-in-saudi-arabic",
@@ -154,6 +168,20 @@ export const ARTICLES = [
     en: {
       title: "Saudi Arabic at the doctor and the pharmacy",
       desc: "Phrases for the pharmacy, the clinic and insurance, pain and fever, with audio.",
+    },
+  },
+
+  // ---------- Emergencies and papers ----------
+  {
+    slug: "emergency-phrases",
+    topic: "official",
+    bn: {
+      title: "বিপদের সময়ের সৌদি আরবি: পুলিশ, অ্যাম্বুলেন্স আর আগুন",
+      desc: "কোন নম্বরে ফোন করবে, কী হয়েছে আর কোথায় আছ কীভাবে বলবে, অডিওসহ।",
+    },
+    en: {
+      title: "Emergency phrases in Saudi Arabic: police, ambulance and fire",
+      desc: "The numbers to call, how to say what happened and where you are, with audio.",
     },
   },
 
@@ -184,6 +212,30 @@ export const ARTICLES = [
   },
 
   // ---------- Language and learning ----------
+  {
+    slug: "arabic-words-in-bangla",
+    topic: "language",
+    bn: {
+      title: "যে আরবি শব্দগুলো তুমি বাংলা থেকেই জানো",
+      desc: "কিতাব, হিসাব, খবর, বাকি: একই মানের শব্দ, আর যেগুলোর মানে সৌদিতে আলাদা, অডিওসহ।",
+    },
+    en: {
+      title: "Arabic words you already know from Bangla",
+      desc: "kitāb, ḥisāb, khabar, bāgi: words that mean the same, and the false friends, with audio.",
+    },
+  },
+  {
+    slug: "arabic-words-in-hindi-urdu",
+    topic: "language",
+    bn: {
+      title: "যে আরবি শব্দগুলো তুমি হিন্দি আর উর্দু থেকে জানো",
+      desc: "ওয়াক্ত, গলত, মুমকিন, জুকাম: যে শব্দগুলো সৌদিতে কাজে লাগে, আর যেগুলো নিয়ে সাবধান, অডিওসহ।",
+    },
+    en: {
+      title: "Arabic words you already know from Hindi and Urdu",
+      desc: "waqt, ghalat, mumkin, zukām: the words that work in Saudi Arabia, and the false friends, with audio.",
+    },
+  },
   {
     slug: "arabic-dialects",
     topic: "language",

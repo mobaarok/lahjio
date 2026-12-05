@@ -61,11 +61,11 @@ Note: the original list has no numbers 23 and 24.
 | 25 | Understanding Your Manager's Instructions: 25 Common Commands | managers-instructions | work | work-arabic (lessons 1-3) | |
 | 26 | How to Apologize When You Make a Mistake at Work | apologize-at-work | work | work-arabic | |
 | 27 | Phone Call Arabic: Answering, Asking and Ending a Call | phone-call-arabic | work | daily-life-arabic (lesson 7) | |
-| 28 | WhatsApp Arabic: Short Messages and Voice Note Phrases | whatsapp-arabic | work | understanding-saudis | |
+| 28 | WhatsApp Arabic: Short Messages and Voice Note Phrases | whatsapp-arabic | work | understanding-saudis | done |
 | 29 | Job Interview Phrases for Expats in Saudi Arabia | job-interview-phrases | work | work-arabic | |
 | 30 | Saudi Arabic for Barbers, Tailors and Laundry Workers | arabic-for-barbers-tailors-laundry | jobs | work-arabic | |
 | 31 | Saudi Arabic for Mobile Shop and Electronics Salesmen | arabic-for-mobile-shop | jobs | job-sales | |
-| 32 | Emergency Phrases: Police, Ambulance and Fire | emergency-phrases | official | job-security (lesson 4) | |
+| 32 | Emergency Phrases: Police, Ambulance and Fire | emergency-phrases | official | job-security (lesson 4) | done |
 | 33 | What to Say After a Road Accident | after-a-road-accident | official | job-driver (lesson 4) | |
 | 34 | Talking at a Government Office: Iqama and Document Words | iqama-and-document-words | official | understanding-saudis (lesson 7) | |
 | 35 | Words to Know Before Using Absher | absher-words | official | understanding-saudis (lesson 7) | |
@@ -74,8 +74,8 @@ Note: the original list has no numbers 23 and 24.
 | 38 | How to Address Elders, Customers and Bosses Politely | (partly in `saudi-polite-phrases`) | culture | understanding-saudis (lesson 3) | partly |
 | 39 | What to Say When Offered Arabic Coffee | arabic-coffee-phrases | culture | understanding-saudis | |
 | 40 | Prayer Time Phrases at Shops and Workplaces | prayer-time-phrases | culture | work-arabic (lesson 7) | |
-| 41 | Arabic Words You Already Know from Bangla | arabic-words-in-bangla | language | survival-7-days | |
-| 42 | Arabic Words You Already Know from Hindi and Urdu | arabic-words-in-hindi-urdu | language | survival-7-days | |
+| 41 | Arabic Words You Already Know from Bangla | arabic-words-in-bangla | language | survival-7-days | done |
+| 42 | Arabic Words You Already Know from Hindi and Urdu | arabic-words-in-hindi-urdu | language | survival-7-days | done |
 | 43 | Saudi vs Egyptian Arabic: Common Differences | saudi-vs-egyptian-arabic | language | understanding-saudis | |
 | 44 | Riyadh vs Jeddah: How Speech Differs | riyadh-vs-jeddah | language | understanding-saudis | |
 | 45 | Can You Learn Saudi Arabic in 30 Days? A Realistic Plan | learn-saudi-arabic-in-30-days | language | survival-7-days | |
@@ -90,4 +90,4 @@ Older articles that stay: `arabic-letters` (start), `arabic-numbers` (start),
 
 ## Order of writing
 
-First batch: 1, 19, 20, 6, 48. Then 41, 42, 28, 32, then the job articles, then the rest in list order.
+First batch: 1, 19, 20, 6, 48 (done). Second batch: 41, 42, 28, 32 (done). Next: the job articles, then the rest in list order.
