@@ -1,7 +1,7 @@
 /*
-  Shared style for the plain HTML pages: the "Learn" articles (public/learn/)
+  Shared style for the plain HTML pages: the blog articles (public/bn/blog/, public/en/blog/)
   and the Learning guide (public/guide/). They aren't React, so Google can read
-  them at real URLs such as https://lahjio.com/learn/science-of-learning/.
+  them at real URLs such as https://lahjio.com/bn/blog/science-of-learning/.
   The look follows the app's Bold design (src/index.css): ink on warm paper,
   an electric indigo brand colour, lime and coral accents, thick ink outlines
   and pill buttons that "press" down.
@@ -456,7 +456,7 @@ th.ours {
   color: var(--muted);
 }
 
-/* ---------- Article list (learn/index.html) ---------- */
+/* ---------- Article list (the blog index pages) ---------- */
 
 .list {
   list-style: none;

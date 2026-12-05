@@ -67,7 +67,7 @@ function page(lang) {
   const num = (n) => (lang === "bn" ? bnDigits(n) : String(n));
   const url = lang === "bn" ? `${SITE}/guide/` : `${SITE}/guide/en/`;
   const otherUrl = lang === "bn" ? "/guide/en/" : "/guide/";
-  const learnUrl = lang === "bn" ? "/learn/" : "/learn/en/";
+  const learnUrl = `/${lang}/blog/`;
 
   const tips = (part, list) =>
     list
@@ -114,7 +114,7 @@ function page(lang) {
       href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/learn/style.css" />
+    <link rel="stylesheet" href="/blog/style.css" />
   </head>
   <body>
     <main>

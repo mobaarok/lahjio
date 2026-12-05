@@ -1,5 +1,5 @@
 """
-Fill the phrase lists in the Learn articles (public/learn/) from the content packs.
+Fill the phrase lists in the blog articles (public/bn/blog/, public/en/blog/) from the content packs.
 
 In an article, a list is marked like this:
     <!-- PHRASES:jd-l1-03,jd-l1-02 -->
@@ -17,7 +17,7 @@ and becomes chat bubbles, each with its own play button.
 
 Run it again after changing the ids or the content packs:
 
-    python scripts/learn-phrases.py
+    python scripts/blog-phrases.py
 """
 
 import glob
@@ -120,5 +120,6 @@ def fill(path):
         print(f"{os.path.relpath(path, ROOT)}: {count} lists")
 
 
-for page in glob.glob(os.path.join(ROOT, "public", "learn", "**", "index.html"), recursive=True):
-    fill(page)
+for lang in ("bn", "en"):
+    for page in glob.glob(os.path.join(ROOT, "public", lang, "blog", "**", "index.html"), recursive=True):
+        fill(page)

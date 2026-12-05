@@ -1,15 +1,16 @@
-// The list of "Learn" articles (public/learn/) and the topics they're grouped in.
+// The list of blog articles (public/bn/blog/ and public/en/blog/) and the
+// topics they're grouped in.
 // One place for both languages. It is used by:
-// - scripts/make-learn-index.mjs: the two index pages (/learn/ and /learn/en/)
-//   and the Learn part of public/sitemap.xml
-// - scripts/static-layout.mjs: the topic bar at the top of every Learn page
+// - scripts/make-blog-index.mjs: the two index pages (/bn/blog/ and /en/blog/)
+//   and the blog part of public/sitemap.xml
+// - scripts/static-layout.mjs: the topic bar at the top of every blog page
 //
-// To add an article: write public/learn/<slug>/index.html (Bangla) and
-// public/learn/en/<slug>/index.html (English), add it below, then run
-// npm run pages. The full writing plan is in LEARN-ARTICLES-PLAN.md.
+// To add an article: write public/bn/blog/<slug>/index.html (Bangla) and
+// public/en/blog/<slug>/index.html (English), add it below, then run
+// npm run pages. The full writing plan is in BLOG-ARTICLES-PLAN.md.
 
 // Topics, in the order they show in the top bar and on the index pages.
-// The id is the #anchor on the index page, such as /learn/en/#jobs.
+// The id is the #anchor on the index page, such as /en/blog/#jobs.
 export const TOPICS = [
   { id: "start", bn: "শুরু এখানে", en: "Start here" },
   { id: "jobs", bn: "কাজ অনুযায়ী আরবি", en: "Arabic for your job" },
@@ -53,7 +54,7 @@ export const TOPIC_INTROS = {
 };
 
 // Articles: newest first inside each topic. Every slug has a Bangla page at
-// /learn/<slug>/ and an English page at /learn/en/<slug>/.
+// /bn/blog/<slug>/ and an English page at /en/blog/<slug>/.
 export const ARTICLES = [
   // ---------- Start here ----------
   {

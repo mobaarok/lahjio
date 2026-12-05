@@ -1,23 +1,24 @@
-# Learn articles: the writing plan
+# Blog articles: the writing plan
 
-Articles at https://lahjio.com/learn/ (Bangla) and https://lahjio.com/learn/en/ (English).
+Articles at https://lahjio.com/bn/blog/ (Bangla) and https://lahjio.com/en/blog/ (English).
+(Until 2026-12-06 they were at /learn/ and /learn/en/; those addresses now redirect.)
 Every article has **both** a Bangla and an English page:
-`public/learn/<slug>/index.html` and `public/learn/en/<slug>/index.html`.
+`public/bn/blog/<slug>/index.html` and `public/en/blog/<slug>/index.html`.
 
 ## How to add an article
 
 1. Write both pages (copy a recent article, such as `how-much-in-saudi-arabic`).
    Phrase lists are marked `<!-- PHRASES:id,id -->` ... `<!-- /PHRASES -->` with item ids
    from `content-packs/`, so every phrase has real audio.
-2. Add it to `ARTICLES` in `scripts/learn-articles.mjs` (slug, topic, Bangla and English
+2. Add it to `ARTICLES` in `scripts/blog-articles.mjs` (slug, topic, Bangla and English
    title and description). That list builds both index pages, the topic bar and the sitemap.
-3. Run `python scripts/learn-phrases.py`, then `npm run pages`.
+3. Run `python scripts/blog-phrases.py`, then `npm run pages`.
 
 Each article follows the same shape: a short real situation, 10 to 20 phrases with
 audio (Arabic, pronunciation, meaning), a short sample conversation, and a button to
 the matching course in Lahjio.
 
-## Topics (the bar at the top of every Learn page)
+## Topics (the bar at the top of every blog page)
 
 | id | English | Bangla |
 |---|---|---|

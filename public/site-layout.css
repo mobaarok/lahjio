@@ -48,6 +48,32 @@
 .sh-logo span {
   color: #3a2ef0;
 }
+/* Blog pages: "lahjio. | Blog", the logo and a link to the blog home */
+.sh-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+.sh-blog {
+  border-left: 2px solid var(--ink);
+  padding-left: 10px;
+  font-family: "Bricolage Grotesque", "Hind Siliguri", sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.sh-blog:hover {
+  color: #3a2ef0;
+}
+@media (min-width: 640px) {
+  .sh-blog {
+    font-size: 22px;
+  }
+}
+
 /* The main links show on wide screens; on phones the footer has them */
 .sh-links {
   display: none;

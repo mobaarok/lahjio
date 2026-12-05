@@ -15,11 +15,11 @@ const learnLinks = [
   { to: "/guide", key: "nav.guide" },
 ];
 
-// The articles are separate static pages (public/learn/), so they use href.
+// The articles are separate static pages (public/bn/blog/, public/en/blog/), so they use href.
 // Bangla learners get the Bangla list; everyone else (English, Hindi, Urdu)
 // gets the English list, the same way they get English lessons.
 function articlesLink(contentLocale) {
-  return { href: contentLocale === "bn" ? "./learn/" : "./learn/en/", key: "footer.articles" };
+  return { href: contentLocale === "bn" ? "./bn/blog/" : "./en/blog/", key: "footer.articles" };
 }
 
 const aboutLinks = [

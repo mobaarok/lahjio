@@ -1,18 +1,20 @@
-// Builds the two Learn index pages from scripts/learn-articles.mjs:
-//   public/learn/index.html     https://lahjio.com/learn/     (Bangla)
-//   public/learn/en/index.html  https://lahjio.com/learn/en/  (English)
+// Builds the two blog index pages from scripts/blog-articles.mjs:
+//   public/bn/blog/index.html  https://lahjio.com/bn/blog/  (Bangla)
+//   public/en/blog/index.html  https://lahjio.com/en/blog/  (English)
+// Shared files stay in public/blog/ (style.css, play.js), and
+// https://lahjio.com/blog/ itself sends visitors to the Bangla blog.
 // Articles are grouped by topic; each topic has an anchor (#jobs, #life ...)
-// that the topic bar at the top of every Learn page links to.
-// It also rewrites the Learn part of public/sitemap.xml (everything after the
-// "Learn articles" comment), so every article is listed in both languages.
+// that the topic bar at the top of every blog page links to.
+// It also rewrites the blog part of public/sitemap.xml (everything after the
+// "Blog articles" comment), so every article is listed in both languages.
 //
-// Run after adding an article:  node scripts/make-learn-index.mjs
+// Run after adding an article:  node scripts/make-blog-index.mjs
 // (npm run pages and npm run deploy run it too). Then static-layout.mjs adds
 // the site header and footer to the new pages.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ARTICLES, TOPIC_INTROS, TOPICS } from "./learn-articles.mjs";
+import { ARTICLES, TOPIC_INTROS, TOPICS } from "./blog-articles.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = join(ROOT, "public");
@@ -23,7 +25,7 @@ const escape = (text) =>
 const bnDigits = (text) => String(text).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
 
 // Address of an article (or of the index when slug is empty) in one language
-const url = (lang, slug = "") => `/learn/${lang === "en" ? "en/" : ""}${slug ? slug + "/" : ""}`;
+const url = (lang, slug = "") => `/${lang}/blog/${slug ? slug + "/" : ""}`;
 
 // Stop early if an article in the list has no page yet in one of the languages
 for (const article of ARTICLES) {
@@ -83,8 +85,8 @@ function page(lang) {
 
   return `<!doctype html>
 <!--
-  List of all "Learn" articles, ${lang === "bn" ? "Bangla" : "English"} version (${SITE}${url(lang)}).
-  Made by scripts/make-learn-index.mjs from scripts/learn-articles.mjs: don't edit here,
+  List of all blog articles, ${lang === "bn" ? "Bangla" : "English"} version (${SITE}${url(lang)}).
+  Made by scripts/make-blog-index.mjs from scripts/blog-articles.mjs: don't edit here,
   edit the list there and run npm run pages.
 -->
 <html lang="${lang}">
@@ -106,7 +108,7 @@ function page(lang) {
     <meta property="og:url" content="${SITE}${url(lang)}" />
 
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
-    <link rel="stylesheet" href="/learn/style.css" />
+    <link rel="stylesheet" href="/blog/style.css" />
   </head>
   <body>
     <header class="top">
@@ -126,12 +128,12 @@ for (const lang of ["bn", "en"]) {
   const dir = join(PUBLIC, url(lang));
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, "index.html"), page(lang));
-  console.log(`Learn index (${lang}): public${url(lang)}index.html`);
+  console.log(`Blog index (${lang}): public${url(lang)}index.html`);
 }
 
-// ---------- Sitemap: the Learn part is rewritten from the list ----------
+// ---------- Sitemap: the blog part is rewritten from the list ----------
 const SITEMAP = join(PUBLIC, "sitemap.xml");
-const MARK = "<!-- Learn articles";
+const MARK = "<!-- Blog articles";
 const today = new Date().toISOString().slice(0, 10);
 let sitemap = readFileSync(SITEMAP, "utf8");
 // Keep the date an article was last listed with, so unchanged pages keep their date
@@ -142,11 +144,11 @@ const entry = (path) => {
   const loc = SITE + path;
   return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${oldDates[loc] ?? today}</lastmod>\n  </url>`;
 };
-const learn = [url("bn"), url("en"), ...ARTICLES.flatMap((a) => [url("bn", a.slug), url("en", a.slug)])];
+const blog = [url("bn"), url("en"), ...ARTICLES.flatMap((a) => [url("bn", a.slug), url("en", a.slug)])];
 sitemap =
   sitemap.slice(0, sitemap.indexOf(MARK)) +
-  `${MARK}: made by scripts/make-learn-index.mjs from scripts/learn-articles.mjs -->\n` +
-  learn.map(entry).join("\n") +
+  `${MARK}: made by scripts/make-blog-index.mjs from scripts/blog-articles.mjs -->\n` +
+  blog.map(entry).join("\n") +
   "\n</urlset>\n";
 writeFileSync(SITEMAP, sitemap);
-console.log(`Sitemap: ${learn.length} Learn pages`);
+console.log(`Sitemap: ${blog.length} blog pages`);

@@ -1,6 +1,6 @@
 // Puts the app's top bar (src/components/Navbar.jsx) and footer
 // (src/components/Footer.jsx) on the plain HTML pages in public/:
-// - header: the Learn articles and the Learning guide (the pages that had the
+// - header: the blog articles and the Learning guide (the pages that had the
 //   small <header class="top">); the delete-account page keeps its own header
 // - footer: every page, including delete-account
 // The words come from src/i18n/messages/bn.js and en.js (nav.* and footer.*
@@ -14,7 +14,7 @@ import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import bn from "../src/i18n/messages/bn.js";
 import en from "../src/i18n/messages/en.js";
-import { ARTICLES, TOPICS } from "./learn-articles.mjs";
+import { ARTICLES, TOPICS } from "./blog-articles.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = join(ROOT, "public");
@@ -59,7 +59,7 @@ function footer(lang) {
     ["/#/practice", "nav.practice"],
     ["/#/quiz", "nav.quiz"],
     [lang === "bn" ? "/guide/" : "/guide/en/", "nav.guide"],
-    [lang === "bn" ? "/learn/" : "/learn/en/", "footer.articles"],
+    [`/${lang}/blog/`, "footer.articles"],
   ];
   const about = [
     ["/#/account", "footer.feedback"],
@@ -119,9 +119,9 @@ function footer(lang) {
 
 // The top bar: logo, the main links (wide screens), the page's language switch,
 // "Log in" and "Get started", like the app's Navbar for a logged-out visitor.
-// current: which link is this page ("guide" or "learn").
+// current: which link is this page ("guide" or "blog").
 // langSwitch: the <a> that opens this page in the other language (kept from the page).
-// topic: on Learn pages, the article's topic id ("" on the index pages). Learn
+// topic: on blog pages, the article's topic id ("" on the index pages). Blog
 // pages don't get the app's menu: they get a bar of article topics instead.
 function header(lang, current, langSwitch, topic) {
   const messages = lang === "bn" ? bn : en;
@@ -132,10 +132,10 @@ function header(lang, current, langSwitch, topic) {
     ["/#/practice", "nav.practice", ""],
     ["/#/quiz", "nav.quiz", ""],
     [lang === "bn" ? "/guide/" : "/guide/en/", "nav.guide", "guide"],
-    [lang === "bn" ? "/learn/" : "/learn/en/", "footer.articles", "learn"],
+    [`/${lang}/blog/`, "footer.articles", "blog"],
   ];
   const links =
-    current === "learn"
+    current === "blog"
       ? ""
       : `
         <div class="sh-links">${nav
@@ -143,24 +143,30 @@ function header(lang, current, langSwitch, topic) {
             id && id === current ? `<a href="${href}" aria-current="page">${t(key)}</a>` : `<a href="${href}">${t(key)}</a>`
           )
           .join("")}</div>`;
+  // On blog pages the logo is followed by a "Blog" link to this language's blog home
+  const home = '<a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a>';
+  const logo =
+    current === "blog"
+      ? `<div class="sh-brand">${home}<a class="sh-blog" href="/${lang}/blog/">${lang === "bn" ? "ব্লগ" : "Blog"}</a></div>`
+      : home;
   return `${HEAD_START}
     <header class="site-header">
       <nav class="sh-wrap">
-        <a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a>${links}
+        ${logo}${links}
         <div class="sh-actions">
           ${langSwitch}
           <a class="sh-login" href="/#/login">${t("nav.login")}</a>
           <a class="sh-start" href="/#/signup">${t("nav.start")}</a>
         </div>
-      </nav>${current === "learn" ? topicBar(lang, topic) : ""}
+      </nav>${current === "blog" ? topicBar(lang, topic) : ""}
     </header>
     ${HEAD_END}`;
 }
 
-// The Learn topic bar: "All articles" and one link per topic (to its part of
-// the index page). It scrolls sideways on phones. Topic names: scripts/learn-articles.mjs
+// The blog topic bar: "All articles" and one link per topic (to its part of
+// the index page). It scrolls sideways on phones. Topic names: scripts/blog-articles.mjs
 function topicBar(lang, topic) {
-  const index = lang === "bn" ? "/learn/" : "/learn/en/";
+  const index = `/${lang}/blog/`;
   const here = (on) => (on ? ' aria-current="page"' : "");
   const all = escape(lang === "bn" ? bn["footer.articles"] : en["footer.articles"]);
   const links = TOPICS.filter((x) => ARTICLES.some((a) => a.topic === x.id))
@@ -183,6 +189,8 @@ function htmlFiles(dir) {
 }
 
 for (const file of htmlFiles(PUBLIC)) {
+  // Redirect pages (old /learn/ addresses, /blog/) stay bare: no header or footer
+  if (readFileSync(file, "utf8").includes('http-equiv="refresh"')) continue;
   let html = readFileSync(file, "utf8").replace(OLD_START, START).replace(OLD_CSS_LINK, CSS_LINK);
   const lang = /<html lang="en"/.test(html) ? "en" : "bn";
 
@@ -214,9 +222,9 @@ for (const file of htmlFiles(PUBLIC)) {
   }
   if (html.includes("@@HEADER@@")) {
     const path = relative(PUBLIC, file).replace(/\\/g, "/");
-    const current = path.startsWith("guide/") ? "guide" : path.startsWith("learn/") ? "learn" : "";
-    // The article's slug is the folder name: learn/<slug>/ or learn/en/<slug>/
-    const slug = path.replace(/^learn\/(en\/)?/, "").replace(/\/?index\.html$/, "");
+    const current = path.startsWith("guide/") ? "guide" : /^(bn|en)\/blog\//.test(path) ? "blog" : "";
+    // The article's slug is the folder name: bn/blog/<slug>/ or en/blog/<slug>/
+    const slug = path.replace(/^(bn|en)\/blog\/?/, "").replace(/\/?index\.html$/, "");
     const topic = ARTICLES.find((a) => a.slug === slug)?.topic ?? "";
     html = html.replace("@@HEADER@@", header(lang, current, langSwitch, topic));
   }
