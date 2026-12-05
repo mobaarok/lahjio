@@ -9,7 +9,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "pages": "node scripts/make-guide-page.mjs && node scripts/static-layout.mjs",
+    "pages": "node scripts/make-guide-page.mjs && node scripts/make-learn-index.mjs && node scripts/static-layout.mjs",
     "predeploy": "npm run pages && npm run build",
     "deploy": "gh-pages -d dist",
     "emulators": "node scripts/emulators.mjs",

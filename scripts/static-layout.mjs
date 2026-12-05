@@ -14,6 +14,7 @@ import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import bn from "../src/i18n/messages/bn.js";
 import en from "../src/i18n/messages/en.js";
+import { ARTICLES, TOPICS } from "./learn-articles.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = join(ROOT, "public");
@@ -120,7 +121,9 @@ function footer(lang) {
 // "Log in" and "Get started", like the app's Navbar for a logged-out visitor.
 // current: which link is this page ("guide" or "learn").
 // langSwitch: the <a> that opens this page in the other language (kept from the page).
-function header(lang, current, langSwitch) {
+// topic: on Learn pages, the article's topic id ("" on the index pages). Learn
+// pages don't get the app's menu: they get a bar of article topics instead.
+function header(lang, current, langSwitch, topic) {
   const messages = lang === "bn" ? bn : en;
   const t = (key) => escape(messages[key] ?? en[key]);
   const nav = [
@@ -131,24 +134,42 @@ function header(lang, current, langSwitch) {
     [lang === "bn" ? "/guide/" : "/guide/en/", "nav.guide", "guide"],
     [lang === "bn" ? "/learn/" : "/learn/en/", "footer.articles", "learn"],
   ];
-  const links = nav
-    .map(([href, key, id]) =>
-      id && id === current ? `<a href="${href}" aria-current="page">${t(key)}</a>` : `<a href="${href}">${t(key)}</a>`
-    )
-    .join("");
+  const links =
+    current === "learn"
+      ? ""
+      : `
+        <div class="sh-links">${nav
+          .map(([href, key, id]) =>
+            id && id === current ? `<a href="${href}" aria-current="page">${t(key)}</a>` : `<a href="${href}">${t(key)}</a>`
+          )
+          .join("")}</div>`;
   return `${HEAD_START}
     <header class="site-header">
       <nav class="sh-wrap">
-        <a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a>
-        <div class="sh-links">${links}</div>
+        <a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a>${links}
         <div class="sh-actions">
           ${langSwitch}
           <a class="sh-login" href="/#/login">${t("nav.login")}</a>
           <a class="sh-start" href="/#/signup">${t("nav.start")}</a>
         </div>
-      </nav>
+      </nav>${current === "learn" ? topicBar(lang, topic) : ""}
     </header>
     ${HEAD_END}`;
+}
+
+// The Learn topic bar: "All articles" and one link per topic (to its part of
+// the index page). It scrolls sideways on phones. Topic names: scripts/learn-articles.mjs
+function topicBar(lang, topic) {
+  const index = lang === "bn" ? "/learn/" : "/learn/en/";
+  const here = (on) => (on ? ' aria-current="page"' : "");
+  const all = escape(lang === "bn" ? bn["footer.articles"] : en["footer.articles"]);
+  const links = TOPICS.filter((x) => ARTICLES.some((a) => a.topic === x.id))
+    .map((x) => `<a href="${index}#${x.id}"${here(x.id === topic)}>${escape(x[lang])}</a>`)
+    .join("");
+  return `
+      <nav class="sh-topics" aria-label="${lang === "bn" ? "বিষয়" : "Topics"}">
+        <div class="sh-topics-wrap"><a href="${index}"${here(!topic)}>${all}</a>${links}</div>
+      </nav>`;
 }
 
 // Every .html file in public/, except the app itself (public/index.html isn't there; the
@@ -194,7 +215,10 @@ for (const file of htmlFiles(PUBLIC)) {
   if (html.includes("@@HEADER@@")) {
     const path = relative(PUBLIC, file).replace(/\\/g, "/");
     const current = path.startsWith("guide/") ? "guide" : path.startsWith("learn/") ? "learn" : "";
-    html = html.replace("@@HEADER@@", header(lang, current, langSwitch));
+    // The article's slug is the folder name: learn/<slug>/ or learn/en/<slug>/
+    const slug = path.replace(/^learn\/(en\/)?/, "").replace(/\/?index\.html$/, "");
+    const topic = ARTICLES.find((a) => a.slug === slug)?.topic ?? "";
+    html = html.replace("@@HEADER@@", header(lang, current, langSwitch, topic));
   }
 
   writeFileSync(file, html);

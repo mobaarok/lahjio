@@ -139,6 +139,7 @@ New content is written as a JSON file in `content-packs/` (categories, items, an
   - `useNow`: the current time, safe to use while rendering
 - `src/context/`: the providers behind `useAuth`, `useProgress` and `useLocale`. Context objects live in the hook files, so provider files only export components (a React Fast Refresh lint rule).
 - `src/i18n/`: `locales.js` lists the languages; `messages/bn.js`, `en.js`, `hi.js` and `ur.js` hold all learner text.
+- `public/learn/`: the Learn articles, plain HTML, each in Bangla (`/learn/<slug>/`) and English (`/learn/en/<slug>/`). The article list and topics are in `scripts/learn-articles.mjs`, which builds both index pages, the topic bar (Learn pages have no app menu) and the sitemap. Phrase lists and sample conversations come from content-pack item ids (`python scripts/learn-phrases.py`), so every phrase has audio. The writing plan for the 47 planned articles is `LEARN-ARTICLES-PLAN.md`. After a change: `npm run pages`.
 - `scripts/`: emulators (`emulators.mjs`, `seed-emulators.mjs`, `seed-data.json`, `seed-learners.mjs`, `emulators.env`), `check-i18n.mjs`, `backup-firebase.mjs`, `restore-firebase.mjs`, and `content-packs/` (the Python scripts that build the course JSON files)
 - `firebase-code-note.js` (project root) is an old note with the `lahjio-beta` web config; the app reads its config from `.env`
 

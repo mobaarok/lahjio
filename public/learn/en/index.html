@@ -1,26 +1,28 @@
 <!doctype html>
 <!--
   List of all "Learn" articles, English version (https://lahjio.com/learn/en/).
-  Bangla list: public/learn/index.html
-  When you add an article: add it to both lists and to public/sitemap.xml.
+  Made by scripts/make-learn-index.mjs from scripts/learn-articles.mjs: don't edit here,
+  edit the list there and run npm run pages.
 -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Articles on learning Saudi Arabic · Lahjio</title>
-    <meta name="description" content="Simple articles on learning Saudi Arabic, useful phrases for work, and life in Saudi Arabia." />
-    <meta name="theme-color" content="#059669" />
+    <meta name="description" content="Simple articles on learning Saudi Arabic, useful phrases for work, and life in Saudi Arabia, with audio." />
+    <meta name="theme-color" content="#3a2ef0" />
 
     <link rel="canonical" href="https://lahjio.com/learn/en/" />
     <link rel="alternate" hreflang="bn" href="https://lahjio.com/learn/" />
     <link rel="alternate" hreflang="en" href="https://lahjio.com/learn/en/" />
     <link rel="alternate" hreflang="x-default" href="https://lahjio.com/learn/" />
 
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Articles on learning Saudi Arabic" />
+    <meta property="og:description" content="Simple articles on learning Saudi Arabic, useful phrases for work, and life in Saudi Arabia, with audio." />
+    <meta property="og:url" content="https://lahjio.com/learn/en/" />
+
     <link rel="icon" type="image/svg+xml" href="/icon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/learn/style.css" />
     <link rel="stylesheet" href="/site-layout.css" />
   </head>
@@ -29,70 +31,129 @@
     <header class="site-header">
       <nav class="sh-wrap">
         <a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a>
-        <div class="sh-links"><a href="/#/courses">Courses</a><a href="/#/words">Words</a><a href="/#/practice">Practice</a><a href="/#/quiz">Quiz</a><a href="/guide/en/">Learning guide</a><a href="/learn/en/" aria-current="page">Articles and tips</a></div>
         <div class="sh-actions">
           <a class="sh-lang" href="/learn/" hreflang="bn" lang="bn">বাংলা</a>
           <a class="sh-login" href="/#/login">Log in</a>
           <a class="sh-start" href="/#/signup">Get started</a>
         </div>
       </nav>
+      <nav class="sh-topics" aria-label="Topics">
+        <div class="sh-topics-wrap"><a href="/learn/en/" aria-current="page">Articles and tips</a><a href="/learn/en/#start">Start here</a><a href="/learn/en/#jobs">Arabic for your job</a><a href="/learn/en/#life">Daily life</a><a href="/learn/en/#culture">Phrases and manners</a><a href="/learn/en/#language">Language and learning</a></div>
+      </nav>
     </header>
     <!-- /SITE HEADER -->
-    <main>
-
+    <main class="index">
       <h1>Articles on learning Saudi Arabic</h1>
-      <p>How to learn well, useful phrases for work, and life in Saudi Arabia.</p>
+      <p class="lead">Arabic for your job, phrases for daily life and Saudi manners. Every phrase has audio.</p>
 
-      <ul class="list">
-        <li>
-          <a href="/learn/en/arabic-letters/">
-            <span class="title">Arabic letters: an easy way to learn all 28</span>
-            <span class="desc">The 28 Arabic letters, how they join, and the sounds that are new for Bangla speakers, with audio.</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/en/arabic-numbers/">
-            <span class="title">Arabic numbers: 0 to 100, and reading price tags</span>
-            <span class="desc">Read Arabic digits, count from 0 to 100 and read price tags, with audio.</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/en/saudi-polite-phrases/">
-            <span class="title">Speak politely, the Saudi way: blessings, thanks and reactions</span>
-            <span class="desc">ṭāl ʿumrak, mā gaṣṣart, kafu: how Saudis thank, ask and react.</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/en/arabic-at-the-doctor/">
-            <span class="title">Saudi Arabic at the doctor and the pharmacy</span>
-            <span class="desc">Phrases for the pharmacy, the clinic and insurance, pain and fever, with audio.</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/en/history-of-arabic/">
-            <span class="title">The history of Arabic: from desert poetry to a language of millions</span>
-            <span class="desc">The Semitic family, the Quran, the scholars of Baghdad and Arabic words in Bangla.</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/en/arabic-for-drivers/">
-            <span class="title">Saudi Arabic for drivers: 35 useful phrases</span>
-            <span class="desc">Arabic for the petrol station, the road, your kafeel's family and the police, with audio.</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/en/arabic-dialects/">
-            <span class="title">Fusha, Saudi or Egyptian: which Arabic should you learn?</span>
-            <span class="desc">How Najdi, Hijazi, Gulf and Egyptian Arabic differ, and what Saudi "white dialect" is.</span>
-          </a>
-        </li>
-        <li>
-          <a href="/learn/en/science-of-learning/">
-            <span class="title">The science of remembering Arabic: 5 proven methods</span>
-            <span class="desc">Forget words a week after learning them? Five research-backed fixes and a 15-minute daily routine.</span>
-          </a>
-        </li>
-      </ul>
+      <section class="topic" id="start">
+        <h2>Start here <span class="count">4 articles</span></h2>
+        <p>New here? Start with your first words, numbers, letters and getting ready for Saudi Arabia.</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/en/learn-saudi-arabic-beginners-guide/">
+              <span class="title">Learn Saudi Arabic: a beginner's guide for expats</span>
+              <span class="desc">Where to start, your first 20 phrases and a simple daily routine, with audio.</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/en/50-phrases-before-flying/">
+              <span class="title">50 phrases to learn before flying to Saudi Arabia</span>
+              <span class="desc">The 50 phrases you need from the airport to your first day at work, with audio.</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/en/arabic-letters/">
+              <span class="title">Arabic letters: an easy way to learn all 28</span>
+              <span class="desc">The 28 Arabic letters, how they join, and the sounds that are new for Bangla speakers, with audio.</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/en/arabic-numbers/">
+              <span class="title">Arabic numbers: 0 to 100, and reading price tags</span>
+              <span class="desc">Read Arabic digits, count from 0 to 100 and read price tags, with audio.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="jobs">
+        <h2>Arabic for your job <span class="count">2 articles</span></h2>
+        <p>The Arabic your job needs: shops, driving, restaurants, building sites and more.</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/en/arabic-for-shop-salesmen/">
+              <span class="title">Saudi Arabic for shop salesmen: 30 sentences to serve customers</span>
+              <span class="desc">Greeting customers, sizes and colours, prices, offers, payment and returns, with audio.</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/en/arabic-for-drivers/">
+              <span class="title">Saudi Arabic for drivers: 35 useful phrases</span>
+              <span class="desc">Arabic for the petrol station, the road, your kafeel's family and the police, with audio.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="life">
+        <h2>Daily life <span class="count">2 articles</span></h2>
+        <p>Shops, taxis, the bank and the doctor: Arabic for everyday errands.</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/en/how-much-in-saudi-arabic/">
+              <span class="title">How to say &quot;How much?&quot; in Saudi Arabic</span>
+              <span class="desc">bikam, kam as-siʿr, ākhir siʿr: asking prices, bargaining and paying, with audio.</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/en/arabic-at-the-doctor/">
+              <span class="title">Saudi Arabic at the doctor and the pharmacy</span>
+              <span class="desc">Phrases for the pharmacy, the clinic and insurance, pain and fever, with audio.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="culture">
+        <h2>Phrases and manners <span class="count">2 articles</span></h2>
+        <p>Greetings, thanks and Saudi manners: what to say, and how to reply.</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/en/saudi-greetings-and-replies/">
+              <span class="title">Saudi greetings and the right way to reply</span>
+              <span class="desc">salām, hala, ṣabāḥ al-khēr, kēf ḥālak: each greeting and its proper reply, with audio.</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/en/saudi-polite-phrases/">
+              <span class="title">Speak politely, the Saudi way: blessings, thanks and reactions</span>
+              <span class="desc">ṭāl ʿumrak, mā gaṣṣart, kafu: how Saudis thank, ask and react.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="topic" id="language">
+        <h2>Language and learning <span class="count">3 articles</span></h2>
+        <p>Which Arabic to learn, how to remember it, and the story of the language.</p>
+        <ul class="list">
+          <li>
+            <a href="/learn/en/arabic-dialects/">
+              <span class="title">Fusha, Saudi or Egyptian: which Arabic should you learn?</span>
+              <span class="desc">How Najdi, Hijazi, Gulf and Egyptian Arabic differ, and what Saudi &quot;white dialect&quot; is.</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/en/science-of-learning/">
+              <span class="title">The science of remembering Arabic: 5 proven methods</span>
+              <span class="desc">Forget words a week after learning them? Five research-backed fixes and a 15-minute daily routine.</span>
+            </a>
+          </li>
+          <li>
+            <a href="/learn/en/history-of-arabic/">
+              <span class="title">The history of Arabic: from desert poetry to a language of millions</span>
+              <span class="desc">The Semitic family, the Quran, the scholars of Baghdad and Arabic words in Bangla.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
     </main>
     <!-- SITE FOOTER: written by scripts/static-layout.mjs, don't edit here -->
     <footer class="site-footer">

@@ -366,6 +366,96 @@ th.ours {
   box-shadow: 0 1px 0 var(--ink);
 }
 
+/* ---------- Index page: one section per topic ---------- */
+
+/* Leave room for the sticky top bar when a topic link jumps here */
+.topic {
+  scroll-margin-top: 130px;
+  margin-top: 36px;
+}
+.topic h2 {
+  margin-bottom: 4px;
+}
+.topic > p {
+  margin: 0 0 6px;
+  color: var(--muted);
+}
+.topic .count {
+  font-family: var(--font);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--lime);
+  border-radius: 999px;
+  padding: 2px 10px;
+  vertical-align: 4px;
+  white-space: nowrap;
+}
+
+/* ---------- Sample conversation: chat bubbles ---------- */
+
+.dialogue {
+  list-style: none;
+  padding: 16px;
+  margin: 14px 0;
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  background: #fff;
+}
+.dialogue li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  max-width: 92%;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: 18px 18px 18px 4px;
+  background: var(--brand-soft);
+}
+.dialogue li:last-child {
+  margin-bottom: 0;
+}
+/* "You" on the right in lime, like a sent message */
+.dialogue li.me {
+  margin-left: auto;
+  border-radius: 18px 18px 4px 18px;
+  background: var(--lime-soft);
+}
+.dialogue .play {
+  width: 34px;
+  height: 34px;
+  font-size: 0.8rem;
+}
+.dialogue .line {
+  flex: 1;
+  min-width: 0;
+}
+.dialogue .who {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.dialogue [lang="ar"] {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-align: left;
+}
+.dialogue .say {
+  display: block;
+  font-family: var(--display);
+  font-weight: 800;
+  color: var(--ink);
+}
+.dialogue .mean {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
 /* ---------- Article list (learn/index.html) ---------- */
 
 .list {
