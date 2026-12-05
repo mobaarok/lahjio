@@ -10,6 +10,7 @@ const sizes = {
 };
 
 // Plays an item's own audio file, or Web Speech when it has none.
+// Bold design: a black circle with a lime speaker.
 // Turns red if this device has no Arabic voice.
 // autoPlay plays the word once as soon as the button appears.
 export default function AudioButton({ item, size = "md", className = "", autoPlay = false }) {
@@ -45,8 +46,8 @@ export default function AudioButton({ item, size = "md", className = "", autoPla
         sizes[size]
       } ${
         noVoice
-          ? "bg-red-50 text-red-600"
-          : "bg-emerald-50 text-emerald-700 hover:bg-emerald-100"
+          ? "bg-coral-soft text-red-700"
+          : "bg-ink text-lime hover:bg-slate-800"
       } ${className}`}
     >
       <Icon name="volume" className={size === "lg" ? "size-8" : "size-5"} />

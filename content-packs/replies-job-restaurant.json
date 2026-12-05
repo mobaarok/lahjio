@@ -1,0 +1,188 @@
+{
+  "type": "reply-exercises",
+  "course_id": "job-restaurant",
+  "lessons": {
+    "restaurant-2": [
+      {
+        "id": "restaurant-2-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jf-l2-01",
+        "item_arabic": "وش تطلب؟",
+        "scene_bn": "কাস্টমার টেবিলে বসল, আপনি মেনু দিলেন",
+        "scene_en": "A customer sits down and you hand over the menu",
+        "prompt_bn": "কী অর্ডার করবেন?",
+        "prompt_en": "What would you like to order?",
+        "answer_bn": "ওশ তাতলুব?",
+        "answer_en": "wesh taṭlub?",
+        "wrong_bn": [
+          "সানি?",
+          "দাগায়িগ",
+          "তাওলা"
+        ],
+        "wrong_en": [
+          "kam",
+          "kabīr",
+          "dagāyig"
+        ]
+      },
+      {
+        "id": "restaurant-2-r2",
+        "direction": "to_meaning",
+        "item_id": "jf-l2-03",
+        "item_arabic": "طاولة لأربعة",
+        "scene_bn": "একজন কাস্টমার দরজায় দাঁড়িয়ে বলল",
+        "scene_en": "A customer stands at the door and says",
+        "prompt_bn": "তাওলা লি-আরবাআ",
+        "prompt_en": "ṭāwla li-arbaʿa",
+        "answer_bn": "চারজনের টেবিল",
+        "answer_en": "A table for four",
+        "wrong_bn": [
+          "কয়েক",
+          "কী",
+          "সেকশন"
+        ],
+        "wrong_en": [
+          "What",
+          "Meal",
+          "Ready"
+        ]
+      },
+      {
+        "id": "restaurant-2-r3",
+        "direction": "to_pronunciation",
+        "item_id": "jf-l2-08",
+        "item_arabic": "كبير ولا صغير؟",
+        "scene_bn": "কাস্টমার একটা পেপসি চাইল",
+        "scene_en": "A customer asks for a Pepsi",
+        "prompt_bn": "বড় নাকি ছোট?",
+        "prompt_en": "Large or small?",
+        "answer_bn": "কাবীর ওয়াল্লা সাগীর?",
+        "answer_en": "kabīr walla ṣaghīr?",
+        "wrong_bn": [
+          "কাম",
+          "তাতলুব?",
+          "ওয়া"
+        ],
+        "wrong_en": [
+          "dagāyig",
+          "shay",
+          "sandawitsh"
+        ]
+      }
+    ],
+    "restaurant-3": [
+      {
+        "id": "restaurant-3-r1",
+        "direction": "to_meaning",
+        "item_id": "jf-l3-05",
+        "item_arabic": "قطع البصل",
+        "scene_bn": "সকালে শেফ আপনাকে বলল",
+        "scene_en": "In the morning the chef tells you",
+        "prompt_bn": "গাত্তি আল-বাসাল",
+        "prompt_en": "gaṭṭiʿ al-baṣal",
+        "answer_bn": "পেঁয়াজ কাটো",
+        "answer_en": "Chop the onions",
+        "wrong_bn": [
+          "সেদ্ধ",
+          "পুড়ে",
+          "ধোও"
+        ],
+        "wrong_en": [
+          "Grill",
+          "in",
+          "dishes"
+        ]
+      },
+      {
+        "id": "restaurant-3-r2",
+        "direction": "to_meaning",
+        "item_id": "jf-l3-08",
+        "item_arabic": "حطه في الثلاجة",
+        "scene_bn": "রান্না শেষে শেফ বলল",
+        "scene_en": "When the cooking is done the chef says",
+        "prompt_bn": "হুত্তাহ ফি আস-সাল্লাজা",
+        "prompt_en": "ḥuṭṭah fi th-thallāja",
+        "answer_bn": "ফ্রিজে রাখো",
+        "answer_en": "Put it in the fridge",
+        "wrong_bn": [
+          "কাটো",
+          "করো",
+          "হয়েছে"
+        ],
+        "wrong_en": [
+          "Cook",
+          "Grill",
+          "Cooked"
+        ]
+      },
+      {
+        "id": "restaurant-3-r3",
+        "direction": "to_meaning",
+        "item_id": "jf-l3-06",
+        "item_arabic": "اغسل الصحون",
+        "scene_bn": "রেস্টুরেন্ট বন্ধের পর ম্যানেজার বলল",
+        "scene_en": "After closing, the manager says",
+        "prompt_bn": "ইগসিল আস-সুহূন",
+        "prompt_en": "ighsil aṣ-ṣuḥūn",
+        "answer_bn": "প্লেট ধোও",
+        "answer_en": "Wash the dishes",
+        "wrong_bn": [
+          "গরম",
+          "পরিষ্কার",
+          "হয়েছে"
+        ],
+        "wrong_en": [
+          "up",
+          "in",
+          "Chop"
+        ]
+      }
+    ],
+    "restaurant-4": [
+      {
+        "id": "restaurant-4-r1",
+        "direction": "to_meaning",
+        "item_id": "jf-l4-08",
+        "item_arabic": "العميل اشتكى",
+        "scene_bn": "কলিগ রান্নাঘরে এসে বলল",
+        "scene_en": "A coworker comes into the kitchen and says",
+        "prompt_bn": "আল-আমীল ইশতাকা",
+        "prompt_en": "al-ʿamīl ishtaka",
+        "answer_bn": "কাস্টমার অভিযোগ করেছে",
+        "answer_en": "The customer complained",
+        "wrong_bn": [
+          "মুরগি",
+          "ঠান্ডা",
+          "গরম"
+        ],
+        "wrong_en": [
+          "We're",
+          "Clean",
+          "Hot"
+        ]
+      },
+      {
+        "id": "restaurant-4-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jf-l4-09",
+        "item_arabic": "خلص الدجاج",
+        "scene_bn": "কাস্টমার চিকেন বার্গার চাইল, কিন্তু চিকেন শেষ",
+        "scene_en": "A customer wants a chicken burger, but there's none left",
+        "prompt_bn": "মুরগি শেষ",
+        "prompt_en": "We're out of chicken",
+        "answer_bn": "খিলাস আদ-দাজাজ",
+        "answer_en": "khiliṣ ad-dajāj",
+        "wrong_bn": [
+          "কাতশাব",
+          "ইশতাকা",
+          "আল-আমীল"
+        ],
+        "wrong_en": [
+          "ḥāmi",
+          "ishtaka",
+          "al-ʿamīl"
+        ]
+      }
+    ]
+  }
+}

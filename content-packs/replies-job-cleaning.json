@@ -1,0 +1,188 @@
+{
+  "type": "reply-exercises",
+  "course_id": "job-cleaning",
+  "lessons": {
+    "cleaning-1": [
+      {
+        "id": "cleaning-1-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jn-l1-02",
+        "item_arabic": "مكنسة كهربائية",
+        "scene_bn": "মাদাম জিজ্ঞেস করল কার্পেট পরিষ্কারে কী লাগবে",
+        "scene_en": "The lady asks what you need for the carpet",
+        "prompt_bn": "ভ্যাকুয়াম ক্লিনার",
+        "prompt_en": "Vacuum cleaner",
+        "answer_bn": "মাকনাসা কাহরাবাইইয়া",
+        "answer_en": "maknasa kahrabāʾiyya",
+        "wrong_bn": [
+          "ফূতা",
+          "ক্লোরক্স",
+          "কীস"
+        ],
+        "wrong_en": [
+          "fūṭa",
+          "mamsaḥa",
+          "zbāla"
+        ]
+      },
+      {
+        "id": "cleaning-1-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jn-l1-10",
+        "item_arabic": "كيس زبالة",
+        "scene_bn": "ময়লার ঝুড়ি ভরে গেছে, নতুন ব্যাগ লাগবে",
+        "scene_en": "The bin is full and you need a new bag",
+        "prompt_bn": "ময়লার ব্যাগ",
+        "prompt_en": "Bin bag",
+        "answer_bn": "কীস যিবালা",
+        "answer_en": "kīs zbāla",
+        "wrong_bn": [
+          "মাকনাসা",
+          "ফূতা",
+          "মুনাদ্দিফ"
+        ],
+        "wrong_en": [
+          "maknasa",
+          "klōrks",
+          "fūṭa"
+        ]
+      }
+    ],
+    "cleaning-2": [
+      {
+        "id": "cleaning-2-r1",
+        "direction": "to_meaning",
+        "item_id": "jn-l2-02",
+        "item_arabic": "امسح الأرض",
+        "scene_bn": "আপনি ঝাড়ু দেওয়া শেষ করতেই সুপারভাইজার বলল",
+        "scene_en": "As you finish sweeping, the supervisor says",
+        "prompt_bn": "ইমসাহ আল-আরদ",
+        "prompt_en": "imsaḥ al-arḍ",
+        "answer_bn": "মেঝে মোছো",
+        "answer_en": "Mop the floor",
+        "wrong_bn": [
+          "জানালা",
+          "ইস্ত্রি",
+          "ধোও"
+        ],
+        "wrong_en": [
+          "windows",
+          "room",
+          "washing"
+        ]
+      },
+      {
+        "id": "cleaning-2-r2",
+        "direction": "to_meaning",
+        "item_id": "jn-l2-04",
+        "item_arabic": "شيل الزبالة",
+        "scene_bn": "রাতে মাদাম রান্নাঘর থেকে বলল",
+        "scene_en": "In the evening the lady calls from the kitchen",
+        "prompt_bn": "শীল আয-যিবালা",
+        "prompt_en": "shīl az-zbāla",
+        "answer_bn": "ময়লা ফেলো",
+        "answer_en": "Take out the rubbish",
+        "wrong_bn": [
+          "কাচ",
+          "পরিষ্কার",
+          "গোছাও"
+        ],
+        "wrong_en": [
+          "Mop",
+          "shine",
+          "washing"
+        ]
+      },
+      {
+        "id": "cleaning-2-r3",
+        "direction": "to_meaning",
+        "item_id": "jn-l2-07",
+        "item_arabic": "انشر الغسيل",
+        "scene_bn": "কাপড় ধোয়া শেষ, মাদাম বলল",
+        "scene_en": "The washing is done and the lady says",
+        "prompt_bn": "উনশুর আল-গাসীল",
+        "prompt_en": "inshur al-ghasīl",
+        "answer_bn": "কাপড় শুকাতে দাও",
+        "answer_en": "Hang out the washing",
+        "wrong_bn": [
+          "ফেলো",
+          "কাচ",
+          "জানালা"
+        ],
+        "wrong_en": [
+          "Clean",
+          "shine",
+          "floor"
+        ]
+      }
+    ],
+    "cleaning-4": [
+      {
+        "id": "cleaning-4-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jn-l4-02",
+        "item_arabic": "خلصت التنظيف",
+        "scene_bn": "সব রুম পরিষ্কার শেষ, মাদামকে জানাচ্ছেন",
+        "scene_en": "All the rooms are done and you tell the lady",
+        "prompt_bn": "পরিষ্কার শেষ করেছি",
+        "prompt_en": "I've finished cleaning",
+        "answer_bn": "খাল্লাসত আত-তানদীফ",
+        "answer_en": "khallaṣt at-tanẓīf",
+        "wrong_bn": [
+          "নাইমীন",
+          "লা",
+          "আল-ইয়াল"
+        ],
+        "wrong_en": [
+          "hina",
+          "al-kās",
+          "nāymīn"
+        ]
+      },
+      {
+        "id": "cleaning-4-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jn-l4-03",
+        "item_arabic": "وش أنظف بعد؟",
+        "scene_bn": "এরপর কী করবেন জানতে চান",
+        "scene_en": "You want to know what to do next",
+        "prompt_bn": "এরপর কী পরিষ্কার করব?",
+        "prompt_en": "What should I clean next?",
+        "answer_bn": "ওশ আনাদ্দিফ বাআদ?",
+        "answer_en": "wesh anaẓẓif baʿad?",
+        "wrong_bn": [
+          "আত-তানদীফ",
+          "তিদখিল",
+          "শাই?"
+        ],
+        "wrong_en": [
+          "at-tanẓīf",
+          "mā",
+          "lā"
+        ]
+      },
+      {
+        "id": "cleaning-4-r3",
+        "direction": "to_meaning",
+        "item_id": "jn-l4-05",
+        "item_arabic": "العيال نايمين",
+        "scene_bn": "আপনি ভ্যাকুয়াম চালু করতে যাচ্ছিলেন, মাদাম আস্তে বলল",
+        "scene_en": "You're about to start the vacuum and the lady says quietly",
+        "prompt_bn": "আল-ইয়াল নাইমীন",
+        "prompt_en": "al-ʿiyāl nāymīn",
+        "answer_bn": "বাচ্চারা ঘুমাচ্ছে",
+        "answer_en": "The kids are asleep",
+        "wrong_bn": [
+          "ইচ্ছা",
+          "পরিষ্কার",
+          "শেষ"
+        ],
+        "wrong_en": [
+          "go",
+          "should",
+          "lady"
+        ]
+      }
+    ]
+  }
+}

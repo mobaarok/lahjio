@@ -1,0 +1,438 @@
+{
+  "type": "reply-exercises",
+  "course_id": "understanding-saudis",
+  "lessons": {
+    "saudis-1": [
+      {
+        "id": "saudis-1-r1",
+        "direction": "to_meaning",
+        "item_id": "us-l1-12",
+        "item_arabic": "يا رجال",
+        "scene_bn": "আপনি বললেন কাল ভোর ছয়টায় কাজ শুরু, কলিগ অবাক হয়ে বলল",
+        "scene_en": "You say work starts at six tomorrow, and a coworker says in surprise",
+        "prompt_bn": "ইয়া রাজ্জাল",
+        "prompt_en": "yā rajjāl",
+        "answer_bn": "আরে ভাই!",
+        "answer_en": "Come on, man!",
+        "wrong_bn": [
+          "কেন?",
+          "কে?",
+          "জেনে"
+        ],
+        "wrong_en": [
+          "Just",
+          "So",
+          "Too"
+        ]
+      }
+    ],
+    "saudis-2": [
+      {
+        "id": "saudis-2-r1",
+        "direction": "to_meaning",
+        "item_id": "us-l2-01",
+        "item_arabic": "وش السالفة؟",
+        "scene_bn": "দোকানের সামনে ভিড় দেখে এক সৌদি জিজ্ঞেস করল",
+        "scene_en": "Seeing a crowd outside the shop, a Saudi asks",
+        "prompt_bn": "ওশ আস-সালফা?",
+        "prompt_en": "wesh as-sālfa?",
+        "answer_bn": "ঘটনা কী?",
+        "answer_en": "What's going on?",
+        "wrong_bn": [
+          "নষ্ট",
+          "হচ্ছি",
+          "বোর"
+        ],
+        "wrong_en": [
+          "Well",
+          "Bored",
+          "Happy"
+        ]
+      },
+      {
+        "id": "saudis-2-r2",
+        "direction": "to_meaning",
+        "item_id": "us-l2-05",
+        "item_arabic": "ولا يهمك",
+        "scene_bn": "আপনি দুঃখিত বললেন, সৌদি কলিগ বলল",
+        "scene_en": "You apologise and your Saudi coworker says",
+        "prompt_bn": "ওয়ালা ইহিম্মাক",
+        "prompt_en": "wala yhimmak",
+        "answer_bn": "চিন্তা করবেন না",
+        "answer_en": "Don't worry about it",
+        "wrong_bn": [
+          "আপনার",
+          "খারাপ",
+          "কোনো"
+        ],
+        "wrong_en": [
+          "all",
+          "Broken",
+          "a"
+        ]
+      },
+      {
+        "id": "saudis-2-r3",
+        "direction": "to_pronunciation",
+        "item_id": "us-l2-06",
+        "item_arabic": "على كيفك",
+        "scene_bn": "বন্ধু জিজ্ঞেস করল চা নাকি কফি; আপনার দুটোই চলে",
+        "scene_en": "A friend asks tea or coffee; either is fine with you",
+        "prompt_bn": "আপনার ইচ্ছামতো",
+        "prompt_en": "As you like",
+        "answer_bn": "আলা কেইফাক",
+        "answer_en": "ʿala kēfak",
+        "wrong_bn": [
+          "ওশ",
+          "হাযযাক",
+          "মাবসূত"
+        ],
+        "wrong_en": [
+          "ḥēl",
+          "as-sālfa?",
+          "kafu"
+        ]
+      }
+    ],
+    "saudis-3": [
+      {
+        "id": "saudis-3-r1",
+        "direction": "to_pronunciation",
+        "item_id": "us-l3-02",
+        "item_arabic": "الله يجزاك خير",
+        "scene_bn": "এক সৌদি আপনাকে রাস্তা দেখিয়ে দিল",
+        "scene_en": "A Saudi shows you the way",
+        "prompt_bn": "আল্লাহ আপনাকে উত্তম প্রতিদান দিন",
+        "prompt_en": "God reward you",
+        "answer_bn": "আল্লাহ ইয়াজযাক খেইর",
+        "answer_en": "allāh yajzāk khēr",
+        "wrong_bn": [
+          "বিখেইর",
+          "ইখাল্লিক",
+          "গাসসারত"
+        ],
+        "wrong_en": [
+          "ṭāl",
+          "bikhēr",
+          "bil-ʿāfya"
+        ]
+      },
+      {
+        "id": "saudis-3-r2",
+        "direction": "to_meaning",
+        "item_id": "us-l3-05",
+        "item_arabic": "ما قصرت",
+        "scene_bn": "আপনি অতিথিকে চা দিলেন, যাওয়ার সময় সে বলল",
+        "scene_en": "You served a guest tea, and as he leaves he says",
+        "prompt_bn": "মা গাসসারত",
+        "prompt_en": "mā gaṣṣart",
+        "answer_bn": "অনেক করেছেন, ধন্যবাদ",
+        "answer_en": "Thank you, you did plenty",
+        "wrong_bn": [
+          "জীবন",
+          "খান",
+          "আপনাকে"
+        ],
+        "wrong_en": [
+          "Yes?",
+          "well",
+          "God"
+        ]
+      },
+      {
+        "id": "saudis-3-r3",
+        "direction": "to_meaning",
+        "item_id": "us-l3-10",
+        "item_arabic": "بالعافية",
+        "scene_bn": "খেতে বসতেই বাড়ির মালিক বলল",
+        "scene_en": "As you sit down to eat, your host says",
+        "prompt_bn": "বিল-আফিয়া",
+        "prompt_en": "bil-ʿāfya",
+        "answer_bn": "ভালো করে খান",
+        "answer_en": "Enjoy your meal",
+        "wrong_bn": [
+          "জীবন",
+          "হেফাজত",
+          "দীর্ঘ"
+        ],
+        "wrong_en": [
+          "Sir",
+          "Hope",
+          "greet"
+        ]
+      }
+    ],
+    "saudis-4": [
+      {
+        "id": "saudis-4-r1",
+        "direction": "to_meaning",
+        "item_id": "us-l4-07",
+        "item_arabic": "تمزح؟",
+        "scene_bn": "আপনি বললেন বেতন দ্বিগুণ হয়েছে, কলিগ হেসে বলল",
+        "scene_en": "You say your salary doubled, and a coworker laughs",
+        "prompt_bn": "তিমযাহ?",
+        "prompt_en": "timzaḥ?",
+        "answer_bn": "মজা করছেন?",
+        "answer_en": "Are you joking?",
+        "wrong_bn": [
+          "অসম্ভব!",
+          "হতেই",
+          "সুবহানাল্লাহ"
+        ],
+        "wrong_en": [
+          "made",
+          "true",
+          "Really?"
+        ]
+      },
+      {
+        "id": "saudis-4-r2",
+        "direction": "to_pronunciation",
+        "item_id": "us-l4-08",
+        "item_arabic": "أمزح معك",
+        "scene_bn": "কলিগ রেগে যাচ্ছে, আপনি বুঝিয়ে বললেন",
+        "scene_en": "Your coworker is getting annoyed, so you explain",
+        "prompt_bn": "তোমার সাথে মজা করছি",
+        "prompt_en": "I'm joking with you",
+        "answer_bn": "আমযাহ মাআক",
+        "answer_en": "amzaḥ maʿak",
+        "wrong_bn": [
+          "দাহহাকতিনি",
+          "শেইখ",
+          "ইয়া"
+        ],
+        "wrong_en": [
+          "ṣidg?",
+          "timzaḥ?",
+          "shēkh"
+        ]
+      },
+      {
+        "id": "saudis-4-r3",
+        "direction": "to_meaning",
+        "item_id": "us-l4-11",
+        "item_arabic": "ضحكتني",
+        "scene_bn": "আপনার গল্প শুনে কলিগ বলল",
+        "scene_en": "After your story a coworker says",
+        "prompt_bn": "দাহহাকতিনি",
+        "prompt_en": "ḍaḥḥaktni",
+        "answer_bn": "হাসালে আমাকে",
+        "answer_en": "You made me laugh",
+        "wrong_bn": [
+          "মজা",
+          "আরে",
+          "অসম্ভব!"
+        ],
+        "wrong_en": [
+          "God",
+          "on!",
+          "Oh"
+        ]
+      }
+    ],
+    "saudis-5": [
+      {
+        "id": "saudis-5-r1",
+        "direction": "to_pronunciation",
+        "item_id": "us-l5-02",
+        "item_arabic": "متى ينزل الراتب؟",
+        "scene_bn": "মাসের শেষ, আপনি অফিসে জিজ্ঞেস করছেন",
+        "scene_en": "It's the end of the month and you ask at the office",
+        "prompt_bn": "বেতন কবে আসবে?",
+        "prompt_en": "When does the salary come?",
+        "answer_bn": "মাতা ইনযিল আর-রাতিব?",
+        "answer_en": "mata yinzil ar-rātib?",
+        "wrong_bn": [
+          "আল-খিদমা",
+          "নিহায়াত",
+          "সাকান"
+        ],
+        "wrong_en": [
+          "sakan",
+          "khaṣm",
+          "sulfa"
+        ]
+      },
+      {
+        "id": "saudis-5-r2",
+        "direction": "to_pronunciation",
+        "item_id": "us-l5-04",
+        "item_arabic": "أبغى زيادة",
+        "scene_bn": "এক বছর ভালো কাজের পর ম্যানেজারের সাথে কথা বলছেন",
+        "scene_en": "After a good year you talk to your manager",
+        "prompt_bn": "আমি বেতন বাড়াতে চাই",
+        "prompt_en": "I want a raise",
+        "answer_bn": "আবগা যিয়াদা",
+        "answer_en": "abgha ziyāda",
+        "wrong_bn": [
+          "সাকান",
+          "খাসম",
+          "সুলফা"
+        ],
+        "wrong_en": [
+          "badal",
+          "ar-rātib",
+          "min"
+        ]
+      },
+      {
+        "id": "saudis-5-r3",
+        "direction": "to_meaning",
+        "item_id": "us-l5-03",
+        "item_arabic": "الراتب تأخر",
+        "scene_bn": "কলিগ মন খারাপ করে বলল",
+        "scene_en": "A coworker says unhappily",
+        "prompt_bn": "আর-রাতিব তাআখখার",
+        "prompt_en": "ar-rātib taʾakhkhar",
+        "answer_bn": "বেতন দেরি হচ্ছে",
+        "answer_en": "The salary is late",
+        "wrong_bn": [
+          "বাসা",
+          "অধিকার",
+          "কবে"
+        ],
+        "wrong_en": [
+          "Overtime",
+          "pay",
+          "rights"
+        ]
+      }
+    ],
+    "saudis-6": [
+      {
+        "id": "saudis-6-r1",
+        "direction": "to_pronunciation",
+        "item_id": "us-l6-02",
+        "item_arabic": "أبغى إجازة",
+        "scene_bn": "দুই বছর ছুটি নেননি, ম্যানেজারের কাছে গেলেন",
+        "scene_en": "You haven't had leave in two years, so you go to your manager",
+        "prompt_bn": "আমি ছুটি চাই",
+        "prompt_en": "I want leave",
+        "answer_bn": "আবগা ইজাযা",
+        "answer_en": "abgha ijāza",
+        "wrong_bn": [
+          "সানাউইয়া",
+          "আল-ঈদ",
+          "তিরজা?"
+        ],
+        "wrong_en": [
+          "mata",
+          "ʿuṭla",
+          "tadhkara"
+        ]
+      },
+      {
+        "id": "saudis-6-r2",
+        "direction": "to_meaning",
+        "item_id": "us-l6-07",
+        "item_arabic": "متى ترجع؟",
+        "scene_bn": "ছুটির কাগজে সই করতে করতে ম্যানেজার জিজ্ঞেস করল",
+        "scene_en": "Signing your leave form, the manager asks",
+        "prompt_bn": "মাতা তিরজা?",
+        "prompt_en": "mata tirjaʿ?",
+        "answer_bn": "কবে ফিরবেন?",
+        "answer_en": "When will you come back?",
+        "wrong_bn": [
+          "দুই",
+          "পরে",
+          "রি-এন্ট্রি"
+        ],
+        "wrong_en": [
+          "two",
+          "Leave",
+          "Day"
+        ]
+      },
+      {
+        "id": "saudis-6-r3",
+        "direction": "to_pronunciation",
+        "item_id": "us-l6-08",
+        "item_arabic": "برجع بعد شهرين",
+        "scene_bn": "আপনি ম্যানেজারকে উত্তর দিচ্ছেন",
+        "scene_en": "You answer the manager",
+        "prompt_bn": "দুই মাস পরে ফিরব",
+        "prompt_en": "I'll be back in two months",
+        "answer_bn": "বারজা বা'দ শাহরেইন",
+        "answer_en": "barjaʿ baʿd shahrēn",
+        "wrong_bn": [
+          "তিরজা?",
+          "ওয়া",
+          "মারাদিইয়া"
+        ],
+        "wrong_en": [
+          "sanawiyya",
+          "al-ʿīd",
+          "ʿuṭla"
+        ]
+      }
+    ],
+    "saudis-7": [
+      {
+        "id": "saudis-7-r1",
+        "direction": "to_meaning",
+        "item_id": "us-l7-03",
+        "item_arabic": "انتهت الإقامة",
+        "scene_bn": "জাওয়াজাতের কর্মকর্তা আপনার কাগজ দেখে বলল",
+        "scene_en": "The passport-office officer checks your papers and says",
+        "prompt_bn": "ইনতাহাত আল-ইগামা",
+        "prompt_en": "intahat al-igāma",
+        "answer_bn": "ইকামার মেয়াদ শেষ",
+        "answer_en": "The iqama has expired",
+        "wrong_bn": [
+          "লাইসেন্স",
+          "জরিমানা",
+          "ইকামা"
+        ],
+        "wrong_en": [
+          "Absconding",
+          "report",
+          "office"
+        ]
+      },
+      {
+        "id": "saudis-7-r2",
+        "direction": "to_pronunciation",
+        "item_id": "us-l7-02",
+        "item_arabic": "تجديد الإقامة",
+        "scene_bn": "অফিসে গিয়ে কী কাজে এসেছেন বলছেন",
+        "scene_en": "At the office you say what you're here for",
+        "prompt_bn": "ইকামা নবায়ন",
+        "prompt_en": "Iqama renewal",
+        "answer_bn": "তাজদীদ আল-ইগামা",
+        "answer_en": "tajdīd al-igāma",
+        "wrong_bn": [
+          "আল-জাওয়াযাত",
+          "নাগল",
+          "আল-আমাল"
+        ],
+        "wrong_en": [
+          "rukhṣa",
+          "hurūb",
+          "kafāla"
+        ]
+      },
+      {
+        "id": "saudis-7-r3",
+        "direction": "to_meaning",
+        "item_id": "us-l7-07",
+        "item_arabic": "نقل كفالة",
+        "scene_bn": "কলিগ বলল নতুন কোম্পানিতে যেতে তার এটা দরকার",
+        "scene_en": "A coworker says that to move to a new company he needs this",
+        "prompt_bn": "নাগল কাফালা",
+        "prompt_en": "nagl kafāla",
+        "answer_bn": "কফিল বদল",
+        "answer_en": "Sponsorship transfer",
+        "wrong_bn": [
+          "পাসপোর্ট",
+          "নবায়ন",
+          "রিপোর্ট"
+        ],
+        "wrong_en": [
+          "Absconding",
+          "Passport",
+          "Labour"
+        ]
+      }
+    ]
+  }
+}

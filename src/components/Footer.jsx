@@ -78,7 +78,7 @@ function SocialLinks() {
             <path d={social.path} />
           </svg>
         );
-        const round = "flex size-9 items-center justify-center rounded-full bg-slate-100";
+        const round = "flex size-11 items-center justify-center rounded-full bg-white/10";
         return (
           <li key={social.name}>
             {social.url ? (
@@ -87,12 +87,12 @@ function SocialLinks() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label={social.name}
-                className={`${round} text-emerald-700 hover:bg-emerald-100`}
+                className={`${round} text-lime hover:bg-white/20`}
               >
                 {icon}
               </a>
             ) : (
-              <span title={`${social.name}: ${t("footer.soon")}`} className={`${round} text-slate-300`}>
+              <span title={`${social.name}: ${t("footer.soon")}`} className={`${round} text-white/30`}>
                 {icon}
               </span>
             )}
@@ -108,17 +108,17 @@ function LinkColumn({ title, links }) {
   const { t } = useLocale();
   return (
     <div>
-      <p className="font-semibold text-slate-800">{title}</p>
-      <ul className="mt-2 space-y-1.5">
+      <p className="font-display text-base font-bold text-white">{title}</p>
+      <ul className="mt-3 space-y-2">
         {links.map((link) => (
           <li key={link.key}>
             {/* "href" links go to a plain page outside the app; "to" links stay inside it */}
             {link.href ? (
-              <a href={link.href} className="hover:text-emerald-700">
+              <a href={link.href} className="hover:text-lime">
                 {t(link.key)}
               </a>
             ) : (
-              <Link to={link.to} className="hover:text-emerald-700">
+              <Link to={link.to} className="hover:text-lime">
                 {t(link.key)}
               </Link>
             )}
@@ -133,19 +133,19 @@ function LinkColumn({ title, links }) {
 function ContactBox() {
   const { t } = useLocale();
   const button =
-    "inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition";
+    "inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-2 border-ink px-5 py-2.5 text-sm font-bold transition";
   return (
-    <div className="mt-8 flex flex-col gap-4 rounded-2xl border border-emerald-200 bg-emerald-50 p-5 sm:flex-row sm:items-center">
+    <div className="mt-10 flex flex-col gap-4 rounded-3xl bg-lime p-6 text-ink sm:flex-row sm:items-center">
       <div className="flex-1">
-        <p className="font-semibold text-slate-900">{t("footer.helpTitle")}</p>
-        <p className="mt-1 text-slate-600">{t("footer.helpText")}</p>
+        <p className="font-display text-xl font-extrabold">{t("footer.helpTitle")}</p>
+        <p className="mt-1 text-slate-800">{t("footer.helpText")}</p>
       </div>
       <div className="flex flex-col gap-2 sm:flex-row">
         <a
           href={CONTACT.whatsappUrl}
           target="_blank"
           rel="noreferrer"
-          className={`${button} bg-emerald-600 text-white shadow-sm hover:bg-emerald-700`}
+          className={`${button} bg-ink text-white hover:bg-slate-800`}
         >
           <svg viewBox="0 0 24 24" aria-hidden="true" className="size-5" fill="currentColor" fillRule="evenodd">
             <path d={WHATSAPP_ICON} />
@@ -156,9 +156,9 @@ function ContactBox() {
         </a>
         <a
           href={`mailto:${CONTACT.email}`}
-          className={`${button} border border-slate-300 bg-white text-slate-700 hover:bg-slate-50`}
+          className={`${button} bg-white text-ink hover:bg-slate-100`}
         >
-          <Icon name="mail" className="size-5 text-emerald-700" />
+          <Icon name="mail" className="size-5 text-emerald-600" />
           <span dir="ltr">{CONTACT.email}</span>
         </a>
       </div>
@@ -166,21 +166,21 @@ function ContactBox() {
   );
 }
 
-// Site footer: logo, links, notes and copyright.
+// Site footer: logo, links, notes and copyright, on a dark ink background (Bold design).
 // Extra bottom padding on phones so the tab bar never covers it.
 export default function Footer() {
   const { t, num, contentLocale } = useLocale();
 
   return (
-    <footer className="border-t border-slate-200 bg-white pb-24 text-sm text-slate-500 lg:pb-0">
-      <div className="mx-auto max-w-6xl px-4 py-10">
+    <footer className="bg-ink pb-24 text-sm text-slate-300 lg:pb-0">
+      <div className="mx-auto max-w-6xl px-4 py-12">
         <div className="grid gap-8 sm:grid-cols-[2fr_1fr_1fr]">
           <div className="space-y-3">
-            <Wordmark className="text-3xl" />
+            <Wordmark light className="text-[44px]" />
             <p>{t("footer.tagline")}</p>
             <p>{t("footer.madeFor")}</p>
             <SocialLinks />
-            <LanguageSwitcher />
+            <LanguageSwitcher onDark />
           </div>
           <LinkColumn title={t("footer.learn")} links={[...learnLinks, articlesLink(contentLocale)]} />
           <LinkColumn title="Lahjio" links={aboutLinks} />
@@ -188,12 +188,12 @@ export default function Footer() {
 
         <ContactBox />
 
-        <div className="mt-8 space-y-1 rounded-xl bg-slate-50 p-4 text-xs">
+        <div className="mt-8 space-y-1 rounded-2xl bg-white/5 p-4 text-xs text-slate-400">
           <p>{t("footer.install")}</p>
           <p>{t("footer.beta")}</p>
         </div>
 
-        <p className="mt-6 text-xs">{t("footer.copyright", { year: num(YEAR) })}</p>
+        <p className="mt-6 text-xs text-slate-400">{t("footer.copyright", { year: num(YEAR) })}</p>
       </div>
     </footer>
   );

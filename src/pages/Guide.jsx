@@ -105,27 +105,27 @@ function FeatureCard({ feature }) {
   );
 }
 
-// The suggested daily routine as numbered steps on a green card
+// The suggested daily routine as numbered steps on a dark ink card (Bold design)
 function DailyRoutine() {
   const { t, num } = useLocale();
   return (
-    <div className="rounded-3xl bg-gradient-to-br from-emerald-600 to-teal-700 p-5 text-white shadow-md sm:p-6">
-      <h3 className="text-lg font-bold">{t("guide.routine.title")}</h3>
-      <p className="mt-1 text-sm text-emerald-100">{t("guide.routine.intro")}</p>
+    <div className="rounded-3xl bg-ink p-5 text-white sm:p-6">
+      <h3 className="font-display text-xl font-extrabold">{t("guide.routine.title")}</h3>
+      <p className="mt-1 text-sm text-slate-300">{t("guide.routine.intro")}</p>
       <ol className="mt-4 space-y-3">
         {routine.map((step, i) => (
           <li key={step} className="flex gap-3">
-            <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-white text-sm font-bold text-emerald-800">
+            <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-lime text-sm font-extrabold text-ink">
               {num(i + 1)}
             </span>
             <span>
               <span className="block font-semibold">{t(`guide.routine.${step}`)}</span>
-              <span className="block text-sm text-emerald-100">{t(`guide.routine.${step}Text`)}</span>
+              <span className="block text-sm text-slate-300">{t(`guide.routine.${step}Text`)}</span>
             </span>
           </li>
         ))}
       </ol>
-      <p className="mt-4 rounded-xl bg-white/10 p-3 text-sm">{t("guide.routine.weekly")}</p>
+      <p className="mt-4 rounded-2xl bg-white/10 p-3 text-sm">{t("guide.routine.weekly")}</p>
     </div>
   );
 }

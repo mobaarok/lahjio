@@ -1,0 +1,506 @@
+{
+  "type": "reply-exercises",
+  "course_id": "work-arabic",
+  "lessons": {
+    "work-1": [
+      {
+        "id": "work-1-r1",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l1-05",
+        "item_arabic": "حط هنا",
+        "scene_bn": "আপনি কলিগকে দেখাচ্ছেন বাক্সটা কোথায় রাখতে হবে",
+        "scene_en": "You show a coworker where to put the box",
+        "prompt_bn": "এখানে রাখো",
+        "prompt_en": "Put it here",
+        "answer_bn": "হুত্ত হিনা",
+        "answer_en": "ḥuṭṭ hina",
+        "wrong_bn": [
+          "ইয়াল্লা",
+          "লা",
+          "শূফ"
+        ],
+        "wrong_en": [
+          "rūḥ",
+          "al-makān",
+          "khudh"
+        ]
+      },
+      {
+        "id": "work-1-r2",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l1-07",
+        "item_arabic": "نظف المكان",
+        "scene_bn": "নতুন হেল্পারকে দোকান পরিষ্কার করতে বলছেন",
+        "scene_en": "You ask the new helper to clean the shop",
+        "prompt_bn": "জায়গাটা পরিষ্কার করো",
+        "prompt_en": "Clean the place",
+        "answer_bn": "নাদ্দিফ আল-মাকান",
+        "answer_en": "naẓẓif al-makān",
+        "wrong_bn": [
+          "হিনা",
+          "তাআল",
+          "লা"
+        ],
+        "wrong_en": [
+          "bsurʿa",
+          "ismaʿ",
+          "tilmis"
+        ]
+      },
+      {
+        "id": "work-1-r3",
+        "direction": "to_meaning",
+        "item_id": "wk-l1-12",
+        "item_arabic": "لا تلمس",
+        "scene_bn": "আপনি মেশিনে হাত দিতে যাচ্ছিলেন, সুপারভাইজার চেঁচিয়ে বলল",
+        "scene_en": "You reach for a machine and the supervisor shouts",
+        "prompt_bn": "লা তিলমিস",
+        "prompt_en": "lā tilmis",
+        "answer_bn": "ছুঁয়ো না",
+        "answer_en": "Don't touch",
+        "wrong_bn": [
+          "এদিকে",
+          "গুছিয়ে",
+          "জায়গাটা"
+        ],
+        "wrong_en": [
+          "Take",
+          "this",
+          "the"
+        ]
+      }
+    ],
+    "work-2": [
+      {
+        "id": "work-2-r1",
+        "direction": "to_meaning",
+        "item_id": "wk-l2-13",
+        "item_arabic": "اليوم الشغل كثير",
+        "scene_bn": "সকালে ম্যানেজার এসে বলল",
+        "scene_en": "In the morning your manager walks in and says",
+        "prompt_bn": "আল-ইয়োম আশ-শুগুল কাসীর",
+        "prompt_en": "al-yōm ash-shughul kathīr",
+        "answer_bn": "আজ কাজ অনেক",
+        "answer_en": "There's a lot of work today",
+        "wrong_bn": [
+          "চালিয়ে",
+          "আমাকে",
+          "অফিসের"
+        ],
+        "wrong_en": [
+          "box",
+          "Tomorrow",
+          "Stop"
+        ]
+      },
+      {
+        "id": "work-2-r2",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l2-09",
+        "item_arabic": "وين المفتاح؟",
+        "scene_bn": "দোকান খুলতে হবে, কিন্তু চাবি খুঁজে পাচ্ছেন না",
+        "scene_en": "You need to open the shop but can't find the key",
+        "prompt_bn": "চাবি কোথায়?",
+        "prompt_en": "Where is the key?",
+        "answer_bn": "ওয়েন আল-মিফতাহ?",
+        "answer_en": "wēn al-miftāḥ?",
+        "wrong_bn": [
+          "কাম্মিল",
+          "আস-সুবহ",
+          "আদ-দাওয়াম"
+        ],
+        "wrong_en": [
+          "iftaḥ",
+          "l-kartūn",
+          "al-bāb"
+        ]
+      },
+      {
+        "id": "work-2-r3",
+        "direction": "to_meaning",
+        "item_id": "wk-l2-08",
+        "item_arabic": "جيب لي الكرتون",
+        "scene_bn": "গুদাম থেকে বস ডাকছে",
+        "scene_en": "Your boss calls from the storeroom",
+        "prompt_bn": "জীব লি আল-কারতূন",
+        "prompt_en": "jīb li l-kartūn",
+        "answer_bn": "আমাকে কার্টনটা এনে দাও",
+        "answer_en": "Bring me the box",
+        "wrong_bn": [
+          "সময়",
+          "চালিয়ে",
+          "খোলো"
+        ],
+        "wrong_en": [
+          "Open",
+          "Carry",
+          "lot"
+        ]
+      }
+    ],
+    "work-3": [
+      {
+        "id": "work-3-r1",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l3-05",
+        "item_arabic": "باقي شوي",
+        "scene_bn": "ম্যানেজার জিজ্ঞেস করল কাজ শেষ কিনা; এখনো একটু বাকি",
+        "scene_en": "Your manager asks if the job is done; it nearly is",
+        "prompt_bn": "আর একটু বাকি",
+        "prompt_en": "Just a little left",
+        "answer_bn": "বাগি শুওয়াই",
+        "answer_en": "bāgi shway",
+        "wrong_bn": [
+          "বাসআল",
+          "ইসবির",
+          "ইনদি"
+        ],
+        "wrong_en": [
+          "bashūf",
+          "agdar",
+          "al-ḥīn"
+        ]
+      },
+      {
+        "id": "work-3-r2",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l3-12",
+        "item_arabic": "ما أقدر",
+        "scene_bn": "বস আজও রাতে থাকতে বলছে, কিন্তু আপনি পারবেন না",
+        "scene_en": "Your boss asks you to stay late again, but you can't",
+        "prompt_bn": "আমি পারব না",
+        "prompt_en": "I can't",
+        "answer_bn": "মা আগদার",
+        "answer_en": "mā agdar",
+        "wrong_bn": [
+          "দাগীগা",
+          "খাল্লাসত",
+          "হাদির"
+        ],
+        "wrong_en": [
+          "bashūf",
+          "dagīga",
+          "basʾal"
+        ]
+      },
+      {
+        "id": "work-3-r3",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l3-09",
+        "item_arabic": "اصبر شوي",
+        "scene_bn": "কাস্টমার তাড়া দিচ্ছে, আপনি তাকে বললেন",
+        "scene_en": "A customer is in a hurry, and you tell him",
+        "prompt_bn": "একটু অপেক্ষা করুন",
+        "prompt_en": "Wait a little",
+        "answer_bn": "ইসবির শুওয়াই",
+        "answer_en": "iṣbir shway",
+        "wrong_bn": [
+          "ইনদি",
+          "খাবার",
+          "দাগীগা"
+        ],
+        "wrong_en": [
+          "rāsi",
+          "khallaṣt",
+          "ḥāḍir"
+        ]
+      }
+    ],
+    "work-4": [
+      {
+        "id": "work-4-r1",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l4-02",
+        "item_arabic": "كيف أخدمك؟",
+        "scene_bn": "একজন কাস্টমার দোকানে ঢুকে এদিক-ওদিক তাকাচ্ছে",
+        "scene_en": "A customer walks in and looks around",
+        "prompt_bn": "আপনাকে কীভাবে সাহায্য করতে পারি?",
+        "prompt_en": "How can I help you?",
+        "answer_bn": "কেইফ আখদিমাক?",
+        "answer_en": "kēf akhdimak?",
+        "wrong_bn": [
+          "তাবগা?",
+          "মু",
+          "হাইয়াক"
+        ],
+        "wrong_en": [
+          "mū",
+          "nawwartana",
+          "aṭ-ṭalab"
+        ]
+      },
+      {
+        "id": "work-4-r2",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l4-09",
+        "item_arabic": "أي خدمة ثانية؟",
+        "scene_bn": "কাস্টমারের জিনিস ব্যাগে ভরা শেষ",
+        "scene_en": "You've finished bagging the customer's things",
+        "prompt_bn": "আর কিছু লাগবে?",
+        "prompt_en": "Anything else?",
+        "answer_bn": "আই খিদমা সানিয়া?",
+        "answer_en": "ay khidma thānya?",
+        "wrong_bn": [
+          "মাওজূদ",
+          "আল্লাহ",
+          "নাওয়ারতানা"
+        ],
+        "wrong_en": [
+          "mū",
+          "bījī",
+          "aṭ-ṭalab"
+        ]
+      },
+      {
+        "id": "work-4-r3",
+        "direction": "to_meaning",
+        "item_id": "wk-l4-07",
+        "item_arabic": "بيجي بكرة",
+        "scene_bn": "কাস্টমার একটা জিনিস চাইল, কলিগ তাকে বলল",
+        "scene_en": "A customer asks for something and your coworker tells him",
+        "prompt_bn": "বিইজি বুকরা",
+        "prompt_en": "bījī bukra",
+        "answer_bn": "কাল আসবে",
+        "answer_en": "It will come tomorrow",
+        "wrong_bn": [
+          "স্বাগতম",
+          "আছে",
+          "নেই"
+        ],
+        "wrong_en": [
+          "Not",
+          "Anything",
+          "we"
+        ]
+      }
+    ],
+    "work-5": [
+      {
+        "id": "work-5-r1",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l5-08",
+        "item_arabic": "نص كيلو",
+        "scene_bn": "কলিগ জিজ্ঞেস করল কাস্টমার কতটুকু খেজুর নিয়েছে",
+        "scene_en": "A coworker asks how many dates the customer took",
+        "prompt_bn": "আধা কেজি",
+        "prompt_en": "Half a kilo",
+        "answer_bn": "নুস কীলো",
+        "answer_en": "nuṣṣ kīlo",
+        "wrong_bn": [
+          "কাবীর",
+          "লোন",
+          "আরদ"
+        ],
+        "wrong_en": [
+          "khaṣm",
+          "ṣaghīr",
+          "ʿarḍ"
+        ]
+      }
+    ],
+    "work-6": [
+      {
+        "id": "work-6-r1",
+        "direction": "to_meaning",
+        "item_id": "wk-l6-05",
+        "item_arabic": "أبغى أرجعه",
+        "scene_bn": "একজন কাস্টমার রিসিট হাতে কাউন্টারে এসে বলল",
+        "scene_en": "A customer comes to the counter with a receipt and says",
+        "prompt_bn": "আবগা আরাজ্জিআহ",
+        "prompt_en": "abgha arajjʿah",
+        "answer_bn": "আমি এটা ফেরত দিতে চাই",
+        "answer_en": "I want to return it",
+        "wrong_bn": [
+          "বলুন",
+          "সমাধান",
+          "নষ্ট"
+        ],
+        "wrong_en": [
+          "We'll",
+          "work",
+          "Talk"
+        ]
+      },
+      {
+        "id": "work-6-r2",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l6-03",
+        "item_arabic": "ما يشتغل",
+        "scene_bn": "রুমের এসি চলছে না, আপনি বাড়িওয়ালাকে ফোন করলেন",
+        "scene_en": "The AC in your room won't run, so you call the landlord",
+        "prompt_bn": "কাজ করছে না",
+        "prompt_en": "It doesn't work",
+        "answer_bn": "মা ইশতাগিল",
+        "answer_en": "mā yishtaghil",
+        "wrong_bn": [
+          "নাগিস",
+          "লা",
+          "আবগা"
+        ],
+        "wrong_en": [
+          "fīh",
+          "ghalaṭ",
+          "tizʿal"
+        ]
+      },
+      {
+        "id": "work-6-r3",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l6-12",
+        "item_arabic": "كلم المدير",
+        "scene_bn": "রাগী কাস্টমার আপনার কথা শুনছে না",
+        "scene_en": "An angry customer won't listen to you",
+        "prompt_bn": "ম্যানেজারের সাথে কথা বলুন",
+        "prompt_en": "Talk to the manager",
+        "answer_bn": "কাল্লিম আল-মুদীর",
+        "answer_en": "kallim al-mudīr",
+        "wrong_bn": [
+          "মুশকিলা",
+          "ফি",
+          "আরাজ্জিআহ"
+        ],
+        "wrong_en": [
+          "fīh",
+          "abaddlah",
+          "ghalaṭ"
+        ]
+      }
+    ],
+    "work-7": [
+      {
+        "id": "work-7-r1",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l7-06",
+        "item_arabic": "الساعة كم؟",
+        "scene_bn": "ফোনের চার্জ শেষ, পাশের লোককে সময় জিজ্ঞেস করছেন",
+        "scene_en": "Your phone is dead, so you ask the man next to you the time",
+        "prompt_bn": "কয়টা বাজে?",
+        "prompt_en": "What time is it?",
+        "answer_bn": "আস-সাআ কাম?",
+        "answer_en": "as-sāʿa kam?",
+        "wrong_bn": [
+          "ওয়াগত",
+          "নুস",
+          "আল-আসর"
+        ],
+        "wrong_en": [
+          "rubʿ",
+          "aḍ-ḍuhr",
+          "al-ʿaṣr"
+        ]
+      },
+      {
+        "id": "work-7-r2",
+        "direction": "to_meaning",
+        "item_id": "wk-l7-07",
+        "item_arabic": "الساعة ثلاث",
+        "scene_bn": "সে ঘড়ি দেখে বলল",
+        "scene_en": "He looks at his watch and says",
+        "prompt_bn": "আস-সাআ সালাস",
+        "prompt_en": "as-sāʿa thalāth",
+        "answer_bn": "তিনটা বাজে",
+        "answer_en": "It's three o'clock",
+        "wrong_bn": [
+          "সকাল",
+          "আজ",
+          "সময়"
+        ],
+        "wrong_en": [
+          "Today",
+          "What",
+          "Yesterday"
+        ]
+      },
+      {
+        "id": "work-7-r3",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l7-08",
+        "item_arabic": "نص ساعة",
+        "scene_bn": "বস জিজ্ঞেস করল কাজ শেষ হতে কতক্ষণ লাগবে",
+        "scene_en": "Your boss asks how long the job will take",
+        "prompt_bn": "আধা ঘণ্টা",
+        "prompt_en": "Half an hour",
+        "answer_bn": "নুস সাআ",
+        "answer_en": "nuṣṣ sāʿa",
+        "wrong_bn": [
+          "আল-ইয়োম",
+          "আল-লেইল",
+          "আস-সাআ"
+        ],
+        "wrong_en": [
+          "thalāth",
+          "as-sāʿa",
+          "mata?"
+        ]
+      }
+    ],
+    "work-8": [
+      {
+        "id": "work-8-r1",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l8-07",
+        "item_arabic": "بروح أتغدى",
+        "scene_bn": "দুপুর হয়েছে, কলিগকে জানাচ্ছেন কোথায় যাচ্ছেন",
+        "scene_en": "It's midday and you tell a coworker where you're going",
+        "prompt_bn": "আমি দুপুরের খাবার খেতে যাচ্ছি",
+        "prompt_en": "I'm going for lunch",
+        "answer_bn": "বারূহ আতগাদ্দা",
+        "answer_en": "barūḥ atghadda",
+        "wrong_bn": [
+          "আশ-শুগুল",
+          "নিশূফাক",
+          "খিলাস"
+        ],
+        "wrong_en": [
+          "al-masʾūl?",
+          "mumkin",
+          "ash-shughul"
+        ]
+      },
+      {
+        "id": "work-8-r2",
+        "direction": "to_pronunciation",
+        "item_id": "wk-l8-08",
+        "item_arabic": "ممكن أصلي؟",
+        "scene_bn": "আজান হচ্ছে, আপনি সুপারভাইজারকে জিজ্ঞেস করছেন",
+        "scene_en": "The call to prayer sounds and you ask your supervisor",
+        "prompt_bn": "আমি কি নামাজ পড়তে পারি?",
+        "prompt_en": "May I go and pray?",
+        "answer_bn": "মুমকিন আসাল্লি?",
+        "answer_en": "mumkin aṣalli?",
+        "wrong_bn": [
+          "আশ-শুগুল",
+          "ওশ",
+          "আল-মাসউল?"
+        ],
+        "wrong_en": [
+          "barūḥ",
+          "bukra",
+          "asawwi?"
+        ]
+      },
+      {
+        "id": "work-8-r3",
+        "direction": "to_meaning",
+        "item_id": "wk-l8-11",
+        "item_arabic": "نشوفك بكرة",
+        "scene_bn": "শিফট শেষে কলিগ বিদায় নিয়ে বলল",
+        "scene_en": "At the end of the shift a coworker leaves and says",
+        "prompt_bn": "নিশূফাক বুকরা",
+        "prompt_en": "nishūfak bukra",
+        "answer_bn": "কাল দেখা হবে",
+        "answer_en": "See you tomorrow",
+        "wrong_bn": [
+          "কি",
+          "খাবার",
+          "দায়িত্বে"
+        ],
+        "wrong_en": [
+          "do?",
+          "go",
+          "work"
+        ]
+      }
+    ]
+  }
+}

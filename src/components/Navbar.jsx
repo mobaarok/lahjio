@@ -1,6 +1,7 @@
 import { Link, NavLink } from "react-router-dom";
 import Icon from "./Icon";
 import LanguageSwitcher from "./LanguageSwitcher";
+import Wordmark from "./Wordmark";
 import { useAuth } from "../hooks/useAuth";
 import { useLocale } from "../hooks/useLocale";
 import { useNow } from "../hooks/useNow";
@@ -18,9 +19,10 @@ const links = [
   { to: "/progress", key: "nav.progress" },
 ];
 
+// Bold design: the open page is a black pill, the others plain text
 const linkClass = ({ isActive }) =>
-  `rounded-lg px-3 py-2 text-sm font-medium transition ${
-    isActive ? "bg-emerald-50 text-emerald-700" : "text-slate-600 hover:bg-slate-100"
+  `rounded-full px-4 py-2 text-sm font-semibold transition ${
+    isActive ? "bg-ink text-white" : "text-slate-700 hover:bg-slate-200"
   }`;
 
 export default function Navbar() {
@@ -31,11 +33,11 @@ export default function Navbar() {
   const streak = liveStreak(profile, now);
 
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200/70 bg-white/80 backdrop-blur-lg">
+    <header className="sticky top-0 z-30 border-b-2 border-ink bg-paper/90 backdrop-blur-lg">
       <nav className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
-        <Link to="/" className="flex items-center gap-2 text-xl font-bold tracking-tight text-slate-900">
-          <img src="./icon.svg" alt="" className="size-8" />
-          Lahjio
+        {/* The Bold logo: just the word "lahjio." (see Wordmark.jsx) */}
+        <Link to="/" className="shrink-0 py-1">
+          <Wordmark className="text-2xl sm:text-[28px]" />
         </Link>
 
         {user && (
@@ -48,25 +50,31 @@ export default function Navbar() {
           </div>
         )}
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
           <LanguageSwitcher compact />
           {user ? (
             <>
               <span
-                className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-3 py-1 text-sm font-semibold text-amber-700"
+                className="inline-flex min-h-9 items-center gap-1 rounded-full border-2 border-ink bg-ink px-3 py-1 text-sm font-bold text-lime"
                 title={t("stats.streak")}
               >
                 <Icon name="flame" className="size-4" />
                 {num(streak)}
               </span>
               {isAdmin && (
-                <NavLink to="/admin" className={linkClass} title="Admin dashboard">
+                <NavLink
+                  to="/admin"
+                  className={({ isActive }) =>
+                    `rounded-full p-2 transition ${isActive ? "bg-ink text-white" : "text-slate-700 hover:bg-slate-200"}`
+                  }
+                  title="Admin dashboard"
+                >
                   <Icon name="shield" />
                 </NavLink>
               )}
               <Link
                 to="/account"
-                className="flex size-9 items-center justify-center rounded-full bg-emerald-600 font-semibold text-white"
+                className="flex size-10 items-center justify-center rounded-full border-2 border-ink bg-coral font-bold text-ink"
                 aria-label={t("nav.account")}
               >
                 {(user.displayName || user.email || "?").charAt(0).toUpperCase()}

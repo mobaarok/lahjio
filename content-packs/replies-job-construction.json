@@ -1,0 +1,142 @@
+{
+  "type": "reply-exercises",
+  "course_id": "job-construction",
+  "lessons": {
+    "construction-3": [
+      {
+        "id": "construction-3-r1",
+        "direction": "to_meaning",
+        "item_id": "jc-l3-01",
+        "item_arabic": "اخلط الإسمنت",
+        "scene_bn": "সাইটে পৌঁছাতেই ফোরম্যান বলল",
+        "scene_en": "As you reach the site the foreman says",
+        "prompt_bn": "ইখলিত আল-ইসমানত",
+        "prompt_en": "ikhliṭ al-ismant",
+        "answer_bn": "সিমেন্ট মেশাও",
+        "answer_en": "Mix the cement",
+        "wrong_bn": [
+          "খোলো",
+          "ওঠো",
+          "না"
+        ],
+        "wrong_en": [
+          "Take",
+          "blocks",
+          "Not"
+        ]
+      },
+      {
+        "id": "construction-3-r2",
+        "direction": "to_meaning",
+        "item_id": "jc-l3-11",
+        "item_arabic": "مو كذا",
+        "scene_bn": "আপনার কাজ দেখে ফোরম্যান মাথা নাড়ল",
+        "scene_en": "The foreman watches your work and shakes his head",
+        "prompt_bn": "মু কিদা",
+        "prompt_en": "mū kidha",
+        "answer_bn": "এভাবে না",
+        "answer_en": "Not like this",
+        "wrong_bn": [
+          "ঢালো",
+          "করো",
+          "ব্লক"
+        ],
+        "wrong_en": [
+          "Mix",
+          "unscrew",
+          "Take"
+        ]
+      },
+      {
+        "id": "construction-3-r3",
+        "direction": "to_meaning",
+        "item_id": "jc-l3-10",
+        "item_arabic": "سو كذا",
+        "scene_bn": "তারপর সে নিজে করে দেখিয়ে বলল",
+        "scene_en": "Then he shows you himself and says",
+        "prompt_bn": "সাওয়ি কিদা",
+        "prompt_en": "sawwi kidha",
+        "answer_bn": "এভাবে করো",
+        "answer_en": "Do it like this",
+        "wrong_bn": [
+          "নামো",
+          "মাপো",
+          "ওপরে"
+        ],
+        "wrong_en": [
+          "the",
+          "Take",
+          "Come"
+        ]
+      }
+    ],
+    "construction-4": [
+      {
+        "id": "construction-4-r1",
+        "direction": "to_meaning",
+        "item_id": "jc-l4-01",
+        "item_arabic": "البس الخوذة",
+        "scene_bn": "গেট দিয়ে ঢুকতেই সেফটি অফিসার বলল",
+        "scene_en": "As you walk through the gate the safety officer says",
+        "prompt_bn": "ইলবাস আল-খূযা",
+        "prompt_en": "ilbas al-khūdha",
+        "answer_bn": "হেলমেট পরো",
+        "answer_en": "Wear your helmet",
+        "wrong_bn": [
+          "অ্যাম্বুলেন্স",
+          "আমি",
+          "প্রবেশ"
+        ],
+        "wrong_en": [
+          "I",
+          "water",
+          "No"
+        ]
+      },
+      {
+        "id": "construction-4-r2",
+        "direction": "to_meaning",
+        "item_id": "jc-l4-07",
+        "item_arabic": "انجرحت",
+        "scene_bn": "এক কলিগ হাত চেপে ধরে আপনাকে ডাকল",
+        "scene_en": "A coworker grabs his hand and calls to you",
+        "prompt_bn": "ইনজারাহত",
+        "prompt_en": "injaraḥt",
+        "answer_bn": "আমি আঘাত পেয়েছি",
+        "answer_en": "I got hurt",
+        "wrong_bn": [
+          "নিষেধ",
+          "খুব",
+          "যাবে"
+        ],
+        "wrong_en": [
+          "Careful",
+          "helmet",
+          "No"
+        ]
+      },
+      {
+        "id": "construction-4-r3",
+        "direction": "to_meaning",
+        "item_id": "jc-l4-09",
+        "item_arabic": "اشرب موية",
+        "scene_bn": "দুপুরের রোদে ফোরম্যান সবাইকে বলল",
+        "scene_en": "In the midday sun the foreman tells everyone",
+        "prompt_bn": "ইশরাব মোইয়া",
+        "prompt_en": "ishrab mōya",
+        "answer_bn": "পানি খাও",
+        "answer_en": "Drink water",
+        "wrong_bn": [
+          "বিপদ",
+          "পেয়েছি",
+          "আঘাত"
+        ],
+        "wrong_en": [
+          "Ambulance",
+          "Wear",
+          "entry"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "type": "reply-exercises",
+  "course_id": "daily-life-arabic",
+  "lessons": {
+    "daily-1": [
+      {
+        "id": "daily-1-r1",
+        "direction": "to_meaning",
+        "item_id": "dl-l1-01",
+        "item_arabic": "وين تبي؟",
+        "scene_bn": "ট্যাক্সিতে উঠতেই ড্রাইভার জিজ্ঞেস করল",
+        "scene_en": "You get into a taxi and the driver asks",
+        "prompt_bn": "ওয়েন তিবি?",
+        "prompt_en": "wēn tibi?",
+        "answer_bn": "কোথায় যাবেন?",
+        "answer_en": "Where do you want to go?",
+        "wrong_bn": [
+          "নিয়ে",
+          "যেতে",
+          "কতক্ষণ"
+        ],
+        "wrong_en": [
+          "Take",
+          "Send",
+          "Traffic"
+        ]
+      },
+      {
+        "id": "daily-1-r2",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l1-03",
+        "item_arabic": "كم توصلني؟",
+        "scene_bn": "ট্যাক্সিতে ওঠার আগে ভাড়া ঠিক করে নিতে চান",
+        "scene_en": "Before you get in, you want to agree the fare",
+        "prompt_bn": "নিয়ে যেতে কত নেবেন?",
+        "prompt_en": "How much to take me?",
+        "answer_bn": "কাম তিওয়াসসিলনি?",
+        "answer_en": "kam tiwaṣṣilni?",
+        "wrong_bn": [
+          "শাগগিল",
+          "আল-আদ্দাদ",
+          "ওয়াদ্দিনি"
+        ],
+        "wrong_en": [
+          "hina",
+          "ʿala",
+          "bāgi?"
+        ]
+      },
+      {
+        "id": "daily-1-r3",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l1-07",
+        "item_arabic": "نزلني هنا",
+        "scene_bn": "আপনার বিল্ডিং এসে গেছে",
+        "scene_en": "Your building is right here",
+        "prompt_bn": "আমাকে এখানে নামিয়ে দিন",
+        "prompt_en": "Drop me here",
+        "answer_bn": "নাযযিলনি হিনা",
+        "answer_en": "nazzilni hina",
+        "wrong_bn": [
+          "লি",
+          "আল-আদ্দাদ",
+          "আল-লোকেশন"
+        ],
+        "wrong_en": [
+          "ʿala",
+          "tiwaṣṣilni?",
+          "waddini"
+        ]
+      }
+    ],
+    "daily-2": [
+      {
+        "id": "daily-2-r1",
+        "direction": "to_meaning",
+        "item_id": "dl-l2-01",
+        "item_arabic": "الطلب وصل",
+        "scene_bn": "ডেলিভারির লোক ফোন করে বলল",
+        "scene_en": "The delivery man phones and says",
+        "prompt_bn": "আত-তালাব উইসিল",
+        "prompt_en": "aṭ-ṭalab wiṣil",
+        "answer_bn": "অর্ডার এসে গেছে",
+        "answer_en": "The order has arrived",
+        "wrong_bn": [
+          "গেট",
+          "দরজার",
+          "ধরেনি"
+        ],
+        "wrong_en": [
+          "didn't",
+          "floor?",
+          "Come"
+        ]
+      },
+      {
+        "id": "daily-2-r2",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l2-10",
+        "item_arabic": "جنب المسجد",
+        "scene_bn": "ডেলিভারির লোক জিজ্ঞেস করল আপনার বাসা কোথায়",
+        "scene_en": "The delivery man asks where your place is",
+        "prompt_bn": "মসজিদের পাশে",
+        "prompt_en": "Next to the mosque",
+        "answer_bn": "জাম্ব আল-মাসজিদ",
+        "answer_en": "janb al-masjid",
+        "wrong_bn": [
+          "আলাই",
+          "ইনযিল",
+          "আদ-দোর?"
+        ],
+        "wrong_en": [
+          "wiṣil",
+          "al-bāb",
+          "kam"
+        ]
+      },
+      {
+        "id": "daily-2-r3",
+        "direction": "to_meaning",
+        "item_id": "dl-l2-03",
+        "item_arabic": "أنا تحت",
+        "scene_bn": "একটু পরে সে আবার ফোন করে বলল",
+        "scene_en": "A bit later he calls again and says",
+        "prompt_bn": "আনা তাহত",
+        "prompt_en": "ana taḥt",
+        "answer_bn": "আমি নিচে",
+        "answer_en": "I'm downstairs",
+        "wrong_bn": [
+          "কয়",
+          "গেছে",
+          "বিল্ডিং"
+        ],
+        "wrong_en": [
+          "at",
+          "door",
+          "district"
+        ]
+      }
+    ],
+    "daily-4": [
+      {
+        "id": "daily-4-r1",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l4-01",
+        "item_arabic": "الكيلو بكم؟",
+        "scene_bn": "সবজির দোকানে টমেটোর দাম জানতে চান",
+        "scene_en": "At the vegetable stall you want the price of tomatoes",
+        "prompt_bn": "কেজি কত?",
+        "prompt_en": "How much per kilo?",
+        "answer_bn": "আল-কীলো বিকাম?",
+        "answer_en": "al-kīlo bikam?",
+        "wrong_bn": [
+          "খালাস",
+          "লা",
+          "কিদা"
+        ],
+        "wrong_en": [
+          "kidha",
+          "khalāṣ",
+          "zēn"
+        ]
+      },
+      {
+        "id": "daily-4-r2",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l4-07",
+        "item_arabic": "لا والله غالي",
+        "scene_bn": "দোকানদার আশি রিয়াল চাইল, আপনার কাছে বেশি লাগছে",
+        "scene_en": "The seller asks eighty riyals, which seems too much",
+        "prompt_bn": "না ভাই, খুব দামি",
+        "prompt_en": "No, honestly, it's expensive",
+        "answer_bn": "লা ওয়াল্লাহ গালি",
+        "answer_en": "lā wallāh ghāli",
+        "wrong_bn": [
+          "বিখামসীন",
+          "লাযিম",
+          "সিনতেইন"
+        ],
+        "wrong_en": [
+          "mū",
+          "bass",
+          "thintēn"
+        ]
+      },
+      {
+        "id": "daily-4-r3",
+        "direction": "to_meaning",
+        "item_id": "dl-l4-09",
+        "item_arabic": "خلاص اتفقنا",
+        "scene_bn": "অনেক দরদামের পর দোকানদার হেসে বলল",
+        "scene_en": "After a lot of bargaining the seller smiles and says",
+        "prompt_bn": "খালাস ইত্তাফাগনা",
+        "prompt_en": "khalāṣ ittafagna",
+        "answer_bn": "ঠিক আছে, রাজি",
+        "answer_en": "OK, deal",
+        "wrong_bn": [
+          "দরকার",
+          "নেই",
+          "ব্যস"
+        ],
+        "wrong_en": [
+          "enough",
+          "to",
+          "fine"
+        ]
+      }
+    ],
+    "daily-5": [
+      {
+        "id": "daily-5-r1",
+        "direction": "to_meaning",
+        "item_id": "dl-l5-04",
+        "item_arabic": "سفري ولا محلي؟",
+        "scene_bn": "কাউন্টারে অর্ডার দেওয়ার সময় ক্যাশিয়ার জিজ্ঞেস করল",
+        "scene_en": "As you order at the counter, the cashier asks",
+        "prompt_bn": "সাফারি ওয়াল্লা মাহাল্লি?",
+        "prompt_en": "safari walla maḥalli?",
+        "answer_bn": "নিয়ে যাবেন নাকি এখানে খাবেন?",
+        "answer_en": "Takeaway or eat in?",
+        "wrong_bn": [
+          "শাওয়ারমা",
+          "দিন",
+          "দিতে"
+        ],
+        "wrong_en": [
+          "do",
+          "Without",
+          "chicken"
+        ]
+      },
+      {
+        "id": "daily-5-r2",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l5-07",
+        "item_arabic": "بدون بصل",
+        "scene_bn": "শাওয়ার্মা অর্ডার দিচ্ছেন, কিন্তু পেঁয়াজ খান না",
+        "scene_en": "You're ordering a shawarma but you don't eat onions",
+        "prompt_bn": "পেঁয়াজ ছাড়া",
+        "prompt_en": "No onions",
+        "answer_bn": "বিদূন বাসাল",
+        "answer_en": "bidūn baṣal",
+        "wrong_bn": [
+          "আল-হিসাব",
+          "আসীর",
+          "আবগা"
+        ],
+        "wrong_en": [
+          "gahwa",
+          "wesh",
+          "ʿaṣīr"
+        ]
+      },
+      {
+        "id": "daily-5-r3",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l5-14",
+        "item_arabic": "الحساب لو سمحت",
+        "scene_bn": "খাওয়া শেষ, এবার বিল দিতে চান",
+        "scene_en": "You've finished eating and want to pay",
+        "prompt_bn": "বিলটা দিন, প্লিজ",
+        "prompt_en": "The bill, please",
+        "answer_bn": "আল-হিসাব লাও সামাহত",
+        "answer_en": "al-ḥisāb law samaḥt",
+        "wrong_bn": [
+          "ওশ",
+          "সাফারি",
+          "শাওয়ারমা"
+        ],
+        "wrong_en": [
+          "ʿaṣīr",
+          "maḥalli?",
+          "shāwarma"
+        ]
+      }
+    ],
+    "daily-6": [
+      {
+        "id": "daily-6-r1",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l6-05",
+        "item_arabic": "عندي موعد",
+        "scene_bn": "ক্লিনিকের রিসেপশনে পৌঁছেছেন",
+        "scene_en": "You arrive at the clinic reception",
+        "prompt_bn": "আমার অ্যাপয়েন্টমেন্ট আছে",
+        "prompt_en": "I have an appointment",
+        "answer_bn": "ইনদি মাওইদ",
+        "answer_en": "ʿindi mawʿid",
+        "wrong_bn": [
+          "আত-তা'মীন",
+          "হুবূব",
+          "আনা"
+        ],
+        "wrong_en": [
+          "rāsi",
+          "marīḍ",
+          "ṣaydaliyya"
+        ]
+      },
+      {
+        "id": "daily-6-r2",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l6-07",
+        "item_arabic": "يوجعني راسي",
+        "scene_bn": "ফার্মেসিতে ফার্মাসিস্ট জিজ্ঞেস করল কী সমস্যা",
+        "scene_en": "At the pharmacy the pharmacist asks what's wrong",
+        "prompt_bn": "মাথা ব্যথা করছে",
+        "prompt_en": "My head hurts",
+        "answer_bn": "ইউজানি রাসি",
+        "answer_en": "yōjaʿni rāsi",
+        "wrong_bn": [
+          "মারীদ",
+          "বাতনি",
+          "মাওইদ"
+        ],
+        "wrong_en": [
+          "waṣfa",
+          "at-taʾmīn",
+          "mustashfa"
+        ]
+      },
+      {
+        "id": "daily-6-r3",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l6-09",
+        "item_arabic": "عندي حرارة",
+        "scene_bn": "ডাক্তার জিজ্ঞেস করল আর কী সমস্যা",
+        "scene_en": "The doctor asks what else is wrong",
+        "prompt_bn": "আমার জ্বর",
+        "prompt_en": "I have a fever",
+        "answer_bn": "ইনদি হারারা",
+        "answer_en": "ʿindi ḥarāra",
+        "wrong_bn": [
+          "ওয়াসফা",
+          "আত-তা'মীন",
+          "দাওয়া"
+        ],
+        "wrong_en": [
+          "waṣfa",
+          "at-taʾmīn",
+          "mustashfa"
+        ]
+      }
+    ],
+    "daily-7": [
+      {
+        "id": "daily-7-r1",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l7-02",
+        "item_arabic": "أبغى شريحة جديدة",
+        "scene_bn": "মোবাইলের দোকানে গেছেন নতুন সিম নিতে",
+        "scene_en": "You're at a phone shop to get a new SIM",
+        "prompt_bn": "আমি নতুন সিম চাই",
+        "prompt_en": "I want a new SIM",
+        "answer_bn": "আবগা শারীহা জিদীদা",
+        "answer_en": "abgha sharīḥa jdīda",
+        "wrong_bn": [
+          "মা",
+          "শাবাকা",
+          "কাম?"
+        ],
+        "wrong_en": [
+          "ash-shāḥin",
+          "net",
+          "mā"
+        ]
+      },
+      {
+        "id": "daily-7-r2",
+        "direction": "to_meaning",
+        "item_id": "dl-l7-10",
+        "item_arabic": "رقمك كم؟",
+        "scene_bn": "রিচার্জ করার আগে দোকানের লোক জিজ্ঞেস করল",
+        "scene_en": "Before topping up, the shop assistant asks",
+        "prompt_bn": "রাগমাক কাম?",
+        "prompt_en": "ragmak kam?",
+        "answer_bn": "আপনার নাম্বার কত?",
+        "answer_en": "What's your number?",
+        "wrong_bn": [
+          "মোবাইল",
+          "করতে",
+          "ছাপ"
+        ],
+        "wrong_en": [
+          "SIM",
+          "new",
+          "no"
+        ]
+      },
+      {
+        "id": "daily-7-r3",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l7-11",
+        "item_arabic": "ما فيه شبكة",
+        "scene_bn": "বন্ধু জিজ্ঞেস করল কল বারবার কেটে যাচ্ছে কেন",
+        "scene_en": "A friend asks why your calls keep dropping",
+        "prompt_bn": "নেটওয়ার্ক নেই",
+        "prompt_en": "There's no signal",
+        "answer_bn": "মা ফি শাবাকা",
+        "answer_en": "mā fīh shabaka",
+        "wrong_bn": [
+          "জিদীদা",
+          "বাসমা",
+          "কাম?"
+        ],
+        "wrong_en": [
+          "kam?",
+          "bāga",
+          "ragmak"
+        ]
+      }
+    ],
+    "daily-8": [
+      {
+        "id": "daily-8-r1",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l8-04",
+        "item_arabic": "أبغى أحول فلوس",
+        "scene_bn": "মানি এক্সচেঞ্জের কাউন্টারে পৌঁছেছেন",
+        "scene_en": "You reach the money-exchange counter",
+        "prompt_bn": "আমি টাকা পাঠাতে চাই",
+        "prompt_en": "I want to send money",
+        "answer_bn": "আবগা আহাওয়িল ফুলূস",
+        "answer_en": "abgha aḥawwil flūs",
+        "wrong_bn": [
+          "বাংক",
+          "তাহবীল",
+          "আর-রাগম"
+        ],
+        "wrong_en": [
+          "taḥwīl",
+          "aṣ-ṣarf?",
+          "bank"
+        ]
+      },
+      {
+        "id": "daily-8-r2",
+        "direction": "to_pronunciation",
+        "item_id": "dl-l8-07",
+        "item_arabic": "كم سعر الصرف؟",
+        "scene_bn": "টাকা পাঠানোর আগে রেট জানতে চান",
+        "scene_en": "Before sending, you want to know the rate",
+        "prompt_bn": "রেট কত?",
+        "prompt_en": "What's the exchange rate?",
+        "answer_bn": "কাম সির আস-সারফ?",
+        "answer_en": "kam siʿr aṣ-ṣarf?",
+        "wrong_bn": [
+          "ফুলূস",
+          "আর-রাগম",
+          "বাংক"
+        ],
+        "wrong_en": [
+          "aḥawwil",
+          "al-īṣāl",
+          "rusūm"
+        ]
+      },
+      {
+        "id": "daily-8-r3",
+        "direction": "to_meaning",
+        "item_id": "dl-l8-11",
+        "item_arabic": "الراتب نزل",
+        "scene_bn": "মাসের শেষে কলিগ খুশি হয়ে বলল",
+        "scene_en": "At the end of the month a coworker happily says",
+        "prompt_bn": "আর-রাতিব নিযিল",
+        "prompt_en": "ar-rātib nizil",
+        "answer_bn": "বেতন এসেছে",
+        "answer_en": "The salary came in",
+        "wrong_bn": [
+          "রেট",
+          "এটিএম",
+          "নাম্বার"
+        ],
+        "wrong_en": [
+          "Bangladesh",
+          "What's",
+          "rate?"
+        ]
+      }
+    ]
+  }
+}

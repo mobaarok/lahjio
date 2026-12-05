@@ -155,6 +155,8 @@ courses/{courseId}           title_bn/en, description_bn/en, type, level,
                              languages, order, status, is_free, lesson_count
   lessons/{lessonId}         title_bn/en, category_id, item_ids (teaching order),
                              order, status, is_free
+                             reply_exercises (optional, web only since 2026-12-05:
+                             "Build your reply" tiles; shape in src/lib/reply.js)
 meta/content                 version, bumped on every content change
 admins/{uid}                 exists = admin; added by hand in the Firebase Console
 users/{uid}                  xp, current_streak, longest_streak, last_active_date,

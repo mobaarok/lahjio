@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import QuizRunner from "../components/QuizRunner";
 import ResultScreen from "../components/ResultScreen";
-import { Alert, PageHeader, Spinner } from "../components/ui";
+import { Alert, Spinner } from "../components/ui";
 import { useAuth } from "../hooks/useAuth";
 import { useContent } from "../hooks/useContent";
 import { useLocale } from "../hooks/useLocale";
@@ -65,11 +65,15 @@ export default function Quiz() {
   }
 
   return (
-    <div className="mx-auto max-w-xl">
-      <PageHeader title={t("nav.quiz")} subtitle={t("quiz.subtitle", { count: num(QUESTION_COUNT) })} />
+    <div className="mx-auto max-w-3xl">
+      <h1 className="text-5xl leading-none font-extrabold text-ink sm:text-7xl">
+        {t("nav.quiz")}
+        <span className="text-emerald-600">.</span>
+      </h1>
+      <p className="mt-3 mb-7 text-lg text-slate-700">{t("quiz.subtitle", { count: num(QUESTION_COUNT) })}</p>
 
-      <div className={`${cardClass} p-5`}>
-        <p className="mb-3 font-semibold text-slate-800">{t("quiz.whichTopic")}</p>
+      <div className={`${cardClass} p-6`}>
+        <p className="mb-4 font-display text-xl font-extrabold text-ink">{t("quiz.whichTopic")}</p>
         <div className="flex flex-wrap gap-2">
           <button onClick={() => setCategoryId("all")} className={chipClass(categoryId === "all")}>
             {t("filter.allTopics")}
@@ -87,9 +91,9 @@ export default function Quiz() {
         {topicItems.length < 2 && <p className="mt-2 text-center text-sm text-slate-500">{t("quiz.notEnough")}</p>}
       </div>
 
-      <p className="mt-6 text-center text-sm text-slate-500">
+      <p className="mt-8 text-center text-slate-600">
         {t("quiz.learnFirst")}{" "}
-        <Link to="/practice" className="font-semibold text-emerald-700 hover:underline">
+        <Link to="/practice" className="font-bold text-ink underline">
           {t("quiz.practiceLink")}
         </Link>
       </p>

@@ -1,0 +1,190 @@
+{
+  "type": "reply-exercises",
+  "course_id": "job-driver",
+  "lessons": {
+    "driver-1": [
+      {
+        "id": "driver-1-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jd-l1-03",
+        "item_arabic": "عبها فل",
+        "scene_bn": "পেট্রল পাম্পের কর্মী জিজ্ঞেস করল কত দেবে",
+        "scene_en": "At the petrol station the attendant asks how much",
+        "prompt_bn": "ট্যাংক ফুল করো",
+        "prompt_en": "Fill it up",
+        "answer_bn": "আব্বিহা ফুল",
+        "answer_en": "ʿabbha full",
+        "wrong_bn": [
+          "আয-যেইত",
+          "আশ-শানতা",
+          "আল-মুকাইয়িফ"
+        ],
+        "wrong_en": [
+          "banshar",
+          "warsha",
+          "as-sayyāra"
+        ]
+      }
+    ],
+    "driver-2": [
+      {
+        "id": "driver-2-r1",
+        "direction": "to_meaning",
+        "item_id": "jd-l2-08",
+        "item_arabic": "ممنوع الوقوف",
+        "scene_bn": "আপনি গাড়ি থামাতেই পুলিশ হাত নেড়ে বলল",
+        "scene_en": "You stop the car and a policeman waves and says",
+        "prompt_bn": "মামনূ আল-উগূফ",
+        "prompt_en": "mamnūʿ al-wugūf",
+        "answer_bn": "পার্কিং নিষেধ",
+        "answer_en": "No parking",
+        "wrong_bn": [
+          "চালাও",
+          "হাইওয়ে",
+          "ক্যামেরা"
+        ],
+        "wrong_en": [
+          "Exit",
+          "down",
+          "street"
+        ]
+      }
+    ],
+    "driver-3": [
+      {
+        "id": "driver-3-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jd-l3-01",
+        "item_arabic": "وين نروح؟",
+        "scene_bn": "পরিবার গাড়িতে উঠল, আপনি জিজ্ঞেস করছেন",
+        "scene_en": "The family gets in the car and you ask",
+        "prompt_bn": "কোথায় যাব?",
+        "prompt_en": "Where are we going?",
+        "answer_bn": "ওয়েন নিরূহ?",
+        "answer_en": "wēn nrūḥ?",
+        "wrong_bn": [
+          "আল-মাদরাসা",
+          "লাক",
+          "সাআ"
+        ],
+        "wrong_en": [
+          "as-sūg",
+          "baʿd",
+          "al-aghrāḍ"
+        ]
+      },
+      {
+        "id": "driver-3-r2",
+        "direction": "to_meaning",
+        "item_id": "jd-l3-02",
+        "item_arabic": "انتظرني هنا",
+        "scene_bn": "মাদাম গাড়ি থেকে নেমে বলল",
+        "scene_en": "The lady gets out of the car and says",
+        "prompt_bn": "ইনতাদিরনি হিনা",
+        "prompt_en": "intaẓirni hina",
+        "answer_bn": "এখানে আমার জন্য অপেক্ষা করো",
+        "answer_en": "Wait for me here",
+        "wrong_bn": [
+          "পৌঁছে",
+          "এক",
+          "যাব?"
+        ],
+        "wrong_en": [
+          "market",
+          "are",
+          "Where"
+        ]
+      },
+      {
+        "id": "driver-3-r3",
+        "direction": "to_meaning",
+        "item_id": "jd-l3-05",
+        "item_arabic": "وصل العيال",
+        "scene_bn": "সকালে বাবা আপনাকে বললেন",
+        "scene_en": "In the morning the father tells you",
+        "prompt_bn": "ওয়াসসিল আল-ইয়াল",
+        "prompt_en": "waṣṣil al-ʿiyāl",
+        "answer_bn": "বাচ্চাদের পৌঁছে দাও",
+        "answer_en": "Take the kids",
+        "wrong_bn": [
+          "বাসা",
+          "স্কুল",
+          "করো"
+        ],
+        "wrong_en": [
+          "mall",
+          "here",
+          "are"
+        ]
+      }
+    ],
+    "driver-4": [
+      {
+        "id": "driver-4-r1",
+        "direction": "to_meaning",
+        "item_id": "jd-l4-05",
+        "item_arabic": "الرخصة والاستمارة",
+        "scene_bn": "পুলিশ জানালার কাছে এসে বলল",
+        "scene_en": "A policeman comes to your window and says",
+        "prompt_bn": "আর-রুখসা ওয়াল-ইসতিমারা",
+        "prompt_en": "ar-rukhṣa wal-istimāra",
+        "answer_bn": "লাইসেন্স আর গাড়ির কাগজ",
+        "answer_en": "Licence and registration",
+        "wrong_bn": [
+          "আপনার",
+          "ট্রাফিক",
+          "দুর্ঘটনার"
+        ],
+        "wrong_en": [
+          "have",
+          "ID",
+          "Traffic"
+        ]
+      },
+      {
+        "id": "driver-4-r2",
+        "direction": "to_meaning",
+        "item_id": "jd-l4-07",
+        "item_arabic": "وقف على جنب",
+        "scene_bn": "পেছনে পুলিশের গাড়ি লাইট জ্বালিয়ে মাইকে বলল",
+        "scene_en": "A police car flashes behind you and says on the speaker",
+        "prompt_bn": "ওয়াগগিফ আলা জাম্ব",
+        "prompt_en": "wagguf ʿala janb",
+        "answer_bn": "পাশে থামাও",
+        "answer_en": "Pull over",
+        "wrong_bn": [
+          "জরিমানা",
+          "নাজম",
+          "হয়েছে"
+        ],
+        "wrong_en": [
+          "fault",
+          "ID",
+          "police"
+        ]
+      },
+      {
+        "id": "driver-4-r3",
+        "direction": "to_pronunciation",
+        "item_id": "jd-l4-09",
+        "item_arabic": "مو غلطي",
+        "scene_bn": "আরেকটা গাড়ি পেছন থেকে ধাক্কা দিয়েছে, পুলিশকে বলছেন",
+        "scene_en": "Another car hit you from behind and you tell the police",
+        "prompt_bn": "আমার দোষ না",
+        "prompt_en": "It's not my fault",
+        "answer_bn": "মু গালাতি",
+        "answer_en": "mū ghalaṭi",
+        "wrong_bn": [
+          "আল-মুরূর",
+          "আর-রুখসা",
+          "মুখালাফা"
+        ],
+        "wrong_en": [
+          "najm",
+          "ʿala",
+          "ṣawwir"
+        ]
+      }
+    ]
+  }
+}

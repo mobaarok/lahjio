@@ -2,28 +2,34 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Alert, Badge, Field, Spinner } from "../../components/ui";
 import { deleteAllContent, exportContent } from "../../lib/admin";
-import { planImport, runImport } from "../../lib/contentPack";
+import { isReplyPack, planImport, planReplyImport, runImport, runReplyImport } from "../../lib/contentPack";
 import { buttonClass, cardClass, inputClass } from "../../lib/styles";
 
 // Load a content pack (a .json file from content-packs/) as drafts.
 // Step 1: pick the file and see what will be added. Step 2: import.
+// A "Build your reply" file (replies-*.json) adds exercises to existing lessons instead.
 export default function AdminImport() {
   const [plan, setPlan] = useState(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [done, setDone] = useState(null);
+  const [replyPlan, setReplyPlan] = useState(null);
+  const [replyDone, setReplyDone] = useState(null);
 
   async function handleFile(event) {
     const file = event.target.files[0];
     setPlan(null);
     setDone(null);
+    setReplyPlan(null);
+    setReplyDone(null);
     setError("");
     if (!file) return;
 
     setBusy(true);
     try {
       const pack = JSON.parse(await file.text());
-      setPlan(await planImport(pack));
+      if (isReplyPack(pack)) setReplyPlan(await planReplyImport(pack));
+      else setPlan(await planImport(pack));
     } catch (err) {
       setError(err instanceof SyntaxError ? "This file isn't valid JSON." : err.message);
     } finally {
@@ -39,6 +45,19 @@ export default function AdminImport() {
       setPlan(null);
     } catch {
       setError("The import failed. Nothing is published; try again, it skips what already exists.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function handleReplyImport() {
+    setBusy(true);
+    setError("");
+    try {
+      setReplyDone(await runReplyImport(replyPlan));
+      setReplyPlan(null);
+    } catch {
+      setError("Saving the exercises failed. Nothing was changed; try again.");
     } finally {
       setBusy(false);
     }
@@ -68,6 +87,14 @@ export default function AdminImport() {
       )}
 
       {plan && !busy && <ImportSummary plan={plan} onImport={handleImport} />}
+
+      {replyDone && (
+        <Alert tone="success">
+          Saved {replyDone.exercises} Build your reply exercises on {replyDone.lessons} lessons.
+          Published lessons show them to learners straight away.
+        </Alert>
+      )}
+      {replyPlan && !busy && <ReplySummary plan={replyPlan} onImport={handleReplyImport} />}
 
       <StartFresh />
     </div>
@@ -199,6 +226,31 @@ function ImportSummary({ plan, onImport }) {
       ) : (
         <button type="button" onClick={onImport} className={buttonClass("primary")}>
           Import as drafts
+        </button>
+      )}
+    </div>
+  );
+}
+
+// What a "Build your reply" file will change
+function ReplySummary({ plan, onImport }) {
+  return (
+    <div className={`${cardClass} space-y-4 p-5`}>
+      <h2 className="font-semibold text-slate-900">Build your reply: {plan.courseId}</h2>
+      <ul className="space-y-1 text-sm text-slate-700">
+        {plan.updates.map(({ lesson, exercises, replacing }) => (
+          <li key={lesson.id}>
+            <Badge tone="emerald">{exercises.length}</Badge> {lesson.title_en || lesson.title_bn}
+            {replacing > 0 && ` (replaces ${replacing} existing)`}
+          </li>
+        ))}
+      </ul>
+      {plan.missingLessons.length > 0 && (
+        <Alert tone="info">Not in the database, skipped: {plan.missingLessons.join(", ")}</Alert>
+      )}
+      {plan.updates.length > 0 && (
+        <button type="button" onClick={onImport} className={buttonClass("primary")}>
+          Save exercises
         </button>
       )}
     </div>

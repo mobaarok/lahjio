@@ -5,7 +5,9 @@ import { Alert, Badge, Field, Spinner } from "../../components/ui";
 import { getOne, listAll, saveLesson } from "../../lib/admin";
 import { STATUSES, statusTone, labelOf } from "../../lib/constants";
 import { byOrder } from "../../lib/format";
+import { replyFromForm, replyProblem, replyToForm } from "../../lib/reply";
 import { buttonClass, cardClass, inputClass } from "../../lib/styles";
+import AdminReplyExercises from "./AdminReplyExercises";
 
 const emptyLesson = {
   title_bn: "",
@@ -50,7 +52,11 @@ export default function AdminLessonEdit() {
         setCourse(loadedCourse);
         setItems(loadedItems.filter((i) => i.status !== "archived"));
         setCategories(loadedCategories.sort(byOrder));
-        setForm(isNew ? { ...emptyLesson, order: lastOrder + 10 } : { ...emptyLesson, ...lesson });
+        setForm(
+          isNew
+            ? { ...emptyLesson, order: lastOrder + 10, replies: [] }
+            : { ...emptyLesson, ...lesson, replies: (lesson.reply_exercises ?? []).map(replyToForm) }
+        );
       })
       .catch(() => {
         if (!ignore) setMessage({ tone: "error", text: "Couldn't load this lesson." });
@@ -86,6 +92,11 @@ export default function AdminLessonEdit() {
       setMessage({ tone: "error", text: "A Bangla title and at least one item are required." });
       return;
     }
+    const badReply = form.replies.findIndex((r) => replyProblem(r));
+    if (badReply >= 0) {
+      setMessage({ tone: "error", text: `Build your reply exercise ${badReply + 1}: ${replyProblem(form.replies[badReply])}.` });
+      return;
+    }
     setSaving(true);
     try {
       const data = {
@@ -97,7 +108,14 @@ export default function AdminLessonEdit() {
         status: form.status,
         is_free: form.is_free,
       };
+      // Optional "Build your reply" exercises (lib/reply.js). Lessons that never
+      // had any don't get the field, so their documents stay exactly as before.
+      if (form.replies.length > 0 || form.reply_exercises) {
+        data.reply_exercises = form.replies.map(replyFromForm);
+      }
       const savedId = await saveLesson(courseId, isNew ? null : lessonId, data);
+      // Remember the field now exists, so removing every exercise later saves an empty list
+      if (data.reply_exercises) update("reply_exercises", data.reply_exercises);
       setMessage({ tone: "success", text: "Lesson saved." });
       if (isNew) navigate(`/admin/courses/${courseId}/lessons/${savedId}`, { replace: true });
     } catch {
@@ -231,6 +249,12 @@ export default function AdminLessonEdit() {
           </ul>
         </div>
       </section>
+
+      <AdminReplyExercises
+        exercises={form.replies}
+        onChange={(list) => update("replies", list)}
+        lessonItems={selected.map((id) => itemById[id])}
+      />
 
       <button type="submit" disabled={saving} className={buttonClass("primary", "lg")}>
         {saving ? "Saving..." : "Save lesson"}

@@ -1,8 +1,50 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Hind Siliguri", "Hind", ui-sans-serif, system-ui, sans-serif;
+  /* Inter for English, Hind Siliguri for Bangla (Inter has no Bangla letters,
+     so the browser picks Hind Siliguri for them automatically) */
+  --font-sans: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  /* Big headings: Bricolage Grotesque for English, Hind Siliguri for Bangla */
+  --font-display: "Bricolage Grotesque", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
   --font-arabic: "Noto Naskh Arabic", "Segoe UI", serif;
+
+  /* ---- Bold design colours ----
+     The pages were built with Tailwind's emerald (brand) and slate (greys).
+     Redefining those two scales here restyles every page at once:
+     emerald becomes the electric indigo brand colour, slate becomes warm
+     ink greys on paper. Tailwind's other colours stay as they are. */
+  --color-emerald-50: #eeedfe;
+  --color-emerald-100: #e0defd;
+  --color-emerald-200: #c5c1fb;
+  --color-emerald-300: #a49ef8;
+  --color-emerald-400: #7d74f4;
+  --color-emerald-500: #5a4ff2;
+  --color-emerald-600: #3a2ef0;
+  --color-emerald-700: #2e23cc;
+  --color-emerald-800: #261da3;
+  --color-emerald-900: #1f1880;
+  --color-emerald-950: #130f4d;
+
+  --color-slate-50: #fbf8f3;
+  --color-slate-100: #f3efe8;
+  --color-slate-200: #e7e2da;
+  --color-slate-300: #d3cdc4;
+  --color-slate-400: #a29c94;
+  --color-slate-500: #6b6670;
+  --color-slate-600: #514d57;
+  --color-slate-700: #3d3a44;
+  --color-slate-800: #26242b;
+  --color-slate-900: #111014;
+  --color-slate-950: #08070a;
+
+  /* Accent colours of the Bold design */
+  --color-ink: #111014;
+  --color-paper: #fbf8f3;
+  --color-lime: #d4f25c;
+  --color-lime-soft: #eef8c8;
+  --color-coral: #ff6b4a;
+  --color-coral-soft: #ffe2da;
+  --color-lilac: #e4e1ff;
 
   /* Gentle up-and-down motion for the landing page phone and badges */
   --animate-float: float 5s ease-in-out infinite;
@@ -23,6 +65,18 @@
     @apply bg-slate-50 text-slate-800 antialiased;
   }
 
+  /* Big headings use the display font */
+  h1,
+  h2 {
+    font-family: var(--font-display);
+  }
+
+  /* Tight letter spacing only for English headings: Bangla letters need room */
+  html[lang="en"] h1,
+  html[lang="en"] h2 {
+    letter-spacing: -0.02em;
+  }
+
   /* Urdu uses the Arabic script, so the whole page uses the Arabic font */
   html[lang="ur"] body {
     font-family: var(--font-arabic);
@@ -38,9 +92,38 @@
   summary::-webkit-details-marker {
     display: none;
   }
+
+  /* No grey flash when tapping on phones */
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
 }
 
 /* Lets a section stretch to the full screen width inside the centered page */
 @utility full-bleed {
   margin-inline: calc(50% - 50vw);
+}
+
+/* The Bold "pressable" shadow under buttons and cards: a solid ink edge that
+   disappears when pressed, so taps feel physical */
+@utility press-shadow {
+  box-shadow: 0 4px 0 var(--color-ink);
+  transition:
+    transform 120ms ease,
+    box-shadow 120ms ease;
+  &:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 var(--color-ink);
+  }
+}
+
+/* Respect "reduce motion" on phones that ask for it */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

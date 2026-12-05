@@ -1,0 +1,461 @@
+{
+  "type": "reply-exercises",
+  "course_id": "survival-7-days",
+  "lessons": {
+    "survival-day-1": [
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d1-02",
+        "scene_bn": "দোকানে ঢুকতেই দোকানদার বলল: আসসালামু আলাইকুম",
+        "scene_en": "You walk into a shop and the shopkeeper says: as-salāmu ʿalaykum",
+        "prompt_bn": "আপনার ওপরও শান্তি বর্ষিত হোক",
+        "prompt_en": "And peace be upon you",
+        "answer_bn": "ওয়া আলাইকুমুস সালাম",
+        "answer_en": "wa ʿalaykum as-salām",
+        "wrong_bn": [
+          "আসসালামু",
+          "মাসা",
+          "আহলান"
+        ],
+        "wrong_en": [
+          "as-salāmu",
+          "masā",
+          "ahlan"
+        ],
+        "id": "survival-day-1-r1"
+      },
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d1-12",
+        "scene_bn": "কাজে পৌঁছাতেই কলিগ জিজ্ঞেস করল: কেইফ হালাক?",
+        "scene_en": "You arrive at work and a coworker asks: kēf ḥālak?",
+        "prompt_bn": "আলহামদুলিল্লাহ, ভালো আছি",
+        "prompt_en": "Fine, thank God",
+        "answer_bn": "আলহামদুলিল্লাহ, বিখেইর",
+        "answer_en": "al-ḥamdu lillāh, bikhēr",
+        "wrong_bn": [
+          "হালা",
+          "মাআস",
+          "ইসমি"
+        ],
+        "wrong_en": [
+          "hala",
+          "maʿa",
+          "ismī"
+        ],
+        "id": "survival-day-1-r2"
+      },
+      {
+        "direction": "to_meaning",
+        "item_id": "s7-d1-15",
+        "scene_bn": "নতুন এক কলিগ আপনাকে জিজ্ঞেস করছে",
+        "scene_en": "A new coworker asks you",
+        "prompt_bn": "ওশ ইসমাক?",
+        "prompt_en": "wesh ismak?",
+        "answer_bn": "আপনার নাম কী?",
+        "answer_en": "What's your name?",
+        "wrong_bn": [
+          "কেমন",
+          "কোথায়",
+          "আছেন?"
+        ],
+        "wrong_en": [
+          "How",
+          "Where",
+          "from?"
+        ],
+        "id": "survival-day-1-r3"
+      }
+    ],
+    "survival-day-2": [
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d2-04",
+        "scene_bn": "দোকানদার আরও কিছু নিতে বলছে, কিন্তু আপনার লাগবে না",
+        "scene_en": "The shopkeeper offers you more, but you don't need it",
+        "prompt_bn": "না, ধন্যবাদ",
+        "prompt_en": "No, thank you",
+        "answer_bn": "লা, শুকরান",
+        "answer_en": "lā, shukran",
+        "wrong_bn": [
+          "আইওয়া",
+          "তামাম",
+          "মাশকুর"
+        ],
+        "wrong_en": [
+          "aywa",
+          "tamām",
+          "mashkūr"
+        ],
+        "id": "survival-day-2-r1"
+      },
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d2-12",
+        "scene_bn": "কাজ শেষে ম্যানেজার বলল: ইয়াতিক আল-আফিয়া",
+        "scene_en": "After work your manager says: yaʿṭīk al-ʿāfya",
+        "prompt_bn": "আল্লাহ আপনাকেও ভালো রাখুন",
+        "prompt_en": "God keep you well",
+        "answer_bn": "আল্লাহ ইয়াফিক",
+        "answer_en": "allāh yʿāfīk",
+        "wrong_bn": [
+          "ইয়াতিক",
+          "আল-আফু",
+          "শুকরান"
+        ],
+        "wrong_en": [
+          "yaʿṭīk",
+          "al-ʿafu",
+          "shukran"
+        ],
+        "id": "survival-day-2-r2"
+      },
+      {
+        "direction": "to_meaning",
+        "item_id": "s7-d2-18",
+        "scene_bn": "ভুল করে কারও গায়ে ধাক্কা লেগে গেল, তিনি হেসে বললেন",
+        "scene_en": "You bump into someone by mistake and they smile and say",
+        "prompt_bn": "মা ফি মুশকিলা",
+        "prompt_en": "mā fīh mushkila",
+        "answer_bn": "কোনো সমস্যা নেই",
+        "answer_en": "No problem",
+        "wrong_bn": [
+          "ধন্যবাদ",
+          "দুঃখিত",
+          "আছে"
+        ],
+        "wrong_en": [
+          "Thanks",
+          "Sorry",
+          "here"
+        ],
+        "id": "survival-day-2-r3"
+      }
+    ],
+    "survival-day-3": [
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d3-07",
+        "scene_bn": "ডেলিভারির লোক ফোনে খুব দ্রুত কথা বলছে",
+        "scene_en": "The delivery man is talking very fast on the phone",
+        "prompt_bn": "একটু আস্তে বলুন, প্লিজ",
+        "prompt_en": "Please speak slowly",
+        "answer_bn": "তাকাল্লাম শুওয়াই শুওয়াই, লাও সামাহত",
+        "answer_en": "takallam shway shway, law samaḥt",
+        "wrong_bn": [
+          "মা",
+          "ফিহিমত",
+          "মাররা"
+        ],
+        "wrong_en": [
+          "mā",
+          "fhimt",
+          "marra"
+        ],
+        "id": "survival-day-3-r1"
+      },
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d3-16",
+        "scene_bn": "ট্যাক্সি ড্রাইভার জিজ্ঞেস করছে আপনি কোন দেশের",
+        "scene_en": "The taxi driver asks where you're from",
+        "prompt_bn": "আমি বাংলাদেশ থেকে",
+        "prompt_en": "I'm from Bangladesh",
+        "answer_bn": "আনা মিন বাংলাদেশ",
+        "answer_en": "ana min banglādēsh",
+        "wrong_bn": [
+          "হিনা",
+          "জাদীদ",
+          "আরিফ"
+        ],
+        "wrong_en": [
+          "hina",
+          "jadīd",
+          "aʿrif"
+        ],
+        "id": "survival-day-3-r2"
+      },
+      {
+        "direction": "to_meaning",
+        "item_id": "s7-d3-01",
+        "scene_bn": "কলিগের কথা ধরতে পারেননি, তাই আপনি বললেন",
+        "scene_en": "You didn't catch what your coworker said, so you say",
+        "prompt_bn": "মা ফিহিমত",
+        "prompt_en": "mā fhimt",
+        "answer_bn": "আমি বুঝিনি",
+        "answer_en": "I didn't understand",
+        "wrong_bn": [
+          "জানি",
+          "বুঝেছি",
+          "না"
+        ],
+        "wrong_en": [
+          "know",
+          "understood",
+          "don't"
+        ],
+        "id": "survival-day-3-r3"
+      }
+    ],
+    "survival-day-4": [
+      {
+        "direction": "to_meaning",
+        "item_id": null,
+        "scene_bn": "রিসেপশন থেকে আপনার রুম নম্বর বলছে",
+        "scene_en": "The receptionist tells you your room number",
+        "prompt_bn": "ওয়াহিদ সিফর খামসা",
+        "prompt_en": "wāḥid ṣifr khamsa",
+        "answer_bn": "এক শূন্য পাঁচ",
+        "answer_en": "one zero five",
+        "wrong_bn": [
+          "দুই",
+          "সাত",
+          "দশ"
+        ],
+        "wrong_en": [
+          "two",
+          "seven",
+          "ten"
+        ],
+        "id": "survival-day-4-r1"
+      },
+      {
+        "direction": "to_pronunciation",
+        "item_id": null,
+        "scene_bn": "ফোনে বন্ধুকে আপনার ফ্ল্যাট নম্বর বলছেন: ৩৮২",
+        "scene_en": "On the phone you tell a friend your flat number: 382",
+        "prompt_bn": "তিন আট দুই",
+        "prompt_en": "three eight two",
+        "answer_bn": "সালাসা সামানিয়া ইসনেইন",
+        "answer_en": "thalātha thamānya ithnēn",
+        "wrong_bn": [
+          "সাবআ",
+          "সিত্তা",
+          "তিসআ"
+        ],
+        "wrong_en": [
+          "sabʿa",
+          "sitta",
+          "tisʿa"
+        ],
+        "id": "survival-day-4-r2"
+      },
+      {
+        "direction": "to_meaning",
+        "item_id": null,
+        "scene_bn": "অফিসের লোক আপনার ইকামার শেষ তিনটা সংখ্যা পড়ছে",
+        "scene_en": "The office clerk reads the last three digits of your iqama",
+        "prompt_bn": "সিত্তা আরবাআ সিফর",
+        "prompt_en": "sitta arbaʿa ṣifr",
+        "answer_bn": "ছয় চার শূন্য",
+        "answer_en": "six four zero",
+        "wrong_bn": [
+          "নয়",
+          "দুই",
+          "আট"
+        ],
+        "wrong_en": [
+          "nine",
+          "two",
+          "eight"
+        ],
+        "id": "survival-day-4-r3"
+      }
+    ],
+    "survival-day-5": [
+      {
+        "direction": "to_meaning",
+        "item_id": null,
+        "scene_bn": "দোকানদার দাম বলল",
+        "scene_en": "The shopkeeper tells you the price",
+        "prompt_bn": "খামসা ওয়া ইশরীন রিয়াল",
+        "prompt_en": "khamsa w-ʿishrīn riyāl",
+        "answer_bn": "পঁচিশ রিয়াল",
+        "answer_en": "twenty-five riyals",
+        "wrong_bn": [
+          "পঞ্চাশ",
+          "পনেরো",
+          "দশ"
+        ],
+        "wrong_en": [
+          "fifty",
+          "fifteen",
+          "ten"
+        ],
+        "id": "survival-day-5-r1"
+      },
+      {
+        "direction": "to_pronunciation",
+        "item_id": null,
+        "scene_bn": "ট্যাক্সি ড্রাইভার জিজ্ঞেস করছে কত দেবেন; আপনি ত্রিশ রিয়াল দিতে চান",
+        "scene_en": "The taxi driver asks what you'll pay; you offer thirty riyals",
+        "prompt_bn": "ত্রিশ রিয়াল",
+        "prompt_en": "thirty riyals",
+        "answer_bn": "সালাসীন রিয়াল",
+        "answer_en": "thalāthīn riyāl",
+        "wrong_bn": [
+          "সালাসা",
+          "সালাতাশ",
+          "সিত্তীন"
+        ],
+        "wrong_en": [
+          "thalātha",
+          "thalaṭaʿsh",
+          "sittīn"
+        ],
+        "id": "survival-day-5-r2"
+      },
+      {
+        "direction": "to_pronunciation",
+        "item_id": null,
+        "scene_bn": "ডেলিভারির লোক জিজ্ঞেস করছে বিল কত হয়েছে; বিল একশো রিয়াল",
+        "scene_en": "The delivery man asks how much the bill is; it's one hundred riyals",
+        "prompt_bn": "একশো রিয়াল",
+        "prompt_en": "one hundred riyals",
+        "answer_bn": "মিয়া রিয়াল",
+        "answer_en": "miya riyāl",
+        "wrong_bn": [
+          "ইশরীন",
+          "তিসঈন",
+          "আশারা"
+        ],
+        "wrong_en": [
+          "ʿishrīn",
+          "tisʿīn",
+          "ʿashara"
+        ],
+        "id": "survival-day-5-r3"
+      }
+    ],
+    "survival-day-6": [
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d6-02",
+        "scene_bn": "দোকানে একটা জ্যাকেট পছন্দ হলো, দামের ট্যাগ নেই",
+        "scene_en": "You like a jacket in a shop, but it has no price tag",
+        "prompt_bn": "এটার দাম কত?",
+        "prompt_en": "How much is this?",
+        "answer_bn": "বিকাম হাদা?",
+        "answer_en": "bikam hādha?",
+        "wrong_bn": [
+          "ওশ",
+          "আবগা",
+          "গালি"
+        ],
+        "wrong_en": [
+          "wesh",
+          "abgha",
+          "ghāli"
+        ],
+        "id": "survival-day-6-r1"
+      },
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d6-12",
+        "scene_bn": "দোকানদার পঞ্চাশ রিয়াল চাইছে, আপনার কাছে বেশি মনে হচ্ছে",
+        "scene_en": "The shopkeeper wants fifty riyals, which feels too much",
+        "prompt_bn": "একটু কমান",
+        "prompt_en": "Bring it down a bit",
+        "answer_bn": "নাজ্জিল শুওয়াই",
+        "answer_en": "nazzil shway",
+        "wrong_bn": [
+          "গালি",
+          "মাররা",
+          "রাখীস"
+        ],
+        "wrong_en": [
+          "ghāli",
+          "marra",
+          "rakhīṣ"
+        ],
+        "id": "survival-day-6-r2"
+      },
+      {
+        "direction": "to_meaning",
+        "item_id": "s7-d6-16",
+        "scene_bn": "কাউন্টারে ক্যাশিয়ার জিজ্ঞেস করল",
+        "scene_en": "At the counter the cashier asks",
+        "prompt_bn": "কাশ ওয়াল্লা শাবাকা?",
+        "prompt_en": "kāsh walla shabaka?",
+        "answer_bn": "নগদ নাকি কার্ড?",
+        "answer_en": "Cash or card?",
+        "wrong_bn": [
+          "ভাংতি",
+          "বিল",
+          "দাম"
+        ],
+        "wrong_en": [
+          "change",
+          "bill",
+          "price"
+        ],
+        "id": "survival-day-6-r3"
+      }
+    ],
+    "survival-day-7": [
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d7-03",
+        "scene_bn": "মলে ঘুরতে ঘুরতে টয়লেটে যাওয়া দরকার",
+        "scene_en": "You're at the mall and need the toilet",
+        "prompt_bn": "টয়লেট কোথায়?",
+        "prompt_en": "Where is the toilet?",
+        "answer_bn": "ওয়েন আল-হাম্মাম?",
+        "answer_en": "wēn al-ḥammām?",
+        "wrong_bn": [
+          "আল-মাসজিদ",
+          "ইয়ামীন",
+          "হিনা"
+        ],
+        "wrong_en": [
+          "al-masjid",
+          "yamīn",
+          "hina"
+        ],
+        "id": "survival-day-7-r1"
+      },
+      {
+        "direction": "to_pronunciation",
+        "item_id": "s7-d7-16",
+        "scene_bn": "ট্যাক্সি আপনার বিল্ডিংয়ের সামনে পৌঁছেছে",
+        "scene_en": "The taxi has reached your building",
+        "prompt_bn": "এখানে থামুন",
+        "prompt_en": "Stop here",
+        "answer_bn": "ওয়াগগিফ হিনা",
+        "answer_en": "wagguf hina",
+        "wrong_bn": [
+          "হিনাক",
+          "লিফ",
+          "সিদা"
+        ],
+        "wrong_en": [
+          "hnāk",
+          "liff",
+          "sīda"
+        ],
+        "id": "survival-day-7-r2"
+      },
+      {
+        "direction": "to_meaning",
+        "item_id": "s7-d7-09",
+        "scene_bn": "রাস্তায় একজন আপনাকে পথ দেখিয়ে বলল",
+        "scene_en": "Someone on the street shows you the way and says",
+        "prompt_bn": "লিফ ইয়ামীন",
+        "prompt_en": "liff yamīn",
+        "answer_bn": "ডানে ঘুরুন",
+        "answer_en": "Turn right",
+        "wrong_bn": [
+          "বামে",
+          "সোজা",
+          "থামুন"
+        ],
+        "wrong_en": [
+          "left",
+          "straight",
+          "stop"
+        ],
+        "id": "survival-day-7-r3"
+      }
+    ]
+  }
+}

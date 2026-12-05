@@ -6,6 +6,7 @@ import { doc, serverTimestamp, writeBatch } from "firebase/firestore";
 import { db } from "../firebase";
 import { bumpVersion, listAll } from "./admin";
 import { normalizeArabic } from "./format";
+import { replyFromForm, replyProblem, replyToForm } from "./reply";
 
 // Firestore allows 500 writes per batch; stay well below
 const BATCH_SIZE = 400;
@@ -119,4 +120,64 @@ export async function runImport(plan) {
 
   await bumpVersion();
   return { writes: writes.length, courseId };
+}
+
+// ----- "Build your reply" packs -----
+// A file like content-packs/replies-survival-7-days.json:
+// { type: "reply-exercises", course_id, lessons: { lessonId: [exercise, ...] } }
+// It replaces the reply_exercises of the lessons it names and changes nothing else.
+
+export function isReplyPack(pack) {
+  return pack?.type === "reply-exercises";
+}
+
+// Checks the file against the database and returns what will change
+export async function planReplyImport(pack) {
+  if (!pack.course_id || typeof pack.lessons !== "object") {
+    throw new Error("This reply file needs a course_id and lessons.");
+  }
+  const [lessons, items] = await Promise.all([listAll("courses", pack.course_id, "lessons"), listAll("items")]);
+  if (lessons.length === 0) throw new Error(`The course "${pack.course_id}" has no lessons in the database.`);
+  const lessonById = Object.fromEntries(lessons.map((l) => [l.id, l]));
+  const itemIds = new Set(items.map((i) => i.id));
+  // A word taught in two courses is stored once, maybe under the other course's id.
+  // Exercises carry item_arabic, so they can still find it (and its audio).
+  const idByArabic = new Map(
+    items.filter((i) => i.status !== "archived").map((i) => [arabicKey(i.arabic ?? ""), i.id])
+  );
+  const findItem = (e) =>
+    itemIds.has(e.item_id) ? e.item_id : (e.item_arabic && idByArabic.get(arabicKey(e.item_arabic))) || "";
+
+  const updates = []; // { lesson, exercises, replacing }
+  const missingLessons = [];
+  for (const [lessonId, exercises] of Object.entries(pack.lessons)) {
+    const lesson = lessonById[lessonId];
+    if (!lesson) {
+      missingLessons.push(lessonId);
+      continue;
+    }
+    exercises.forEach((exercise, i) => {
+      const problem = replyProblem(replyToForm(exercise));
+      if (problem) throw new Error(`${lessonId}, exercise ${i + 1}: ${problem}.`);
+    });
+    // An item that isn't in the database just loses its audio link
+    const cleaned = exercises.map((e) => replyFromForm(replyToForm({ ...e, item_id: findItem(e) })));
+    updates.push({ lesson, exercises: cleaned, replacing: lesson.reply_exercises?.length ?? 0 });
+  }
+  return { courseId: pack.course_id, updates, missingLessons };
+}
+
+// Saves the exercises on each lesson (merge: no other lesson field changes)
+export async function runReplyImport(plan) {
+  const batch = writeBatch(db);
+  for (const { lesson, exercises } of plan.updates) {
+    batch.set(
+      doc(db, "courses", plan.courseId, "lessons", lesson.id),
+      { reply_exercises: exercises, updated_at: serverTimestamp() },
+      { merge: true }
+    );
+  }
+  await batch.commit();
+  await bumpVersion();
+  return { lessons: plan.updates.length, exercises: plan.updates.reduce((n, u) => n + u.exercises.length, 0) };
 }

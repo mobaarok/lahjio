@@ -10,11 +10,14 @@
 //    and handle them in meaningOf / pronunciationOf in context/LocaleContext.jsx
 // 2. Add the language to the course languages in Admin > Courses
 // 3. Set content to the language's own code below
+// enabled: false shows the language as "soon" and can't be picked. Hindi and
+//   Urdu are off for now (Bold redesign, 2026-12-05); their message files stay.
+//   A device that had chosen one falls back to Bangla (savedLocale in LocaleContext).
 export const LOCALES = [
   { code: "bn", label: "বাংলা", short: "বাং", digits: "০১২৩৪৫৬৭৮৯", content: "bn", dir: "ltr", enabled: true },
   { code: "en", label: "English", short: "EN", digits: null, content: "en", dir: "ltr", enabled: true },
-  { code: "hi", label: "हिन्दी", short: "हि", digits: null, content: "en", dir: "ltr", enabled: true },
-  { code: "ur", label: "اردو", short: "اُر", digits: null, content: "en", dir: "rtl", enabled: true },
+  { code: "hi", label: "हिन्दी", short: "हि", digits: null, content: "en", dir: "ltr", enabled: false },
+  { code: "ur", label: "اردو", short: "اُر", digits: null, content: "en", dir: "rtl", enabled: false },
 ];
 
 export const DEFAULT_LOCALE = "bn";

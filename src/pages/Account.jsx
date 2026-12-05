@@ -4,7 +4,7 @@ import { signOut, updateProfile } from "firebase/auth";
 import { auth } from "../firebase";
 import Icon from "../components/Icon";
 import LanguageSwitcher from "../components/LanguageSwitcher";
-import { Alert, Field, PageHeader } from "../components/ui";
+import { Alert, Field } from "../components/ui";
 import { useAuth } from "../hooks/useAuth";
 import { useLocale } from "../hooks/useLocale";
 import { markAccountDeleted, sendFeedback } from "../lib/account";
@@ -81,62 +81,107 @@ export default function Account() {
     { to: "/privacy", key: "footer.privacy", icon: "lock" },
   ];
 
+  const displayName = user.displayName || user.email || "?";
+
   return (
-    <div className="mx-auto max-w-xl space-y-6">
-      <PageHeader title={t("nav.account")} subtitle={user.email} />
+    <div className="mx-auto max-w-3xl space-y-5">
+      {/* Big coral avatar with the first letter, the name and the email */}
+      <div className="flex flex-wrap items-center gap-5">
+        <span className="flex size-24 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-coral font-display text-5xl font-extrabold text-ink">
+          {displayName.charAt(0).toUpperCase()}
+        </span>
+        <div className="min-w-0">
+          <h1 className="text-4xl leading-none font-extrabold break-words text-ink sm:text-6xl">
+            {user.displayName || t("nav.account")}
+          </h1>
+          <p className="mt-2 break-all text-slate-600">{user.email}</p>
+        </div>
+      </div>
 
       {message.text && <Alert tone={message.tone}>{message.text}</Alert>}
 
-      <nav className={`${cardClass} divide-y divide-slate-100`}>
-        {links.map((link) => (
-          <Link key={link.to} to={link.to} className="flex items-center gap-3 px-4 py-3.5 hover:bg-slate-50">
-            <Icon name={link.icon} className="size-5 text-emerald-700" />
-            <span className="flex-1 font-medium text-slate-800">{t(link.key)}</span>
-            <Icon name="right" className="size-4 text-slate-400" />
-          </Link>
-        ))}
-        {isAdmin && (
-          <Link to="/admin" className="flex items-center gap-3 px-4 py-3.5 hover:bg-slate-50">
-            <Icon name="shield" className="size-5 text-emerald-700" />
-            <span className="flex-1 font-medium text-slate-800">Admin dashboard</span>
-            <Icon name="right" className="size-4 text-slate-400" />
-          </Link>
-        )}
-      </nav>
+      {/* Your name */}
+      <form onSubmit={handleName} className={`${cardClass} p-6`}>
+        <h2 className="mb-4 text-2xl font-extrabold text-ink">{t("account.name")}</h2>
+        <div className="flex flex-wrap gap-3">
+          <input
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            aria-label={t("account.name")}
+            className={`${inputClass} flex-[1_1_16rem]`}
+          />
+          <button
+            type="submit"
+            disabled={busy === "name"}
+            className="min-h-12 rounded-full bg-ink px-7 font-bold text-white hover:bg-slate-800 disabled:opacity-50"
+          >
+            {t("account.saveName")}
+          </button>
+        </div>
+      </form>
 
-      <section className={`${cardClass} space-y-3 p-5`}>
-        <p className="text-sm font-medium text-slate-700">{t("language.label")}</p>
+      {/* App language */}
+      <section className={`${cardClass} p-6`}>
+        <h2 className="mb-4 text-2xl font-extrabold text-ink">{t("language.label")}</h2>
         <LanguageSwitcher />
       </section>
 
-      <form onSubmit={handleName} className={`${cardClass} space-y-3 p-5`}>
-        <Field label={t("account.name")}>
-          <input value={name} onChange={(e) => setName(e.target.value)} className={inputClass} />
-        </Field>
-        <button type="submit" disabled={busy === "name"} className={buttonClass("secondary")}>
-          {t("account.saveName")}
-        </button>
-      </form>
-
-      <form onSubmit={handleFeedback} className={`${cardClass} space-y-3 p-5`}>
-        <Field label={t("account.feedback")} hint={t("account.feedbackHint")}>
-          <textarea rows={4} maxLength={2000} value={feedback} onChange={(e) => setFeedback(e.target.value)} className={inputClass} />
+      {/* Send feedback, on a lilac card */}
+      <form onSubmit={handleFeedback} className="space-y-3 rounded-3xl bg-lilac p-6">
+        <h2 className="text-2xl font-extrabold text-ink">{t("account.feedback")}</h2>
+        <Field label={t("account.feedbackHint")}>
+          <textarea
+            rows={4}
+            maxLength={2000}
+            value={feedback}
+            onChange={(e) => setFeedback(e.target.value)}
+            className={inputClass}
+          />
         </Field>
         <button type="submit" disabled={busy === "feedback" || !feedback.trim()} className={buttonClass("primary")}>
           {t("account.send")}
         </button>
       </form>
 
-      <button onClick={handleLogout} className={buttonClass("secondary", "lg", "w-full")}>
-        <Icon name="logout" />
-        {t("account.logout")}
-      </button>
+      {/* Shortcuts (progress, quiz, privacy, and the admin area for admins) */}
+      <nav className={`${cardClass} divide-y-2 divide-slate-100 overflow-hidden`}>
+        {links.map((link) => (
+          <Link key={link.to} to={link.to} className="flex min-h-14 items-center gap-3 px-5 py-3.5 hover:bg-slate-50">
+            <Icon name={link.icon} className="size-5 text-emerald-600" />
+            <span className="flex-1 font-semibold text-ink">{t(link.key)}</span>
+            <Icon name="right" className="size-4 text-ink rtl:rotate-180" />
+          </Link>
+        ))}
+        {isAdmin && (
+          <Link to="/admin" className="flex min-h-14 items-center gap-3 px-5 py-3.5 hover:bg-slate-50">
+            <Icon name="shield" className="size-5 text-emerald-600" />
+            <span className="flex-1 font-semibold text-ink">Admin dashboard</span>
+            <Icon name="right" className="size-4 text-ink rtl:rotate-180" />
+          </Link>
+        )}
+      </nav>
 
-      {/* Delete account: a small link first, then a confirm box */}
-      {confirmDelete ? (
-        <section className="space-y-3 rounded-2xl border border-red-200 bg-red-50 p-5">
-          <p className="font-semibold text-red-800">{t("account.delete")}</p>
-          <p className="text-sm text-red-700">{t("account.deleteText")}</p>
+      {/* Log out and delete account, side by side */}
+      <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
+        <button onClick={handleLogout} className={buttonClass("secondary", "lg")}>
+          <Icon name="logout" />
+          {t("account.logout")}
+        </button>
+        {!confirmDelete && (
+          <button
+            onClick={() => setConfirmDelete(true)}
+            className="min-h-12 rounded-full border-2 border-red-700 px-6 font-bold text-red-700 hover:bg-coral-soft"
+          >
+            {t("account.delete")}
+          </button>
+        )}
+      </div>
+
+      {/* Delete account: a confirm box before anything happens */}
+      {confirmDelete && (
+        <section className="space-y-3 rounded-3xl border-2 border-red-700 bg-coral-soft p-6">
+          <p className="text-xl font-extrabold text-red-800">{t("account.delete")}</p>
+          <p className="text-red-800">{t("account.deleteText")}</p>
           <div className="flex flex-wrap gap-2">
             <button onClick={handleDelete} disabled={busy === "delete"} className={buttonClass("danger", "md", "disabled:opacity-60")}>
               {busy === "delete" ? t("account.deleting") : t("account.deleteConfirm")}
@@ -146,10 +191,6 @@ export default function Account() {
             </button>
           </div>
         </section>
-      ) : (
-        <button onClick={() => setConfirmDelete(true)} className="mx-auto block text-sm text-red-600 hover:underline">
-          {t("account.delete")}
-        </button>
       )}
     </div>
   );

@@ -1,0 +1,256 @@
+{
+  "type": "reply-exercises",
+  "course_id": "job-optical",
+  "lessons": {
+    "optical-1": [
+      {
+        "id": "optical-1-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l1-10",
+        "item_arabic": "جرب هذي",
+        "scene_bn": "কাস্টমার একটা ফ্রেম হাতে নিয়ে দেখছে",
+        "scene_en": "A customer is looking at a frame",
+        "prompt_bn": "এটা পরে দেখুন",
+        "prompt_en": "Try these on",
+        "answer_bn": "জাররিব হাযি",
+        "answer_en": "jarrib hādhi",
+        "wrong_bn": [
+          "মারকা",
+          "মাদান",
+          "শামসিইয়া"
+        ],
+        "wrong_en": [
+          "naẓẓāra",
+          "maʿdan",
+          "ʿadasāt"
+        ]
+      },
+      {
+        "id": "optical-1-r2",
+        "direction": "to_meaning",
+        "item_id": "jo-l1-05",
+        "item_arabic": "عدسات لاصقة",
+        "scene_bn": "একজন কাস্টমার দোকানে ঢুকে জিজ্ঞেস করল",
+        "scene_en": "A customer walks in and asks about",
+        "prompt_bn": "আদাসাত লাসিগা",
+        "prompt_en": "ʿadasāt lāṣiga",
+        "answer_bn": "কন্টাক্ট লেন্স",
+        "answer_en": "Contact lenses",
+        "wrong_bn": [
+          "দেখুন",
+          "প্লাস্টিক",
+          "ফ্রেম"
+        ],
+        "wrong_en": [
+          "Glasses",
+          "these",
+          "Frame"
+        ]
+      }
+    ],
+    "optical-2": [
+      {
+        "id": "optical-2-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l2-03",
+        "item_arabic": "عندك وصفة؟",
+        "scene_bn": "নতুন কাস্টমার চশমা বানাতে চায়",
+        "scene_en": "A new customer wants glasses made",
+        "prompt_bn": "প্রেসক্রিপশন আছে?",
+        "prompt_en": "Do you have a prescription?",
+        "answer_bn": "ইনদাক ওয়াসফা?",
+        "answer_en": "ʿindak waṣfa?",
+        "wrong_bn": [
+          "হাদা",
+          "আল-ইয়ামীন",
+          "আল-আইন"
+        ],
+        "wrong_en": [
+          "al-yasār",
+          "giṣr",
+          "astigmatizm"
+        ]
+      },
+      {
+        "id": "optical-2-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l2-04",
+        "item_arabic": "اقرأ هذا السطر",
+        "scene_bn": "কাস্টমার চোখ পরীক্ষার চার্টের সামনে বসেছে",
+        "scene_en": "The customer sits facing the eye chart",
+        "prompt_bn": "এই লাইনটা পড়ুন",
+        "prompt_en": "Read this line",
+        "answer_bn": "ইগরা হাদা আস-সাতর",
+        "answer_en": "igraʾ hādha s-saṭr",
+        "wrong_bn": [
+          "আল-আইন",
+          "ইনদাক",
+          "আল-ইয়ামীন"
+        ],
+        "wrong_en": [
+          "al-yasār",
+          "naẓar",
+          "al-yamīn"
+        ]
+      },
+      {
+        "id": "optical-2-r3",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l2-05",
+        "item_arabic": "تشوف زين؟",
+        "scene_bn": "নতুন চশমা পরার পর কাস্টমারকে জিজ্ঞেস করছেন",
+        "scene_en": "After the customer puts on the new glasses, you ask",
+        "prompt_bn": "ভালো দেখছেন?",
+        "prompt_en": "Can you see clearly?",
+        "answer_bn": "তিশূফ যেইন?",
+        "answer_en": "tishūf zēn?",
+        "wrong_bn": [
+          "নাদার",
+          "ইসতিগমাতিযম",
+          "ওয়াসফা?"
+        ],
+        "wrong_en": [
+          "magās",
+          "hādha",
+          "faḥṣ"
+        ]
+      }
+    ],
+    "optical-3": [
+      {
+        "id": "optical-3-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l3-02",
+        "item_arabic": "ضد الأشعة الزرقاء",
+        "scene_bn": "কাস্টমার বলল সারাদিন কম্পিউটারে কাজ করে",
+        "scene_en": "The customer says he's on a computer all day",
+        "prompt_bn": "ব্লু-কাট",
+        "prompt_en": "Blue light filter",
+        "answer_bn": "দিদ্দ আল-আশিআ আয-যারগা",
+        "answer_en": "ḍidd al-ashiʿʿa az-zargāʾ",
+        "wrong_bn": [
+          "আশ-শামস",
+          "তিব্বিইয়া",
+          "তিতগাইয়ার"
+        ],
+        "wrong_en": [
+          "maʿ",
+          "titghayyar",
+          "fōkal"
+        ]
+      },
+      {
+        "id": "optical-3-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l3-03",
+        "item_arabic": "تتغير مع الشمس",
+        "scene_bn": "কাস্টমার বাইরে রোদে বেশি থাকে",
+        "scene_en": "The customer is out in the sun a lot",
+        "prompt_bn": "রোদে রং বদলায়",
+        "prompt_en": "Darkens in the sun",
+        "answer_bn": "তিতগাইয়ার মাআ আশ-শামস",
+        "answer_en": "titghayyar maʿ ash-shams",
+        "wrong_bn": [
+          "আল-খাদশ",
+          "তিব্বিইয়া",
+          "রাফীআ"
+        ],
+        "wrong_en": [
+          "sana",
+          "ḍamān",
+          "multi"
+        ]
+      },
+      {
+        "id": "optical-3-r3",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l3-08",
+        "item_arabic": "ضمان سنة",
+        "scene_bn": "কাস্টমার জিজ্ঞেস করল লেন্স নষ্ট হলে কী হবে",
+        "scene_en": "The customer asks what happens if the lenses get damaged",
+        "prompt_bn": "এক বছরের ওয়ারেন্টি",
+        "prompt_en": "One-year warranty",
+        "answer_bn": "দামান সানা",
+        "answer_en": "ḍamān sana",
+        "wrong_bn": [
+          "আশ-শামস",
+          "আল-আশিআ",
+          "লিল-গিরাআ"
+        ],
+        "wrong_en": [
+          "al-ashiʿʿa",
+          "ʿadasāt",
+          "ḍidd"
+        ]
+      }
+    ],
+    "optical-4": [
+      {
+        "id": "optical-4-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l4-01",
+        "item_arabic": "تجهز بعد يومين",
+        "scene_bn": "কাস্টমার জিজ্ঞেস করল চশমা কবে পাবে",
+        "scene_en": "The customer asks when the glasses will be ready",
+        "prompt_bn": "দুই দিনে রেডি হবে",
+        "prompt_en": "Ready in two days",
+        "answer_bn": "তিজহায বা'দ ইয়োমেইন",
+        "answer_en": "tijhaz baʿd yōmēn",
+        "wrong_bn": [
+          "বাস",
+          "উলবা",
+          "নিদাব্বিত"
+        ],
+        "wrong_en": [
+          "ʿarbūn",
+          "ʿulba",
+          "nittaṣil"
+        ]
+      },
+      {
+        "id": "optical-4-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l4-02",
+        "item_arabic": "نتصل عليك إذا جهزت",
+        "scene_bn": "কাস্টমার যাওয়ার আগে তাকে আশ্বস্ত করছেন",
+        "scene_en": "Before the customer leaves, you reassure him",
+        "prompt_bn": "রেডি হলে আপনাকে ফোন করব",
+        "prompt_en": "We'll call you when they're ready",
+        "answer_bn": "নিত্তাসিল আলেইক ইযা জাহাযাত",
+        "answer_en": "nittaṣil ʿalēk idha jahzat",
+        "wrong_bn": [
+          "ওয়া",
+          "বাস",
+          "ইনদ"
+        ],
+        "wrong_en": [
+          "murtāḥa?",
+          "niḍabbiṭ",
+          "yōmēn"
+        ]
+      },
+      {
+        "id": "optical-4-r3",
+        "direction": "to_pronunciation",
+        "item_id": "jo-l4-08",
+        "item_arabic": "نظفها بالمنديل بس",
+        "scene_bn": "চশমা দেওয়ার সময় যত্নের কথা বলছেন",
+        "scene_en": "Handing over the glasses, you explain how to care for them",
+        "prompt_bn": "শুধু এই কাপড় দিয়ে মুছবেন",
+        "prompt_en": "Only clean them with the cloth",
+        "answer_bn": "নাদ্দিফহা বিল-মিনদীল বাস",
+        "answer_en": "naẓẓifha bil-mindīl bass",
+        "wrong_bn": [
+          "আন-নাদ্দারা",
+          "উলবা",
+          "ওয়া"
+        ],
+        "wrong_en": [
+          "tijhaz",
+          "niḍabbiṭ",
+          "al-bāgi"
+        ]
+      }
+    ]
+  }
+}

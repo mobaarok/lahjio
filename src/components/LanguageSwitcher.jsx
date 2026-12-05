@@ -3,7 +3,8 @@ import { LOCALES } from "../i18n/locales";
 
 // compact: a small dropdown for the top bar.
 // Otherwise: buttons for every language, with planned ones shown as "soon".
-export default function LanguageSwitcher({ compact = false }) {
+// onDark: colours for a dark background (the footer).
+export default function LanguageSwitcher({ compact = false, onDark = false }) {
   const { locale, setLocale, t } = useLocale();
 
   if (compact) {
@@ -12,7 +13,7 @@ export default function LanguageSwitcher({ compact = false }) {
         value={locale}
         onChange={(e) => setLocale(e.target.value)}
         aria-label={t("language.label")}
-        className="rounded-lg border border-slate-200 bg-white py-1.5 pr-7 pl-2 text-sm font-medium text-slate-700"
+        className="min-h-9 rounded-full border-2 border-ink bg-white py-1 pr-7 pl-3 text-sm font-bold text-ink"
       >
         {/* Short names keep the top bar small on phones. A select is as wide as
             its longest option, so planned languages show only their short name. */}
@@ -34,10 +35,14 @@ export default function LanguageSwitcher({ compact = false }) {
           onClick={() => setLocale(l.code)}
           disabled={!l.enabled}
           aria-pressed={locale === l.code}
-          className={`rounded-xl border px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50 ${
+          className={`min-h-11 rounded-full border-2 px-5 py-2 text-sm font-bold transition disabled:cursor-not-allowed disabled:opacity-50 ${
             locale === l.code
-              ? "border-emerald-600 bg-emerald-50 text-emerald-800"
-              : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
+              ? onDark
+                ? "border-lime bg-lime text-ink"
+                : "border-ink bg-ink text-white"
+              : onDark
+                ? "border-white/25 bg-transparent text-white hover:border-white"
+                : "border-slate-200 bg-white text-ink hover:border-ink"
           }`}
         >
           {l.label}

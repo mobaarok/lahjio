@@ -1,0 +1,278 @@
+{
+  "type": "reply-exercises",
+  "course_id": "job-delivery",
+  "lessons": {
+    "delivery-1": [
+      {
+        "id": "delivery-1-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l1-02",
+        "item_arabic": "الطلب جاهز؟",
+        "scene_bn": "রেস্টুরেন্টের কাউন্টারে পৌঁছেছেন",
+        "scene_en": "You reach the restaurant counter",
+        "prompt_bn": "অর্ডার রেডি?",
+        "prompt_en": "Is the order ready?",
+        "answer_bn": "আত-তালাব জাহিয?",
+        "answer_en": "aṭ-ṭalab jāhiz?",
+        "wrong_bn": [
+          "নাগিস",
+          "ইসম",
+          "মু"
+        ],
+        "wrong_en": [
+          "nāgiṣ",
+          "al-maṭʿam",
+          "at-taṭbīg"
+        ]
+      },
+      {
+        "id": "delivery-1-r2",
+        "direction": "to_meaning",
+        "item_id": "jr-l1-03",
+        "item_arabic": "الطلب مو جاهز",
+        "scene_bn": "কাউন্টারের লোক মাথা নেড়ে বলল",
+        "scene_en": "The man at the counter shakes his head",
+        "prompt_bn": "আত-তালাব মু জাহিয",
+        "prompt_en": "aṭ-ṭalab mū jāhiz",
+        "answer_bn": "অর্ডার এখনো রেডি না",
+        "answer_en": "The order isn't ready",
+        "wrong_bn": [
+          "করো",
+          "অপেক্ষা",
+          "বাতিল"
+        ],
+        "wrong_en": [
+          "restaurant",
+          "missing",
+          "from"
+        ]
+      },
+      {
+        "id": "delivery-1-r3",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l1-08",
+        "item_arabic": "الطلب ناقص",
+        "scene_bn": "ব্যাগ চেক করে দেখলেন একটা ড্রিংক নেই",
+        "scene_en": "You check the bag and a drink is missing",
+        "prompt_bn": "অর্ডারে কিছু কম আছে",
+        "prompt_en": "Something is missing from the order",
+        "answer_bn": "আত-তালাব নাগিস",
+        "answer_en": "aṭ-ṭalab nāgiṣ",
+        "wrong_bn": [
+          "মু",
+          "আল-মাতআম",
+          "আত-তাতবীগ"
+        ],
+        "wrong_en": [
+          "mū",
+          "jāhiz?",
+          "ism"
+        ]
+      }
+    ],
+    "delivery-2": [
+      {
+        "id": "delivery-2-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l2-03",
+        "item_arabic": "وش اسم الشارع؟",
+        "scene_bn": "লোকেশন পরিষ্কার না, রাস্তার নাম জানতে চান",
+        "scene_en": "The pin isn't clear and you want the street name",
+        "prompt_bn": "রাস্তার নাম কী?",
+        "prompt_en": "What's the street name?",
+        "answer_bn": "ওশ ইসম আশ-শারি?",
+        "answer_en": "wesh ism ash-shāriʿ?",
+        "wrong_bn": [
+          "আনা",
+          "আল-বাব",
+          "ইমারা?"
+        ],
+        "wrong_en": [
+          "al-ʿunwān",
+          "al-bāb",
+          "garīb"
+        ]
+      },
+      {
+        "id": "delivery-2-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l2-08",
+        "item_arabic": "ما لقيت البيت",
+        "scene_bn": "অনেকক্ষণ ঘুরেও বাসা পাচ্ছেন না, কাস্টমারকে ফোন করলেন",
+        "scene_en": "You've driven around for ages and call the customer",
+        "prompt_bn": "বাসা খুঁজে পাচ্ছি না",
+        "prompt_en": "I can't find the house",
+        "answer_bn": "মা লাগেইত আল-বেইত",
+        "answer_en": "mā lgēt al-bēt",
+        "wrong_bn": [
+          "আই",
+          "আল-বাব",
+          "আস-সানি"
+        ],
+        "wrong_en": [
+          "li",
+          "mū",
+          "al-bāb"
+        ]
+      },
+      {
+        "id": "delivery-2-r3",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l2-09",
+        "item_arabic": "أرسل لي صورة البيت",
+        "scene_bn": "কাস্টমার বর্ণনা দিচ্ছে, তবু বুঝতে পারছেন না",
+        "scene_en": "The customer describes it but you still can't tell",
+        "prompt_bn": "বাসার ছবি পাঠান",
+        "prompt_en": "Send me a photo of the house",
+        "answer_bn": "আরসিল লি সূরাত আল-বেইত",
+        "answer_en": "arsil li ṣūrat al-bēt",
+        "wrong_bn": [
+          "ইমারা?",
+          "আল-বাব",
+          "ইসম"
+        ],
+        "wrong_en": [
+          "ism",
+          "garīb",
+          "al-lokēshen"
+        ]
+      }
+    ],
+    "delivery-3": [
+      {
+        "id": "delivery-3-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l3-01",
+        "item_arabic": "تفضل طلبك",
+        "scene_bn": "কাস্টমার দরজা খুলল",
+        "scene_en": "The customer opens the door",
+        "prompt_bn": "আপনার অর্ডার, নিন",
+        "prompt_en": "Here's your order",
+        "answer_bn": "তাফাদ্দাল তালাবাক",
+        "answer_en": "tfaḍḍal ṭalabak",
+        "wrong_bn": [
+          "সারফ",
+          "মাদফূ?",
+          "কাশ"
+        ],
+        "wrong_en": [
+          "samaḥt",
+          "ʿindi",
+          "gayyimni"
+        ]
+      },
+      {
+        "id": "delivery-3-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l3-05",
+        "item_arabic": "ما عندي صرف",
+        "scene_bn": "কাস্টমার ৫০০ রিয়ালের নোট দিল",
+        "scene_en": "The customer hands you a 500-riyal note",
+        "prompt_bn": "আমার কাছে ভাংতি নেই",
+        "prompt_en": "I don't have change",
+        "answer_bn": "মা ইনদি সারফ",
+        "answer_en": "mā ʿindi ṣarf",
+        "wrong_bn": [
+          "তালাবাক",
+          "ইনদ",
+          "মাদফূ?"
+        ],
+        "wrong_en": [
+          "samaḥt",
+          "law",
+          "gayyimni"
+        ]
+      },
+      {
+        "id": "delivery-3-r3",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l3-06",
+        "item_arabic": "قيمني لو سمحت",
+        "scene_bn": "ডেলিভারি শেষ, চলে যাওয়ার আগে বলছেন",
+        "scene_en": "The delivery is done, and before leaving you say",
+        "prompt_bn": "প্লিজ আমাকে রেটিং দিন",
+        "prompt_en": "Please rate me",
+        "answer_bn": "গাইয়িমনি লাও সামাহত",
+        "answer_en": "gayyimni law samaḥt",
+        "wrong_bn": [
+          "আল-হারিস",
+          "কাশ",
+          "আল-বাব?"
+        ],
+        "wrong_en": [
+          "ṣarf",
+          "atrukah",
+          "ṭalabak"
+        ]
+      }
+    ],
+    "delivery-4": [
+      {
+        "id": "delivery-4-r1",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l4-03",
+        "item_arabic": "تأخرت، آسف",
+        "scene_bn": "আধা ঘণ্টা দেরিতে পৌঁছেছেন",
+        "scene_en": "You arrive half an hour late",
+        "prompt_bn": "দেরি হয়েছে, দুঃখিত",
+        "prompt_en": "Sorry I'm late",
+        "answer_bn": "তাআখখারত, আসিফ",
+        "answer_en": "taʾakhkhart, āsif",
+        "wrong_bn": [
+          "খিলসাত",
+          "আল-আকিল",
+          "তাফি"
+        ],
+        "wrong_en": [
+          "mā",
+          "shadīda",
+          "khilṣat"
+        ]
+      },
+      {
+        "id": "delivery-4-r2",
+        "direction": "to_pronunciation",
+        "item_id": "jr-l4-04",
+        "item_arabic": "الزحمة شديدة",
+        "scene_bn": "কাস্টমার ফোন করে জিজ্ঞেস করল এত দেরি কেন",
+        "scene_en": "The customer calls to ask why it's taking so long",
+        "prompt_bn": "খুব জ্যাম",
+        "prompt_en": "The traffic is terrible",
+        "answer_bn": "আয-যাহমা শাদীদা",
+        "answer_en": "az-zaḥma shadīda",
+        "wrong_bn": [
+          "বিরিদ",
+          "আল-জাওয়াল",
+          "ইনকাব্ব"
+        ],
+        "wrong_en": [
+          "al-baṭṭāriyya",
+          "birid",
+          "al-akil"
+        ]
+      },
+      {
+        "id": "delivery-4-r3",
+        "direction": "to_meaning",
+        "item_id": "jr-l4-01",
+        "item_arabic": "الأكل برد",
+        "scene_bn": "খাবার হাতে নিয়ে কাস্টমার অভিযোগ করল",
+        "scene_en": "Taking the food, the customer complains",
+        "prompt_bn": "আল-আকিল বিরিদ",
+        "prompt_en": "al-akil birid",
+        "answer_bn": "খাবার ঠান্ডা হয়ে গেছে",
+        "answer_en": "The food got cold",
+        "wrong_bn": [
+          "মোটরসাইকেল",
+          "খুব",
+          "ছড়িয়ে"
+        ],
+        "wrong_en": [
+          "isn't",
+          "late",
+          "spilled"
+        ]
+      }
+    ]
+  }
+}
