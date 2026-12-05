@@ -69,7 +69,7 @@ const socialLinks = [
   },
   {
     name: "TikTok",
-    url: "",
+    url: "https://www.tiktok.com/@lahjio",
     path: "M14 3h3a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3z",
   },
 ];
