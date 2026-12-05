@@ -54,7 +54,7 @@ const socialLinks = [
   },
   {
     name: "YouTube",
-    url: "",
+    url: "https://youtube.com/@lahjio",
     path: "M6 5h12a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4zm4 4v6l5-3z",
   },
   {

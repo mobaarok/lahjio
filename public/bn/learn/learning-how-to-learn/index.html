@@ -1,0 +1,408 @@
+<!doctype html>
+<!--
+  "Learning How to Learn: Barbara Oakley's methods for learning Arabic", a Learn guide, Bangla version.
+  English version: public/en/learn/learning-how-to-learn/index.html
+  Keep both versions in step. Listed in scripts/learn-guides.mjs.
+  The ideas are summarised in our own words; don't copy text from the book.
+  To change a phrase list or the conversation, edit the ids in a PHRASES or
+  DIALOGUE comment and run: python scripts/blog-phrases.py
+-->
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>লার্নিং হাউ টু লার্ন: বারবারা ওকলির কৌশলে আরবি শেখা · Lahjio</title>
+    <meta
+      name="description"
+      content="ফোকাসড আর ডিফিউজ চিন্তা, চাঙ্কিং, পোমোডোরো টেকনিক, মনে করে বলা আর বিরতি দিয়ে অনুশীলন: বারবারা ওকলির Learning How to Learn-এর মূল কথা, আর প্রতিটি দিয়ে কীভাবে সৌদি আরবি শিখবে।"
+    />
+    <meta name="theme-color" content="#3a2ef0" />
+
+    <!-- The Bangla and English versions of this page, for Google -->
+    <link rel="canonical" href="https://lahjio.com/bn/learn/learning-how-to-learn/" />
+    <link rel="alternate" hreflang="bn" href="https://lahjio.com/bn/learn/learning-how-to-learn/" />
+    <link rel="alternate" hreflang="en" href="https://lahjio.com/en/learn/learning-how-to-learn/" />
+    <link rel="alternate" hreflang="x-default" href="https://lahjio.com/bn/learn/learning-how-to-learn/" />
+
+    <!-- Preview card when the link is shared on Facebook or WhatsApp -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="লার্নিং হাউ টু লার্ন: বারবারা ওকলির কৌশলে আরবি শেখা" />
+    <meta property="og:description" content="Learning How to Learn-এর মূল কথা, আর প্রতিটি দিয়ে কীভাবে সৌদি আরবি শিখবে।" />
+    <meta property="og:url" content="https://lahjio.com/bn/learn/learning-how-to-learn/" />
+    <meta property="og:locale" content="bn_BD" />
+
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="stylesheet" href="/blog/style.css" />
+    <script src="/blog/play.js" defer></script>
+    <link rel="stylesheet" href="/site-layout.css" />
+  </head>
+  <body>
+    <!-- SITE HEADER: written by scripts/static-layout.mjs, don't edit here -->
+    <header class="site-header">
+      <nav class="sh-wrap">
+        <div class="sh-brand"><a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a><a class="sh-blog" href="/bn/learn/">শেখা</a></div>
+        <div class="sh-actions">
+          <a class="sh-lang" href="/en/learn/learning-how-to-learn/" hreflang="en" lang="en">English</a>
+          <a class="sh-login" href="/#/login">লগইন</a>
+          <a class="sh-start" href="/#/signup">শুরু করো</a>
+        </div>
+      </nav>
+      <nav class="sh-topics" aria-label="গাইড">
+        <div class="sh-topics-wrap"><a href="/bn/learn/">সব গাইড</a><a href="/bn/learn/how-to-learn-arabic/">আরবি কীভাবে শিখবে</a><a href="/bn/learn/learning-how-to-learn/" aria-current="page">শেখার কৌশল</a><a href="/bn/learn/saudi-arabic-in-30-days/">৩০ দিনের পরিকল্পনা</a><a href="/bn/learn/15-minutes-after-work/">দিনে ১৫ মিনিট</a><a href="/bn/learn/speak-without-reading/">না পড়ে কথা বলা</a></div>
+      </nav>
+    </header>
+    <!-- /SITE HEADER -->
+    <main>
+
+      <p class="crumbs"><a href="/bn/learn/">← শেখা</a></p>
+
+      <article>
+        <h1>লার্নিং হাউ টু লার্ন: বারবারা ওকলির কৌশলে আরবি শেখা</h1>
+        <p class="meta">লাহজিও · পড়তে ৯ মিনিট · প্রতিটি বাক্যের অডিও আছে</p>
+
+        <p class="lead">
+          আমাদের বেশিরভাগকে কেউ কখনো শেখায়নি কীভাবে শিখতে হয়। বলা হয়েছে বারবার পড়ো, দশবার লেখো, আর পরীক্ষার আগের রাতে খুব
+          খাটো। ইঞ্জিনিয়ারিংয়ের অধ্যাপক বারবারা ওকলি মস্তিষ্ক কীভাবে কাজ করে তার ভিত্তিতে শেখা নিয়ে একটা কোর্স আর বই
+          বানিয়েছেন। তাঁর কথাগুলো সহজ, আর ভাষা শেখার সাথে খুব ভালো মেলে। এখানে সবচেয়ে কাজের কৌশলগুলো, আর প্রতিটি দিয়ে কীভাবে
+          সৌদি আরবি শিখবে।
+        </p>
+
+        <h2><span class="num">১</span>বারবারা ওকলি কে?</h2>
+        <p>
+          ছোটবেলায় তিনি অঙ্ক আর বিজ্ঞান অপছন্দ করতেন। তরুণ বয়সে আমেরিকার সেনাবাহিনীতে রুশ ভাষা শেখেন আর অনুবাদকের কাজ করেন।
+          অনেক পরে আবার পড়াশোনায় ফিরে ইঞ্জিনিয়ারিং পড়েন, আর যুক্তরাষ্ট্রের ওকল্যান্ড ইউনিভার্সিটির অধ্যাপক হন। নিজের শেখার
+          পদ্ধতি নতুন করে গড়তে হয়েছিল বলেই তিনি খুঁজতে শুরু করেন, যে কেউ কীভাবে কঠিন জিনিস শিখতে পারে।
+        </p>
+        <p>
+          স্নায়ুবিজ্ঞানী টেরেন্স সেজনোস্কির সাথে মিলে তিনি Coursera-তে <em>Learning How to Learn</em> নামে অনলাইন কোর্স
+          বানিয়েছেন, যা সেখানকার সবচেয়ে জনপ্রিয় কোর্সগুলোর একটি। একই কথাগুলো আছে তাঁদের বই <em>Learning How to Learn</em>
+          (২০১৮, অ্যালিস্টেয়ার ম্যাককনভিলের সাথে)-এ, যা কম বয়সী শিক্ষার্থীদের জন্য লেখা, আর তাঁর আগের বই
+          <em>A Mind for Numbers</em>-এ।
+        </p>
+
+        <h2><span class="num">২</span>চিন্তার দুই ধরন: ফোকাসড আর ডিফিউজ</h2>
+        <p>
+          ওকলি দুটো অবস্থার কথা বলেন। <strong>ফোকাসড অবস্থায়</strong> তুমি একটা জিনিসে পুরো মন দাও। <strong>ডিফিউজ
+          অবস্থায়</strong> মন আলগা থাকে: হাঁটার সময়, গোসলের সময়, ঘুমিয়ে পড়ার আগে। শেখার জন্য দুটোই লাগে। মনোযোগ দিয়ে নতুন
+          জিনিস ঢোকাও; আরামের সময়টায় মস্তিষ্ক সেটাকে পুরোনো জানার সাথে জুড়ে দেয়।
+        </p>
+        <div class="in-app">
+          <p class="label">তোমার আরবির জন্য</p>
+          <p>
+            ছোট একটা পাঠ মন দিয়ে করো, তারপর থেমে অন্য কিছু করো: হাঁটো, চা বানাও, বাসে ওঠো। দুই ঘণ্টা বসে জোর করে বাক্য মাথায়
+            ঢোকানোর চেষ্টা কোরো না। বিরতিটাও শেখার অংশ, সময় নষ্ট নয়।
+          </p>
+        </div>
+
+        <h2><span class="num">৩</span>চাঙ্কিং: বাক্যকে এক টুকরো হিসেবে শেখো</h2>
+        <p>
+          <strong>চাঙ্ক</strong> হলো কয়েকটা টুকরো, যেগুলো মস্তিষ্ক জুড়ে একটা জিনিস বানিয়ে ফেলেছে, যেমন মুখস্থ একটা ফোন নম্বর।
+          কোনো কিছু চাঙ্ক হয়ে গেলে সেটা মাথার সীমিত জায়গা কম নেয়, তাই অন্য কিছু নিয়ে ভাবতে পারো। ওকলির মতে যেকোনো কিছু ভালো করে
+          শেখার মূলেই আছে চাঙ্কিং।
+        </p>
+        <p>
+          ভাষায় তোমার চাঙ্ক হলো পুরো বাক্য। গ্রাহক দাঁড়িয়ে থাকার সময় শব্দ জুড়ে জুড়ে "বুঝিনি" বানিও না; <em>মা ফিহিমত</em>
+          পুরোটা এক টুকরো হিসেবে শেখো, যতক্ষণ না নিজে থেকেই মুখে আসে।
+        </p>
+        <!-- PHRASES:s7-d3-01,s7-d3-04,wk-l3-01,s7-d6-02 -->
+        <ul class="phrases">
+          <li>
+            <button class="play" type="button" data-audio="/audio/s7-d3-01.mp3" aria-label="শোনো: মা ফিহিমত">▶</button>
+            <span class="phrase-text">
+              <span lang="ar">ما فهمت</span>
+              <span class="say">মা ফিহিমত</span>
+              <span class="mean">বুঝিনি</span>
+              <span class="note">সবচেয়ে জরুরি কথা! না বুঝে &#x27;ইহ&#x27; (হ্যাঁ) বলবেন না, এটা বলুন। এতে কাজে ভুল কম হয়।</span>
+            </span>
+          </li>
+          <li>
+            <button class="play" type="button" data-audio="/audio/s7-d3-04.mp3" aria-label="শোনো: মুমকিন তিঈদ?">▶</button>
+            <span class="phrase-text">
+              <span lang="ar">ممكن تعيد؟</span>
+              <span class="say">মুমকিন তিঈদ?</span>
+              <span class="mean">আবার বলবেন?</span>
+              <span class="note">&#x27;মুমকিন&#x27; মানে &#x27;পারবেন কি&#x27; — যেকোনো অনুরোধ ভদ্র করে।</span>
+            </span>
+          </li>
+          <li>
+            <button class="play" type="button" data-audio="/audio/wk-l3-01.mp3" aria-label="শোনো: হাদির">▶</button>
+            <span class="phrase-text">
+              <span lang="ar">حاضر</span>
+              <span class="say">হাদির</span>
+              <span class="mean">জি, এখনই</span>
+              <span class="note">বস ডাকলে বা কিছু বললে ভদ্র উত্তর। &#x27;আবশির&#x27;-এর মতোই।</span>
+            </span>
+          </li>
+          <li>
+            <button class="play" type="button" data-audio="/audio/s7-d6-02.mp3" aria-label="শোনো: বিকাম হাদা?">▶</button>
+            <span class="phrase-text">
+              <span lang="ar">بكم هذا؟</span>
+              <span class="say">বিকাম হাদা?</span>
+              <span class="mean">এটার দাম কত?</span>
+            </span>
+          </li>
+        </ul>
+        <!-- /PHRASES -->
+        <h3>ছোট চাঙ্ক দিয়ে বড় চাঙ্ক</h3>
+        <p>
+          একটা চাঙ্ক পাকা হয়ে গেলে সেটা বড় একটার অংশ হয়ে যায়। <em>আবগা</em> (আমি চাই) ভালো করে শিখলে পুরো এক পরিবার বাক্য
+          খুলে যায়:
+        </p>
+        <!-- PHRASES:s7-d6-14,dl-l7-02,us-l6-02,dl-l8-04 -->
+        <ul class="phrases">
+          <li>
+            <button class="play" type="button" data-audio="/audio/s7-d6-14.mp3" aria-label="শোনো: আবগা হাদা">▶</button>
+            <span class="phrase-text">
+              <span lang="ar">أبغى هذا</span>
+              <span class="say">আবগা হাদা</span>
+              <span class="mean">আমি এটা চাই</span>
+              <span class="note">&#x27;আবগা&#x27; মানে &#x27;চাই&#x27; — সৌদিতে সবচেয়ে বেশি শোনা শব্দগুলোর একটি। জেদ্দায় &#x27;আবা&#x27;ও বলে।</span>
+            </span>
+          </li>
+          <li>
+            <button class="play" type="button" data-audio="/audio/dl-l7-02.mp3" aria-label="শোনো: আবগা শারীহা জিদীদা">▶</button>
+            <span class="phrase-text">
+              <span lang="ar">أبغى شريحة جديدة</span>
+              <span class="say">আবগা শারীহা জিদীদা</span>
+              <span class="mean">আমি নতুন সিম চাই</span>
+              <span class="note">সিম কিনতে ইকামা আর আঙুলের ছাপ (বাসমা) লাগে।</span>
+            </span>
+          </li>
+          <li>
+            <button class="play" type="button" data-audio="/audio/us-l6-02.mp3" aria-label="শোনো: আবগা ইজাযা">▶</button>
+            <span class="phrase-text">
+              <span lang="ar">أبغى إجازة</span>
+              <span class="say">আবগা ইজাযা</span>
+              <span class="mean">আমি ছুটি চাই</span>
+            </span>
+          </li>
+          <li>
+            <button class="play" type="button" data-audio="/audio/dl-l8-04.mp3" aria-label="শোনো: আবগা আহাওয়িল ফুলূস">▶</button>
+            <span class="phrase-text">
+              <span lang="ar">أبغى أحول فلوس</span>
+              <span class="say">আবগা আহাওয়িল ফুলূস</span>
+              <span class="mean">আমি টাকা পাঠাতে চাই</span>
+            </span>
+          </li>
+        </ul>
+        <!-- /PHRASES -->
+
+        <h2><span class="num">৪</span>আবার পড়ো না, মনে করে বলো</h2>
+        <p>
+          ওকলির সবচেয়ে জোরালো পরামর্শ: কিছু শেখার পরে চোখ সরিয়ে স্মৃতি থেকে সেটা বের করার চেষ্টা করো। আবার পড়লে মনে হয় শিখছ,
+          কিন্তু আসলে তেমন হয় না। নিজের মাথা থেকে উত্তর টেনে বের করাটাই মনে রাখায়। এখনই চেষ্টা করো: আগে আরবিটা জোরে বলো, তারপর
+          উত্তর খোলো।
+        </p>
+        <details class="recall">
+          <summary>"বুঝিনি" আরবিতে কী?</summary>
+          <p><span lang="ar">ما فهمت</span> <em>মা ফিহিমত</em></p>
+        </details>
+        <details class="recall">
+          <summary>"এটার দাম কত?" কীভাবে জিজ্ঞেস করবে?</summary>
+          <p><span lang="ar">بكم هذا؟</span> <em>বিকাম হাদা?</em></p>
+        </details>
+        <details class="recall">
+          <summary>বস ডাকছেন। "জি, এখনই" কীভাবে বলবে?</summary>
+          <p><span lang="ar">حاضر</span> <em>হাদির</em></p>
+        </details>
+        <details class="recall">
+          <summary>"আমি ছুটি চাই" কীভাবে বলবে?</summary>
+          <p><span lang="ar">أبغى إجازة</span> <em>আবগা ইজাযা</em></p>
+        </details>
+        <p>
+          মনে করার ওই ছোট্ট কষ্টটাই আসল শেখা। লাহজিওর ফ্ল্যাশকার্ড আর কুইজ এটাই করে: মানে দেখায়, আর আরবিটা তোমাকে খুঁজে বের
+          করতে হয়।
+        </p>
+
+        <h2><span class="num">৫</span>"জানি" মনে হওয়ার ফাঁদ</h2>
+        <p>
+          পাশে মানেসহ বাক্য পড়লে সহজ মনে হয়: "হ্যাঁ, এটা জানি"। ওকলি একে বলেন <strong>জানার বিভ্রম</strong> (illusion of
+          competence)। বাক্য চিনতে পারা আর বলতে পারা এক জিনিস নয়। আসল পরীক্ষা হলো মানে থেকে শুরু করে আরবিটা বলা, বা সত্যিকারের
+          কারও সাথে ব্যবহার করা।
+        </p>
+
+        <h2><span class="num">৬</span>বিরতি দিয়ে অনুশীলন: অল্প অল্প, বারবার</h2>
+        <p>
+          নতুন চাঙ্ক দুর্বল থাকে, ঘাসের ওপর একবার হাঁটা পথের মতো। কাল আবার হাঁটো, তিন দিন পরে, এক সপ্তাহ পরে, তখন সেটা রাস্তা
+          হয়ে যায়। এক সন্ধ্যায় সব গিলে ফেলার চেয়ে কয়েক দিনে ছড়িয়ে অনুশীলন অনেক বেশি কাজ করে।
+        </p>
+        <div class="in-app">
+          <p class="label">লাহজিওতে</p>
+          <p>
+            প্র্যাকটিসের "আজকের রিভিউ" তোমার হয়ে এই বিরতির হিসাব রাখে: ভালো জানা বাক্য বেশি দিন পরে ফেরে, কঠিনগুলো তাড়াতাড়ি।
+            আরও পড়ো: <a href="/bn/blog/science-of-learning/">আরবি মনে রাখার বিজ্ঞান</a>।
+          </p>
+        </div>
+
+        <h2><span class="num">৭</span>মিশিয়ে অনুশীলন (ইন্টারলিভিং)</h2>
+        <p>
+          একবারে শুধু একটা বিষয় অনুশীলন করলে সহজ লাগে, কিন্তু জীবন বিষয় ধরে আসে না। ওকলি মিশিয়ে অনুশীলন করতে বলেন: এক বসায়
+          সালাম, সংখ্যা আর কাজের বাক্য। কঠিন লাগে, আর সেজন্যই কাজ করে: মস্তিষ্ক শুধু শেষ বাক্যটা আওড়ায় না, ঠিক বাক্যটা বেছে নিতে
+          শেখে। লাহজিওর কুইজ এই কারণেই নানা রকম প্রশ্ন মিশিয়ে দেয়।
+        </p>
+
+        <h2><span class="num">৮</span>পোমোডোরো টেকনিক দিয়ে "পরে করব" দূর করো</h2>
+        <p>
+          পড়া পিছিয়ে দেওয়া স্বাভাবিক: কঠিন কিছুর কথা ভাবলেই খারাপ লাগতে পারে। ওকলির উত্তর হলো <strong>পোমোডোরো
+          টেকনিক</strong> (ফ্রান্সেসকো সিরিলোর তৈরি): ২৫ মিনিটের টাইমার দাও, ফোন উল্টে রাখো, আর একটা কাজে মন দাও। টাইমার বাজলে ছোট
+          বিরতি নাও আর নিজেকে ছোট একটা পুরস্কার দাও।
+        </p>
+        <ul>
+          <li><strong>ফলাফল নয়, প্রক্রিয়ায় মন দাও।</strong> লক্ষ্য হলো "আরবির একটা পোমোডোরো", "পুরো কোর্স শেষ করা" নয়।</li>
+          <li><strong>লম্বা ডিউটির পরে ছোট টাইমারও চলবে।</strong> ১০-১৫ মিনিটের আসল মনোযোগ, আধা মনের এক ঘণ্টার চেয়ে ভালো। দেখো: <a href="/bn/learn/15-minutes-after-work/">কাজের পরে মাত্র ১৫ মিনিটে আরবি শেখা</a>।</li>
+          <li><strong>অভ্যাস গড়ো:</strong> প্রতিদিন একই সময় আর জায়গা (সংকেত), কাজটা নিজে, ছোট একটা পুরস্কার, আর বিশ্বাস যে তুমি পারবে।</li>
+        </ul>
+
+        <h2><span class="num">৯</span>ঘুম আর ব্যায়ামও সাহায্য করে</h2>
+        <p>
+          ঘুমের সময় মস্তিষ্ক দিনের শেখাগুলো পাকা করে। ঘুমানোর ঠিক আগে ছোট একটা রিভিউ ভালো অভ্যাস, আর শেখার বড় দিনের আগে
+          রাত জাগা খারাপ অভ্যাস। হাঁটা আর ব্যায়ামও মস্তিষ্কের উপকার করে: হাঁটতে হাঁটতে বাক্য শুনলে দুটোই হয়।
+        </p>
+
+        <h2><span class="num">১০</span>কাজে চাঙ্ক: খাবার অর্ডার</h2>
+        <p>এখানের প্রতিটি লাইন একটা তৈরি চাঙ্ক। অনুশীলন করো, যতক্ষণ না না-ভেবেই মুখে আসে।</p>
+        <!-- DIALOGUE:ওয়েটার=jf-l2-01;>তুমি=dl-l5-12;>তুমি=dl-l5-07;ওয়েটার=dl-l5-04;>তুমি=dl-l5-05;ওয়েটার=jf-l2-09;>তুমি=s7-d2-04 -->
+        <ul class="dialogue">
+          <li>
+            <button class="play" type="button" data-audio="/audio/jf-l2-01.mp3" aria-label="শোনো: ওশ তাতলুব?">▶</button>
+            <span class="line">
+              <span class="who">ওয়েটার</span>
+              <span lang="ar">وش تطلب؟</span>
+              <span class="say">ওশ তাতলুব?</span>
+              <span class="mean">কী অর্ডার করবেন?</span>
+            </span>
+          </li>
+          <li class="me">
+            <button class="play" type="button" data-audio="/audio/dl-l5-12.mp3" aria-label="শোনো: শাওয়ারমা">▶</button>
+            <span class="line">
+              <span class="who">তুমি</span>
+              <span lang="ar">شاورما</span>
+              <span class="say">শাওয়ারমা</span>
+              <span class="mean">শাওয়ারমা</span>
+            </span>
+          </li>
+          <li class="me">
+            <button class="play" type="button" data-audio="/audio/dl-l5-07.mp3" aria-label="শোনো: বিদূন বাসাল">▶</button>
+            <span class="line">
+              <span class="who">তুমি</span>
+              <span lang="ar">بدون بصل</span>
+              <span class="say">বিদূন বাসাল</span>
+              <span class="mean">পেঁয়াজ ছাড়া</span>
+            </span>
+          </li>
+          <li>
+            <button class="play" type="button" data-audio="/audio/dl-l5-04.mp3" aria-label="শোনো: সাফারি ওয়াল্লা মাহাল্লি?">▶</button>
+            <span class="line">
+              <span class="who">ওয়েটার</span>
+              <span lang="ar">سفري ولا محلي؟</span>
+              <span class="say">সাফারি ওয়াল্লা মাহাল্লি?</span>
+              <span class="mean">নিয়ে যাবেন নাকি এখানে খাবেন?</span>
+            </span>
+          </li>
+          <li class="me">
+            <button class="play" type="button" data-audio="/audio/dl-l5-05.mp3" aria-label="শোনো: সাফারি">▶</button>
+            <span class="line">
+              <span class="who">তুমি</span>
+              <span lang="ar">سفري</span>
+              <span class="say">সাফারি</span>
+              <span class="mean">নিয়ে যাব (পার্সেল)</span>
+            </span>
+          </li>
+          <li>
+            <button class="play" type="button" data-audio="/audio/jf-l2-09.mp3" aria-label="শোনো: তিবি শাই সানি?">▶</button>
+            <span class="line">
+              <span class="who">ওয়েটার</span>
+              <span lang="ar">تبي شي ثاني؟</span>
+              <span class="say">তিবি শাই সানি?</span>
+              <span class="mean">আর কিছু লাগবে?</span>
+            </span>
+          </li>
+          <li class="me">
+            <button class="play" type="button" data-audio="/audio/s7-d2-04.mp3" aria-label="শোনো: লা, শুকরান">▶</button>
+            <span class="line">
+              <span class="who">তুমি</span>
+              <span lang="ar">لا، شكراً</span>
+              <span class="say">লা, শুকরান</span>
+              <span class="mean">না, ধন্যবাদ</span>
+            </span>
+          </li>
+        </ul>
+        <!-- /DIALOGUE -->
+        <p>
+          <em>বিদূন বাসাল</em> (পেঁয়াজ ছাড়া) খেয়াল করো: <em>বিদূন</em> (ছাড়া) এমন একটা চাঙ্ক যা যেকোনো কিছুর সাথে জোড়া যায়:
+          <em>বিদূন সুক্কার</em> (চিনি ছাড়া), <em>বিদূন সালজ</em> (বরফ ছাড়া)।
+        </p>
+
+        <h2><span class="num">১১</span>ওকলির পদ্ধতিতে প্রতিদিনের পরিকল্পনা</h2>
+        <ol>
+          <li><strong>আগে রিভিউ (৫ মিনিট):</strong> গতকালের বাক্যগুলো মানে দেখে জোরে মনে করে বলো।</li>
+          <li><strong>একটা মনোযোগী সেশন (১০ থেকে ২৫ মিনিট):</strong> নতুন এক সেট চাঙ্ক, ফোন দূরে, টাইমার চালু।</li>
+          <li><strong>বিরতি:</strong> হাঁটো, বিশ্রাম নাও বা ঘুমাও। ডিফিউজ অবস্থাকে কাজ করতে দাও।</li>
+          <li><strong>একটা চাঙ্ক ব্যবহার করো</strong> পরের দিন সত্যিকারের কারও সাথে।</li>
+        </ol>
+
+        <div class="tip">
+          <p>
+            <strong>কষ্ট হওয়া স্বাভাবিক।</strong> ওকলির কথা হলো, ধীরে শিখছ মনে হলেও তার মানে এই নয় যে তুমি পারবে না। ধীরে যারা
+            শেখে, তারা অনেক সময় আরও গভীরে বোঝে। প্রতিদিন অল্প অল্প করে চালিয়ে যাও।
+          </p>
+        </div>
+
+        <h2>সূত্র</h2>
+        <ul class="sources">
+          <li>Barbara Oakley ও Terrence Sejnowski, <em>Learning How to Learn</em>, Coursera-র অনলাইন কোর্স।</li>
+          <li>Barbara Oakley, Terrence Sejnowski ও Alistair McConville, <em>Learning How to Learn</em> (২০১৮)।</li>
+          <li>Barbara Oakley, <em>A Mind for Numbers</em> (২০১৪)।</li>
+          <li>Francesco Cirillo, <em>The Pomodoro Technique</em>।</li>
+        </ul>
+        <p>এই গাইডে কথাগুলো আমাদের নিজের ভাষায় সংক্ষেপে বলা, সাথে সৌদি আরবিতে আমরা কীভাবে কাজে লাগাই। লেখকদের সাথে লাহজিওর কোনো সম্পর্ক নেই।</p>
+
+        <div class="cta">
+          <h2>প্রথম পোমোডোরো শুরু করো</h2>
+          <p>সারভাইভাল আরবির ১ম দিন একটা ছোট, মনোযোগী পাঠ, অডিও, ফ্ল্যাশকার্ড আর কুইজসহ। বিনামূল্যে।</p>
+          <a href="/#/courses/survival-7-days">১ম দিন শুরু করো</a>
+        </div>
+      </article>
+    </main>
+    <!-- SITE FOOTER: written by scripts/static-layout.mjs, don't edit here -->
+    <footer class="site-footer">
+      <div class="sf-wrap">
+        <div class="sf-grid">
+          <div class="sf-about">
+            <a class="sf-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a>
+            <p>নিজের ভাষায় সৌদি আরবি শেখো</p>
+            <p>সৌদি আরবে বসবাস ও কাজ করা প্রবাসীদের জন্য তৈরি</p>
+            <ul class="sf-social"><li><span title="Facebook: লিংক শিগগিরই আসছে"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M14 8h2V5h-2.5C11 5 10 6.6 10 8.7V10H8v3h2v7h3v-7h2.4l.6-3h-3V9c0-.6.4-1 1-1z" /></svg></span></li><li><a href="https://youtube.com/@lahjio" target="_blank" rel="noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M6 5h12a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4zm4 4v6l5-3z" /></svg></a></li><li><a href="https://wa.me/966567506579" target="_blank" rel="noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5c.4 0 .6 0 .8.5l.7 1.6c.1.3 0 .5-.2.7l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.4-.3.7-.2l1.6.7c.5.2.5.4.5.8 0 1-1 2-2 2-3.6 0-7-3.4-7-7 0-1 1-2 2-2z" /></svg></a></li><li><span title="TikTok: লিংক শিগগিরই আসছে"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M14 3h3a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3z" /></svg></span></li></ul>
+          </div>
+          <div>
+            <p class="sf-title">শেখো</p>
+            <ul class="sf-links"><li><a href="/#/courses">কোর্স</a></li><li><a href="/#/words">শব্দ</a></li><li><a href="/#/practice">প্র্যাকটিস</a></li><li><a href="/#/quiz">কুইজ</a></li><li><a href="/bn/learn/how-to-learn-arabic/">শেখার গাইড</a></li><li><a href="/bn/blog/">ব্লগ ও টিপস</a></li></ul>
+          </div>
+          <div>
+            <p class="sf-title">Lahjio</p>
+            <ul class="sf-links"><li><a href="/#/account">মতামত দাও</a></li><li><a href="/#/privacy">গোপনীয়তা নীতি</a></li><li><a href="/#/terms">ব্যবহারের শর্তাবলি</a></li><li><a href="/delete-account/">অ্যাকাউন্ট মোছার নিয়ম</a></li></ul>
+          </div>
+        </div>
+
+        <div class="sf-help">
+          <div class="sf-help-text">
+            <p class="sf-help-title">সাহায্য দরকার?</p>
+            <p>অ্যাপ বা অ্যাকাউন্টে কোনো সমস্যা হচ্ছে? আমাদের মেসেজ দাও, আমরা সাহায্য করব।</p>
+          </div>
+          <div class="sf-help-buttons">
+            <a class="sf-button dark" href="https://wa.me/966567506579" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" fill-rule="evenodd"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3 5c.4 0 .6 0 .8.5l.7 1.6c.1.3 0 .5-.2.7l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.4-.3.7-.2l1.6.7c.5.2.5.4.5.8 0 1-1 2-2 2-3.6 0-7-3.4-7-7 0-1 1-2 2-2z" /></svg>হোয়াটসঅ্যাপ <span class="sf-number" dir="ltr">+966 56 750 6579</span></a>
+            <a class="sf-button light" href="mailto:lahjioapp@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3.5 6.5 8.5 6.5 8.5-6.5" /></svg><span dir="ltr">lahjioapp@gmail.com</span></a>
+          </div>
+        </div>
+
+        <div class="sf-notes">
+          <p>অ্যাপের মতো ব্যবহার করো: ব্রাউজারের মেনু খুলে &quot;Add to Home screen&quot; চাপো।</p>
+          <p>Lahjio এখন বেটা সংস্করণে। আরবিভাষীরা এখনো শব্দগুলো যাচাই করছেন, তাই ভুল পেলে আমাদের জানাও।</p>
+        </div>
+
+        <p class="sf-copy">© ২০২৬ Lahjio। সর্বস্বত্ব সংরক্ষিত।</p>
+      </div>
+    </footer>
+    <!-- /SITE FOOTER -->
+  </body>
+</html>

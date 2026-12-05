@@ -5,8 +5,8 @@
 // https://lahjio.com/blog/ itself sends visitors to the Bangla blog.
 // Articles are grouped by topic; each topic has an anchor (#jobs, #life ...)
 // that the topic bar at the top of every blog page links to.
-// It also rewrites the blog part of public/sitemap.xml (everything after the
-// "Blog articles" comment), so every article is listed in both languages.
+// It also rewrites the Learn and blog part of public/sitemap.xml (everything after
+// the "Learn and blog pages" comment), so every guide and article is listed in both languages.
 //
 // Run after adding an article:  node scripts/make-blog-index.mjs
 // (npm run pages and npm run deploy run it too). Then static-layout.mjs adds
@@ -15,6 +15,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ARTICLES, TOPIC_INTROS, TOPICS } from "./blog-articles.mjs";
+import { GUIDES } from "./learn-guides.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PUBLIC = join(ROOT, "public");
@@ -27,11 +28,17 @@ const bnDigits = (text) => String(text).replace(/\d/g, (d) => "০১২৩৪�
 // Address of an article (or of the index when slug is empty) in one language
 const url = (lang, slug = "") => `/${lang}/blog/${slug ? slug + "/" : ""}`;
 
-// Stop early if an article in the list has no page yet in one of the languages
-for (const article of ARTICLES) {
-  for (const lang of ["bn", "en"]) {
-    const file = join(PUBLIC, url(lang, article.slug), "index.html");
-    if (!existsSync(file)) throw new Error(`Missing page: public${url(lang, article.slug)}index.html`);
+// Address of a Learn guide (or of the Learn home page when slug is empty)
+const learnUrl = (lang, slug = "") => `/${lang}/learn/${slug ? slug + "/" : ""}`;
+
+// Stop early if an article or guide in the lists has no page yet in one of the languages
+for (const lang of ["bn", "en"]) {
+  const pages = [
+    ...ARTICLES.map((a) => url(lang, a.slug)),
+    ...GUIDES.filter((g) => g.slug !== "how-to-learn-arabic").map((g) => learnUrl(lang, g.slug)),
+  ];
+  for (const page of pages) {
+    if (!existsSync(join(PUBLIC, page, "index.html"))) throw new Error(`Missing page: public${page}index.html`);
   }
 }
 
@@ -131,12 +138,14 @@ for (const lang of ["bn", "en"]) {
   console.log(`Blog index (${lang}): public${url(lang)}index.html`);
 }
 
-// ---------- Sitemap: the blog part is rewritten from the list ----------
+// ---------- Sitemap: the Learn and blog part is rewritten from the lists ----------
+// Everything from the first of these comments to the end of the file is replaced
+// (the older names are there so earlier sitemaps are cleaned up too).
 const SITEMAP = join(PUBLIC, "sitemap.xml");
-const MARK = "<!-- Blog articles";
+const MARKS = ["<!-- Learn and blog pages", "<!-- Learn home pages", "<!-- Blog articles"];
 const today = new Date().toISOString().slice(0, 10);
-let sitemap = readFileSync(SITEMAP, "utf8");
-// Keep the date an article was last listed with, so unchanged pages keep their date
+let sitemap = readFileSync(SITEMAP, "utf8").replace(/\r\n/g, "\n");
+// Keep the date a page was last listed with, so unchanged pages keep their date
 const oldDates = Object.fromEntries(
   [...sitemap.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)].map((m) => [m[1], m[2]])
 );
@@ -144,11 +153,19 @@ const entry = (path) => {
   const loc = SITE + path;
   return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${oldDates[loc] ?? today}</lastmod>\n  </url>`;
 };
-const blog = [url("bn"), url("en"), ...ARTICLES.flatMap((a) => [url("bn", a.slug), url("en", a.slug)])];
+const pages = [
+  learnUrl("bn"),
+  learnUrl("en"),
+  ...GUIDES.flatMap((g) => [learnUrl("bn", g.slug), learnUrl("en", g.slug)]),
+  url("bn"),
+  url("en"),
+  ...ARTICLES.flatMap((a) => [url("bn", a.slug), url("en", a.slug)]),
+];
+const cut = Math.min(...MARKS.map((m) => sitemap.indexOf(m)).filter((i) => i >= 0));
 sitemap =
-  sitemap.slice(0, sitemap.indexOf(MARK)) +
-  `${MARK}: made by scripts/make-blog-index.mjs from scripts/blog-articles.mjs -->\n` +
-  blog.map(entry).join("\n") +
+  sitemap.slice(0, cut) +
+  "<!-- Learn and blog pages: made by scripts/make-blog-index.mjs from scripts/learn-guides.mjs and scripts/blog-articles.mjs -->\n" +
+  pages.map(entry).join("\n") +
   "\n</urlset>\n";
 writeFileSync(SITEMAP, sitemap);
-console.log(`Sitemap: ${blog.length} blog pages`);
+console.log(`Sitemap: ${pages.length} Learn and blog pages`);

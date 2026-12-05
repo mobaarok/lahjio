@@ -37,7 +37,7 @@ const WHATSAPP_ICON =
 // Social pages: add a page's full link to `url` (in Footer.jsx too) to switch it on
 const SOCIAL = [
   { name: "Facebook", url: "", path: "M14 8h2V5h-2.5C11 5 10 6.6 10 8.7V10H8v3h2v7h3v-7h2.4l.6-3h-3V9c0-.6.4-1 1-1z" },
-  { name: "YouTube", url: "", path: "M6 5h12a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4zm4 4v6l5-3z" },
+  { name: "YouTube", url: "https://youtube.com/@lahjio", path: "M6 5h12a4 4 0 0 1 4 4v6a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4zm4 4v6l5-3z" },
   { name: "WhatsApp", url: WHATSAPP_URL, path: WHATSAPP_ICON },
   { name: "TikTok", url: "", path: "M14 3h3a4 4 0 0 0 4 4v3a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3z" },
 ];
@@ -160,7 +160,7 @@ function sectionBar(lang, section, here) {
       .join("");
   } else {
     all = lang === "bn" ? "সব গাইড" : "All guides";
-    links = GUIDES.map((g) => `<a href="${home}${g.slug}/"${current(g.slug === here)}>${escape(g[lang].title)}</a>`).join("");
+    links = GUIDES.map((g) => `<a href="${home}${g.slug}/"${current(g.slug === here)}>${escape(g.short[lang])}</a>`).join("");
   }
   return `
       <nav class="sh-topics" aria-label="${section === "blog" ? (lang === "bn" ? "বিষয়" : "Topics") : lang === "bn" ? "গাইড" : "Guides"}">

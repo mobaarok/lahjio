@@ -29,6 +29,7 @@ the matching course in Lahjio.
 | official | Emergencies and papers | জরুরি ও কাগজপত্র |
 | culture | Phrases and manners | বাক্য ও আদব |
 | language | Language and learning | ভাষা ও শেখা |
+| learn | (not a blog topic) the Learn section, /bn/learn/ and /en/learn/, listed in `scripts/learn-guides.mjs` | শেখা |
 
 ## The list
 
@@ -79,9 +80,9 @@ Note: the original list has no numbers 23 and 24.
 | 42 | Arabic Words You Already Know from Hindi and Urdu | arabic-words-in-hindi-urdu | language | survival-7-days | done |
 | 43 | Saudi vs Egyptian Arabic: Common Differences | saudi-vs-egyptian-arabic | language | understanding-saudis | |
 | 44 | Riyadh vs Jeddah: How Speech Differs | riyadh-vs-jeddah | language | understanding-saudis | |
-| 45 | Can You Learn Saudi Arabic in 30 Days? A Realistic Plan | learn-saudi-arabic-in-30-days | language | survival-7-days | |
-| 46 | Learning Arabic With Only 15 Minutes After Work | 15-minutes-after-work | language | survival-7-days | |
-| 47 | How to Learn Speaking Without Reading Arabic Script | speak-without-reading | language | survival-7-days | |
+| 45 | Can You Learn Saudi Arabic in 30 Days? A Realistic Plan | saudi-arabic-in-30-days | learn | survival-7-days | done |
+| 46 | Learning Arabic With Only 15 Minutes After Work | 15-minutes-after-work | learn | survival-7-days | done |
+| 47 | How to Learn Speaking Without Reading Arabic Script | speak-without-reading | learn | survival-7-days | done |
 | 48 | 50 Phrases to Learn Before Flying to Saudi Arabia | 50-phrases-before-flying | start | survival-7-days | done |
 | 49 | Your First Day in Riyadh: Airport to Accommodation | first-day-in-riyadh | start | survival-7-days | |
 

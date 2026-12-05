@@ -1,5 +1,6 @@
 """
-Fill the phrase lists in the blog articles (public/bn/blog/, public/en/blog/) from the content packs.
+Fill the phrase lists in the blog articles and Learn guides (public/<lang>/blog/, public/<lang>/learn/)
+from the content packs.
 
 In an article, a list is marked like this:
     <!-- PHRASES:jd-l1-03,jd-l1-02 -->
@@ -121,5 +122,6 @@ def fill(path):
 
 
 for lang in ("bn", "en"):
-    for page in glob.glob(os.path.join(ROOT, "public", lang, "blog", "**", "index.html"), recursive=True):
-        fill(page)
+    for section in ("blog", "learn"):
+        for page in glob.glob(os.path.join(ROOT, "public", lang, section, "**", "index.html"), recursive=True):
+            fill(page)
