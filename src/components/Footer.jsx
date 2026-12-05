@@ -49,7 +49,7 @@ const WHATSAPP_ICON =
 const socialLinks = [
   {
     name: "Facebook",
-    url: "",
+    url: "https://facebook.com/lahjioapp",
     path: "M14 8h2V5h-2.5C11 5 10 6.6 10 8.7V10H8v3h2v7h3v-7h2.4l.6-3h-3V9c0-.6.4-1 1-1z",
   },
   {
