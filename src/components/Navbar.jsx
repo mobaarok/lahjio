@@ -12,7 +12,6 @@ import { buttonClass } from "../lib/styles";
 
 // Desktop links (message keys). Phones use <BottomNav> instead.
 const links = [
-  { to: "/", key: "nav.home", end: true },
   { to: "/courses", key: "nav.courses" },
   { to: "/words", key: "nav.words" },
   { to: "/practice", key: "nav.practice" },
