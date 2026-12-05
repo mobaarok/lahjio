@@ -102,9 +102,15 @@ export default function Landing() {
             <Link to="/signup" className={buttonClass("primary", "lg", "w-full sm:w-auto")}>
               {t("landing.ctaHero")}
             </Link>
-            <a href="#method" className="inline-flex min-h-11 items-center border-b-2 border-ink font-semibold text-ink">
+            {/* A plain href="#method" would be read by HashRouter as a page called
+                "method" (not found), so this scrolls to the section instead */}
+            <button
+              type="button"
+              onClick={() => document.getElementById("method")?.scrollIntoView({ behavior: "smooth", block: "start" })}
+              className="inline-flex min-h-11 items-center border-b-2 border-ink font-semibold text-ink"
+            >
               {t("landing.ctaHow")}
-            </a>
+            </button>
           </div>
 
           {/* Language chips: Bangla and English work, Hindi and Urdu are "soon" */}
