@@ -1,0 +1,497 @@
+/*
+  Shared style for the plain HTML pages: the blog articles (public/bn/blog/, public/en/blog/)
+  and the Learning guide (public/guide/). They aren't React, so Google can read
+  them at real URLs such as https://lahjio.com/bn/blog/science-of-learning/.
+  The look follows the app's Bold design (src/index.css): ink on warm paper,
+  an electric indigo brand colour, lime and coral accents, thick ink outlines
+  and pill buttons that "press" down.
+  The top bar and footer have their own file, /site-layout.css
+  (written into each page by scripts/static-layout.mjs).
+*/
+
+/* The app's fonts: Bricolage Grotesque for big headings, Inter for English
+   text, Hind Siliguri for Bangla, Noto Naskh Arabic for Arabic */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap");
+
+:root {
+  --ink: #111014;
+  --paper: #fbf8f3;
+  --brand: #3a2ef0; /* indigo */
+  --brand-dark: #2e23cc;
+  --brand-soft: #eeedfe;
+  --lilac: #e4e1ff;
+  --lime: #d4f25c;
+  --lime-soft: #eef8c8;
+  --coral: #ff6b4a;
+  --coral-soft: #ffe2da;
+  --text: #26242b;
+  --muted: #514d57;
+  --line: #e7e2da;
+  --font: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --display: "Bricolage Grotesque", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Arabic words use the Arabic font and read right to left */
+[lang="ar"] {
+  font-family: "Noto Naskh Arabic", "Segoe UI", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+a {
+  color: var(--brand);
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+}
+
+/* ---------- Article ---------- */
+
+.crumbs {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+.crumbs a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid var(--ink);
+}
+
+article {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 28px;
+  padding: 28px 20px;
+}
+@media (min-width: 640px) {
+  article {
+    padding: 40px 40px;
+  }
+}
+
+h1,
+h2 {
+  font-family: var(--display);
+  color: var(--ink);
+}
+/* Tight letter spacing only for English headings: Bangla letters need room */
+html[lang="en"] h1,
+html[lang="en"] h2 {
+  letter-spacing: -0.02em;
+}
+h1 {
+  font-size: 2.1rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+@media (min-width: 640px) {
+  h1 {
+    font-size: 2.6rem;
+  }
+}
+h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 36px 0 8px;
+}
+h3 {
+  color: var(--ink);
+}
+p,
+li {
+  color: var(--muted);
+}
+p {
+  margin: 10px 0;
+}
+ul,
+ol {
+  padding-left: 1.4em;
+}
+li {
+  margin: 6px 0;
+}
+strong {
+  color: var(--ink);
+}
+.lead {
+  font-size: 1.15rem;
+  color: var(--text);
+}
+.meta {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--lime);
+  border-radius: 999px;
+  padding: 2px 12px;
+  margin: 0 0 16px;
+}
+
+/* Numbered heading: a lime circle with an ink number */
+.num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-right: 10px;
+  border-radius: 999px;
+  background: var(--lime);
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  font-size: 1rem;
+  vertical-align: 3px;
+}
+
+/* "How Lahjio uses this" box: lilac with an ink outline */
+.in-app {
+  background: var(--lilac);
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  padding: 12px 18px;
+  margin: 14px 0;
+}
+.in-app p,
+.in-app li {
+  margin: 4px 0;
+  color: var(--text);
+}
+.in-app .label {
+  font-family: var(--display);
+  font-weight: 800;
+  color: var(--ink);
+}
+
+/* Tip box: coral */
+.tip {
+  background: var(--coral-soft);
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  padding: 12px 18px;
+  margin: 14px 0;
+}
+.tip p {
+  margin: 4px 0;
+  color: var(--text);
+}
+
+/* Small tables (daily plan, word comparisons) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.95rem;
+}
+th,
+td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th {
+  color: #fff;
+  background: var(--ink);
+}
+td {
+  color: var(--muted);
+}
+
+/* A wide table scrolls sideways on phones instead of breaking the page */
+.table-wrap {
+  overflow-x: auto;
+  margin: 12px 0;
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+}
+.table-wrap table {
+  margin: 0;
+  min-width: 640px;
+}
+/* Arabic and pronunciation stacked in one table cell */
+.word [lang="ar"] {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-align: left; /* line up with the pronunciation under it */
+  white-space: nowrap; /* keep a short phrase on one line */
+}
+.word .say {
+  display: block;
+  font-size: 0.85rem;
+}
+/* The column with what Lahjio teaches */
+td.ours,
+th.ours {
+  background: var(--lime-soft);
+  color: var(--ink);
+}
+th.ours {
+  background: var(--lime);
+}
+
+/* ---------- Phrase list with play buttons (play.js) ---------- */
+
+.phrases {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0;
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.phrases li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 0;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+}
+.phrases li:last-child {
+  border-bottom: 0;
+}
+/* Black circle with a lime speaker, like the app's audio button */
+.play {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--lime);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.play:hover,
+.play.playing {
+  background: var(--brand);
+  color: #fff;
+}
+.phrase-text {
+  flex: 1;
+  min-width: 0;
+}
+/* Pronunciation big, as in the app */
+.phrase-text .say {
+  display: block;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--ink);
+}
+.phrase-text .mean {
+  display: block;
+  color: var(--muted);
+}
+.phrase-text [lang="ar"] {
+  float: right;
+  margin-left: 8px;
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+.phrase-text .note {
+  display: block;
+  clear: both;
+  font-size: 0.875rem;
+  color: #b2361b;
+}
+
+/* Research sources at the end */
+.sources {
+  font-size: 0.875rem;
+}
+.sources li {
+  margin: 6px 0;
+}
+
+/* ---------- Call to action: solid indigo with a lime pill button ---------- */
+
+.cta {
+  margin-top: 36px;
+  padding: 28px 22px;
+  border-radius: 28px;
+  background: var(--brand);
+  color: #fff;
+  text-align: center;
+}
+.cta h2 {
+  margin: 0 0 6px;
+  color: #fff;
+}
+.cta p {
+  color: #e0defd;
+  margin: 0 0 18px;
+}
+.cta a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 52px;
+  background: var(--lime);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 10px 28px;
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+.cta a:hover {
+  background: #e3fa82;
+}
+.cta a:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+
+/* ---------- Index page: one section per topic ---------- */
+
+/* Leave room for the sticky top bar when a topic link jumps here */
+.topic {
+  scroll-margin-top: 130px;
+  margin-top: 36px;
+}
+.topic h2 {
+  margin-bottom: 4px;
+}
+.topic > p {
+  margin: 0 0 6px;
+  color: var(--muted);
+}
+.topic .count {
+  font-family: var(--font);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--lime);
+  border-radius: 999px;
+  padding: 2px 10px;
+  vertical-align: 4px;
+  white-space: nowrap;
+}
+
+/* ---------- Sample conversation: chat bubbles ---------- */
+
+.dialogue {
+  list-style: none;
+  padding: 16px;
+  margin: 14px 0;
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  background: #fff;
+}
+.dialogue li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  max-width: 92%;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: 18px 18px 18px 4px;
+  background: var(--brand-soft);
+}
+.dialogue li:last-child {
+  margin-bottom: 0;
+}
+/* "You" on the right in lime, like a sent message */
+.dialogue li.me {
+  margin-left: auto;
+  border-radius: 18px 18px 4px 18px;
+  background: var(--lime-soft);
+}
+.dialogue .play {
+  width: 34px;
+  height: 34px;
+  font-size: 0.8rem;
+}
+.dialogue .line {
+  flex: 1;
+  min-width: 0;
+}
+.dialogue .who {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.dialogue [lang="ar"] {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--ink);
+  text-align: left;
+}
+.dialogue .say {
+  display: block;
+  font-family: var(--display);
+  font-weight: 800;
+  color: var(--ink);
+}
+.dialogue .mean {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ---------- Article list (the blog index pages) ---------- */
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
+.list li {
+  margin: 0 0 14px;
+}
+.list a {
+  display: block;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 24px;
+  padding: 18px 20px;
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--ink);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+.list a:hover {
+  background: var(--lime-soft);
+}
+.list a:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--ink);
+}
+.list .title {
+  display: block;
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+.list .desc {
+  display: block;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
