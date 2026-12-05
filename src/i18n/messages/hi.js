@@ -26,6 +26,7 @@ export default {
   "footer.deleteAccount": "अकाउंट डिलीट करने का तरीका",
   "footer.feedback": "सुझाव भेजें",
   "footer.learn": "सीखें",
+  "footer.articles": "लेख और टिप्स",
   "footer.soon": "लिंक जल्द आ रहा है",
   "footer.madeFor": "सऊदी अरब में रहने और काम करने वाले प्रवासियों के लिए बनाया गया",
   "footer.install": "ऐप की तरह इस्तेमाल करें: ब्राउज़र का मेन्यू खोलें और \"Add to Home screen\" दबाएँ।",

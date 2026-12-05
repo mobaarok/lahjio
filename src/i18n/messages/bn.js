@@ -25,6 +25,7 @@ export default {
   "footer.deleteAccount": "অ্যাকাউন্ট মোছার নিয়ম",
   "footer.feedback": "মতামত দাও",
   "footer.learn": "শেখো",
+  "footer.articles": "শেখার টিপস ও লেখা",
   "footer.soon": "লিংক শিগগিরই আসছে",
   "footer.madeFor": "সৌদি আরবে বসবাস ও কাজ করা প্রবাসীদের জন্য তৈরি",
   "footer.install": "অ্যাপের মতো ব্যবহার করো: ব্রাউজারের মেনু খুলে \"Add to Home screen\" চাপো।",

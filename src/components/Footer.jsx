@@ -15,6 +15,13 @@ const learnLinks = [
   { to: "/guide", key: "nav.guide" },
 ];
 
+// The articles are separate static pages (public/learn/), so they use href.
+// Bangla learners get the Bangla list; everyone else (English, Hindi, Urdu)
+// gets the English list, the same way they get English lessons.
+function articlesLink(contentLocale) {
+  return { href: contentLocale === "bn" ? "./learn/" : "./learn/en/", key: "footer.articles" };
+}
+
 const aboutLinks = [
   { to: "/account", key: "footer.feedback" },
   { to: "/privacy", key: "footer.privacy" },
@@ -162,7 +169,7 @@ function ContactBox() {
 // Site footer: logo, links, notes and copyright.
 // Extra bottom padding on phones so the tab bar never covers it.
 export default function Footer() {
-  const { t, num } = useLocale();
+  const { t, num, contentLocale } = useLocale();
 
   return (
     <footer className="border-t border-slate-200 bg-white pb-24 text-sm text-slate-500 lg:pb-0">
@@ -175,7 +182,7 @@ export default function Footer() {
             <SocialLinks />
             <LanguageSwitcher />
           </div>
-          <LinkColumn title={t("footer.learn")} links={learnLinks} />
+          <LinkColumn title={t("footer.learn")} links={[...learnLinks, articlesLink(contentLocale)]} />
           <LinkColumn title="Lahjio" links={aboutLinks} />
         </div>
 
