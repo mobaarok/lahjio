@@ -41,6 +41,7 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 
 - Native speakers haven't reviewed the 773 items yet
 - Audio files exist for every item (2026-11-12): real recordings for Survival day 1 (`s7-d1-01` to `s7-d1-19`), ElevenLabs voices for the rest. Native speakers haven't checked the ElevenLabs pronunciation yet, and single letters in Read Arabic may be said by name instead of sound
+- **About 1,668 published items have no audio file yet** (counted 2026-12-09): the 1,176 new items of the three batches published later that day (second batch 324, third 268, fourth 584) plus about 490 from the first 2026-12-09 batch (numbers, sentence patterns, hospital, housing, Ramadan, phone calls, family). The app falls back to the phone's Arabic voice for them. The owner plans to make the audio in a new session: `npm run audio` skips items that already have a file, so `--all` makes only the missing ones (it needs an ElevenLabs API key again, see below); then commit, deploy and click **Link audio files** in Admin > Items. To list the missing ids: every item id in `content-packs/*.json` without `public/audio/<id>.mp3`.
 - Audio is entered as a path or link in the admin form. There is no upload yet (Phase 2).
 - No payments (every course is free)
 
