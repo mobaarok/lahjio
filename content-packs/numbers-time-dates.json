@@ -1,0 +1,1664 @@
+{
+  "name": "Numbers, money, time and dates",
+  "categories": [
+    {
+      "id": "numbers",
+      "name_en": "Numbers",
+      "name_bn": "সংখ্যা",
+      "order": 40
+    },
+    {
+      "id": "money",
+      "name_en": "Prices and money",
+      "name_bn": "দাম ও টাকা",
+      "order": 50
+    },
+    {
+      "id": "time",
+      "name_en": "Time and waiting",
+      "name_bn": "সময় ও অপেক্ষা",
+      "order": 90
+    },
+    {
+      "id": "dates",
+      "name_en": "Days and dates",
+      "name_bn": "বার, মাস ও তারিখ",
+      "order": 95
+    }
+  ],
+  "items": [
+    {
+      "id": "nt-l1-01",
+      "type": "word",
+      "arabic": "مية",
+      "bangla": "একশো (১০০)",
+      "english": "One hundred (100)",
+      "bn_transliteration": "মিয়া",
+      "en_transliteration": "miya",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "nt-l1-02",
+      "type": "word",
+      "arabic": "ميتين",
+      "bangla": "দুইশো",
+      "english": "Two hundred (200)",
+      "bn_transliteration": "মিতেইন",
+      "en_transliteration": "mitēn",
+      "category_ids": [
+        "numbers"
+      ],
+      "note_bn": "দুইশোর আলাদা রূপ আছে: 'মিতেইন'। 'দুই মিয়া' বলে না।",
+      "note_en": "Two hundred has its own form, mitēn. Nobody says 'two miya'."
+    },
+    {
+      "id": "nt-l1-03",
+      "type": "phrase",
+      "arabic": "ثلاث مية",
+      "bangla": "তিনশো",
+      "english": "Three hundred (300)",
+      "bn_transliteration": "সালাস মিয়া",
+      "en_transliteration": "thalāth miya",
+      "category_ids": [
+        "numbers"
+      ],
+      "note_bn": "৩০০ থেকে ৯০০: সংখ্যা + মিয়া। আরবা মিয়া = ৪০০।",
+      "note_en": "300 to 900: number + miya. arbaʿ miya = 400."
+    },
+    {
+      "id": "nt-l1-04",
+      "type": "phrase",
+      "arabic": "خمس مية",
+      "bangla": "পাঁচশো",
+      "english": "Five hundred (500)",
+      "bn_transliteration": "খামস মিয়া",
+      "en_transliteration": "khams miya",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "nt-l1-05",
+      "type": "phrase",
+      "arabic": "مية وخمسين",
+      "bangla": "একশো পঞ্চাশ",
+      "english": "One hundred and fifty (150)",
+      "bn_transliteration": "মিয়া ও খামসীন",
+      "en_transliteration": "miya w-khamsīn",
+      "category_ids": [
+        "numbers"
+      ],
+      "note_bn": "বড় সংখ্যার ভাগগুলো 'ও' (و, মানে 'আর') দিয়ে জোড়া লাগে।",
+      "note_en": "The parts of a big number are joined with w- (and)."
+    },
+    {
+      "id": "nt-l1-06",
+      "type": "word",
+      "arabic": "ألف",
+      "bangla": "এক হাজার",
+      "english": "One thousand (1,000)",
+      "bn_transliteration": "আলফ",
+      "en_transliteration": "alf",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "nt-l1-07",
+      "type": "word",
+      "arabic": "ألفين",
+      "bangla": "দুই হাজার",
+      "english": "Two thousand (2,000)",
+      "bn_transliteration": "আলফেইন",
+      "en_transliteration": "alfēn",
+      "category_ids": [
+        "numbers"
+      ],
+      "note_bn": "শেষে '-এইন' মানে দুটো: আলফেইন = দুই হাজার, ইয়োমেইন = দুই দিন।",
+      "note_en": "An -ēn ending means two of something: alfēn = 2,000, yōmēn = two days."
+    },
+    {
+      "id": "nt-l1-08",
+      "type": "phrase",
+      "arabic": "ثلاث آلاف",
+      "bangla": "তিন হাজার",
+      "english": "Three thousand (3,000)",
+      "bn_transliteration": "সালাস আলাফ",
+      "en_transliteration": "thalāth ālāf",
+      "category_ids": [
+        "numbers"
+      ],
+      "note_bn": "৩ থেকে ১০ হাজারে 'আলাফ'; ১১ হাজার থেকে আবার 'আলফ': ইহদাশ আলফ।",
+      "note_en": "From 3,000 to 10,000 say ālāf; from 11,000 it's alf again: iḥdaʿsh alf."
+    },
+    {
+      "id": "nt-l1-09",
+      "type": "phrase",
+      "arabic": "عشرة آلاف",
+      "bangla": "দশ হাজার",
+      "english": "Ten thousand (10,000)",
+      "bn_transliteration": "আশারাত আলাফ",
+      "en_transliteration": "ʿasharat ālāf",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "nt-l1-10",
+      "type": "phrase",
+      "arabic": "ألف وخمس مية",
+      "bangla": "এক হাজার পাঁচশো",
+      "english": "One thousand five hundred (1,500)",
+      "bn_transliteration": "আলফ ও খামস মিয়া",
+      "en_transliteration": "alf w-khams miya",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "nt-l1-11",
+      "type": "word",
+      "arabic": "مليون",
+      "bangla": "এক মিলিয়ন (দশ লাখ)",
+      "english": "A million",
+      "bn_transliteration": "মিলিয়োন",
+      "en_transliteration": "milyōn",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "nt-l1-12",
+      "type": "word",
+      "arabic": "نص",
+      "bangla": "অর্ধেক",
+      "english": "Half",
+      "bn_transliteration": "নুস",
+      "en_transliteration": "nuṣṣ",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "nt-l1-13",
+      "type": "word",
+      "arabic": "ربع",
+      "bangla": "এক চতুর্থাংশ (সিকি)",
+      "english": "A quarter",
+      "bn_transliteration": "রুব",
+      "en_transliteration": "rubʿ",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "nt-l1-14",
+      "type": "word",
+      "arabic": "رقم",
+      "bangla": "নম্বর",
+      "english": "Number",
+      "bn_transliteration": "রাগম",
+      "en_transliteration": "ragm",
+      "category_ids": [
+        "numbers"
+      ],
+      "note_bn": "সৌদিতে 'ق' প্রায়ই 'গ' শোনায়: রাগম।",
+      "note_en": "In Saudi speech ق usually sounds like g: ragm."
+    },
+    {
+      "id": "nt-l1-15",
+      "type": "phrase",
+      "arabic": "رقم جوالك كم؟",
+      "bangla": "আপনার মোবাইল নম্বর কত?",
+      "english": "What's your mobile number?",
+      "bn_transliteration": "রাগম জাওয়ালাক কাম?",
+      "en_transliteration": "ragm jawwālak kam?",
+      "category_ids": [
+        "numbers"
+      ],
+      "note_bn": "জাওয়াল = মোবাইল। নম্বর বলার সময় এক একটা অঙ্ক আলাদা করে বলুন: খামসা, সিফর, ওয়াহিদ...",
+      "note_en": "jawwāl = mobile phone. Say the digits one by one: khamsa, ṣifr, wāḥid..."
+    },
+    {
+      "id": "nt-l2-01",
+      "type": "phrase",
+      "arabic": "المبلغ كم؟",
+      "bangla": "মোট কত টাকা?",
+      "english": "What's the total amount?",
+      "bn_transliteration": "আল-মাবলাগ কাম?",
+      "en_transliteration": "al-mablagh kam?",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-02",
+      "type": "phrase",
+      "arabic": "مية ريال",
+      "bangla": "একশো রিয়াল",
+      "english": "A hundred riyals",
+      "bn_transliteration": "মিয়াত রিয়াল",
+      "en_transliteration": "miyat riyāl",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "মিয়া-র পরে কোনো শব্দ এলে 'মিয়াত' হয়: মিয়াত রিয়াল।",
+      "note_en": "Before another word, miya becomes miyat: miyat riyāl."
+    },
+    {
+      "id": "nt-l2-03",
+      "type": "phrase",
+      "arabic": "ريالين",
+      "bangla": "দুই রিয়াল",
+      "english": "Two riyals",
+      "bn_transliteration": "রিয়ালেইন",
+      "en_transliteration": "riyālēn",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-04",
+      "type": "phrase",
+      "arabic": "خمسة ريال",
+      "bangla": "পাঁচ রিয়াল",
+      "english": "Five riyals",
+      "bn_transliteration": "খামসা রিয়াল",
+      "en_transliteration": "khamsa riyāl",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "সৌদিরা সংখ্যার পরে সাধারণত 'রিয়াল'-ই বলে, বহুবচন লাগে না।",
+      "note_en": "Saudis usually keep riyāl singular after a number."
+    },
+    {
+      "id": "nt-l2-05",
+      "type": "phrase",
+      "arabic": "ريال ونص",
+      "bangla": "দেড় রিয়াল",
+      "english": "One and a half riyals",
+      "bn_transliteration": "রিয়াল ও নুস",
+      "en_transliteration": "riyāl w-nuṣṣ",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-06",
+      "type": "word",
+      "arabic": "فلوس",
+      "bangla": "টাকা",
+      "english": "Money",
+      "bn_transliteration": "ফুলূস",
+      "en_transliteration": "flūs",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-07",
+      "type": "phrase",
+      "arabic": "ما عندي فلوس",
+      "bangla": "আমার কাছে টাকা নেই",
+      "english": "I don't have money",
+      "bn_transliteration": "মা ইনদি ফুলূস",
+      "en_transliteration": "mā ʿindi flūs",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-08",
+      "type": "word",
+      "arabic": "الباقي",
+      "bangla": "বাকি টাকা / ফেরত",
+      "english": "The change",
+      "bn_transliteration": "আল-বাগি",
+      "en_transliteration": "al-bāgi",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-09",
+      "type": "phrase",
+      "arabic": "وين الباقي؟",
+      "bangla": "আমার ফেরত টাকা কোথায়?",
+      "english": "Where's my change?",
+      "bn_transliteration": "ওয়েন আল-বাগি?",
+      "en_transliteration": "wēn al-bāgi?",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-10",
+      "type": "phrase",
+      "arabic": "خله الباقي",
+      "bangla": "ফেরত টাকা রেখে দিন",
+      "english": "Keep the change",
+      "bn_transliteration": "খাল্লিহ আল-বাগি",
+      "en_transliteration": "khallih al-bāgi",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-11",
+      "type": "phrase",
+      "arabic": "عطني الفاتورة",
+      "bangla": "আমাকে রসিদটা দিন",
+      "english": "Give me the receipt",
+      "bn_transliteration": "আতিনি আল-ফাতূরা",
+      "en_transliteration": "ʿaṭni l-fātūra",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-12",
+      "type": "phrase",
+      "arabic": "مع الضريبة",
+      "bangla": "ভ্যাটসহ",
+      "english": "With VAT",
+      "bn_transliteration": "মাআ আদ-দারীবা",
+      "en_transliteration": "maʿa aḍ-ḍarība",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "সৌদিতে বেশিরভাগ জিনিসের দামে ১৫% ভ্যাট যোগ হয়।",
+      "note_en": "Most prices in Saudi have 15% VAT added."
+    },
+    {
+      "id": "nt-l2-13",
+      "type": "phrase",
+      "arabic": "أدفع بعدين",
+      "bangla": "আমি পরে দেব",
+      "english": "I'll pay later",
+      "bn_transliteration": "আদফা বা'দেইন",
+      "en_transliteration": "adfaʿ baʿdēn",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-14",
+      "type": "phrase",
+      "arabic": "دفعت",
+      "bangla": "আমি দিয়ে দিয়েছি",
+      "english": "I've paid",
+      "bn_transliteration": "দাফাআত",
+      "en_transliteration": "dafaʿt",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-15",
+      "type": "phrase",
+      "arabic": "الراتب كم؟",
+      "bangla": "বেতন কত?",
+      "english": "How much is the salary?",
+      "bn_transliteration": "আর-রাতিব কাম?",
+      "en_transliteration": "ar-rātib kam?",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-16",
+      "type": "phrase",
+      "arabic": "ألفين ريال في الشهر",
+      "bangla": "মাসে দুই হাজার রিয়াল",
+      "english": "Two thousand riyals a month",
+      "bn_transliteration": "আলফেইন রিয়াল ফিশ-শাহর",
+      "en_transliteration": "alfēn riyāl fish-shahar",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l2-17",
+      "type": "word",
+      "arabic": "سلفة",
+      "bangla": "অগ্রিম টাকা",
+      "english": "Advance on salary",
+      "bn_transliteration": "সুলফা",
+      "en_transliteration": "sulfa",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "nt-l3-01",
+      "type": "phrase",
+      "arabic": "الساعة كم؟",
+      "bangla": "কয়টা বাজে?",
+      "english": "What time is it?",
+      "bn_transliteration": "আস-সাআ কাম?",
+      "en_transliteration": "as-sāʿa kam?",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-02",
+      "type": "phrase",
+      "arabic": "الساعة وحدة",
+      "bangla": "একটা বাজে",
+      "english": "It's one o'clock",
+      "bn_transliteration": "আস-সাআ ওয়াহদা",
+      "en_transliteration": "as-sāʿa waḥda",
+      "category_ids": [
+        "time"
+      ],
+      "note_bn": "ঘড়ির সময়ে সংখ্যা একটু বদলায়: ওয়াহদা (১), সিনতেইন (২), সালাস (৩), আরবা (৪), খামস (৫)।",
+      "note_en": "Clock hours use slightly different numbers: waḥda (1), thintēn (2), thalāth (3), arbaʿ (4), khams (5)."
+    },
+    {
+      "id": "nt-l3-03",
+      "type": "phrase",
+      "arabic": "الساعة ثنتين",
+      "bangla": "দুটো বাজে",
+      "english": "It's two o'clock",
+      "bn_transliteration": "আস-সাআ সিনতেইন",
+      "en_transliteration": "as-sāʿa thintēn",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-04",
+      "type": "phrase",
+      "arabic": "الساعة ثلاث",
+      "bangla": "তিনটা বাজে",
+      "english": "It's three o'clock",
+      "bn_transliteration": "আস-সাআ সালাস",
+      "en_transliteration": "as-sāʿa thalāth",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-05",
+      "type": "phrase",
+      "arabic": "الساعة أربع ونص",
+      "bangla": "সাড়ে চারটা",
+      "english": "Half past four (4:30)",
+      "bn_transliteration": "আস-সাআ আরবা ও নুস",
+      "en_transliteration": "as-sāʿa arbaʿ w-nuṣṣ",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-06",
+      "type": "phrase",
+      "arabic": "الساعة خمس وربع",
+      "bangla": "সোয়া পাঁচটা",
+      "english": "Quarter past five (5:15)",
+      "bn_transliteration": "আস-সাআ খামস ও রুব",
+      "en_transliteration": "as-sāʿa khams w-rubʿ",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-07",
+      "type": "phrase",
+      "arabic": "الساعة ست إلا ربع",
+      "bangla": "পৌনে ছয়টা",
+      "english": "Quarter to six (5:45)",
+      "bn_transliteration": "আস-সাআ সিত্ত ইল্লা রুব",
+      "en_transliteration": "as-sāʿa sitt illa rubʿ",
+      "category_ids": [
+        "time"
+      ],
+      "note_bn": "'ইল্লা' মানে 'বাদে': ছয়টা বাদে এক সিকি।",
+      "note_en": "illa means 'minus': six minus a quarter."
+    },
+    {
+      "id": "nt-l3-08",
+      "type": "phrase",
+      "arabic": "الساعة سبع وعشر",
+      "bangla": "সাতটা বেজে দশ",
+      "english": "Ten past seven (7:10)",
+      "bn_transliteration": "আস-সাআ সাবা ও আশর",
+      "en_transliteration": "as-sāʿa sabʿ w-ʿashr",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-09",
+      "type": "phrase",
+      "arabic": "الساعة ثمان بالضبط",
+      "bangla": "ঠিক আটটা",
+      "english": "Eight o'clock sharp",
+      "bn_transliteration": "আস-সাআ সামান বিদ-দাবত",
+      "en_transliteration": "as-sāʿa thamān biḍ-ḍabṭ",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-10",
+      "type": "phrase",
+      "arabic": "الساعة عشر تقريباً",
+      "bangla": "প্রায় দশটা",
+      "english": "About ten o'clock",
+      "bn_transliteration": "আস-সাআ আশর তাগরীবান",
+      "en_transliteration": "as-sāʿa ʿashr tagrīban",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-11",
+      "type": "word",
+      "arabic": "ساعة",
+      "bangla": "এক ঘণ্টা / ঘড়ি",
+      "english": "An hour; a watch",
+      "bn_transliteration": "সাআ",
+      "en_transliteration": "sāʿa",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-12",
+      "type": "word",
+      "arabic": "ساعتين",
+      "bangla": "দুই ঘণ্টা",
+      "english": "Two hours",
+      "bn_transliteration": "সাআতেইন",
+      "en_transliteration": "sāʿatēn",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-13",
+      "type": "phrase",
+      "arabic": "ثلاث ساعات",
+      "bangla": "তিন ঘণ্টা",
+      "english": "Three hours",
+      "bn_transliteration": "সালাস সাআত",
+      "en_transliteration": "thalāth sāʿāt",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-14",
+      "type": "phrase",
+      "arabic": "نص ساعة",
+      "bangla": "আধা ঘণ্টা",
+      "english": "Half an hour",
+      "bn_transliteration": "নুস সাআ",
+      "en_transliteration": "nuṣṣ sāʿa",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l3-15",
+      "type": "phrase",
+      "arabic": "خمس دقايق",
+      "bangla": "পাঁচ মিনিট",
+      "english": "Five minutes",
+      "bn_transliteration": "খামস দাগায়িগ",
+      "en_transliteration": "khams dagāyig",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-01",
+      "type": "word",
+      "arabic": "الفجر",
+      "bangla": "ফজর / ভোর",
+      "english": "Dawn (Fajr)",
+      "bn_transliteration": "আল-ফাজর",
+      "en_transliteration": "al-fajr",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-02",
+      "type": "word",
+      "arabic": "الصبح",
+      "bangla": "সকাল",
+      "english": "Morning",
+      "bn_transliteration": "আস-সুবহ",
+      "en_transliteration": "aṣ-ṣubḥ",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-03",
+      "type": "word",
+      "arabic": "الظهر",
+      "bangla": "দুপুর (যোহর)",
+      "english": "Noon",
+      "bn_transliteration": "আদ-দুহর",
+      "en_transliteration": "aḍ-ḍuhr",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-04",
+      "type": "word",
+      "arabic": "العصر",
+      "bangla": "বিকেল (আসর)",
+      "english": "Afternoon",
+      "bn_transliteration": "আল-আসর",
+      "en_transliteration": "al-ʿaṣr",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-05",
+      "type": "word",
+      "arabic": "المغرب",
+      "bangla": "মাগরিব / সন্ধ্যা",
+      "english": "Sunset (Maghrib)",
+      "bn_transliteration": "আল-মাগরিব",
+      "en_transliteration": "al-maghrib",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-06",
+      "type": "word",
+      "arabic": "العشا",
+      "bangla": "এশা / রাত",
+      "english": "Isha (night prayer time)",
+      "bn_transliteration": "আল-আশা",
+      "en_transliteration": "al-ʿasha",
+      "category_ids": [
+        "time"
+      ],
+      "note_bn": "'আল-আশা' মানে রাতের খাবারও। কথা শুনে বুঝুন।",
+      "note_en": "al-ʿasha also means dinner. The context tells you which."
+    },
+    {
+      "id": "nt-l4-07",
+      "type": "word",
+      "arabic": "الليل",
+      "bangla": "রাত",
+      "english": "Night",
+      "bn_transliteration": "আল-লেইল",
+      "en_transliteration": "al-lēl",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-08",
+      "type": "phrase",
+      "arabic": "بعد العصر",
+      "bangla": "আসরের পরে",
+      "english": "After Asr",
+      "bn_transliteration": "বা'দ আল-আসর",
+      "en_transliteration": "baʿd al-ʿaṣr",
+      "category_ids": [
+        "time"
+      ],
+      "note_bn": "সৌদিরা প্রায়ই নামাজ দিয়ে সময় বলে: 'আসরের পরে আসো'।",
+      "note_en": "Saudis often give times by prayer: 'come after Asr'."
+    },
+    {
+      "id": "nt-l4-09",
+      "type": "phrase",
+      "arabic": "قبل المغرب",
+      "bangla": "মাগরিবের আগে",
+      "english": "Before Maghrib",
+      "bn_transliteration": "গাবল আল-মাগরিব",
+      "en_transliteration": "gabl al-maghrib",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-10",
+      "type": "phrase",
+      "arabic": "بعد العشا",
+      "bangla": "এশার পরে",
+      "english": "After Isha",
+      "bn_transliteration": "বা'দ আল-আশা",
+      "en_transliteration": "baʿd al-ʿasha",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-11",
+      "type": "phrase",
+      "arabic": "نص الليل",
+      "bangla": "মাঝরাত",
+      "english": "Midnight",
+      "bn_transliteration": "নুস আল-লেইল",
+      "en_transliteration": "nuṣṣ al-lēl",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-12",
+      "type": "phrase",
+      "arabic": "يفتح بعد العصر",
+      "bangla": "আসরের পরে খোলে",
+      "english": "It opens after Asr",
+      "bn_transliteration": "ইফতাহ বা'দ আল-আসর",
+      "en_transliteration": "yiftaḥ baʿd al-ʿaṣr",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l4-13",
+      "type": "phrase",
+      "arabic": "يسكر الساعة عشر",
+      "bangla": "দশটায় বন্ধ হয়",
+      "english": "It closes at ten",
+      "bn_transliteration": "ইসাক্কির আস-সাআ আশর",
+      "en_transliteration": "ysakkir as-sāʿa ʿashr",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l5-01",
+      "type": "word",
+      "arabic": "السبت",
+      "bangla": "শনিবার",
+      "english": "Saturday",
+      "bn_transliteration": "আস-সাবত",
+      "en_transliteration": "as-sabt",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-02",
+      "type": "word",
+      "arabic": "الأحد",
+      "bangla": "রবিবার",
+      "english": "Sunday",
+      "bn_transliteration": "আল-আহাদ",
+      "en_transliteration": "al-aḥad",
+      "category_ids": [
+        "dates"
+      ],
+      "note_bn": "সৌদিতে কাজের সপ্তাহ রবিবার থেকে বৃহস্পতিবার।",
+      "note_en": "In Saudi the work week runs Sunday to Thursday."
+    },
+    {
+      "id": "nt-l5-03",
+      "type": "word",
+      "arabic": "الاثنين",
+      "bangla": "সোমবার",
+      "english": "Monday",
+      "bn_transliteration": "আল-ইসনেইন",
+      "en_transliteration": "al-ithnēn",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-04",
+      "type": "word",
+      "arabic": "الثلاثاء",
+      "bangla": "মঙ্গলবার",
+      "english": "Tuesday",
+      "bn_transliteration": "আস-সালাসা",
+      "en_transliteration": "ath-thalātha",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-05",
+      "type": "word",
+      "arabic": "الأربعاء",
+      "bangla": "বুধবার",
+      "english": "Wednesday",
+      "bn_transliteration": "আল-আরবিআ",
+      "en_transliteration": "al-arbiʿa",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-06",
+      "type": "word",
+      "arabic": "الخميس",
+      "bangla": "বৃহস্পতিবার",
+      "english": "Thursday",
+      "bn_transliteration": "আল-খামীস",
+      "en_transliteration": "al-khamīs",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-07",
+      "type": "word",
+      "arabic": "الجمعة",
+      "bangla": "শুক্রবার",
+      "english": "Friday",
+      "bn_transliteration": "আল-জুমআ",
+      "en_transliteration": "al-jumʿa",
+      "category_ids": [
+        "dates"
+      ],
+      "note_bn": "অফিসে শুক্র ও শনিবার ছুটি; অনেক শ্রমিকের ছুটি শুধু শুক্রবার।",
+      "note_en": "Offices close Friday and Saturday; many workers only get Friday off."
+    },
+    {
+      "id": "nt-l5-08",
+      "type": "phrase",
+      "arabic": "إيش اليوم؟",
+      "bangla": "আজ কী বার?",
+      "english": "What day is it today?",
+      "bn_transliteration": "এশ আল-ইয়োম?",
+      "en_transliteration": "ēsh al-yōm?",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-09",
+      "type": "phrase",
+      "arabic": "اليوم الخميس",
+      "bangla": "আজ বৃহস্পতিবার",
+      "english": "Today is Thursday",
+      "bn_transliteration": "আল-ইয়োম আল-খামীস",
+      "en_transliteration": "al-yōm al-khamīs",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-10",
+      "type": "phrase",
+      "arabic": "يوم الجمعة إجازة",
+      "bangla": "শুক্রবার ছুটি",
+      "english": "Friday is a day off",
+      "bn_transliteration": "ইয়োম আল-জুমআ ইজাযা",
+      "en_transliteration": "yōm al-jumʿa ijāza",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-11",
+      "type": "word",
+      "arabic": "الأسبوع",
+      "bangla": "সপ্তাহ",
+      "english": "The week",
+      "bn_transliteration": "আল-উসবূ",
+      "en_transliteration": "al-usbūʿ",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-12",
+      "type": "phrase",
+      "arabic": "الأسبوع الجاي",
+      "bangla": "আগামী সপ্তাহ",
+      "english": "Next week",
+      "bn_transliteration": "আল-উসবূ আল-জাই",
+      "en_transliteration": "al-usbūʿ al-jāy",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l5-13",
+      "type": "phrase",
+      "arabic": "الأسبوع اللي فات",
+      "bangla": "গত সপ্তাহ",
+      "english": "Last week",
+      "bn_transliteration": "আল-উসবূ ইল্লি ফাত",
+      "en_transliteration": "al-usbūʿ illi fāt",
+      "category_ids": [
+        "dates"
+      ],
+      "note_bn": "'আল-জাই' = আগামী, 'ইল্লি ফাত' = যেটা গেছে। মাস ও বছরেও একই।",
+      "note_en": "al-jāy = next, illi fāt = the one that passed. Same for months and years."
+    },
+    {
+      "id": "nt-l5-14",
+      "type": "phrase",
+      "arabic": "كل يوم",
+      "bangla": "প্রতিদিন",
+      "english": "Every day",
+      "bn_transliteration": "কুল ইয়োম",
+      "en_transliteration": "kull yōm",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l6-01",
+      "type": "word",
+      "arabic": "اليوم",
+      "bangla": "আজ",
+      "english": "Today",
+      "bn_transliteration": "আল-ইয়োম",
+      "en_transliteration": "al-yōm",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-02",
+      "type": "word",
+      "arabic": "بكرة",
+      "bangla": "আগামীকাল",
+      "english": "Tomorrow",
+      "bn_transliteration": "বুকরা",
+      "en_transliteration": "bukra",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-03",
+      "type": "word",
+      "arabic": "أمس",
+      "bangla": "গতকাল",
+      "english": "Yesterday",
+      "bn_transliteration": "আমস",
+      "en_transliteration": "ams",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-04",
+      "type": "phrase",
+      "arabic": "بعد بكرة",
+      "bangla": "পরশু",
+      "english": "The day after tomorrow",
+      "bn_transliteration": "বা'দ বুকরা",
+      "en_transliteration": "baʿd bukra",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-05",
+      "type": "phrase",
+      "arabic": "قبل أمس",
+      "bangla": "গত পরশু",
+      "english": "The day before yesterday",
+      "bn_transliteration": "গাবল আমস",
+      "en_transliteration": "gabl ams",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-06",
+      "type": "word",
+      "arabic": "الحين",
+      "bangla": "এখন",
+      "english": "Now",
+      "bn_transliteration": "আল-হীন",
+      "en_transliteration": "al-ḥīn",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-07",
+      "type": "word",
+      "arabic": "بعدين",
+      "bangla": "পরে",
+      "english": "Later",
+      "bn_transliteration": "বা'দেইন",
+      "en_transliteration": "baʿdēn",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-08",
+      "type": "word",
+      "arabic": "متى؟",
+      "bangla": "কখন?",
+      "english": "When?",
+      "bn_transliteration": "মাতা?",
+      "en_transliteration": "mata?",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-09",
+      "type": "word",
+      "arabic": "بدري",
+      "bangla": "আগে আগে / তাড়াতাড়ি",
+      "english": "Early",
+      "bn_transliteration": "বাদরি",
+      "en_transliteration": "badri",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-10",
+      "type": "word",
+      "arabic": "متأخر",
+      "bangla": "দেরিতে",
+      "english": "Late",
+      "bn_transliteration": "মিতআখখির",
+      "en_transliteration": "mitʾakhkhir",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-11",
+      "type": "phrase",
+      "arabic": "تعال بدري",
+      "bangla": "আগে আগে আসো",
+      "english": "Come early",
+      "bn_transliteration": "তাআল বাদরি",
+      "en_transliteration": "taʿāl badri",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-12",
+      "type": "phrase",
+      "arabic": "لا تتأخر",
+      "bangla": "দেরি কোরো না",
+      "english": "Don't be late",
+      "bn_transliteration": "লা তিতআখখার",
+      "en_transliteration": "lā titʾakhkhar",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-13",
+      "type": "phrase",
+      "arabic": "قبل شوي",
+      "bangla": "একটু আগে",
+      "english": "A little while ago",
+      "bn_transliteration": "গাবল শুওয়াই",
+      "en_transliteration": "gabl shway",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l6-14",
+      "type": "phrase",
+      "arabic": "بعد شوي",
+      "bangla": "একটু পরে",
+      "english": "In a little while",
+      "bn_transliteration": "বা'দ শুওয়াই",
+      "en_transliteration": "baʿd shway",
+      "category_ids": [
+        "time"
+      ]
+    },
+    {
+      "id": "nt-l7-01",
+      "type": "word",
+      "arabic": "الشهر",
+      "bangla": "মাস",
+      "english": "The month",
+      "bn_transliteration": "আশ-শাহর",
+      "en_transliteration": "ash-shahar",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-02",
+      "type": "phrase",
+      "arabic": "الشهر الجاي",
+      "bangla": "আগামী মাস",
+      "english": "Next month",
+      "bn_transliteration": "আশ-শাহর আল-জাই",
+      "en_transliteration": "ash-shahar al-jāy",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-03",
+      "type": "phrase",
+      "arabic": "الشهر اللي فات",
+      "bangla": "গত মাস",
+      "english": "Last month",
+      "bn_transliteration": "আশ-শাহর ইল্লি ফাত",
+      "en_transliteration": "ash-shahar illi fāt",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-04",
+      "type": "phrase",
+      "arabic": "أول الشهر",
+      "bangla": "মাসের শুরুতে",
+      "english": "At the start of the month",
+      "bn_transliteration": "আওয়াল আশ-শাহর",
+      "en_transliteration": "awwal ash-shahar",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-05",
+      "type": "phrase",
+      "arabic": "آخر الشهر",
+      "bangla": "মাসের শেষে",
+      "english": "At the end of the month",
+      "bn_transliteration": "আখির আশ-শাহর",
+      "en_transliteration": "ākhir ash-shahar",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-06",
+      "type": "phrase",
+      "arabic": "شهر ثلاثة",
+      "bangla": "মার্চ (৩ নম্বর মাস)",
+      "english": "March (month three)",
+      "bn_transliteration": "শাহর সালাসা",
+      "en_transliteration": "shahar thalātha",
+      "category_ids": [
+        "dates"
+      ],
+      "note_bn": "সৌদিরা ইংরেজি মাস প্রায়ই নম্বর দিয়ে বলে: শাহর সালাসা = মার্চ।",
+      "note_en": "Saudis often name Western months by number: shahar thalātha = March."
+    },
+    {
+      "id": "nt-l7-07",
+      "type": "phrase",
+      "arabic": "شهر عشرة",
+      "bangla": "অক্টোবর (১০ নম্বর মাস)",
+      "english": "October (month ten)",
+      "bn_transliteration": "শাহর আশারা",
+      "en_transliteration": "shahar ʿashara",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-08",
+      "type": "word",
+      "arabic": "التاريخ",
+      "bangla": "তারিখ",
+      "english": "The date",
+      "bn_transliteration": "আত-তারীখ",
+      "en_transliteration": "at-tārīkh",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-09",
+      "type": "phrase",
+      "arabic": "كم التاريخ اليوم؟",
+      "bangla": "আজ কত তারিখ?",
+      "english": "What's the date today?",
+      "bn_transliteration": "কাম আত-তারীখ আল-ইয়োম?",
+      "en_transliteration": "kam at-tārīkh al-yōm?",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-10",
+      "type": "phrase",
+      "arabic": "عشرين شهر خمسة",
+      "bangla": "মে মাসের ২০ তারিখ",
+      "english": "The 20th of May",
+      "bn_transliteration": "ইশরীন শাহর খামসা",
+      "en_transliteration": "ʿishrīn shahar khamsa",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-11",
+      "type": "word",
+      "arabic": "هجري",
+      "bangla": "হিজরি (চাঁদের হিসাবের তারিখ)",
+      "english": "Hijri (Islamic calendar)",
+      "bn_transliteration": "হিজরি",
+      "en_transliteration": "hijri",
+      "category_ids": [
+        "dates"
+      ],
+      "note_bn": "সরকারি কাগজে প্রায়ই হিজরি তারিখ থাকে। ইকামার মেয়াদ দেখার সময় খেয়াল করুন কোনটা।",
+      "note_en": "Government papers often use Hijri dates. Check which one when you read your iqama expiry."
+    },
+    {
+      "id": "nt-l7-12",
+      "type": "word",
+      "arabic": "ميلادي",
+      "bangla": "ইংরেজি তারিখ (খ্রিস্টাব্দ)",
+      "english": "Gregorian (Western calendar)",
+      "bn_transliteration": "মীলাদি",
+      "en_transliteration": "mīlādi",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-13",
+      "type": "word",
+      "arabic": "السنة",
+      "bangla": "বছর",
+      "english": "The year",
+      "bn_transliteration": "আস-সানা",
+      "en_transliteration": "as-sana",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l7-14",
+      "type": "phrase",
+      "arabic": "السنة الجاية",
+      "bangla": "আগামী বছর",
+      "english": "Next year",
+      "bn_transliteration": "আস-সানা আল-জাইয়া",
+      "en_transliteration": "as-sana al-jāya",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-01",
+      "type": "word",
+      "arabic": "موعد",
+      "bangla": "অ্যাপয়েন্টমেন্ট",
+      "english": "Appointment",
+      "bn_transliteration": "মাওইদ",
+      "en_transliteration": "mawʿid",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-02",
+      "type": "phrase",
+      "arabic": "عندي موعد",
+      "bangla": "আমার অ্যাপয়েন্টমেন্ট আছে",
+      "english": "I have an appointment",
+      "bn_transliteration": "ইনদি মাওইদ",
+      "en_transliteration": "ʿindi mawʿid",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-03",
+      "type": "phrase",
+      "arabic": "الموعد متى؟",
+      "bangla": "অ্যাপয়েন্টমেন্ট কখন?",
+      "english": "When is the appointment?",
+      "bn_transliteration": "আল-মাওইদ মাতা?",
+      "en_transliteration": "al-mawʿid mata?",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-04",
+      "type": "phrase",
+      "arabic": "كم يوم؟",
+      "bangla": "কত দিন?",
+      "english": "How many days?",
+      "bn_transliteration": "কাম ইয়োম?",
+      "en_transliteration": "kam yōm?",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-05",
+      "type": "word",
+      "arabic": "يومين",
+      "bangla": "দুই দিন",
+      "english": "Two days",
+      "bn_transliteration": "ইয়োমেইন",
+      "en_transliteration": "yōmēn",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-06",
+      "type": "phrase",
+      "arabic": "ثلاث أيام",
+      "bangla": "তিন দিন",
+      "english": "Three days",
+      "bn_transliteration": "সালাস আইয়াম",
+      "en_transliteration": "thalāth ayyām",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-07",
+      "type": "word",
+      "arabic": "أسبوعين",
+      "bangla": "দুই সপ্তাহ",
+      "english": "Two weeks",
+      "bn_transliteration": "উসবূএইন",
+      "en_transliteration": "usbūʿēn",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-08",
+      "type": "word",
+      "arabic": "شهرين",
+      "bangla": "দুই মাস",
+      "english": "Two months",
+      "bn_transliteration": "শাহরেইন",
+      "en_transliteration": "shahrēn",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-09",
+      "type": "word",
+      "arabic": "سنتين",
+      "bangla": "দুই বছর",
+      "english": "Two years",
+      "bn_transliteration": "সানাতেইন",
+      "en_transliteration": "sanatēn",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-10",
+      "type": "phrase",
+      "arabic": "من متى؟",
+      "bangla": "কবে থেকে?",
+      "english": "Since when?",
+      "bn_transliteration": "মিন মাতা?",
+      "en_transliteration": "min mata?",
+      "category_ids": [
+        "dates"
+      ]
+    },
+    {
+      "id": "nt-l8-11",
+      "type": "phrase",
+      "arabic": "لين متى؟",
+      "bangla": "কবে পর্যন্ত?",
+      "english": "Until when?",
+      "bn_transliteration": "লেইন মাতা?",
+      "en_transliteration": "lēn mata?",
+      "category_ids": [
+        "dates"
+      ],
+      "note_bn": "'লেইন' মানে 'পর্যন্ত' — সৌদিতে খুব বলে।",
+      "note_en": "lēn means 'until', and it's very common in Saudi."
+    },
+    {
+      "id": "nt-l8-12",
+      "type": "phrase",
+      "arabic": "صار لي سنة في السعودية",
+      "bangla": "সৌদিতে আমার এক বছর হলো",
+      "english": "I've been in Saudi for a year",
+      "bn_transliteration": "সার লি সানা ফিস-সাউদিয়া",
+      "en_transliteration": "ṣār li sana fis-saʿūdiyya",
+      "category_ids": [
+        "dates"
+      ],
+      "note_bn": "'সার লি' + সময় = আমার ... হলো। সার লি শাহরেইন = দুই মাস হলো।",
+      "note_en": "ṣār li + a time = I've been ... for. ṣār li shahrēn = for two months."
+    },
+    {
+      "id": "nt-l8-13",
+      "type": "phrase",
+      "arabic": "الإقامة تخلص متى؟",
+      "bangla": "ইকামার মেয়াদ কবে শেষ?",
+      "english": "When does the iqama expire?",
+      "bn_transliteration": "আল-ইগামা তিখলাস মাতা?",
+      "en_transliteration": "al-igāma tikhlaṣ mata?",
+      "category_ids": [
+        "dates"
+      ]
+    }
+  ],
+  "course": {
+    "id": "numbers-time-dates",
+    "title_bn": "সংখ্যা, টাকা, সময় ও তারিখ",
+    "title_en": "Numbers, money, time and dates",
+    "description_bn": "বড় সংখ্যা, টাকা দেওয়া ও ফেরত নেওয়া, ঘড়ির সময়, নামাজের ওয়াক্ত, সপ্তাহের দিন, মাস ও তারিখ, আর 'কত দিন?' — প্রতিদিন যা লাগে।",
+    "description_en": "Big numbers, paying and getting change, telling the time, prayer times, days of the week, months and dates, and \"how long?\".",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "numbers-1",
+        "title_bn": "পাঠ ১: বড় সংখ্যা",
+        "title_en": "Lesson 1: Big numbers",
+        "category_id": "numbers",
+        "item_ids": [
+          "nt-l1-01",
+          "nt-l1-02",
+          "nt-l1-03",
+          "nt-l1-04",
+          "nt-l1-05",
+          "nt-l1-06",
+          "nt-l1-07",
+          "nt-l1-08",
+          "nt-l1-09",
+          "nt-l1-10",
+          "nt-l1-11",
+          "nt-l1-12",
+          "nt-l1-13",
+          "nt-l1-14",
+          "nt-l1-15"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "numbers-2",
+        "title_bn": "পাঠ ২: টাকা ও দাম দেওয়া",
+        "title_en": "Lesson 2: Money and paying",
+        "category_id": "money",
+        "item_ids": [
+          "nt-l2-01",
+          "nt-l2-02",
+          "nt-l2-03",
+          "nt-l2-04",
+          "nt-l2-05",
+          "nt-l2-06",
+          "nt-l2-07",
+          "nt-l2-08",
+          "nt-l2-09",
+          "nt-l2-10",
+          "nt-l2-11",
+          "nt-l2-12",
+          "nt-l2-13",
+          "nt-l2-14",
+          "nt-l2-15",
+          "nt-l2-16",
+          "nt-l2-17"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "numbers-3",
+        "title_bn": "পাঠ ৩: ঘড়ির সময়",
+        "title_en": "Lesson 3: Telling the time",
+        "category_id": "time",
+        "item_ids": [
+          "nt-l3-01",
+          "nt-l3-02",
+          "nt-l3-03",
+          "nt-l3-04",
+          "nt-l3-05",
+          "nt-l3-06",
+          "nt-l3-07",
+          "nt-l3-08",
+          "nt-l3-09",
+          "nt-l3-10",
+          "nt-l3-11",
+          "nt-l3-12",
+          "nt-l3-13",
+          "nt-l3-14",
+          "nt-l3-15"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "numbers-4",
+        "title_bn": "পাঠ ৪: দিনের সময় ও নামাজের ওয়াক্ত",
+        "title_en": "Lesson 4: Times of day and prayer times",
+        "category_id": "time",
+        "item_ids": [
+          "nt-l4-01",
+          "nt-l4-02",
+          "nt-l4-03",
+          "nt-l4-04",
+          "nt-l4-05",
+          "nt-l4-06",
+          "nt-l4-07",
+          "nt-l4-08",
+          "nt-l4-09",
+          "nt-l4-10",
+          "nt-l4-11",
+          "nt-l4-12",
+          "nt-l4-13"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "numbers-5",
+        "title_bn": "পাঠ ৫: সপ্তাহের দিন",
+        "title_en": "Lesson 5: Days of the week",
+        "category_id": "dates",
+        "item_ids": [
+          "nt-l5-01",
+          "nt-l5-02",
+          "nt-l5-03",
+          "nt-l5-04",
+          "nt-l5-05",
+          "nt-l5-06",
+          "nt-l5-07",
+          "nt-l5-08",
+          "nt-l5-09",
+          "nt-l5-10",
+          "nt-l5-11",
+          "nt-l5-12",
+          "nt-l5-13",
+          "nt-l5-14"
+        ],
+        "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "numbers-6",
+        "title_bn": "পাঠ ৬: আজ, কাল, আগে ও পরে",
+        "title_en": "Lesson 6: Today, tomorrow, early and late",
+        "category_id": "time",
+        "item_ids": [
+          "nt-l6-01",
+          "nt-l6-02",
+          "nt-l6-03",
+          "nt-l6-04",
+          "nt-l6-05",
+          "nt-l6-06",
+          "nt-l6-07",
+          "nt-l6-08",
+          "nt-l6-09",
+          "nt-l6-10",
+          "nt-l6-11",
+          "nt-l6-12",
+          "nt-l6-13",
+          "nt-l6-14"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "numbers-7",
+        "title_bn": "পাঠ ৭: মাস, বছর ও তারিখ",
+        "title_en": "Lesson 7: Months, years and dates",
+        "category_id": "dates",
+        "item_ids": [
+          "nt-l7-01",
+          "nt-l7-02",
+          "nt-l7-03",
+          "nt-l7-04",
+          "nt-l7-05",
+          "nt-l7-06",
+          "nt-l7-07",
+          "nt-l7-08",
+          "nt-l7-09",
+          "nt-l7-10",
+          "nt-l7-11",
+          "nt-l7-12",
+          "nt-l7-13",
+          "nt-l7-14"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "numbers-8",
+        "title_bn": "পাঠ ৮: অ্যাপয়েন্টমেন্ট ও কত দিন",
+        "title_en": "Lesson 8: Appointments and how long",
+        "category_id": "dates",
+        "item_ids": [
+          "nt-l8-01",
+          "nt-l8-02",
+          "nt-l8-03",
+          "nt-l8-04",
+          "nt-l8-05",
+          "nt-l8-06",
+          "nt-l8-07",
+          "nt-l8-08",
+          "nt-l8-09",
+          "nt-l8-10",
+          "nt-l8-11",
+          "nt-l8-12",
+          "nt-l8-13"
+        ],
+        "order": 80,
+        "is_free": true
+      }
+    ]
+  }
+}

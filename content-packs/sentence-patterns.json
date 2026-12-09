@@ -1,0 +1,1351 @@
+{
+  "name": "Make your own sentences",
+  "categories": [
+    {
+      "id": "patterns",
+      "name_en": "Sentence patterns",
+      "name_bn": "বাক্যের ছাঁচ",
+      "order": 250
+    }
+  ],
+  "items": [
+    {
+      "id": "sp-l1-01",
+      "type": "word",
+      "arabic": "أبغى",
+      "bangla": "আমি চাই",
+      "english": "I want",
+      "bn_transliteration": "আবগা",
+      "en_transliteration": "abgha",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "সবচেয়ে কাজের শব্দ। পরে যা চান বলুন: আবগা মোয়া (পানি চাই)।",
+      "note_en": "The most useful word. Say what you want after it: abgha moya (I want water)."
+    },
+    {
+      "id": "sp-l1-02",
+      "type": "phrase",
+      "arabic": "أبغى هذا",
+      "bangla": "আমি এটা চাই",
+      "english": "I want this",
+      "bn_transliteration": "আবগা হাদা",
+      "en_transliteration": "abgha hādha",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l1-03",
+      "type": "phrase",
+      "arabic": "أبغى موية",
+      "bangla": "আমি পানি চাই",
+      "english": "I want water",
+      "bn_transliteration": "আবগা মোয়া",
+      "en_transliteration": "abgha moya",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l1-04",
+      "type": "phrase",
+      "arabic": "أبغى شاهي",
+      "bangla": "আমি চা চাই",
+      "english": "I want tea",
+      "bn_transliteration": "আবগা শাহি",
+      "en_transliteration": "abgha shāhi",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l1-05",
+      "type": "phrase",
+      "arabic": "أبغى أروح",
+      "bangla": "আমি যেতে চাই",
+      "english": "I want to go",
+      "bn_transliteration": "আবগা আরূহ",
+      "en_transliteration": "abgha arūḥ",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "আবগা + কাজ: আবগা আরূহ (যেতে চাই), আবগা আকুল (খেতে চাই)।",
+      "note_en": "abgha + a verb: abgha arūḥ (I want to go), abgha ākul (I want to eat)."
+    },
+    {
+      "id": "sp-l1-06",
+      "type": "phrase",
+      "arabic": "أبغى آكل",
+      "bangla": "আমি খেতে চাই",
+      "english": "I want to eat",
+      "bn_transliteration": "আবগা আকুল",
+      "en_transliteration": "abgha ākul",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l1-07",
+      "type": "phrase",
+      "arabic": "أبغى أنام",
+      "bangla": "আমি ঘুমাতে চাই",
+      "english": "I want to sleep",
+      "bn_transliteration": "আবগা আনাম",
+      "en_transliteration": "abgha anām",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l1-08",
+      "type": "phrase",
+      "arabic": "أبغى أكلم المدير",
+      "bangla": "আমি ম্যানেজারের সাথে কথা বলতে চাই",
+      "english": "I want to speak to the manager",
+      "bn_transliteration": "আবগা আকাল্লিম আল-মুদীর",
+      "en_transliteration": "abgha akallim al-mudīr",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l1-09",
+      "type": "phrase",
+      "arabic": "ما أبغى",
+      "bangla": "চাই না",
+      "english": "I don't want it",
+      "bn_transliteration": "মা আবগা",
+      "en_transliteration": "mā abgha",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l1-10",
+      "type": "phrase",
+      "arabic": "ما أبغى شي",
+      "bangla": "আমি কিছু চাই না",
+      "english": "I don't want anything",
+      "bn_transliteration": "মা আবগা শাই",
+      "en_transliteration": "mā abgha shay",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l1-11",
+      "type": "phrase",
+      "arabic": "تبغى إيش؟",
+      "bangla": "আপনি কী চান?",
+      "english": "What do you want?",
+      "bn_transliteration": "তাবগা এশ?",
+      "en_transliteration": "tabgha ēsh?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "নারীকে: 'তাবগেন এশ?'। রিয়াদে 'ওশ তিবি?'-ও শুনবেন, একই মানে।",
+      "note_en": "To a woman: tabgēn ēsh? In Riyadh you'll also hear wesh tibi?, same meaning."
+    },
+    {
+      "id": "sp-l1-12",
+      "type": "phrase",
+      "arabic": "تبغى شاهي؟",
+      "bangla": "চা খাবেন?",
+      "english": "Would you like tea?",
+      "bn_transliteration": "তাবগা শাহি?",
+      "en_transliteration": "tabgha shāhi?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l2-01",
+      "type": "word",
+      "arabic": "وين؟",
+      "bangla": "কোথায়?",
+      "english": "Where?",
+      "bn_transliteration": "ওয়েন?",
+      "en_transliteration": "wēn?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l2-02",
+      "type": "phrase",
+      "arabic": "وين الحمام؟",
+      "bangla": "টয়লেট কোথায়?",
+      "english": "Where is the toilet?",
+      "bn_transliteration": "ওয়েন আল-হাম্মাম?",
+      "en_transliteration": "wēn al-ḥammām?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l2-03",
+      "type": "phrase",
+      "arabic": "وين المسجد؟",
+      "bangla": "মসজিদ কোথায়?",
+      "english": "Where is the mosque?",
+      "bn_transliteration": "ওয়েন আল-মাসজিদ?",
+      "en_transliteration": "wēn al-masjid?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l2-04",
+      "type": "phrase",
+      "arabic": "وين الصيدلية؟",
+      "bangla": "ফার্মেসি কোথায়?",
+      "english": "Where is the pharmacy?",
+      "bn_transliteration": "ওয়েন আস-সাইদালিয়া?",
+      "en_transliteration": "wēn aṣ-ṣaydaliyya?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "ওয়েন + জায়গা। যেকোনো জায়গার নাম বসাতে পারেন।",
+      "note_en": "wēn + a place. Put in the name of any place."
+    },
+    {
+      "id": "sp-l2-05",
+      "type": "phrase",
+      "arabic": "وين البقالة؟",
+      "bangla": "মুদি দোকান কোথায়?",
+      "english": "Where is the grocery shop?",
+      "bn_transliteration": "ওয়েন আল-বাগালা?",
+      "en_transliteration": "wēn al-bagāla?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l2-06",
+      "type": "phrase",
+      "arabic": "وين المستشفى؟",
+      "bangla": "হাসপাতাল কোথায়?",
+      "english": "Where is the hospital?",
+      "bn_transliteration": "ওয়েন আল-মুসতাশফা?",
+      "en_transliteration": "wēn al-mustashfa?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l2-07",
+      "type": "phrase",
+      "arabic": "وين ساكن؟",
+      "bangla": "কোথায় থাকেন?",
+      "english": "Where do you live?",
+      "bn_transliteration": "ওয়েন সাকিন?",
+      "en_transliteration": "wēn sākin?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "নারীকে: 'ওয়েন সাকনা?'",
+      "note_en": "To a woman: wēn sākna?"
+    },
+    {
+      "id": "sp-l2-08",
+      "type": "phrase",
+      "arabic": "ساكن في البطحاء",
+      "bangla": "আমি বাথায় থাকি",
+      "english": "I live in Batha",
+      "bn_transliteration": "সাকিন ফিল-বাতহা",
+      "en_transliteration": "sākin fil-baṭḥa",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "'ফি' মানে 'এ / তে'। বাথার জায়গায় নিজের এলাকার নাম বসান।",
+      "note_en": "fi means 'in'. Put your own area's name instead of Batha."
+    },
+    {
+      "id": "sp-l2-09",
+      "type": "phrase",
+      "arabic": "وين تشتغل؟",
+      "bangla": "কোথায় কাজ করেন?",
+      "english": "Where do you work?",
+      "bn_transliteration": "ওয়েন তিশতাগিল?",
+      "en_transliteration": "wēn tishtaghil?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l2-10",
+      "type": "phrase",
+      "arabic": "أشتغل في مطعم",
+      "bangla": "আমি রেস্টুরেন্টে কাজ করি",
+      "english": "I work in a restaurant",
+      "bn_transliteration": "আশতাগিল ফি মাতআম",
+      "en_transliteration": "ashtaghil fi maṭʿam",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l3-01",
+      "type": "word",
+      "arabic": "كم؟",
+      "bangla": "কত?",
+      "english": "How much? How many?",
+      "bn_transliteration": "কাম?",
+      "en_transliteration": "kam?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "কাম + জিনিস: কাম ইয়োম? (কত দিন?), কাম শাখস? (কত জন?)।",
+      "note_en": "kam + a thing: kam yōm? (how many days?), kam shakhṣ? (how many people?)."
+    },
+    {
+      "id": "sp-l3-02",
+      "type": "phrase",
+      "arabic": "بكم هذا؟",
+      "bangla": "এটার দাম কত?",
+      "english": "How much is this?",
+      "bn_transliteration": "বিকাম হাদা?",
+      "en_transliteration": "bikam hādha?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l3-03",
+      "type": "phrase",
+      "arabic": "كم شخص؟",
+      "bangla": "কয়জন?",
+      "english": "How many people?",
+      "bn_transliteration": "কাম শাখস?",
+      "en_transliteration": "kam shakhṣ?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l3-04",
+      "type": "phrase",
+      "arabic": "كم ساعة؟",
+      "bangla": "কত ঘণ্টা?",
+      "english": "How many hours?",
+      "bn_transliteration": "কাম সাআ?",
+      "en_transliteration": "kam sāʿa?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l3-05",
+      "type": "phrase",
+      "arabic": "كم مرة؟",
+      "bangla": "কত বার?",
+      "english": "How many times?",
+      "bn_transliteration": "কাম মাররা?",
+      "en_transliteration": "kam marra?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l3-06",
+      "type": "phrase",
+      "arabic": "كم عمرك؟",
+      "bangla": "আপনার বয়স কত?",
+      "english": "How old are you?",
+      "bn_transliteration": "কাম উমরাক?",
+      "en_transliteration": "kam ʿumrak?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l3-07",
+      "type": "phrase",
+      "arabic": "عمري ثلاثين سنة",
+      "bangla": "আমার বয়স ত্রিশ বছর",
+      "english": "I'm thirty years old",
+      "bn_transliteration": "উমরি সালাসীন সানা",
+      "en_transliteration": "ʿumri thalāthīn sana",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l3-08",
+      "type": "phrase",
+      "arabic": "كم المسافة؟",
+      "bangla": "কত দূর?",
+      "english": "How far is it?",
+      "bn_transliteration": "কাম আল-মাসাফা?",
+      "en_transliteration": "kam al-masāfa?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l3-09",
+      "type": "phrase",
+      "arabic": "كم تبغى؟",
+      "bangla": "কত চান?",
+      "english": "How much do you want?",
+      "bn_transliteration": "কাম তাবগা?",
+      "en_transliteration": "kam tabgha?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l4-01",
+      "type": "phrase",
+      "arabic": "عندك؟",
+      "bangla": "আপনার কাছে আছে?",
+      "english": "Do you have it?",
+      "bn_transliteration": "ইনদাক?",
+      "en_transliteration": "ʿindak?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "ইনদি = আমার আছে, ইনদাক = আপনার আছে (নারীকে: ইনদিক)।",
+      "note_en": "ʿindi = I have, ʿindak = you have (to a woman: ʿindik)."
+    },
+    {
+      "id": "sp-l4-02",
+      "type": "phrase",
+      "arabic": "عندي",
+      "bangla": "আমার আছে",
+      "english": "I have",
+      "bn_transliteration": "ইনদি",
+      "en_transliteration": "ʿindi",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l4-03",
+      "type": "phrase",
+      "arabic": "ما عندي",
+      "bangla": "আমার নেই",
+      "english": "I don't have",
+      "bn_transliteration": "মা ইনদি",
+      "en_transliteration": "mā ʿindi",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l4-04",
+      "type": "phrase",
+      "arabic": "عندك شاحن؟",
+      "bangla": "আপনার কাছে চার্জার আছে?",
+      "english": "Do you have a charger?",
+      "bn_transliteration": "ইনদাক শাহিন?",
+      "en_transliteration": "ʿindak shāḥin?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l4-05",
+      "type": "phrase",
+      "arabic": "عندي سؤال",
+      "bangla": "আমার একটা প্রশ্ন আছে",
+      "english": "I have a question",
+      "bn_transliteration": "ইনদি সুআল",
+      "en_transliteration": "ʿindi suʾāl",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l4-06",
+      "type": "phrase",
+      "arabic": "ما عندي وقت",
+      "bangla": "আমার সময় নেই",
+      "english": "I don't have time",
+      "bn_transliteration": "মা ইনদি ওয়াগত",
+      "en_transliteration": "mā ʿindi wagt",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l4-07",
+      "type": "phrase",
+      "arabic": "فيه؟",
+      "bangla": "আছে কি?",
+      "english": "Is there any? Do you have it?",
+      "bn_transliteration": "ফি?",
+      "en_transliteration": "fīh?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "দোকানে জিজ্ঞেস করার সহজ উপায়: 'ফি খুবয?' (রুটি আছে?)।",
+      "note_en": "An easy way to ask in a shop: fīh khubz? (is there bread?)."
+    },
+    {
+      "id": "sp-l4-08",
+      "type": "phrase",
+      "arabic": "فيه خبز؟",
+      "bangla": "রুটি আছে?",
+      "english": "Is there bread?",
+      "bn_transliteration": "ফি খুবয?",
+      "en_transliteration": "fīh khubz?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l4-09",
+      "type": "phrase",
+      "arabic": "فيه مشكلة",
+      "bangla": "একটা সমস্যা আছে",
+      "english": "There's a problem",
+      "bn_transliteration": "ফি মুশকিলা",
+      "en_transliteration": "fīh mushkila",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l4-10",
+      "type": "phrase",
+      "arabic": "ما فيه مشكلة",
+      "bangla": "কোনো সমস্যা নেই",
+      "english": "No problem",
+      "bn_transliteration": "মা ফি মুশকিলা",
+      "en_transliteration": "mā fīh mushkila",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-01",
+      "type": "word",
+      "arabic": "ممكن؟",
+      "bangla": "সম্ভব? / পারি কি?",
+      "english": "Is it possible? May I?",
+      "bn_transliteration": "মুমকিন?",
+      "en_transliteration": "mumkin?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "যেকোনো অনুরোধ ভদ্র করে। মুমকিন + কাজ।",
+      "note_en": "Makes any request polite: mumkin + a verb."
+    },
+    {
+      "id": "sp-l5-02",
+      "type": "phrase",
+      "arabic": "ممكن تساعدني؟",
+      "bangla": "আমাকে সাহায্য করতে পারবেন?",
+      "english": "Can you help me?",
+      "bn_transliteration": "মুমকিন তিসাইদনি?",
+      "en_transliteration": "mumkin tsāʿidni?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-03",
+      "type": "phrase",
+      "arabic": "ممكن أسأل؟",
+      "bangla": "একটা কথা জিজ্ঞেস করতে পারি?",
+      "english": "May I ask something?",
+      "bn_transliteration": "মুমকিন আসআল?",
+      "en_transliteration": "mumkin asʾal?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-04",
+      "type": "phrase",
+      "arabic": "ممكن تعيد؟",
+      "bangla": "আবার বলবেন?",
+      "english": "Can you say it again?",
+      "bn_transliteration": "মুমকিন তিঈদ?",
+      "en_transliteration": "mumkin tʿīd?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-05",
+      "type": "phrase",
+      "arabic": "ممكن تكتبه؟",
+      "bangla": "লিখে দিতে পারবেন?",
+      "english": "Can you write it down?",
+      "bn_transliteration": "মুমকিন তিকতিবাহ?",
+      "en_transliteration": "mumkin tiktibah?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-06",
+      "type": "word",
+      "arabic": "أقدر",
+      "bangla": "আমি পারব",
+      "english": "I can",
+      "bn_transliteration": "আগদার",
+      "en_transliteration": "agdar",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-07",
+      "type": "phrase",
+      "arabic": "ما أقدر",
+      "bangla": "আমি পারব না",
+      "english": "I can't",
+      "bn_transliteration": "মা আগদার",
+      "en_transliteration": "mā agdar",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-08",
+      "type": "phrase",
+      "arabic": "أقدر أدخل؟",
+      "bangla": "ভেতরে আসতে পারি?",
+      "english": "Can I come in?",
+      "bn_transliteration": "আগদার আদখুল?",
+      "en_transliteration": "agdar adkhul?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-09",
+      "type": "phrase",
+      "arabic": "ما أقدر أجي بكرة",
+      "bangla": "আমি কাল আসতে পারব না",
+      "english": "I can't come tomorrow",
+      "bn_transliteration": "মা আগদার আজি বুকরা",
+      "en_transliteration": "mā agdar aji bukra",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l5-10",
+      "type": "phrase",
+      "arabic": "تقدر تجي الحين؟",
+      "bangla": "এখন আসতে পারবেন?",
+      "english": "Can you come now?",
+      "bn_transliteration": "তাগদার তিজি আল-হীন?",
+      "en_transliteration": "tagdar tiji l-ḥīn?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-01",
+      "type": "word",
+      "arabic": "لازم",
+      "bangla": "করতেই হবে",
+      "english": "Must, have to",
+      "bn_transliteration": "লাযিম",
+      "en_transliteration": "lāzim",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-02",
+      "type": "phrase",
+      "arabic": "لازم أروح",
+      "bangla": "আমাকে যেতেই হবে",
+      "english": "I have to go",
+      "bn_transliteration": "লাযিম আরূহ",
+      "en_transliteration": "lāzim arūḥ",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-03",
+      "type": "phrase",
+      "arabic": "لازم أشتغل بكرة",
+      "bangla": "কাল আমাকে কাজ করতে হবে",
+      "english": "I have to work tomorrow",
+      "bn_transliteration": "লাযিম আশতাগিল বুকরা",
+      "en_transliteration": "lāzim ashtaghil bukra",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-04",
+      "type": "phrase",
+      "arabic": "لازم تجدد الإقامة",
+      "bangla": "আপনাকে ইকামা নবায়ন করতে হবে",
+      "english": "You must renew the iqama",
+      "bn_transliteration": "লাযিম তিজাদ্দিদ আল-ইগামা",
+      "en_transliteration": "lāzim tjaddid al-igāma",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-05",
+      "type": "phrase",
+      "arabic": "مو لازم",
+      "bangla": "দরকার নেই",
+      "english": "No need",
+      "bn_transliteration": "মু লাযিম",
+      "en_transliteration": "mū lāzim",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-06",
+      "type": "word",
+      "arabic": "أحتاج",
+      "bangla": "আমার দরকার",
+      "english": "I need",
+      "bn_transliteration": "আহতাজ",
+      "en_transliteration": "aḥtāj",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-07",
+      "type": "phrase",
+      "arabic": "أحتاج مساعدة",
+      "bangla": "আমার সাহায্য দরকার",
+      "english": "I need help",
+      "bn_transliteration": "আহতাজ মুসাআদা",
+      "en_transliteration": "aḥtāj musāʿada",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-08",
+      "type": "phrase",
+      "arabic": "أحتاج دكتور",
+      "bangla": "আমার ডাক্তার দরকার",
+      "english": "I need a doctor",
+      "bn_transliteration": "আহতাজ দুকতূর",
+      "en_transliteration": "aḥtāj duktūr",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l6-09",
+      "type": "phrase",
+      "arabic": "خلني أشوف",
+      "bangla": "আমাকে দেখতে দিন",
+      "english": "Let me see",
+      "bn_transliteration": "খাল্লিনি আশূফ",
+      "en_transliteration": "khallni ashūf",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "খাল্লিনি + কাজ = আমাকে ... করতে দিন।",
+      "note_en": "khallni + a verb = let me ..."
+    },
+    {
+      "id": "sp-l6-10",
+      "type": "phrase",
+      "arabic": "خلني أروح",
+      "bangla": "আমাকে যেতে দিন",
+      "english": "Let me go",
+      "bn_transliteration": "খাল্লিনি আরূহ",
+      "en_transliteration": "khallni arūḥ",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l7-01",
+      "type": "word",
+      "arabic": "مو",
+      "bangla": "না (নয়)",
+      "english": "Not",
+      "bn_transliteration": "মু",
+      "en_transliteration": "mū",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "'মু' বসে নাম বা অবস্থার আগে: মু যেইন (ভালো না)। কাজের আগে 'মা': মা আরিফ (জানি না)।",
+      "note_en": "mū goes before a noun or description: mū zēn (not good). Before a verb use mā: mā aʿrif (I don't know)."
+    },
+    {
+      "id": "sp-l7-02",
+      "type": "phrase",
+      "arabic": "مو زين",
+      "bangla": "ভালো না",
+      "english": "Not good",
+      "bn_transliteration": "মু যেইন",
+      "en_transliteration": "mū zēn",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l7-03",
+      "type": "phrase",
+      "arabic": "مو كثير",
+      "bangla": "বেশি না",
+      "english": "Not much",
+      "bn_transliteration": "মু কাসীর",
+      "en_transliteration": "mū kathīr",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l7-04",
+      "type": "phrase",
+      "arabic": "هذا مو حقي",
+      "bangla": "এটা আমার না",
+      "english": "This isn't mine",
+      "bn_transliteration": "হাদা মু হাগ্গি",
+      "en_transliteration": "hādha mū ḥaggi",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "'হাগ্গি' মানে 'আমার'। হাগ্গাক = আপনার।",
+      "note_en": "ḥaggi means 'mine'. ḥaggak = yours."
+    },
+    {
+      "id": "sp-l7-05",
+      "type": "phrase",
+      "arabic": "مو موجود",
+      "bangla": "নেই",
+      "english": "Not available",
+      "bn_transliteration": "মু মাওজূদ",
+      "en_transliteration": "mū mawjūd",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l7-06",
+      "type": "phrase",
+      "arabic": "ما أعرف",
+      "bangla": "জানি না",
+      "english": "I don't know",
+      "bn_transliteration": "মা আরিফ",
+      "en_transliteration": "mā aʿrif",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l7-07",
+      "type": "phrase",
+      "arabic": "ما شفته",
+      "bangla": "আমি ওটা দেখিনি",
+      "english": "I didn't see it",
+      "bn_transliteration": "মা শিফতাহ",
+      "en_transliteration": "mā shiftah",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l7-08",
+      "type": "phrase",
+      "arabic": "ما سويت شي",
+      "bangla": "আমি কিছু করিনি",
+      "english": "I didn't do anything",
+      "bn_transliteration": "মা সাওয়েইত শাই",
+      "en_transliteration": "mā sawwēt shay",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l7-09",
+      "type": "phrase",
+      "arabic": "لا تروح",
+      "bangla": "যেও না",
+      "english": "Don't go",
+      "bn_transliteration": "লা তিরূহ",
+      "en_transliteration": "lā trūḥ",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "নিষেধ করতে 'লা': লা তিরূহ (যেও না), লা তিনসা (ভুলো না)।",
+      "note_en": "To say 'don't', use lā: lā trūḥ (don't go), lā tinsa (don't forget)."
+    },
+    {
+      "id": "sp-l7-10",
+      "type": "phrase",
+      "arabic": "لا تنسى",
+      "bangla": "ভুলো না",
+      "english": "Don't forget",
+      "bn_transliteration": "লা তিনসা",
+      "en_transliteration": "lā tinsa",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-01",
+      "type": "word",
+      "arabic": "إيش؟",
+      "bangla": "কী?",
+      "english": "What?",
+      "bn_transliteration": "এশ?",
+      "en_transliteration": "ēsh?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "সারা সৌদিতে বোঝে। রিয়াদে 'ওশ'-ও খুব শুনবেন — একই মানে।",
+      "note_en": "Understood all over Saudi. In Riyadh you'll also hear wesh, with the same meaning."
+    },
+    {
+      "id": "sp-l8-02",
+      "type": "phrase",
+      "arabic": "إيش هذا؟",
+      "bangla": "এটা কী?",
+      "english": "What is this?",
+      "bn_transliteration": "এশ হাদা?",
+      "en_transliteration": "ēsh hādha?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-03",
+      "type": "phrase",
+      "arabic": "إيش اسمك؟",
+      "bangla": "আপনার নাম কী?",
+      "english": "What's your name?",
+      "bn_transliteration": "এশ ইসমাক?",
+      "en_transliteration": "ēsh ismak?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-04",
+      "type": "word",
+      "arabic": "مين؟",
+      "bangla": "কে?",
+      "english": "Who?",
+      "bn_transliteration": "মীন?",
+      "en_transliteration": "mīn?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-05",
+      "type": "phrase",
+      "arabic": "مين هذا؟",
+      "bangla": "ইনি কে?",
+      "english": "Who is this?",
+      "bn_transliteration": "মীন হাদা?",
+      "en_transliteration": "mīn hādha?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-06",
+      "type": "word",
+      "arabic": "ليش؟",
+      "bangla": "কেন?",
+      "english": "Why?",
+      "bn_transliteration": "লেইশ?",
+      "en_transliteration": "lēsh?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-07",
+      "type": "phrase",
+      "arabic": "ليش تأخرت؟",
+      "bangla": "দেরি করলে কেন?",
+      "english": "Why are you late?",
+      "bn_transliteration": "লেইশ তাআখখারত?",
+      "en_transliteration": "lēsh taʾakhkhart?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-08",
+      "type": "word",
+      "arabic": "كيف؟",
+      "bangla": "কীভাবে?",
+      "english": "How?",
+      "bn_transliteration": "কেইফ?",
+      "en_transliteration": "kēf?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-09",
+      "type": "phrase",
+      "arabic": "كيف أروح؟",
+      "bangla": "কীভাবে যাব?",
+      "english": "How do I get there?",
+      "bn_transliteration": "কেইফ আরূহ?",
+      "en_transliteration": "kēf arūḥ?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-10",
+      "type": "word",
+      "arabic": "متى؟",
+      "bangla": "কখন?",
+      "english": "When?",
+      "bn_transliteration": "মাতা?",
+      "en_transliteration": "mata?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-11",
+      "type": "phrase",
+      "arabic": "متى تخلص؟",
+      "bangla": "কখন শেষ করবে?",
+      "english": "When will you finish?",
+      "bn_transliteration": "মাতা তিখাল্লিস?",
+      "en_transliteration": "mata tkhalliṣ?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l8-12",
+      "type": "phrase",
+      "arabic": "أي واحد؟",
+      "bangla": "কোনটা?",
+      "english": "Which one?",
+      "bn_transliteration": "আই ওয়াহিদ?",
+      "en_transliteration": "ay wāḥid?",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l9-01",
+      "type": "phrase",
+      "arabic": "شاهي وخبز",
+      "bangla": "চা আর রুটি",
+      "english": "Tea and bread",
+      "bn_transliteration": "শাহি ও খুবয",
+      "en_transliteration": "shāhi w-khubz",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "'ও' (و) মানে 'আর'; পরের শব্দের সাথে লেগে যায়।",
+      "note_en": "w- means 'and' and joins onto the next word."
+    },
+    {
+      "id": "sp-l9-02",
+      "type": "phrase",
+      "arabic": "شاهي ولا قهوة؟",
+      "bangla": "চা না কফি?",
+      "english": "Tea or coffee?",
+      "bn_transliteration": "শাহি ওয়াল্লা গাহওয়া?",
+      "en_transliteration": "shāhi walla gahwa?",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "প্রশ্নে 'অথবা' বলতে 'ওয়াল্লা'।",
+      "note_en": "In a question, 'or' is walla."
+    },
+    {
+      "id": "sp-l9-03",
+      "type": "phrase",
+      "arabic": "أبغى أروح بس ما عندي وقت",
+      "bangla": "যেতে চাই, কিন্তু সময় নেই",
+      "english": "I want to go, but I don't have time",
+      "bn_transliteration": "আবগা আরূহ বাস মা ইনদি ওয়াগত",
+      "en_transliteration": "abgha arūḥ bass mā ʿindi wagt",
+      "category_ids": [
+        "patterns"
+      ],
+      "note_bn": "'বাস' মানে 'কিন্তু', আবার 'শুধু' বা 'ব্যস'।",
+      "note_en": "bass means 'but', and also 'only' or 'that's enough'."
+    },
+    {
+      "id": "sp-l9-04",
+      "type": "word",
+      "arabic": "عشان",
+      "bangla": "কারণ / যাতে",
+      "english": "Because, so that",
+      "bn_transliteration": "আশান",
+      "en_transliteration": "ʿashān",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l9-05",
+      "type": "phrase",
+      "arabic": "ما جيت عشان كنت تعبان",
+      "bangla": "অসুস্থ ছিলাম বলে আসিনি",
+      "english": "I didn't come because I was sick",
+      "bn_transliteration": "মা জীত আশান কুনত তাবান",
+      "en_transliteration": "mā jīt ʿashān kunt taʿbān",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l9-06",
+      "type": "word",
+      "arabic": "إذا",
+      "bangla": "যদি",
+      "english": "If",
+      "bn_transliteration": "ইযা",
+      "en_transliteration": "idha",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l9-07",
+      "type": "phrase",
+      "arabic": "إذا تبغى",
+      "bangla": "আপনি চাইলে",
+      "english": "If you want",
+      "bn_transliteration": "ইযা তাবগা",
+      "en_transliteration": "idha tabgha",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l9-08",
+      "type": "phrase",
+      "arabic": "إذا خلصت أتصل عليك",
+      "bangla": "শেষ হলে আপনাকে ফোন করব",
+      "english": "When I finish, I'll call you",
+      "bn_transliteration": "ইযা খাল্লাসত আত্তাসিল আলেইক",
+      "en_transliteration": "idha khallaṣt attaṣil ʿalēk",
+      "category_ids": [
+        "patterns"
+      ]
+    },
+    {
+      "id": "sp-l9-09",
+      "type": "word",
+      "arabic": "يعني",
+      "bangla": "মানে...",
+      "english": "I mean, like...",
+      "bn_transliteration": "ইয়ানি",
+      "en_transliteration": "yaʿni",
+      "category_ids": [
+        "patterns"
+      ]
+    }
+  ],
+  "course": {
+    "id": "sentence-patterns",
+    "title_bn": "নিজে বাক্য বানান",
+    "title_en": "Make your own sentences",
+    "description_bn": "কয়েকটা ছাঁচ শিখুন — আবগা (চাই), ওয়েন (কোথায়), কাম (কত), ইনদাক (আছে?), মুমকিন (পারি কি?) — তারপর নিজের শব্দ বসিয়ে হাজারো বাক্য বলুন।",
+    "description_en": "Learn a few sentence frames, like abgha (I want), wēn (where), kam (how much), ʿindak (do you have?) and mumkin (can I?), then swap in your own words to say thousands of things.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "patterns-1",
+        "title_bn": "পাঠ ১: আবগা ___ (আমি চাই)",
+        "title_en": "Lesson 1: abgha ___ (I want)",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l1-01",
+          "sp-l1-02",
+          "sp-l1-03",
+          "sp-l1-04",
+          "sp-l1-05",
+          "sp-l1-06",
+          "sp-l1-07",
+          "sp-l1-08",
+          "sp-l1-09",
+          "sp-l1-10",
+          "sp-l1-11",
+          "sp-l1-12"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "patterns-2",
+        "title_bn": "পাঠ ২: ওয়েন ___? (কোথায়?)",
+        "title_en": "Lesson 2: wēn ___? (Where is?)",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l2-01",
+          "sp-l2-02",
+          "sp-l2-03",
+          "sp-l2-04",
+          "sp-l2-05",
+          "sp-l2-06",
+          "sp-l2-07",
+          "sp-l2-08",
+          "sp-l2-09",
+          "sp-l2-10"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "patterns-3",
+        "title_bn": "পাঠ ৩: কাম ___? (কত?)",
+        "title_en": "Lesson 3: kam ___? (How much, how many?)",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l3-01",
+          "sp-l3-02",
+          "sp-l3-03",
+          "sp-l3-04",
+          "sp-l3-05",
+          "sp-l3-06",
+          "sp-l3-07",
+          "sp-l3-08",
+          "sp-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "patterns-4",
+        "title_bn": "পাঠ ৪: ইনদাক ___? আর ফি ___? (আছে?)",
+        "title_en": "Lesson 4: ʿindak ___? and fīh ___? (Do you have?)",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l4-01",
+          "sp-l4-02",
+          "sp-l4-03",
+          "sp-l4-04",
+          "sp-l4-05",
+          "sp-l4-06",
+          "sp-l4-07",
+          "sp-l4-08",
+          "sp-l4-09",
+          "sp-l4-10"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "patterns-5",
+        "title_bn": "পাঠ ৫: মুমকিন ___? আর আগদার (পারি কি?)",
+        "title_en": "Lesson 5: mumkin ___? and agdar (Can I? Can you?)",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l5-01",
+          "sp-l5-02",
+          "sp-l5-03",
+          "sp-l5-04",
+          "sp-l5-05",
+          "sp-l5-06",
+          "sp-l5-07",
+          "sp-l5-08",
+          "sp-l5-09",
+          "sp-l5-10"
+        ],
+        "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "patterns-6",
+        "title_bn": "পাঠ ৬: লাযিম, আহতাজ, খাল্লিনি",
+        "title_en": "Lesson 6: lāzim, aḥtāj, khallni (must, need, let me)",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l6-01",
+          "sp-l6-02",
+          "sp-l6-03",
+          "sp-l6-04",
+          "sp-l6-05",
+          "sp-l6-06",
+          "sp-l6-07",
+          "sp-l6-08",
+          "sp-l6-09",
+          "sp-l6-10"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "patterns-7",
+        "title_bn": "পাঠ ৭: 'না' বলা: মা, মু, লা",
+        "title_en": "Lesson 7: Saying 'not': mā, mū, lā",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l7-01",
+          "sp-l7-02",
+          "sp-l7-03",
+          "sp-l7-04",
+          "sp-l7-05",
+          "sp-l7-06",
+          "sp-l7-07",
+          "sp-l7-08",
+          "sp-l7-09",
+          "sp-l7-10"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "patterns-8",
+        "title_bn": "পাঠ ৮: প্রশ্নের শব্দ",
+        "title_en": "Lesson 8: Question words",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l8-01",
+          "sp-l8-02",
+          "sp-l8-03",
+          "sp-l8-04",
+          "sp-l8-05",
+          "sp-l8-06",
+          "sp-l8-07",
+          "sp-l8-08",
+          "sp-l8-09",
+          "sp-l8-10",
+          "sp-l8-11",
+          "sp-l8-12"
+        ],
+        "order": 80,
+        "is_free": true
+      },
+      {
+        "id": "patterns-9",
+        "title_bn": "পাঠ ৯: বাক্য জোড়া লাগানো",
+        "title_en": "Lesson 9: Joining sentences",
+        "category_id": "patterns",
+        "item_ids": [
+          "sp-l9-01",
+          "sp-l9-02",
+          "sp-l9-03",
+          "sp-l9-04",
+          "sp-l9-05",
+          "sp-l9-06",
+          "sp-l9-07",
+          "sp-l9-08",
+          "sp-l9-09"
+        ],
+        "order": 90,
+        "is_free": true
+      }
+    ]
+  }
+}

@@ -35,6 +35,8 @@ CATEGORIES = {c[0]: c for c in [
     ("optical", "Optical shop", "চশমার দোকান", 225),
     ("letters", "Arabic letters", "আরবি অক্ষর", 230),
     ("signs", "Signs and menus", "সাইন ও মেনু", 240),
+    ("dates", "Days and dates", "বার, মাস ও তারিখ", 95),
+    ("patterns", "Sentence patterns", "বাক্যের ছাঁচ", 250),
 ]}
 
 
