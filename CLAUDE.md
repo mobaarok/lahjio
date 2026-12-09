@@ -69,6 +69,16 @@ Agreed roadmap, in order. Ask the owner which step to start; they decide each se
 5. **Hindi and Urdu lessons:** the interfaces exist; add Hindi/Urdu fields to items and follow the steps in `src/i18n/locales.js`.
 6. **Phase 6, business:** free and paid tiers (planned: Survival and Read Arabic lesson 1 free, the rest paid; the "Free course" tick exists but isn't enforced yet). Payments must update `users.plan` from a secure server (Cloud Functions), never the browser, and paid content needs its own protected documents. Later, a React Native app reusing the same Firebase data.
 
+### Course ideas (planned 2026-12-09, not built)
+
+The 36 courses cover places and situations; the main gap is building your own sentences and holding a conversation. The owner picks what to build; suggested order: 1–4, then 8, 13 and 10, 23, 24.
+
+- **A. Speaking skills:** (1) Everyday verbs: the 50–80 most-used verbs for I/you/he/she/we/they; (2) Talking about the past; (3) Plans and the future; (4) Telling a story: then, because, when, so, but; (5) Describing people and things, comparisons; (6) Opinions, agreeing and arguing politely; (7) Feelings and comforting a friend; (8) Talking to a man, a woman or a group (انت / انتي / انتو)
+- **B. Social life with Saudis:** (9) Hospitality and the majlis; (10) Life events: congratulations and condolences (عظم الله أجرك), visiting the sick; (11) Respect and taboo; (12) Making friends and neighbours
+- **C. Life and admin:** (13) Airport and travel home; (14) Umrah and Hajj; (15) Finding or changing a job; (16) Car, licence, Najm and Muroor fines; (17) Money between people: lending, the savings circle (جمعية), debts; (18) Family visa life: school, children; (19) Apps and customer service: Noon, Amazon, STC/Mobily complaints, refunds
+- **D. Free time:** (20) Cafés and fast food; (21) Sports and fun: football, cricket, gym, desert trips, Riyadh Season
+- **E. Real Arabic:** (22) Riyadh vs Jeddah speech; (23) "Broken" Gulf Arabic (the expat pidgin) and the proper Saudi way to say it; (24) Real conversations: its own app section with beginner to advanced levels, not a course; full plan in `CONVERSATIONS-PLAN.md` (replaces the old `dialogue` field idea); (25) Read Arabic part 2: Absher and bank SMS, WhatsApp, labels, signs
+
 ## Stack
 
 - React 19 + Vite 8, plain JavaScript (no TypeScript)

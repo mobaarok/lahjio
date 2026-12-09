@@ -1,0 +1,184 @@
+# Real conversations: plan
+
+Status: plan for the owner to review (2026-12-09). Nothing is built yet.
+
+## 1. The idea
+
+Courses teach words and phrases one at a time. **Conversations** show them in use:
+two people talking in a real situation (a shop, a taxi, the boss), from beginner
+to advanced. It is its own section of the app, not a course.
+
+Every conversation says which courses it builds on ("Best after: Survival Arabic,
+Daily Life Arabic"). That is a **suggestion, not a lock**: a learner who has a
+doctor's appointment tomorrow can open the hospital conversation today.
+
+## 2. Levels
+
+| Level | Length | Speed | Language |
+|---|---|---|---|
+| **Beginner** | 4–6 short lines | Slow, clear | Words from Survival, Daily Life, Numbers; present tense; fixed phrases |
+| **Intermediate** | 8–12 lines | Normal | Past and future tense, linking words (because, then, when), a little slang |
+| **Advanced** | 12+ lines | Natural Saudi speed | Slang, fast speech, interruptions, jokes, polite refusals |
+
+Rule for writing: a beginner conversation uses **only** words that are already
+items in the courses it recommends (so learners can study every word first).
+Intermediate and advanced may add new words; each new word becomes an item too.
+
+## 3. What the learner sees
+
+### Conversations page (`/#/conversations`)
+- Three groups: Beginner, Intermediate, Advanced.
+- Each card: title, the scene in one line ("You buy a SIM card at a mobile shop"),
+  number of lines, and a done tick with the best score.
+- A small line under the title: **"You know 18 of 24 words"**, worked out from the
+  learner's saved progress (an item counts as known once its box is 1 or higher).
+  Guests see "Best after: ..." instead.
+
+### One conversation (`/#/conversations/:id`): three steps
+1. **Listen.** The conversation plays line by line, as chat bubbles (speaker A on
+   the left, speaker B on the right). Text is hidden at first, with only the speaker's
+   name and a play button on each bubble. Button: "Show the words".
+2. **Read.** Each bubble shows the pronunciation big and the Arabic small (like
+   lessons), with the meaning underneath. Tap a word that is an item to see its
+   card (meaning, audio, Good to know). Lines can have their own "Good to know" note
+   ("Saudis answer the phone with 'hala'").
+3. **Your turn (role-play).** The learner plays one side (usually the customer or
+   the worker). The other side's lines play by themselves; at each of the learner's
+   lines they answer:
+   - **Beginner:** pick the right reply from 3 choices.
+   - **Intermediate and up:** build the reply from word tiles. This reuses the
+     existing "Build your reply" screen (`ReplyBuilder.jsx`, `src/lib/reply.js`).
+   After answering, the right line plays with its audio.
+
+Results screen like lessons: score, XP, "Practise again", "Next conversation",
+and buttons to the recommended courses.
+
+### Where it lives in the menu (owner to choose)
+The phone tab bar already has 5 tabs (Home, Courses, Words, Practice, Profile).
+Options:
+- **A (recommended):** add "Conversations" to the desktop navbar, and on phones put
+  it at the top of the **Practice** page next to flashcards (no new tab).
+- **B:** replace "Words" in the phone tab bar with "Conversations" (Words stays
+  reachable from Home and the navbar).
+- **C:** a sixth tab (tight on small phones).
+
+Links into the section from other places:
+- At the end of a lesson: "Practise this in a conversation" when a conversation
+  recommends that course.
+- On the dashboard: "Today's conversation" next to the word of the day (later).
+
+## 4. Data (Firestore)
+
+A new top-level collection, separate from courses. One document holds the whole
+conversation (they are small, so one read loads everything).
+
+```
+conversations/{conversationId}
+  title_bn, title_en             "SIM কার্ড কেনা" / "Buying a SIM card"
+  scene_bn, scene_en             the situation in one line
+  level                          beginner | intermediate | advanced
+  order                          sort order inside its level
+  status                         draft | published | archived
+  languages                      ["bn", "en"] (like courses)
+  is_free                        true for now (Phase 6 decides)
+  recommended_course_ids         ["survival-7-days", "daily-life-arabic"]
+  learner_speaker                "b" (the side the learner plays)
+  speakers: [
+    { id: "a", name_bn, name_en, role_bn, role_en, voice: "male" | "female" },
+    { id: "b", ... }
+  ]
+  lines: [
+    {
+      id: "l1",                  stable key, never changed
+      speaker: "a",
+      arabic, bn_transliteration, en_transliteration, bangla, english,
+      item_ids: ["dl-l7-01"],    items used in this line (for "you know X of Y" and tap-to-see)
+      audio: "audio/conv/<conversationId>-l1.mp3",
+      note_bn, note_en,          optional Good to know
+      wrong_bn: [...], wrong_en: [...]   only on the learner's lines: wrong choices
+                                         (beginner) or extra tiles (intermediate+)
+    }
+  ]
+
+users/{uid}/conversation_progress/{conversationId}
+  status (done), best_score, last_played_at
+```
+
+Notes:
+- Field names use snake_case and the same names as items (`arabic`, `bangla`,
+  `bn_transliteration`...), so screens and the Android app can share display code.
+- This **replaces** the old plan of a `dialogue` field on lessons.
+- Only published conversations reach learners; the rules must require
+  `status == "published"`, like items and courses.
+- Firestore rules need two new blocks (`conversations`, `conversation_progress`).
+  Publishing the rules needs the owner's OK.
+- The content cache (`src/lib/content.js`) also loads published conversations,
+  so the cache and `meta/content.version` keep working as they do now.
+- **Android app:** this is a new collection, so nothing existing changes. The
+  owner should agree the shape before the Android app reads it.
+
+## 5. Audio
+
+- One file per line: `public/audio/conv/<conversationId>-<lineId>.mp3`, deployed
+  with the site like item audio.
+- Two voices per conversation (male and female, set on each speaker), so learners
+  hear who is talking. ElevenLabs (`scripts/make-audio.mjs` would get a
+  `--conversations` option) or real recordings by Saudi speakers.
+- Without a file, the app falls back to the phone's Arabic voice (one voice only).
+  It works, but this section is much weaker without real audio, so audio should be
+  ready before a conversation is published.
+
+## 6. Admin
+
+- **Content pack import** (first version): a JSON file in `content-packs/`
+  (`conversations-beginner-1.json`) with a `conversations` list, loaded in Admin >
+  Import like course packs. It adds conversations as drafts and checks that every
+  `item_id` and `recommended_course_id` exists.
+- **Admin > Conversations**: a list with level, status and line count, and a
+  "Publish" button. A full line editor comes later; until then, fixes go into the
+  pack and a "replace draft" import.
+- Written by a Python script in `scripts/content-packs/` like the courses, so the
+  local copy stays right.
+
+## 7. The first 10 conversations (beginner)
+
+| # | Conversation | Learner plays | Best after |
+|---|---|---|---|
+| 1 | Meeting a new coworker | Worker | Survival (days 1–2) |
+| 2 | "Sorry, say it again": a customer speaks too fast | Worker | Survival (day 3) |
+| 3 | Buying from the baqala: "how much?" | Customer | Survival (day 6), Daily Life (groceries) |
+| 4 | Taking an Uber to Batha | Passenger | Daily Life (taxi), Getting around |
+| 5 | Ordering at a restaurant | Customer | Daily Life (restaurant) |
+| 6 | At the pharmacy with a headache | Customer | Daily Life (pharmacy), Hospital |
+| 7 | Buying a SIM card | Customer | Daily Life (SIM and phone) |
+| 8 | Sending money home | Customer | Daily Life (bank), Sending money |
+| 9 | Asking the way to the mosque | Person asking | Survival (day 7), Getting around |
+| 10 | The boss gives today's jobs | Worker | Work Arabic (lessons 1–3) |
+
+Then intermediate (for example: explaining why you were late, a problem with the
+salary, the doctor's questions, a landlord who wants more rent) and advanced
+(a Saudi friend's fast slang, negotiating, a misunderstanding at a checkpoint).
+
+## 8. Steps to build (one at a time, the owner tests each)
+
+1. **Data and import:** pack format, Python script, Admin > Import support, three
+   draft conversations, tested with the emulators.
+2. **Learner pages:** conversations list and the Read step (no audio yet), menu link.
+3. **Listen and Your turn steps:** audio per line, choices and tiles, results, XP,
+   `conversation_progress`, Firestore rules (publish with the owner's OK).
+4. **"You know X of Y words"** and the links from lessons.
+5. **The first 10 beginner conversations** with audio, checked by a native speaker,
+   then published. Show them in the Phase 5 real-user test.
+6. Intermediate and advanced conversations, based on what learners use.
+
+## 9. Questions for the owner
+
+1. **Menu:** option A, B or C (section 3)?
+2. **Guests:** can visitors without an account try the first 1–2 conversations
+   (good for the landing page), or are conversations for signed-up learners only?
+3. **Free or paid (Phase 6):** are conversations part of the paid plan later?
+4. **Audio:** ElevenLabs (needs a key and a paid plan again) or real Saudi
+   recordings?
+5. **Name:** "Conversations" / "কথোপকথন", or something like "Real talk" / "আসল কথা"?
+6. **Android app:** should it show conversations too? If so, agree the data shape
+   in section 4 first.
