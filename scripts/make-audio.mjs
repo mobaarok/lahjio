@@ -14,6 +14,9 @@
 //   npm run audio -- --ids a,b,c       only these item ids
 //   npm run audio -- --all             every item
 // Add --dry to only list what would be made, without calling ElevenLabs.
+//   npm run audio -- --join <folder>   join takes made elsewhere (no API key):
+//     the folder holds <itemId>-m.mp3 (male) and <itemId>-f.mp3 (female),
+//     for example downloaded from the ElevenLabs connector in Claude.
 //
 // Items that already have a file are skipped, so a stopped run can simply be
 // started again, and the real recordings (s7-d1-01 to s7-d1-19) stay as they are.
@@ -46,13 +49,15 @@ let wantedIds = null; // null = all items
 if (args.includes("--test")) wantedIds = new Set(TEST_IDS);
 const idsIndex = args.indexOf("--ids");
 if (idsIndex !== -1) wantedIds = new Set(args[idsIndex + 1].split(","));
-if (!wantedIds && !args.includes("--all") && !args.includes("--fix")) {
+const joinIndex = args.indexOf("--join");
+const joinFolder = joinIndex === -1 ? null : path.resolve(args[joinIndex + 1]);
+if (!wantedIds && !args.includes("--all") && !args.includes("--fix") && !joinFolder) {
   console.log("Choose --test, --ids a,b,c or --all (add --dry to only list).");
   process.exit(1);
 }
 
 const apiKey = process.env.ELEVENLABS_API_KEY;
-if (!apiKey && !dryRun) {
+if (!apiKey && !dryRun && !joinFolder && !args.includes("--fix")) {
   console.log("ELEVENLABS_API_KEY is missing. Put it in .env.elevenlabs.");
   process.exit(1);
 }
@@ -85,7 +90,7 @@ for (const [arabic, idSet] of idsByArabic) {
 }
 
 const characters = jobs.reduce((sum, job) => sum + job.arabic.length * 2, 0);
-console.log(`${jobs.length} texts to make (${jobs.reduce((s, j) => s + j.ids.length, 0)} files), about ${characters} characters.`);
+if (!joinFolder) console.log(`${jobs.length} texts to make (${jobs.reduce((s, j) => s + j.ids.length, 0)} files), about ${characters} characters.`);
 if (dryRun) {
   for (const job of jobs) console.log(`  ${job.ids.join(", ")}  ${job.arabic}`);
   process.exit(0);
@@ -221,6 +226,31 @@ if (args.includes("--fix")) {
     fixed++;
   }
   console.log(`Fixed ${fixed} files.`);
+  process.exit(0);
+}
+
+// --join: joins male and female takes that were made outside this script
+// (the ElevenLabs connector). Items that already have a file are skipped.
+if (joinFolder) {
+  let joined = 0;
+  for (const name of readdirSync(joinFolder).filter((n) => n.endsWith("-m.mp3"))) {
+    const id = name.slice(0, -"-m.mp3".length);
+    const femalePath = path.join(joinFolder, `${id}-f.mp3`);
+    if (!existsSync(femalePath)) {
+      console.log(`  ${id}: no female take, skipped`);
+      continue;
+    }
+    if (existsSync(fileFor(id))) {
+      console.log(`  ${id}: already has a file, skipped`);
+      continue;
+    }
+    const male = soundFrames(readFileSync(path.join(joinFolder, name)));
+    const female = soundFrames(readFileSync(femalePath));
+    writeFileSync(fileFor(id), joinVoices(male, female));
+    joined++;
+    console.log(`  ${id}: joined`);
+  }
+  console.log(`Joined ${joined} files.`);
   process.exit(0);
 }
 
