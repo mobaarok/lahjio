@@ -1,0 +1,634 @@
+{
+  "name": "Ramadan, Eid and mosque",
+  "categories": [
+    {
+      "id": "religion",
+      "name_en": "Ramadan, Eid and mosque",
+      "name_bn": "রমজান, ঈদ ও মসজিদ",
+      "order": 270
+    }
+  ],
+  "items": [
+    {
+      "id": "re-l1-01",
+      "type": "phrase",
+      "arabic": "رمضان كريم",
+      "bangla": "রমজান কারীম (রমজানের শুভেচ্ছা)",
+      "english": "Ramadan Kareem (happy Ramadan)",
+      "bn_transliteration": "রামাদান কারীম",
+      "en_transliteration": "ramaḍān karīm",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "উত্তরে বলুন 'আল্লাহু আকরাম'।",
+      "note_en": "The reply is allāhu akram."
+    },
+    {
+      "id": "re-l1-02",
+      "type": "phrase",
+      "arabic": "الله أكرم",
+      "bangla": "আল্লাহ আরো দয়ালু (উত্তর)",
+      "english": "God is more generous (reply)",
+      "bn_transliteration": "আল্লাহু আকরাম",
+      "en_transliteration": "allāhu akram",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l1-03",
+      "type": "phrase",
+      "arabic": "رمضان مبارك",
+      "bangla": "রমজান মোবারক",
+      "english": "Blessed Ramadan",
+      "bn_transliteration": "রামাদান মুবারাক",
+      "en_transliteration": "ramaḍān mubārak",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l1-04",
+      "type": "word",
+      "arabic": "صايم",
+      "bangla": "রোজাদার",
+      "english": "Fasting",
+      "bn_transliteration": "সাইম",
+      "en_transliteration": "ṣāyim",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "'আনা সাইম' = আমি রোজা আছি। নারী: সাইমা।",
+      "note_en": "ana ṣāyim = I'm fasting. A woman says ṣāyma."
+    },
+    {
+      "id": "re-l1-05",
+      "type": "phrase",
+      "arabic": "أنت صايم؟",
+      "bangla": "আপনি রোজা আছেন?",
+      "english": "Are you fasting?",
+      "bn_transliteration": "আনতা সাইম?",
+      "en_transliteration": "inta ṣāyim?",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l1-06",
+      "type": "word",
+      "arabic": "الفطور",
+      "bangla": "ইফতার",
+      "english": "Iftar (breaking the fast)",
+      "bn_transliteration": "আল-ফুতূর",
+      "en_transliteration": "al-fuṭūr",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "সৌদিতে ইফতারকে সাধারণত 'ফুতূর' বলে।",
+      "note_en": "In Saudi, iftar is usually called fuṭūr."
+    },
+    {
+      "id": "re-l1-07",
+      "type": "word",
+      "arabic": "السحور",
+      "bangla": "সেহরি",
+      "english": "Suhoor (the meal before dawn)",
+      "bn_transliteration": "আস-সুহূর",
+      "en_transliteration": "as-suḥūr",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l1-08",
+      "type": "phrase",
+      "arabic": "متى الأذان؟",
+      "bangla": "আযান কখন?",
+      "english": "When is the call to prayer?",
+      "bn_transliteration": "মাতা আল-আযান?",
+      "en_transliteration": "mata al-adhān?",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l1-09",
+      "type": "phrase",
+      "arabic": "تفضل افطر معنا",
+      "bangla": "আমাদের সাথে ইফতার করুন",
+      "english": "Please break your fast with us",
+      "bn_transliteration": "তাফাদ্দাল ইফতির মাআনা",
+      "en_transliteration": "tfaḍḍal ifṭir maʿana",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l1-10",
+      "type": "phrase",
+      "arabic": "دوام رمضان",
+      "bangla": "রমজানের ডিউটির সময়",
+      "english": "Ramadan working hours",
+      "bn_transliteration": "দাওয়াম রামাদান",
+      "en_transliteration": "dawām ramaḍān",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "রমজানে কাজের সময় সাধারণত কম থাকে।",
+      "note_en": "Working hours are usually shorter in Ramadan."
+    },
+    {
+      "id": "re-l1-11",
+      "type": "phrase",
+      "arabic": "تقبل الله",
+      "bangla": "আল্লাহ কবুল করুন",
+      "english": "May God accept it",
+      "bn_transliteration": "তাগাব্বাল আল্লাহ",
+      "en_transliteration": "tagabbal allāh",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "রোজা বা নামাজের পরে একে অপরকে বলে।",
+      "note_en": "Said to each other after fasting or prayer."
+    },
+    {
+      "id": "re-l2-01",
+      "type": "phrase",
+      "arabic": "عيد مبارك",
+      "bangla": "ঈদ মোবারক",
+      "english": "Eid Mubarak",
+      "bn_transliteration": "ঈদ মুবারাক",
+      "en_transliteration": "ʿīd mubārak",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-02",
+      "type": "phrase",
+      "arabic": "عيدكم مبارك",
+      "bangla": "আপনাদের ঈদ মোবারক",
+      "english": "Happy Eid to you all",
+      "bn_transliteration": "ঈদকুম মুবারাক",
+      "en_transliteration": "ʿīdkum mubārak",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-03",
+      "type": "phrase",
+      "arabic": "كل عام وأنتم بخير",
+      "bangla": "প্রতি বছর আপনারা ভালো থাকুন",
+      "english": "May you be well every year",
+      "bn_transliteration": "কুল আম ওয়া আনতুম বিখেইর",
+      "en_transliteration": "kull ʿām w-antum bikhēr",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "ঈদ, রমজান বা যেকোনো উৎসবে বলা যায়।",
+      "note_en": "Said at Eid, Ramadan or any celebration."
+    },
+    {
+      "id": "re-l2-04",
+      "type": "phrase",
+      "arabic": "وأنت بخير",
+      "bangla": "আপনিও ভালো থাকুন (উত্তর)",
+      "english": "And you too (reply)",
+      "bn_transliteration": "ওয়া আনতা বিখেইর",
+      "en_transliteration": "w-inta bikhēr",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-05",
+      "type": "phrase",
+      "arabic": "من العايدين",
+      "bangla": "আরো অনেক ঈদ দেখুন",
+      "english": "May you see many more Eids",
+      "bn_transliteration": "মিন আল-আইদীন",
+      "en_transliteration": "min al-ʿāydīn",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-06",
+      "type": "phrase",
+      "arabic": "صلاة العيد",
+      "bangla": "ঈদের নামাজ",
+      "english": "The Eid prayer",
+      "bn_transliteration": "সালাত আল-ঈদ",
+      "en_transliteration": "ṣalāt al-ʿīd",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-07",
+      "type": "phrase",
+      "arabic": "عيد الفطر",
+      "bangla": "ঈদুল ফিতর",
+      "english": "Eid al-Fitr",
+      "bn_transliteration": "ঈদ আল-ফিতর",
+      "en_transliteration": "ʿīd al-fiṭr",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-08",
+      "type": "phrase",
+      "arabic": "عيد الأضحى",
+      "bangla": "ঈদুল আযহা",
+      "english": "Eid al-Adha",
+      "bn_transliteration": "ঈদ আল-আদহা",
+      "en_transliteration": "ʿīd al-aḍḥa",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-09",
+      "type": "word",
+      "arabic": "العيدية",
+      "bangla": "ঈদের সালামি",
+      "english": "Eid money (a gift)",
+      "bn_transliteration": "আল-ঈদিয়া",
+      "en_transliteration": "al-ʿīdiyya",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-10",
+      "type": "phrase",
+      "arabic": "إجازة العيد",
+      "bangla": "ঈদের ছুটি",
+      "english": "The Eid holiday",
+      "bn_transliteration": "ইজাযাত আল-ঈদ",
+      "en_transliteration": "ijāzat al-ʿīd",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l2-11",
+      "type": "phrase",
+      "arabic": "كم يوم إجازة العيد؟",
+      "bangla": "ঈদের ছুটি কত দিন?",
+      "english": "How many days is the Eid holiday?",
+      "bn_transliteration": "কাম ইয়োম ইজাযাত আল-ঈদ?",
+      "en_transliteration": "kam yōm ijāzat al-ʿīd?",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-01",
+      "type": "word",
+      "arabic": "الأذان",
+      "bangla": "আযান",
+      "english": "The call to prayer",
+      "bn_transliteration": "আল-আযান",
+      "en_transliteration": "al-adhān",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-02",
+      "type": "word",
+      "arabic": "الإمام",
+      "bangla": "ইমাম",
+      "english": "The imam",
+      "bn_transliteration": "আল-ইমাম",
+      "en_transliteration": "al-imām",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-03",
+      "type": "word",
+      "arabic": "الوضوء",
+      "bangla": "ওযু",
+      "english": "Ablution (wudu)",
+      "bn_transliteration": "আল-উদূ",
+      "en_transliteration": "al-wuḍūʾ",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-04",
+      "type": "phrase",
+      "arabic": "وين مكان الوضوء؟",
+      "bangla": "ওযুর জায়গা কোথায়?",
+      "english": "Where is the place for wudu?",
+      "bn_transliteration": "ওয়েন মাকান আল-উদূ?",
+      "en_transliteration": "wēn makān al-wuḍūʾ?",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-05",
+      "type": "word",
+      "arabic": "القبلة",
+      "bangla": "কিবলা",
+      "english": "The qibla",
+      "bn_transliteration": "আল-গিবলা",
+      "en_transliteration": "al-gibla",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-06",
+      "type": "phrase",
+      "arabic": "قامت الصلاة",
+      "bangla": "জামাত শুরু হয়েছে",
+      "english": "The prayer has started",
+      "bn_transliteration": "গামাত আস-সালাহ",
+      "en_transliteration": "gāmat aṣ-ṣalāh",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-07",
+      "type": "phrase",
+      "arabic": "صلاة الجمعة",
+      "bangla": "জুমার নামাজ",
+      "english": "Friday prayer",
+      "bn_transliteration": "সালাত আল-জুমআ",
+      "en_transliteration": "ṣalāt al-jumʿa",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-08",
+      "type": "word",
+      "arabic": "الخطبة",
+      "bangla": "খুতবা",
+      "english": "The sermon",
+      "bn_transliteration": "আল-খুতবা",
+      "en_transliteration": "al-khuṭba",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l3-09",
+      "type": "phrase",
+      "arabic": "استووا",
+      "bangla": "সারি সোজা করুন",
+      "english": "Straighten the rows",
+      "bn_transliteration": "ইসতাউউ",
+      "en_transliteration": "istawu",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "নামাজের আগে ইমাম বলেন। কাঁধে কাঁধ মিলিয়ে দাঁড়ান।",
+      "note_en": "The imam says it before the prayer. Stand shoulder to shoulder."
+    },
+    {
+      "id": "re-l3-10",
+      "type": "phrase",
+      "arabic": "حرماً",
+      "bangla": "হারামে নামাজ পড়ার তৌফিক হোক",
+      "english": "May you pray in the Haram",
+      "bn_transliteration": "হারামান",
+      "en_transliteration": "ḥaraman",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "নামাজের পরে পাশের লোককে বলে। উত্তর: 'জামআন'।",
+      "note_en": "Said to the person next to you after prayer. The reply is jamʿan."
+    },
+    {
+      "id": "re-l3-11",
+      "type": "phrase",
+      "arabic": "جمعاً",
+      "bangla": "আমাদের সবার (উত্তর)",
+      "english": "All of us (reply)",
+      "bn_transliteration": "জামআন",
+      "en_transliteration": "jamʿan",
+      "category_ids": [
+        "religion"
+      ]
+    },
+    {
+      "id": "re-l4-01",
+      "type": "phrase",
+      "arabic": "حياك الله",
+      "bangla": "আসুন, স্বাগতম",
+      "english": "Welcome (God greet you)",
+      "bn_transliteration": "হাইয়াক আল্লাহ",
+      "en_transliteration": "ḥayyāk allāh",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "দোকানে কাস্টমারকে স্বাগত জানাতে খুব বলে। উত্তরে: 'আল্লাহ ইহাইয়িক'।",
+      "note_en": "Very common to welcome customers. The reply is allāh yḥayyīk."
+    },
+    {
+      "id": "re-l4-02",
+      "type": "phrase",
+      "arabic": "الله يحييك",
+      "bangla": "আল্লাহ আপনাকে বাঁচিয়ে রাখুন (উত্তরে)",
+      "english": "God greet you (reply)",
+      "bn_transliteration": "আল্লাহ ইহাইয়িক",
+      "en_transliteration": "allāh yḥayyīk",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "'হাইয়াক আল্লাহ'-র উত্তর।",
+      "note_en": "The reply to ḥayyāk allāh."
+    },
+    {
+      "id": "re-l4-03",
+      "type": "phrase",
+      "arabic": "قهوة عربية",
+      "bangla": "আরবি কফি (গাহওয়া)",
+      "english": "Arabic coffee",
+      "bn_transliteration": "গাহওয়া আরাবিয়া",
+      "en_transliteration": "gahwa ʿarabiyya",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "মেহমানকে ছোট কাপে খেজুরের সাথে দেয়।",
+      "note_en": "Guests are served it in small cups with dates."
+    },
+    {
+      "id": "re-l4-04",
+      "type": "phrase",
+      "arabic": "بس، الله يعطيك العافية",
+      "bangla": "ব্যস, আল্লাহ আপনাকে সুস্থ রাখুন",
+      "english": "That's enough, thank you",
+      "bn_transliteration": "বাস, আল্লাহ ইতীক আল-আফিয়া",
+      "en_transliteration": "bass, allāh yʿṭīk al-ʿāfya",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "আর কফি না চাইলে কাপটা হাতে নিয়ে একটু নাড়িয়ে দিন — মানে 'যথেষ্ট'।",
+      "note_en": "If you don't want more coffee, give the cup a little shake: it means 'enough'."
+    },
+    {
+      "id": "re-l4-05",
+      "type": "phrase",
+      "arabic": "بسم الله",
+      "bangla": "বিসমিল্লাহ",
+      "english": "In the name of God",
+      "bn_transliteration": "বিসমিল্লাহ",
+      "en_transliteration": "bismillāh",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "খাওয়া বা কাজ শুরুর আগে বলে।",
+      "note_en": "Said before eating or starting something."
+    },
+    {
+      "id": "re-l4-06",
+      "type": "phrase",
+      "arabic": "الحمد لله على السلامة",
+      "bangla": "নিরাপদে ফিরেছেন, আলহামদুলিল্লাহ",
+      "english": "Thank God you're back safely",
+      "bn_transliteration": "আলহামদুলিল্লাহ আলাস-সালামা",
+      "en_transliteration": "al-ḥamdu lillāh ʿala s-salāma",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "কেউ সফর বা অসুখ থেকে ফিরলে বলে। উত্তর: 'আল্লাহ ইসাল্লিমাক'।",
+      "note_en": "Said when someone is back from a trip or an illness. The reply is allāh ysallmak."
+    },
+    {
+      "id": "re-l4-07",
+      "type": "phrase",
+      "arabic": "الله يسلمك",
+      "bangla": "আল্লাহ আপনাকে নিরাপদ রাখুন",
+      "english": "God keep you safe (thanks)",
+      "bn_transliteration": "আল্লাহ ইসাল্লিমাক",
+      "en_transliteration": "allāh ysallimak",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "সৌদিরা খুব বলে: কুশল জিজ্ঞেসের উত্তরে, ধন্যবাদের উত্তরে বা বিদায়ের সময়।",
+      "note_en": "Very common: as a reply when someone asks about you, thanks you or says goodbye."
+    },
+    {
+      "id": "re-l4-08",
+      "type": "phrase",
+      "arabic": "عظم الله أجركم",
+      "bangla": "আল্লাহ আপনাদের প্রতিদান বাড়িয়ে দিন (শোক জানানো)",
+      "english": "May God reward you (condolences)",
+      "bn_transliteration": "আযযাম আল্লাহ আজরাকুম",
+      "en_transliteration": "ʿaẓẓam allāh ajrakum",
+      "category_ids": [
+        "religion"
+      ],
+      "note_bn": "কেউ মারা গেলে পরিবারকে এটা বলে সান্ত্বনা দেয়।",
+      "note_en": "Said to the family when someone has died."
+    }
+  ],
+  "course": {
+    "id": "ramadan-eid-mosque",
+    "title_bn": "রমজান, ঈদ ও মসজিদ",
+    "title_en": "Ramadan, Eid and mosque",
+    "description_bn": "রমজান ও ঈদের শুভেচ্ছা আর উত্তর, ইফতারের দাওয়াত, মসজিদের কথা, আর সৌদিদের দোয়া ও রীতি।",
+    "description_en": "Ramadan and Eid greetings and their replies, iftar invitations, words at the mosque, and Saudi blessings and customs.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "ramadan-1",
+        "title_bn": "পাঠ ১: রমজান",
+        "title_en": "Lesson 1: Ramadan",
+        "category_id": "religion",
+        "item_ids": [
+          "re-l1-01",
+          "re-l1-02",
+          "re-l1-03",
+          "re-l1-04",
+          "re-l1-05",
+          "re-l1-06",
+          "re-l1-07",
+          "re-l1-08",
+          "re-l1-09",
+          "re-l1-10",
+          "re-l1-11"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "ramadan-2",
+        "title_bn": "পাঠ ২: ঈদ",
+        "title_en": "Lesson 2: Eid",
+        "category_id": "religion",
+        "item_ids": [
+          "re-l2-01",
+          "re-l2-02",
+          "re-l2-03",
+          "re-l2-04",
+          "re-l2-05",
+          "re-l2-06",
+          "re-l2-07",
+          "re-l2-08",
+          "re-l2-09",
+          "re-l2-10",
+          "re-l2-11"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "ramadan-3",
+        "title_bn": "পাঠ ৩: মসজিদে",
+        "title_en": "Lesson 3: At the mosque",
+        "category_id": "religion",
+        "item_ids": [
+          "re-l3-01",
+          "re-l3-02",
+          "re-l3-03",
+          "re-l3-04",
+          "re-l3-05",
+          "re-l3-06",
+          "re-l3-07",
+          "re-l3-08",
+          "re-l3-09",
+          "re-l3-10",
+          "re-l3-11"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "ramadan-4",
+        "title_bn": "পাঠ ৪: দোয়া ও রীতি",
+        "title_en": "Lesson 4: Blessings and customs",
+        "category_id": "religion",
+        "item_ids": [
+          "re-l4-01",
+          "re-l4-02",
+          "re-l4-03",
+          "re-l4-04",
+          "re-l4-05",
+          "re-l4-06",
+          "re-l4-07",
+          "re-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

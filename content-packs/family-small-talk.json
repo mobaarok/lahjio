@@ -1,0 +1,730 @@
+{
+  "name": "Family and small talk",
+  "categories": [
+    {
+      "id": "family",
+      "name_en": "Family and small talk",
+      "name_bn": "পরিবার ও আলাপ",
+      "order": 290
+    }
+  ],
+  "items": [
+    {
+      "id": "fs-l1-01",
+      "type": "phrase",
+      "arabic": "من وين أنت؟",
+      "bangla": "আপনি কোথা থেকে এসেছেন?",
+      "english": "Where are you from?",
+      "bn_transliteration": "মিন ওয়েন আনতা?",
+      "en_transliteration": "min wēn inta?",
+      "category_ids": [
+        "family"
+      ],
+      "note_bn": "সৌদিরা প্রথমেই প্রায় এটা জিজ্ঞেস করে।",
+      "note_en": "Saudis often ask this first."
+    },
+    {
+      "id": "fs-l1-02",
+      "type": "phrase",
+      "arabic": "أنا من بنغلاديش",
+      "bangla": "আমি বাংলাদেশ থেকে",
+      "english": "I'm from Bangladesh",
+      "bn_transliteration": "আনা মিন বাংলাদেশ",
+      "en_transliteration": "ana min banglādēsh",
+      "category_ids": [
+        "family"
+      ],
+      "note_bn": "সৌদিরা প্রায়ই জিজ্ঞেস করে 'ইনতা মিন ওয়েন?' — আপনি কোথা থেকে?",
+      "note_en": "Saudis often ask inta min wēn? — where are you from?"
+    },
+    {
+      "id": "fs-l1-03",
+      "type": "phrase",
+      "arabic": "أنا من الهند",
+      "bangla": "আমি ভারত থেকে",
+      "english": "I'm from India",
+      "bn_transliteration": "আনা মিন আল-হিন্দ",
+      "en_transliteration": "ana min al-hind",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l1-04",
+      "type": "word",
+      "arabic": "بنغالي",
+      "bangla": "বাঙালি",
+      "english": "Bengali",
+      "bn_transliteration": "বাংগালি",
+      "en_transliteration": "bangāli",
+      "category_ids": [
+        "family"
+      ],
+      "note_bn": "সৌদিরা বাংলাদেশিদের 'বাংগালি' বলে।",
+      "note_en": "Saudis call Bangladeshis bangāli."
+    },
+    {
+      "id": "fs-l1-05",
+      "type": "phrase",
+      "arabic": "إيش اسم مدينتك؟",
+      "bangla": "আপনার শহরের নাম কী?",
+      "english": "What's the name of your town?",
+      "bn_transliteration": "এশ ইসম মাদীনাতাক?",
+      "en_transliteration": "ēsh ism madīntak?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l1-06",
+      "type": "phrase",
+      "arabic": "أنا من قرية صغيرة",
+      "bangla": "আমি ছোট একটা গ্রাম থেকে",
+      "english": "I'm from a small village",
+      "bn_transliteration": "আনা মিন গারিয়া সাগীরা",
+      "en_transliteration": "ana min garya ṣaghīra",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l1-07",
+      "type": "phrase",
+      "arabic": "قريب من دكا",
+      "bangla": "ঢাকার কাছে",
+      "english": "Near Dhaka",
+      "bn_transliteration": "গারীব মিন দাকা",
+      "en_transliteration": "garīb min dakka",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l1-08",
+      "type": "phrase",
+      "arabic": "كم صار لك في السعودية؟",
+      "bangla": "সৌদিতে কত দিন হলো?",
+      "english": "How long have you been in Saudi?",
+      "bn_transliteration": "কাম সার লাক ফিস-সাউদিয়া?",
+      "en_transliteration": "kam ṣār lak fis-saʿūdiyya?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l1-09",
+      "type": "phrase",
+      "arabic": "صار لي خمس سنين",
+      "bangla": "পাঁচ বছর হলো",
+      "english": "It's been five years",
+      "bn_transliteration": "সার লি খামস সিনীন",
+      "en_transliteration": "ṣār li khams sinīn",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l1-10",
+      "type": "phrase",
+      "arabic": "تحب السعودية؟",
+      "bangla": "সৌদি ভালো লাগে?",
+      "english": "Do you like Saudi?",
+      "bn_transliteration": "তিহিব্ব আস-সাউদিয়া?",
+      "en_transliteration": "tḥibb as-saʿūdiyya?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l1-11",
+      "type": "phrase",
+      "arabic": "الحمد لله، زينة",
+      "bangla": "আলহামদুলিল্লাহ, ভালো",
+      "english": "Thank God, it's good",
+      "bn_transliteration": "আলহামদুলিল্লাহ, যেইনা",
+      "en_transliteration": "al-ḥamdu lillāh, zēna",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l2-01",
+      "type": "word",
+      "arabic": "أهلي",
+      "bangla": "আমার পরিবার",
+      "english": "My family",
+      "bn_transliteration": "আহলি",
+      "en_transliteration": "ahli",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l2-02",
+      "type": "word",
+      "arabic": "أبوي",
+      "bangla": "আমার বাবা",
+      "english": "My father",
+      "bn_transliteration": "আবূই",
+      "en_transliteration": "abūy",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l2-03",
+      "type": "word",
+      "arabic": "أمي",
+      "bangla": "আমার মা",
+      "english": "My mother",
+      "bn_transliteration": "উম্মি",
+      "en_transliteration": "ummi",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l2-04",
+      "type": "word",
+      "arabic": "زوجتي",
+      "bangla": "আমার স্ত্রী",
+      "english": "My wife",
+      "bn_transliteration": "যাওজাতি",
+      "en_transliteration": "zōjti",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l2-05",
+      "type": "word",
+      "arabic": "عيالي",
+      "bangla": "আমার ছেলেমেয়েরা",
+      "english": "My children",
+      "bn_transliteration": "ইয়ালি",
+      "en_transliteration": "ʿiyāli",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l2-06",
+      "type": "word",
+      "arabic": "ولدي",
+      "bangla": "আমার ছেলে",
+      "english": "My son",
+      "bn_transliteration": "ওয়ালাদি",
+      "en_transliteration": "waladi",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l2-07",
+      "type": "word",
+      "arabic": "بنتي",
+      "bangla": "আমার মেয়ে",
+      "english": "My daughter",
+      "bn_transliteration": "বিনতি",
+      "en_transliteration": "binti",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l2-08",
+      "type": "word",
+      "arabic": "أخوي",
+      "bangla": "আমার ভাই",
+      "english": "My brother",
+      "bn_transliteration": "আখূই",
+      "en_transliteration": "akhūy",
+      "category_ids": [
+        "family"
+      ],
+      "note_bn": "সৌদিরা অচেনা লোককেও 'আখূই' (ভাই) বলে ডাকে।",
+      "note_en": "Saudis also call strangers akhūy (my brother)."
+    },
+    {
+      "id": "fs-l2-09",
+      "type": "word",
+      "arabic": "أختي",
+      "bangla": "আমার বোন",
+      "english": "My sister",
+      "bn_transliteration": "উখতি",
+      "en_transliteration": "ukhti",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-01",
+      "type": "phrase",
+      "arabic": "كيف الأهل؟",
+      "bangla": "পরিবারের সবাই কেমন?",
+      "english": "How's the family?",
+      "bn_transliteration": "কেইফ আল-আহল?",
+      "en_transliteration": "kēf al-ahl?",
+      "category_ids": [
+        "family"
+      ],
+      "note_bn": "সৌদিরা সম্মান দেখাতে প্রায়ই জিজ্ঞেস করে। উত্তর: 'আলহামদুলিল্লাহ, বিখেইর'।",
+      "note_en": "Saudis often ask this out of respect. Answer: al-ḥamdu lillāh, bikhēr."
+    },
+    {
+      "id": "fs-l3-02",
+      "type": "phrase",
+      "arabic": "متزوج؟",
+      "bangla": "বিয়ে করেছেন?",
+      "english": "Are you married?",
+      "bn_transliteration": "মিতযাওয়িজ?",
+      "en_transliteration": "mitzawwij?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-03",
+      "type": "phrase",
+      "arabic": "إيه، متزوج",
+      "bangla": "হ্যাঁ, বিবাহিত",
+      "english": "Yes, I'm married",
+      "bn_transliteration": "এই, মিতযাওয়িজ",
+      "en_transliteration": "ēh, mitzawwij",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-04",
+      "type": "phrase",
+      "arabic": "لا، عزوبي",
+      "bangla": "না, অবিবাহিত",
+      "english": "No, I'm single",
+      "bn_transliteration": "লা, উযূবি",
+      "en_transliteration": "lā, ʿuzūbi",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-05",
+      "type": "phrase",
+      "arabic": "عندك عيال؟",
+      "bangla": "ছেলেমেয়ে আছে?",
+      "english": "Do you have children?",
+      "bn_transliteration": "ইনদাক ইয়াল?",
+      "en_transliteration": "ʿindak ʿiyāl?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-06",
+      "type": "phrase",
+      "arabic": "عندي ولدين وبنت",
+      "bangla": "আমার দুই ছেলে, এক মেয়ে",
+      "english": "I have two sons and a daughter",
+      "bn_transliteration": "ইনদি ওয়ালাদেইন ও বিনত",
+      "en_transliteration": "ʿindi waladēn w-bint",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-07",
+      "type": "phrase",
+      "arabic": "كم عمر ولدك؟",
+      "bangla": "আপনার ছেলের বয়স কত?",
+      "english": "How old is your son?",
+      "bn_transliteration": "কাম উমর ওয়ালাদাক?",
+      "en_transliteration": "kam ʿumr waladak?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-08",
+      "type": "phrase",
+      "arabic": "يدرس في المدرسة",
+      "bangla": "স্কুলে পড়ে",
+      "english": "He goes to school",
+      "bn_transliteration": "ইদরিস ফিল-মাদরাসা",
+      "en_transliteration": "yidris fil-madrasa",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-09",
+      "type": "phrase",
+      "arabic": "أهلي في بنغلاديش",
+      "bangla": "আমার পরিবার বাংলাদেশে",
+      "english": "My family is in Bangladesh",
+      "bn_transliteration": "আহলি ফি বাংলাদেশ",
+      "en_transliteration": "ahli fi banglādēsh",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-10",
+      "type": "phrase",
+      "arabic": "أشتاق لأهلي",
+      "bangla": "পরিবারের জন্য মন কাঁদে",
+      "english": "I miss my family",
+      "bn_transliteration": "আশতাগ লি-আহলি",
+      "en_transliteration": "ashtāg li-ahli",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l3-11",
+      "type": "phrase",
+      "arabic": "الله يجمعك فيهم",
+      "bangla": "আল্লাহ আপনাকে তাদের সাথে মিলিয়ে দিন",
+      "english": "May God bring you back together",
+      "bn_transliteration": "আল্লাহ ইজমাআক ফীহুম",
+      "en_transliteration": "allāh yijmaʿak fīhum",
+      "category_ids": [
+        "family"
+      ],
+      "note_bn": "সৌদিরা এমন দোয়া করে। উত্তরে বলুন 'আমীন'।",
+      "note_en": "Saudis say this as a blessing. Answer āmīn."
+    },
+    {
+      "id": "fs-l4-01",
+      "type": "phrase",
+      "arabic": "إيش شغلك؟",
+      "bangla": "আপনি কী কাজ করেন?",
+      "english": "What's your job?",
+      "bn_transliteration": "এশ শুগলাক?",
+      "en_transliteration": "ēsh shughlak?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-02",
+      "type": "phrase",
+      "arabic": "أشتغل في شركة",
+      "bangla": "আমি একটা কোম্পানিতে কাজ করি",
+      "english": "I work for a company",
+      "bn_transliteration": "আশতাগিল ফি শারিকা",
+      "en_transliteration": "ashtaghil fi sharika",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-03",
+      "type": "phrase",
+      "arabic": "الشغل تعب",
+      "bangla": "কাজে কষ্ট",
+      "english": "The work is tiring",
+      "bn_transliteration": "আশ-শুগুল তাআব",
+      "en_transliteration": "ash-shughul taʿab",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-04",
+      "type": "phrase",
+      "arabic": "الجو حار اليوم",
+      "bangla": "আজ খুব গরম",
+      "english": "It's hot today",
+      "bn_transliteration": "আল-জাও হার আল-ইয়োম",
+      "en_transliteration": "al-jaww ḥārr al-yōm",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-05",
+      "type": "phrase",
+      "arabic": "الجو حلو",
+      "bangla": "আবহাওয়া ভালো",
+      "english": "The weather is nice",
+      "bn_transliteration": "আল-জাও হিলু",
+      "en_transliteration": "al-jaww ḥilw",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-06",
+      "type": "phrase",
+      "arabic": "إيش تسوي في الإجازة؟",
+      "bangla": "ছুটির দিনে কী করেন?",
+      "english": "What do you do on your day off?",
+      "bn_transliteration": "এশ তিসাওয়ি ফিল-ইজাযা?",
+      "en_transliteration": "ēsh tsawwi fil-ijāza?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-07",
+      "type": "phrase",
+      "arabic": "أرتاح وأكلم أهلي",
+      "bangla": "বিশ্রাম নিই, পরিবারের সাথে কথা বলি",
+      "english": "I rest and call my family",
+      "bn_transliteration": "আরতাহ ও আকাল্লিম আহলি",
+      "en_transliteration": "artāḥ w-akallim ahli",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-08",
+      "type": "phrase",
+      "arabic": "تحب الكورة؟",
+      "bangla": "ফুটবল পছন্দ করেন?",
+      "english": "Do you like football?",
+      "bn_transliteration": "তিহিব্ব আল-কূরা?",
+      "en_transliteration": "tḥibb al-kūra?",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-09",
+      "type": "phrase",
+      "arabic": "أحب الكريكت",
+      "bangla": "আমি ক্রিকেট পছন্দ করি",
+      "english": "I like cricket",
+      "bn_transliteration": "আহিব্ব আল-কিরিকেত",
+      "en_transliteration": "aḥibb al-krikit",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l4-10",
+      "type": "phrase",
+      "arabic": "متى تنزل إجازة؟",
+      "bangla": "কবে দেশে ছুটিতে যাবেন?",
+      "english": "When are you going home on leave?",
+      "bn_transliteration": "মাতা তিনযিল ইজাযা?",
+      "en_transliteration": "mata tinzil ijāza?",
+      "category_ids": [
+        "family"
+      ],
+      "note_bn": "'নাযাল ইজাযা' মানে ছুটিতে দেশে যাওয়া।",
+      "note_en": "nazal ijāza means going home on leave."
+    },
+    {
+      "id": "fs-l5-01",
+      "type": "phrase",
+      "arabic": "يا صاحبي",
+      "bangla": "বন্ধু (ডাকার সময়)",
+      "english": "My friend (calling someone)",
+      "bn_transliteration": "ইয়া সাহবি",
+      "en_transliteration": "yā ṣāḥbi",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l5-02",
+      "type": "word",
+      "arabic": "صديقي",
+      "bangla": "আমার বন্ধু",
+      "english": "My friend",
+      "bn_transliteration": "সাদীগি",
+      "en_transliteration": "ṣadīgi",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l5-03",
+      "type": "phrase",
+      "arabic": "عربيك زين",
+      "bangla": "আপনার আরবি ভালো",
+      "english": "Your Arabic is good",
+      "bn_transliteration": "আরাবিইয়াক যেইন",
+      "en_transliteration": "ʿarabīyak zēn",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l5-04",
+      "type": "phrase",
+      "arabic": "شوي شوي أتعلم",
+      "bangla": "আস্তে আস্তে শিখছি",
+      "english": "I'm learning little by little",
+      "bn_transliteration": "শুওয়াই শুওয়াই আতাআল্লাম",
+      "en_transliteration": "shway shway ataʿallam",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l5-05",
+      "type": "phrase",
+      "arabic": "أنت طيب",
+      "bangla": "আপনি ভালো মানুষ",
+      "english": "You're a kind person",
+      "bn_transliteration": "আনতা তাইয়িব",
+      "en_transliteration": "inta ṭayyib",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l5-06",
+      "type": "phrase",
+      "arabic": "ما شاء الله عليك",
+      "bangla": "মাশাআল্লাহ (প্রশংসা)",
+      "english": "Well done, God bless you",
+      "bn_transliteration": "মাশাআল্লাহ আলেইক",
+      "en_transliteration": "māshāʾallāh ʿalēk",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l5-07",
+      "type": "phrase",
+      "arabic": "الله يحفظ عيالك",
+      "bangla": "আল্লাহ আপনার সন্তানদের রক্ষা করুন",
+      "english": "God protect your children",
+      "bn_transliteration": "আল্লাহ ইহফায ইয়ালাক",
+      "en_transliteration": "allāh yiḥfaẓ ʿiyālak",
+      "category_ids": [
+        "family"
+      ]
+    },
+    {
+      "id": "fs-l5-08",
+      "type": "phrase",
+      "arabic": "نشوفك على خير",
+      "bangla": "আবার ভালোভাবে দেখা হবে",
+      "english": "See you, all the best",
+      "bn_transliteration": "নিশূফাক আলা খেইর",
+      "en_transliteration": "nishūfak ʿala khēr",
+      "category_ids": [
+        "family"
+      ]
+    }
+  ],
+  "course": {
+    "id": "family-small-talk",
+    "title_bn": "পরিবার ও আলাপ",
+    "title_en": "Family and small talk",
+    "description_bn": "কোথা থেকে এসেছেন, পরিবারের কথা, কাজ ও ছুটির আলাপ, আর বন্ধুত্বপূর্ণ কথা — সৌদিরা এসব প্রায়ই জিজ্ঞেস করে।",
+    "description_en": "Where you're from, your family, chatting about work and time off, and friendly words. Saudis often ask about these.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "family-1",
+        "title_bn": "পাঠ ১: কোথা থেকে এসেছেন",
+        "title_en": "Lesson 1: Where are you from?",
+        "category_id": "family",
+        "item_ids": [
+          "fs-l1-01",
+          "fs-l1-02",
+          "fs-l1-03",
+          "fs-l1-04",
+          "fs-l1-05",
+          "fs-l1-06",
+          "fs-l1-07",
+          "fs-l1-08",
+          "fs-l1-09",
+          "fs-l1-10",
+          "fs-l1-11"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "family-2",
+        "title_bn": "পাঠ ২: পরিবারের সদস্য",
+        "title_en": "Lesson 2: Family members",
+        "category_id": "family",
+        "item_ids": [
+          "fs-l2-01",
+          "fs-l2-02",
+          "fs-l2-03",
+          "fs-l2-04",
+          "fs-l2-05",
+          "fs-l2-06",
+          "fs-l2-07",
+          "fs-l2-08",
+          "fs-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "family-3",
+        "title_bn": "পাঠ ৩: পরিবারের কথা",
+        "title_en": "Lesson 3: Talking about your family",
+        "category_id": "family",
+        "item_ids": [
+          "fs-l3-01",
+          "fs-l3-02",
+          "fs-l3-03",
+          "fs-l3-04",
+          "fs-l3-05",
+          "fs-l3-06",
+          "fs-l3-07",
+          "fs-l3-08",
+          "fs-l3-09",
+          "fs-l3-10",
+          "fs-l3-11"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "family-4",
+        "title_bn": "পাঠ ৪: কাজ ও ছুটির আলাপ",
+        "title_en": "Lesson 4: Chatting about work and time off",
+        "category_id": "family",
+        "item_ids": [
+          "fs-l4-01",
+          "fs-l4-02",
+          "fs-l4-03",
+          "fs-l4-04",
+          "fs-l4-05",
+          "fs-l4-06",
+          "fs-l4-07",
+          "fs-l4-08",
+          "fs-l4-09",
+          "fs-l4-10"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "family-5",
+        "title_bn": "পাঠ ৫: বন্ধুত্বের কথা",
+        "title_en": "Lesson 5: Friendly words",
+        "category_id": "family",
+        "item_ids": [
+          "fs-l5-01",
+          "fs-l5-02",
+          "fs-l5-03",
+          "fs-l5-04",
+          "fs-l5-05",
+          "fs-l5-06",
+          "fs-l5-07",
+          "fs-l5-08"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

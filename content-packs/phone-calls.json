@@ -1,0 +1,633 @@
+{
+  "name": "Phone calls",
+  "categories": [
+    {
+      "id": "calls",
+      "name_en": "Phone calls",
+      "name_bn": "ফোনে কথা",
+      "order": 280
+    }
+  ],
+  "items": [
+    {
+      "id": "pc-l1-01",
+      "type": "phrase",
+      "arabic": "ألو",
+      "bangla": "হ্যালো (ফোনে)",
+      "english": "Hello (on the phone)",
+      "bn_transliteration": "আলো",
+      "en_transliteration": "alo",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l1-02",
+      "type": "phrase",
+      "arabic": "مين يتكلم؟",
+      "bangla": "কে বলছেন?",
+      "english": "Who's speaking?",
+      "bn_transliteration": "মীন ইতকাল্লাম?",
+      "en_transliteration": "mīn yitkallam?",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l1-03",
+      "type": "phrase",
+      "arabic": "أنا رحيم من المحل",
+      "bangla": "আমি দোকানের রহিম",
+      "english": "It's Rahim from the shop",
+      "bn_transliteration": "আনা রাহীম মিন আল-মাহাল",
+      "en_transliteration": "ana raḥīm min al-maḥal",
+      "category_ids": [
+        "calls"
+      ],
+      "note_bn": "আনা + নিজের নাম + মিন + জায়গা। রহিমের জায়গায় নিজের নাম বলুন।",
+      "note_en": "ana + your name + min + the place. Say your own name instead of Rahim."
+    },
+    {
+      "id": "pc-l1-04",
+      "type": "phrase",
+      "arabic": "مين تبغى؟",
+      "bangla": "কাকে চান?",
+      "english": "Who do you want?",
+      "bn_transliteration": "মীন তাবগা?",
+      "en_transliteration": "mīn tabgha?",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l1-05",
+      "type": "phrase",
+      "arabic": "كيف أقدر أساعدك؟",
+      "bangla": "কীভাবে সাহায্য করতে পারি?",
+      "english": "How can I help you?",
+      "bn_transliteration": "কেইফ আগদার আসাইদাক?",
+      "en_transliteration": "kēf agdar asāʿdak?",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l1-06",
+      "type": "word",
+      "arabic": "لحظة",
+      "bangla": "এক মুহূর্ত",
+      "english": "One moment",
+      "bn_transliteration": "লাহদা",
+      "en_transliteration": "laḥẓa",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l1-07",
+      "type": "phrase",
+      "arabic": "خلك معي",
+      "bangla": "লাইনে থাকুন",
+      "english": "Stay on the line",
+      "bn_transliteration": "খাল্লাক মাঈ",
+      "en_transliteration": "khallak maʿi",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l1-08",
+      "type": "phrase",
+      "arabic": "ما هو موجود",
+      "bangla": "উনি এখন নেই",
+      "english": "He isn't here",
+      "bn_transliteration": "মা হু মাওজূদ",
+      "en_transliteration": "mā hu mawjūd",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l1-09",
+      "type": "phrase",
+      "arabic": "أقول له يتصل عليك",
+      "bangla": "ওনাকে বলব আপনাকে ফোন করতে",
+      "english": "I'll tell him to call you",
+      "bn_transliteration": "আগূল লাহ ইত্তাসিল আলেইক",
+      "en_transliteration": "agūl lah yittaṣil ʿalēk",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-01",
+      "type": "phrase",
+      "arabic": "ما أسمعك",
+      "bangla": "আপনার কথা শুনতে পাচ্ছি না",
+      "english": "I can't hear you",
+      "bn_transliteration": "মা আসমাআক",
+      "en_transliteration": "mā asmaʿak",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-02",
+      "type": "phrase",
+      "arabic": "الصوت يقطع",
+      "bangla": "কথা কেটে কেটে যাচ্ছে",
+      "english": "The sound is breaking up",
+      "bn_transliteration": "আস-সোত ইগাত্তি",
+      "en_transliteration": "aṣ-ṣōt ygaṭṭiʿ",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-03",
+      "type": "phrase",
+      "arabic": "ارفع صوتك",
+      "bangla": "একটু জোরে বলুন",
+      "english": "Speak louder",
+      "bn_transliteration": "ইরফা সোতাক",
+      "en_transliteration": "irfaʿ ṣōtak",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-04",
+      "type": "phrase",
+      "arabic": "الشبكة ضعيفة",
+      "bangla": "নেটওয়ার্ক দুর্বল",
+      "english": "The signal is weak",
+      "bn_transliteration": "আশ-শাবাকা দাঈফা",
+      "en_transliteration": "ash-shabaka ḍaʿīfa",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-05",
+      "type": "phrase",
+      "arabic": "انقطع الخط",
+      "bangla": "লাইন কেটে গেছে",
+      "english": "The line got cut",
+      "bn_transliteration": "ইনগাতা আল-খাত্ত",
+      "en_transliteration": "ingaṭaʿ al-khaṭṭ",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-06",
+      "type": "phrase",
+      "arabic": "الرقم غلط",
+      "bangla": "ভুল নম্বর",
+      "english": "Wrong number",
+      "bn_transliteration": "আর-রাগম গালাত",
+      "en_transliteration": "ar-ragm ghalaṭ",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-07",
+      "type": "phrase",
+      "arabic": "الجوال مقفل",
+      "bangla": "মোবাইল বন্ধ",
+      "english": "The phone is switched off",
+      "bn_transliteration": "আল-জাওয়াল মাগফিল",
+      "en_transliteration": "al-jawwāl magfil",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-08",
+      "type": "phrase",
+      "arabic": "الشحن خلص",
+      "bangla": "চার্জ শেষ",
+      "english": "The battery is dead",
+      "bn_transliteration": "আশ-শাহন খিলাস",
+      "en_transliteration": "ash-shaḥn khiliṣ",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l2-09",
+      "type": "phrase",
+      "arabic": "تتكلم إنجليزي؟",
+      "bangla": "ইংরেজি বলেন?",
+      "english": "Do you speak English?",
+      "bn_transliteration": "তিতকাল্লাম ইংলীযি?",
+      "en_transliteration": "titkallam inglīzi?",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l3-01",
+      "type": "phrase",
+      "arabic": "اتصل علي بعدين",
+      "bangla": "পরে আমাকে ফোন দিন",
+      "english": "Call me later",
+      "bn_transliteration": "ইত্তাসিল আলাইয়া বা'দেইন",
+      "en_transliteration": "ittaṣil ʿalayya baʿdēn",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l3-02",
+      "type": "phrase",
+      "arabic": "أتصل عليك بعدين",
+      "bangla": "পরে আপনাকে ফোন দেব",
+      "english": "I'll call you later",
+      "bn_transliteration": "আত্তাসিল আলেইক বা'দেইন",
+      "en_transliteration": "attaṣil ʿalēk baʿdēn",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l3-03",
+      "type": "phrase",
+      "arabic": "اتصلت عليك",
+      "bangla": "আপনাকে ফোন দিয়েছিলাম",
+      "english": "I called you",
+      "bn_transliteration": "ইত্তাসালত আলেইক",
+      "en_transliteration": "ittaṣalt ʿalēk",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l3-04",
+      "type": "phrase",
+      "arabic": "ما رديت",
+      "bangla": "আপনি ধরেননি",
+      "english": "You didn't answer",
+      "bn_transliteration": "মা রাদ্দেইত",
+      "en_transliteration": "mā raddēt",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l3-05",
+      "type": "phrase",
+      "arabic": "كنت مشغول",
+      "bangla": "ব্যস্ত ছিলাম",
+      "english": "I was busy",
+      "bn_transliteration": "কুনত মাশগূল",
+      "en_transliteration": "kunt mashghūl",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l3-06",
+      "type": "phrase",
+      "arabic": "أنا في الشغل الحين",
+      "bangla": "আমি এখন কাজে আছি",
+      "english": "I'm at work now",
+      "bn_transliteration": "আনা ফিশ-শুগুল আল-হীন",
+      "en_transliteration": "ana fish-shughul al-ḥīn",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l3-07",
+      "type": "phrase",
+      "arabic": "دق علي",
+      "bangla": "আমাকে একটা রিং দিন",
+      "english": "Give me a ring",
+      "bn_transliteration": "দুগ্গ আলাইয়া",
+      "en_transliteration": "dugg ʿalayya",
+      "category_ids": [
+        "calls"
+      ],
+      "note_bn": "'দুগ্গ' মানে ফোন করা বা রিং দেওয়া — খুব কথ্য।",
+      "note_en": "dugg means to ring someone. Very casual."
+    },
+    {
+      "id": "pc-l3-08",
+      "type": "word",
+      "arabic": "مكالمة",
+      "bangla": "ফোন কল",
+      "english": "A phone call",
+      "bn_transliteration": "মুকালামা",
+      "en_transliteration": "mukālama",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l3-09",
+      "type": "phrase",
+      "arabic": "مكالمة فائتة",
+      "bangla": "মিসড কল",
+      "english": "Missed call",
+      "bn_transliteration": "মুকালামা ফাইতা",
+      "en_transliteration": "mukālama fāyta",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l4-01",
+      "type": "phrase",
+      "arabic": "أرسل لي واتساب",
+      "bangla": "আমাকে হোয়াটসঅ্যাপ করুন",
+      "english": "Send me a WhatsApp",
+      "bn_transliteration": "আরসিল লি ওয়াতসাব",
+      "en_transliteration": "arsil li wātsāb",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l4-02",
+      "type": "phrase",
+      "arabic": "أرسل لي فويس",
+      "bangla": "আমাকে ভয়েস মেসেজ পাঠান",
+      "english": "Send me a voice note",
+      "bn_transliteration": "আরসিল লি ফয়েস",
+      "en_transliteration": "arsil li fōys",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l4-03",
+      "type": "phrase",
+      "arabic": "ما أقدر أقرأ، أرسل فويس",
+      "bangla": "আমি পড়তে পারি না, ভয়েস পাঠান",
+      "english": "I can't read, send a voice note",
+      "bn_transliteration": "মা আগদার আগরা, আরসিল ফয়েস",
+      "en_transliteration": "mā agdar agra, arsil fōys",
+      "category_ids": [
+        "calls"
+      ],
+      "note_bn": "আরবি পড়তে না পারলে এটা খুব কাজের।",
+      "note_en": "Very useful if you can't read Arabic yet."
+    },
+    {
+      "id": "pc-l4-04",
+      "type": "word",
+      "arabic": "رسالة",
+      "bangla": "মেসেজ",
+      "english": "A message",
+      "bn_transliteration": "রিসালা",
+      "en_transliteration": "risāla",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l4-05",
+      "type": "phrase",
+      "arabic": "شفت رسالتك",
+      "bangla": "আপনার মেসেজ দেখেছি",
+      "english": "I saw your message",
+      "bn_transliteration": "শিফত রিসালতাক",
+      "en_transliteration": "shift risāltak",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l4-06",
+      "type": "phrase",
+      "arabic": "ما وصلتني الرسالة",
+      "bangla": "মেসেজ পাইনি",
+      "english": "I didn't get the message",
+      "bn_transliteration": "মা ওয়াসালাতনি আর-রিসালা",
+      "en_transliteration": "mā waṣalatni r-risāla",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l4-07",
+      "type": "phrase",
+      "arabic": "صورها وأرسلها",
+      "bangla": "ছবি তুলে পাঠান",
+      "english": "Take a photo and send it",
+      "bn_transliteration": "সাওয়িরহা ওয়া আরসিলহা",
+      "en_transliteration": "ṣawwirha w-arsilha",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l4-08",
+      "type": "phrase",
+      "arabic": "مكالمة فيديو",
+      "bangla": "ভিডিও কল",
+      "english": "Video call",
+      "bn_transliteration": "মুকালামাত ফিদিও",
+      "en_transliteration": "mukālamat vīdyo",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l5-01",
+      "type": "phrase",
+      "arabic": "تامر شي ثاني؟",
+      "bangla": "আর কিছু লাগবে?",
+      "english": "Anything else I can do for you?",
+      "bn_transliteration": "তামুর শাই সানি?",
+      "en_transliteration": "tāmur shay thāni?",
+      "category_ids": [
+        "calls"
+      ],
+      "note_bn": "আক্ষরিক মানে 'আর কোনো আদেশ?' — সৌদিরা ফোন রাখার আগে প্রায়ই বলে।",
+      "note_en": "Literally 'any other order?'. Saudis often say it before hanging up."
+    },
+    {
+      "id": "pc-l5-02",
+      "type": "phrase",
+      "arabic": "شكراً على الاتصال",
+      "bangla": "ফোন করার জন্য ধন্যবাদ",
+      "english": "Thanks for calling",
+      "bn_transliteration": "শুকরান আলাল-ইত্তিসাল",
+      "en_transliteration": "shukran ʿala l-ittiṣāl",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l5-03",
+      "type": "phrase",
+      "arabic": "أكلمك بكرة",
+      "bangla": "কাল কথা বলব",
+      "english": "I'll talk to you tomorrow",
+      "bn_transliteration": "আকাল্লিমাক বুকরা",
+      "en_transliteration": "akallmak bukra",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l5-04",
+      "type": "phrase",
+      "arabic": "نتواصل",
+      "bangla": "যোগাযোগ রাখব",
+      "english": "Let's keep in touch",
+      "bn_transliteration": "নিতওয়াসাল",
+      "en_transliteration": "nitwāṣal",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l5-05",
+      "type": "phrase",
+      "arabic": "يلا، مع السلامة",
+      "bangla": "আচ্ছা, আল্লাহ হাফেজ",
+      "english": "OK, goodbye",
+      "bn_transliteration": "ইয়াল্লা, মাআ আস-সালামা",
+      "en_transliteration": "yalla, maʿa s-salāma",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l5-06",
+      "type": "phrase",
+      "arabic": "الله يحفظك",
+      "bangla": "আল্লাহ আপনাকে হেফাজত করুন",
+      "english": "God protect you",
+      "bn_transliteration": "আল্লাহ ইয়াহফাযাক",
+      "en_transliteration": "allāh yaḥfaẓak",
+      "category_ids": [
+        "calls"
+      ]
+    },
+    {
+      "id": "pc-l5-07",
+      "type": "phrase",
+      "arabic": "في أمان الله",
+      "bangla": "আল্লাহর হেফাজতে থাকুন (বিদায়)",
+      "english": "Goodbye (go in God's care)",
+      "bn_transliteration": "ফি আমানিল্লাহ",
+      "en_transliteration": "fī amān illāh",
+      "category_ids": [
+        "calls"
+      ]
+    }
+  ],
+  "course": {
+    "id": "phone-calls",
+    "title_bn": "ফোনে কথা",
+    "title_en": "Phone calls",
+    "description_bn": "ফোন ধরা, 'কে বলছেন?', 'শুনতে পাচ্ছি না', 'পরে ফোন দিন', হোয়াটসঅ্যাপ ও ভয়েস মেসেজ, আর ভদ্রভাবে ফোন রাখা।",
+    "description_en": "Answering, \"who's speaking?\", \"I can't hear you\", \"call me later\", WhatsApp and voice notes, and ending a call politely.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "calls-1",
+        "title_bn": "পাঠ ১: ফোন ধরা",
+        "title_en": "Lesson 1: Answering the phone",
+        "category_id": "calls",
+        "item_ids": [
+          "pc-l1-01",
+          "pc-l1-02",
+          "pc-l1-03",
+          "pc-l1-04",
+          "pc-l1-05",
+          "pc-l1-06",
+          "pc-l1-07",
+          "pc-l1-08",
+          "pc-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "calls-2",
+        "title_bn": "পাঠ ২: লাইনে সমস্যা",
+        "title_en": "Lesson 2: Problems on the line",
+        "category_id": "calls",
+        "item_ids": [
+          "pc-l2-01",
+          "pc-l2-02",
+          "pc-l2-03",
+          "pc-l2-04",
+          "pc-l2-05",
+          "pc-l2-06",
+          "pc-l2-07",
+          "pc-l2-08",
+          "pc-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "calls-3",
+        "title_bn": "পাঠ ৩: পরে ফোন দেওয়া",
+        "title_en": "Lesson 3: Calling back later",
+        "category_id": "calls",
+        "item_ids": [
+          "pc-l3-01",
+          "pc-l3-02",
+          "pc-l3-03",
+          "pc-l3-04",
+          "pc-l3-05",
+          "pc-l3-06",
+          "pc-l3-07",
+          "pc-l3-08",
+          "pc-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "calls-4",
+        "title_bn": "পাঠ ৪: হোয়াটসঅ্যাপ ও ভয়েস মেসেজ",
+        "title_en": "Lesson 4: WhatsApp and voice notes",
+        "category_id": "calls",
+        "item_ids": [
+          "pc-l4-01",
+          "pc-l4-02",
+          "pc-l4-03",
+          "pc-l4-04",
+          "pc-l4-05",
+          "pc-l4-06",
+          "pc-l4-07",
+          "pc-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "calls-5",
+        "title_bn": "পাঠ ৫: ফোন রাখা",
+        "title_en": "Lesson 5: Ending the call",
+        "category_id": "calls",
+        "item_ids": [
+          "pc-l5-01",
+          "pc-l5-02",
+          "pc-l5-03",
+          "pc-l5-04",
+          "pc-l5-05",
+          "pc-l5-06",
+          "pc-l5-07"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

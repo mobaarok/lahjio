@@ -1,0 +1,787 @@
+{
+  "name": "Housing and room",
+  "categories": [
+    {
+      "id": "housing",
+      "name_en": "Housing and room",
+      "name_bn": "বাসা ও রুম",
+      "order": 260
+    }
+  ],
+  "items": [
+    {
+      "id": "hs-l1-01",
+      "type": "word",
+      "arabic": "غرفة",
+      "bangla": "রুম",
+      "english": "A room",
+      "bn_transliteration": "গুরফা",
+      "en_transliteration": "ghurfa",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-02",
+      "type": "word",
+      "arabic": "شقة",
+      "bangla": "ফ্ল্যাট",
+      "english": "A flat",
+      "bn_transliteration": "শাগ্গা",
+      "en_transliteration": "shagga",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-03",
+      "type": "word",
+      "arabic": "سكن",
+      "bangla": "থাকার জায়গা",
+      "english": "Housing, accommodation",
+      "bn_transliteration": "সাকান",
+      "en_transliteration": "sakan",
+      "category_ids": [
+        "housing"
+      ],
+      "note_bn": "কোম্পানির শ্রমিকদের বাসাকে 'সাকান' বলে।",
+      "note_en": "Company housing for workers is called sakan."
+    },
+    {
+      "id": "hs-l1-04",
+      "type": "phrase",
+      "arabic": "فيه غرفة للإيجار؟",
+      "bangla": "ভাড়ার জন্য রুম আছে?",
+      "english": "Is there a room for rent?",
+      "bn_transliteration": "ফি গুরফা লিল-ইজার?",
+      "en_transliteration": "fīh ghurfa lil-ījār?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-05",
+      "type": "phrase",
+      "arabic": "الإيجار كم؟",
+      "bangla": "ভাড়া কত?",
+      "english": "How much is the rent?",
+      "bn_transliteration": "আল-ইজার কাম?",
+      "en_transliteration": "al-ījār kam?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-06",
+      "type": "phrase",
+      "arabic": "شهري ولا سنوي؟",
+      "bangla": "মাসিক না বছর হিসেবে?",
+      "english": "Monthly or yearly?",
+      "bn_transliteration": "শাহরি ওয়াল্লা সানাউই?",
+      "en_transliteration": "shahri walla sanawi?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-07",
+      "type": "phrase",
+      "arabic": "مع الكهربا والموية؟",
+      "bangla": "বিদ্যুৎ আর পানিসহ?",
+      "english": "Including electricity and water?",
+      "bn_transliteration": "মাআ আল-কাহরাবা ওয়াল-মোয়া?",
+      "en_transliteration": "maʿa l-kahraba wal-moya?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-08",
+      "type": "phrase",
+      "arabic": "مفروشة؟",
+      "bangla": "ফার্নিচারসহ?",
+      "english": "Is it furnished?",
+      "bn_transliteration": "মাফরূশা?",
+      "en_transliteration": "mafrūsha?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-09",
+      "type": "phrase",
+      "arabic": "حمام خاص",
+      "bangla": "নিজস্ব বাথরুম",
+      "english": "Private bathroom",
+      "bn_transliteration": "হাম্মাম খাস",
+      "en_transliteration": "ḥammām khāṣ",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-10",
+      "type": "word",
+      "arabic": "مطبخ",
+      "bangla": "রান্নাঘর",
+      "english": "Kitchen",
+      "bn_transliteration": "মাতবাখ",
+      "en_transliteration": "maṭbakh",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-11",
+      "type": "phrase",
+      "arabic": "أبغى أشوف الغرفة",
+      "bangla": "রুমটা দেখতে চাই",
+      "english": "I want to see the room",
+      "bn_transliteration": "আবগা আশূফ আল-গুরফা",
+      "en_transliteration": "abgha ashūf al-ghurfa",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l1-12",
+      "type": "word",
+      "arabic": "عزاب",
+      "bangla": "ব্যাচেলর (একা পুরুষ)",
+      "english": "Bachelors (single men)",
+      "bn_transliteration": "উযযাব",
+      "en_transliteration": "ʿuzzāb",
+      "category_ids": [
+        "housing"
+      ],
+      "note_bn": "বিজ্ঞাপনে লেখা থাকে 'লিল-উযযাব' (ব্যাচেলরদের জন্য) বা 'লিল-আওয়াইল' (পরিবারের জন্য)।",
+      "note_en": "Ads say lil-ʿuzzāb (for bachelors) or lil-ʿawāyil (for families)."
+    },
+    {
+      "id": "hs-l2-01",
+      "type": "phrase",
+      "arabic": "صاحب البيت",
+      "bangla": "বাড়িওয়ালা",
+      "english": "The landlord",
+      "bn_transliteration": "সাহিব আল-বেইত",
+      "en_transliteration": "ṣāḥib al-bēt",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-02",
+      "type": "word",
+      "arabic": "العقد",
+      "bangla": "চুক্তিপত্র",
+      "english": "The contract",
+      "bn_transliteration": "আল-আগদ",
+      "en_transliteration": "al-ʿagd",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-03",
+      "type": "phrase",
+      "arabic": "مبلغ التأمين",
+      "bangla": "জামানতের টাকা",
+      "english": "The deposit",
+      "bn_transliteration": "মাবলাগ আত-তা'মীন",
+      "en_transliteration": "mablagh at-taʾmīn",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-04",
+      "type": "phrase",
+      "arabic": "متى أدفع الإيجار؟",
+      "bangla": "ভাড়া কবে দেব?",
+      "english": "When do I pay the rent?",
+      "bn_transliteration": "মাতা আদফা আল-ইজার?",
+      "en_transliteration": "mata adfaʿ al-ījār?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-05",
+      "type": "phrase",
+      "arabic": "بدفع آخر الشهر",
+      "bangla": "মাসের শেষে দেব",
+      "english": "I'll pay at the end of the month",
+      "bn_transliteration": "বাদফা আখির আশ-শাহর",
+      "en_transliteration": "badfaʿ ākhir ash-shahar",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-06",
+      "type": "phrase",
+      "arabic": "الإيجار متأخر",
+      "bangla": "ভাড়া দিতে দেরি হয়ে গেছে",
+      "english": "The rent is late",
+      "bn_transliteration": "আল-ইজার মিতআখখির",
+      "en_transliteration": "al-ījār mitʾakhkhir",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-07",
+      "type": "word",
+      "arabic": "إيصال",
+      "bangla": "রসিদ",
+      "english": "A receipt",
+      "bn_transliteration": "ঈসাল",
+      "en_transliteration": "īṣāl",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-08",
+      "type": "word",
+      "arabic": "المفتاح",
+      "bangla": "চাবি",
+      "english": "The key",
+      "bn_transliteration": "আল-মিফতাহ",
+      "en_transliteration": "al-miftāḥ",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-09",
+      "type": "word",
+      "arabic": "الحارس",
+      "bangla": "দারোয়ান / গার্ড",
+      "english": "The guard",
+      "bn_transliteration": "আল-হারিস",
+      "en_transliteration": "al-ḥāris",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-10",
+      "type": "phrase",
+      "arabic": "عداد الكهربا",
+      "bangla": "বিদ্যুতের মিটার",
+      "english": "The electricity meter",
+      "bn_transliteration": "আদ্দাদ আল-কাহরাবা",
+      "en_transliteration": "ʿaddād al-kahraba",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-11",
+      "type": "phrase",
+      "arabic": "أبغى أطلع من الغرفة",
+      "bangla": "আমি রুম ছেড়ে দিতে চাই",
+      "english": "I want to move out of the room",
+      "bn_transliteration": "আবগা আতলা মিন আল-গুরফা",
+      "en_transliteration": "abgha aṭlaʿ min al-ghurfa",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l2-12",
+      "type": "phrase",
+      "arabic": "رجع لي مبلغ التأمين",
+      "bangla": "আমার জামানতের টাকা ফেরত দিন",
+      "english": "Give me my deposit back",
+      "bn_transliteration": "রাজ্জি লি মাবলাগ আত-তা'মীন",
+      "en_transliteration": "rajjiʿ li mablagh at-taʾmīn",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-01",
+      "type": "phrase",
+      "arabic": "المكيف خربان",
+      "bangla": "এসি নষ্ট",
+      "english": "The AC is broken",
+      "bn_transliteration": "আল-মুকাইয়িফ খারবান",
+      "en_transliteration": "al-mukayyif kharbān",
+      "category_ids": [
+        "housing"
+      ],
+      "note_bn": "'খারবান' মানে নষ্ট — যেকোনো জিনিসে বলা যায়।",
+      "note_en": "kharbān means broken, for anything."
+    },
+    {
+      "id": "hs-l3-02",
+      "type": "phrase",
+      "arabic": "الموية مقطوعة",
+      "bangla": "পানি বন্ধ",
+      "english": "The water is cut off",
+      "bn_transliteration": "আল-মোয়া মাগতূআ",
+      "en_transliteration": "al-moya magṭūʿa",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-03",
+      "type": "phrase",
+      "arabic": "الكهربا مقطوعة",
+      "bangla": "বিদ্যুৎ নেই",
+      "english": "The power is off",
+      "bn_transliteration": "আল-কাহরাবা মাগতূআ",
+      "en_transliteration": "al-kahraba magṭūʿa",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-04",
+      "type": "phrase",
+      "arabic": "ما فيه موية حارة",
+      "bangla": "গরম পানি নেই",
+      "english": "There's no hot water",
+      "bn_transliteration": "মা ফি মোয়া হাররা",
+      "en_transliteration": "mā fīh moya ḥārra",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-05",
+      "type": "word",
+      "arabic": "السخان",
+      "bangla": "গিজার (পানি গরমের মেশিন)",
+      "english": "The water heater",
+      "bn_transliteration": "আস-সাখখান",
+      "en_transliteration": "as-sakhkhān",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-06",
+      "type": "phrase",
+      "arabic": "الحمام يسرب",
+      "bangla": "বাথরুমে পানি চুঁইয়ে পড়ছে",
+      "english": "The bathroom is leaking",
+      "bn_transliteration": "আল-হাম্মাম ইসাররিব",
+      "en_transliteration": "al-ḥammām ysarrib",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-07",
+      "type": "phrase",
+      "arabic": "المجاري مسدودة",
+      "bangla": "ড্রেন বন্ধ হয়ে গেছে",
+      "english": "The drain is blocked",
+      "bn_transliteration": "আল-মাজারি মাসদূদা",
+      "en_transliteration": "al-majāri masdūda",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-08",
+      "type": "phrase",
+      "arabic": "اللمبة خربانة",
+      "bangla": "বাল্ব নষ্ট",
+      "english": "The light bulb is broken",
+      "bn_transliteration": "আল-লাম্বা খারবানা",
+      "en_transliteration": "al-lamba kharbāna",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-09",
+      "type": "phrase",
+      "arabic": "فيه صراصير",
+      "bangla": "তেলাপোকা আছে",
+      "english": "There are cockroaches",
+      "bn_transliteration": "ফি সারাসীর",
+      "en_transliteration": "fīh ṣarāṣīr",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-10",
+      "type": "phrase",
+      "arabic": "الباب ما يتسكر",
+      "bangla": "দরজা বন্ধ হয় না",
+      "english": "The door won't close",
+      "bn_transliteration": "আল-বাব মা ইতসাক্কার",
+      "en_transliteration": "al-bāb mā yitsakkar",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l3-11",
+      "type": "phrase",
+      "arabic": "النت ما يشتغل",
+      "bangla": "ইন্টারনেট চলছে না",
+      "english": "The internet isn't working",
+      "bn_transliteration": "আন-নেত মা ইশতাগিল",
+      "en_transliteration": "an-net mā yishtaghil",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-01",
+      "type": "word",
+      "arabic": "سباك",
+      "bangla": "প্লাম্বার",
+      "english": "Plumber",
+      "bn_transliteration": "সাব্বাক",
+      "en_transliteration": "sabbāk",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-02",
+      "type": "word",
+      "arabic": "كهربائي",
+      "bangla": "ইলেকট্রিশিয়ান",
+      "english": "Electrician",
+      "bn_transliteration": "কাহরাবাই",
+      "en_transliteration": "kahrabāʾi",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-03",
+      "type": "phrase",
+      "arabic": "فني مكيفات",
+      "bangla": "এসি মিস্ত্রি",
+      "english": "AC technician",
+      "bn_transliteration": "ফান্নি মুকাইয়িফাত",
+      "en_transliteration": "fanni mukayyifāt",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-04",
+      "type": "phrase",
+      "arabic": "ممكن تجي تصلحه؟",
+      "bangla": "এসে ঠিক করে দিতে পারবেন?",
+      "english": "Can you come and fix it?",
+      "bn_transliteration": "মুমকিন তিজি তসাল্লিহ?",
+      "en_transliteration": "mumkin tiji tṣallḥah?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-05",
+      "type": "phrase",
+      "arabic": "متى تقدر تجي؟",
+      "bangla": "কখন আসতে পারবেন?",
+      "english": "When can you come?",
+      "bn_transliteration": "মাতা তাগদার তিজি?",
+      "en_transliteration": "mata tagdar tiji?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-06",
+      "type": "phrase",
+      "arabic": "كم يكلف؟",
+      "bangla": "কত খরচ হবে?",
+      "english": "How much will it cost?",
+      "bn_transliteration": "কাম ইকাল্লিফ?",
+      "en_transliteration": "kam ykallif?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-07",
+      "type": "phrase",
+      "arabic": "صلحته؟",
+      "bangla": "ঠিক করেছেন?",
+      "english": "Have you fixed it?",
+      "bn_transliteration": "সাল্লাহতাহ?",
+      "en_transliteration": "ṣallaḥtah?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-08",
+      "type": "phrase",
+      "arabic": "رجع خرب",
+      "bangla": "আবার নষ্ট হয়ে গেছে",
+      "english": "It broke again",
+      "bn_transliteration": "রিজা খিরিব",
+      "en_transliteration": "rijaʿ khirib",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l4-09",
+      "type": "word",
+      "arabic": "العنوان",
+      "bangla": "ঠিকানা",
+      "english": "The address",
+      "bn_transliteration": "আল-উনওয়ান",
+      "en_transliteration": "al-ʿunwān",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-01",
+      "type": "word",
+      "arabic": "الجيران",
+      "bangla": "প্রতিবেশীরা",
+      "english": "The neighbours",
+      "bn_transliteration": "আল-জীরান",
+      "en_transliteration": "al-jīrān",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-02",
+      "type": "word",
+      "arabic": "جاري",
+      "bangla": "আমার প্রতিবেশী",
+      "english": "My neighbour",
+      "bn_transliteration": "জারি",
+      "en_transliteration": "jāri",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-03",
+      "type": "phrase",
+      "arabic": "الصوت عالي",
+      "bangla": "আওয়াজ খুব বেশি",
+      "english": "It's too loud",
+      "bn_transliteration": "আস-সোত আলি",
+      "en_transliteration": "aṣ-ṣōt ʿāli",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-04",
+      "type": "phrase",
+      "arabic": "ممكن توطي الصوت؟",
+      "bangla": "আওয়াজ একটু কমাবেন?",
+      "english": "Could you turn it down?",
+      "bn_transliteration": "মুমকিন তিওয়াত্তি আস-সোত?",
+      "en_transliteration": "mumkin twaṭṭi aṣ-ṣōt?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-05",
+      "type": "word",
+      "arabic": "الزبالة",
+      "bangla": "ময়লা",
+      "english": "The rubbish",
+      "bn_transliteration": "আয-যিবালা",
+      "en_transliteration": "az-zibāla",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-06",
+      "type": "phrase",
+      "arabic": "وين أرمي الزبالة؟",
+      "bangla": "ময়লা কোথায় ফেলব?",
+      "english": "Where do I throw the rubbish?",
+      "bn_transliteration": "ওয়েন আরমি আয-যিবালা?",
+      "en_transliteration": "wēn armi z-zibāla?",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-07",
+      "type": "word",
+      "arabic": "الدرج",
+      "bangla": "সিঁড়ি",
+      "english": "The stairs",
+      "bn_transliteration": "আদ-দারাজ",
+      "en_transliteration": "ad-daraj",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-08",
+      "type": "word",
+      "arabic": "المصعد",
+      "bangla": "লিফট",
+      "english": "The lift",
+      "bn_transliteration": "আল-মাসআদ",
+      "en_transliteration": "al-maṣʿad",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-09",
+      "type": "word",
+      "arabic": "السطح",
+      "bangla": "ছাদ",
+      "english": "The roof",
+      "bn_transliteration": "আস-সাতহ",
+      "en_transliteration": "as-saṭḥ",
+      "category_ids": [
+        "housing"
+      ]
+    },
+    {
+      "id": "hs-l5-10",
+      "type": "phrase",
+      "arabic": "ممكن أنشر الغسيل هنا؟",
+      "bangla": "এখানে কাপড় শুকাতে দিতে পারি?",
+      "english": "Can I hang the washing here?",
+      "bn_transliteration": "মুমকিন আনশুর আল-গাসীল হিনা?",
+      "en_transliteration": "mumkin anshur al-ghasīl hina?",
+      "category_ids": [
+        "housing"
+      ]
+    }
+  ],
+  "course": {
+    "id": "housing",
+    "title_bn": "বাসা ও রুম",
+    "title_en": "Housing and room",
+    "description_bn": "রুম খোঁজা, ভাড়া ও বাড়িওয়ালা, এসি-পানি-বিদ্যুতের সমস্যা, মিস্ত্রি ডাকা আর প্রতিবেশীর সাথে কথা।",
+    "description_en": "Finding a room, rent and the landlord, AC, water and power problems, calling a repairman, and talking to neighbours.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "housing-1",
+        "title_bn": "পাঠ ১: রুম খোঁজা",
+        "title_en": "Lesson 1: Finding a room",
+        "category_id": "housing",
+        "item_ids": [
+          "hs-l1-01",
+          "hs-l1-02",
+          "hs-l1-03",
+          "hs-l1-04",
+          "hs-l1-05",
+          "hs-l1-06",
+          "hs-l1-07",
+          "hs-l1-08",
+          "hs-l1-09",
+          "hs-l1-10",
+          "hs-l1-11",
+          "hs-l1-12"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "housing-2",
+        "title_bn": "পাঠ ২: বাড়িওয়ালা ও ভাড়া",
+        "title_en": "Lesson 2: The landlord and the rent",
+        "category_id": "housing",
+        "item_ids": [
+          "hs-l2-01",
+          "hs-l2-02",
+          "hs-l2-03",
+          "hs-l2-04",
+          "hs-l2-05",
+          "hs-l2-06",
+          "hs-l2-07",
+          "hs-l2-08",
+          "hs-l2-09",
+          "hs-l2-10",
+          "hs-l2-11",
+          "hs-l2-12"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "housing-3",
+        "title_bn": "পাঠ ৩: রুমে সমস্যা",
+        "title_en": "Lesson 3: Problems in the room",
+        "category_id": "housing",
+        "item_ids": [
+          "hs-l3-01",
+          "hs-l3-02",
+          "hs-l3-03",
+          "hs-l3-04",
+          "hs-l3-05",
+          "hs-l3-06",
+          "hs-l3-07",
+          "hs-l3-08",
+          "hs-l3-09",
+          "hs-l3-10",
+          "hs-l3-11"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "housing-4",
+        "title_bn": "পাঠ ৪: মিস্ত্রি ডাকা",
+        "title_en": "Lesson 4: Calling a repairman",
+        "category_id": "housing",
+        "item_ids": [
+          "hs-l4-01",
+          "hs-l4-02",
+          "hs-l4-03",
+          "hs-l4-04",
+          "hs-l4-05",
+          "hs-l4-06",
+          "hs-l4-07",
+          "hs-l4-08",
+          "hs-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "housing-5",
+        "title_bn": "পাঠ ৫: প্রতিবেশী ও বিল্ডিং",
+        "title_en": "Lesson 5: Neighbours and the building",
+        "category_id": "housing",
+        "item_ids": [
+          "hs-l5-01",
+          "hs-l5-02",
+          "hs-l5-03",
+          "hs-l5-04",
+          "hs-l5-05",
+          "hs-l5-06",
+          "hs-l5-07",
+          "hs-l5-08",
+          "hs-l5-09",
+          "hs-l5-10"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

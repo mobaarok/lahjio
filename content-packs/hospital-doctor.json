@@ -1,0 +1,1017 @@
+{
+  "name": "Hospital and doctor",
+  "categories": [
+    {
+      "id": "health",
+      "name_en": "Pharmacy and clinic",
+      "name_bn": "ফার্মেসি ও ক্লিনিক",
+      "order": 140
+    }
+  ],
+  "items": [
+    {
+      "id": "hd-l1-01",
+      "type": "word",
+      "arabic": "راس",
+      "bangla": "মাথা",
+      "english": "Head",
+      "bn_transliteration": "রাস",
+      "en_transliteration": "rās",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-02",
+      "type": "word",
+      "arabic": "بطن",
+      "bangla": "পেট",
+      "english": "Stomach",
+      "bn_transliteration": "বাতন",
+      "en_transliteration": "baṭn",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-03",
+      "type": "word",
+      "arabic": "ظهر",
+      "bangla": "পিঠ",
+      "english": "Back",
+      "bn_transliteration": "যাহর",
+      "en_transliteration": "ẓahr",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-04",
+      "type": "word",
+      "arabic": "صدر",
+      "bangla": "বুক",
+      "english": "Chest",
+      "bn_transliteration": "সাদর",
+      "en_transliteration": "ṣadr",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-05",
+      "type": "word",
+      "arabic": "يد",
+      "bangla": "হাত",
+      "english": "Hand, arm",
+      "bn_transliteration": "ইয়াদ",
+      "en_transliteration": "yad",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-06",
+      "type": "word",
+      "arabic": "رجل",
+      "bangla": "পা",
+      "english": "Leg, foot",
+      "bn_transliteration": "রিজল",
+      "en_transliteration": "rijl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-07",
+      "type": "word",
+      "arabic": "ركبة",
+      "bangla": "হাঁটু",
+      "english": "Knee",
+      "bn_transliteration": "রুকবা",
+      "en_transliteration": "rukba",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-08",
+      "type": "word",
+      "arabic": "كتف",
+      "bangla": "কাঁধ",
+      "english": "Shoulder",
+      "bn_transliteration": "কিতফ",
+      "en_transliteration": "kitf",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-09",
+      "type": "word",
+      "arabic": "عين",
+      "bangla": "চোখ",
+      "english": "Eye",
+      "bn_transliteration": "আইন",
+      "en_transliteration": "ʿēn",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-10",
+      "type": "word",
+      "arabic": "أذن",
+      "bangla": "কান",
+      "english": "Ear",
+      "bn_transliteration": "ইযন",
+      "en_transliteration": "idhn",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-11",
+      "type": "word",
+      "arabic": "حلق",
+      "bangla": "গলা",
+      "english": "Throat",
+      "bn_transliteration": "হালগ",
+      "en_transliteration": "ḥalg",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l1-12",
+      "type": "word",
+      "arabic": "ضرس",
+      "bangla": "দাঁত (মাড়ির দাঁত)",
+      "english": "Tooth (molar)",
+      "bn_transliteration": "দিরস",
+      "en_transliteration": "ḍirs",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "দাঁত ব্যথায় সৌদিরা 'দিরস' বলে।",
+      "note_en": "For toothache Saudis say ḍirs."
+    },
+    {
+      "id": "hd-l2-01",
+      "type": "word",
+      "arabic": "يعورني",
+      "bangla": "আমার ব্যথা করছে",
+      "english": "It hurts me",
+      "bn_transliteration": "ইআওয়িরনি",
+      "en_transliteration": "yʿawwirni",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "অঙ্গ + ইআওয়িরনি: রাসি ইআওয়িরনি = আমার মাথা ব্যথা করছে।",
+      "note_en": "Body part + yʿawwirni: rāsi yʿawwirni = my head hurts."
+    },
+    {
+      "id": "hd-l2-02",
+      "type": "phrase",
+      "arabic": "راسي يعورني",
+      "bangla": "আমার মাথা ব্যথা করছে",
+      "english": "My head hurts",
+      "bn_transliteration": "রাসি ইআওয়িরনি",
+      "en_transliteration": "rāsi yʿawwirni",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-03",
+      "type": "phrase",
+      "arabic": "ظهري يعورني",
+      "bangla": "আমার পিঠ ব্যথা করছে",
+      "english": "My back hurts",
+      "bn_transliteration": "যাহরি ইআওয়িরনি",
+      "en_transliteration": "ẓahri yʿawwirni",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-04",
+      "type": "phrase",
+      "arabic": "بطني يعورني",
+      "bangla": "আমার পেট ব্যথা করছে",
+      "english": "My stomach hurts",
+      "bn_transliteration": "বাতনি ইআওয়িরনি",
+      "en_transliteration": "baṭni yʿawwirni",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-05",
+      "type": "phrase",
+      "arabic": "ضرسي يعورني",
+      "bangla": "আমার দাঁত ব্যথা করছে",
+      "english": "My tooth hurts",
+      "bn_transliteration": "দিরসি ইআওয়িরনি",
+      "en_transliteration": "ḍirsi yʿawwirni",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-06",
+      "type": "phrase",
+      "arabic": "من ثلاث أيام",
+      "bangla": "তিন দিন ধরে",
+      "english": "For three days",
+      "bn_transliteration": "মিন সালাস আইয়াম",
+      "en_transliteration": "min thalāth ayyām",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "কত দিন ধরে অসুখ, ডাক্তার সবসময় জানতে চায়।",
+      "note_en": "The doctor always wants to know how long you've been ill."
+    },
+    {
+      "id": "hd-l2-07",
+      "type": "word",
+      "arabic": "ألم",
+      "bangla": "ব্যথা",
+      "english": "Pain",
+      "bn_transliteration": "আলাম",
+      "en_transliteration": "alam",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-08",
+      "type": "phrase",
+      "arabic": "الألم قوي",
+      "bangla": "ব্যথা খুব বেশি",
+      "english": "The pain is strong",
+      "bn_transliteration": "আল-আলাম গাউই",
+      "en_transliteration": "al-alam gawi",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-09",
+      "type": "word",
+      "arabic": "دوخة",
+      "bangla": "মাথা ঘোরা",
+      "english": "Dizziness",
+      "bn_transliteration": "দোখা",
+      "en_transliteration": "dōkha",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-10",
+      "type": "word",
+      "arabic": "كحة",
+      "bangla": "কাশি",
+      "english": "Cough",
+      "bn_transliteration": "কুহহা",
+      "en_transliteration": "kuḥḥa",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-11",
+      "type": "word",
+      "arabic": "زكام",
+      "bangla": "সর্দি",
+      "english": "A cold",
+      "bn_transliteration": "যুকাম",
+      "en_transliteration": "zukām",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-12",
+      "type": "phrase",
+      "arabic": "عندي حرارة",
+      "bangla": "আমার জ্বর",
+      "english": "I have a fever",
+      "bn_transliteration": "ইনদি হারারা",
+      "en_transliteration": "ʿindi ḥarāra",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-13",
+      "type": "phrase",
+      "arabic": "أستفرغ",
+      "bangla": "বমি হচ্ছে",
+      "english": "I'm vomiting",
+      "bn_transliteration": "আসতাফরিগ",
+      "en_transliteration": "astafrigh",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l2-14",
+      "type": "word",
+      "arabic": "إسهال",
+      "bangla": "ডায়রিয়া (পাতলা পায়খানা)",
+      "english": "Diarrhoea",
+      "bn_transliteration": "ইসহাল",
+      "en_transliteration": "is-hāl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-01",
+      "type": "word",
+      "arabic": "المستشفى",
+      "bangla": "হাসপাতাল",
+      "english": "The hospital",
+      "bn_transliteration": "আল-মুসতাশফা",
+      "en_transliteration": "al-mustashfa",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-02",
+      "type": "word",
+      "arabic": "مستوصف",
+      "bangla": "ক্লিনিক",
+      "english": "Clinic",
+      "bn_transliteration": "মুসতাওসাফ",
+      "en_transliteration": "mustawṣaf",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "ছোট প্রাইভেট ক্লিনিক — শ্রমিকেরা সাধারণত এখানে যায়, ইন্স্যুরেন্স কার্ডে।",
+      "note_en": "A small private clinic. Workers usually go here with their insurance card."
+    },
+    {
+      "id": "hd-l3-03",
+      "type": "word",
+      "arabic": "الاستقبال",
+      "bangla": "রিসেপশন",
+      "english": "Reception",
+      "bn_transliteration": "আল-ইসতিগবাল",
+      "en_transliteration": "al-istigbāl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-04",
+      "type": "phrase",
+      "arabic": "أبغى أشوف دكتور",
+      "bangla": "আমি ডাক্তার দেখাতে চাই",
+      "english": "I want to see a doctor",
+      "bn_transliteration": "আবগা আশূফ দুকতূর",
+      "en_transliteration": "abgha ashūf duktūr",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-05",
+      "type": "phrase",
+      "arabic": "عندي موعد",
+      "bangla": "আমার অ্যাপয়েন্টমেন্ট আছে",
+      "english": "I have an appointment",
+      "bn_transliteration": "ইনদি মাওইদ",
+      "en_transliteration": "ʿindi mawʿid",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-06",
+      "type": "phrase",
+      "arabic": "بطاقة التأمين",
+      "bangla": "ইনস্যুরেন্স কার্ড",
+      "english": "Insurance card",
+      "bn_transliteration": "বিতাগাত আত-তা'মীন",
+      "en_transliteration": "biṭāgat at-taʾmīn",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-07",
+      "type": "phrase",
+      "arabic": "عندك تأمين؟",
+      "bangla": "আপনার ইনস্যুরেন্স আছে?",
+      "english": "Do you have insurance?",
+      "bn_transliteration": "ইনদাক তা'মীন?",
+      "en_transliteration": "ʿindak taʾmīn?",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-08",
+      "type": "phrase",
+      "arabic": "التأمين ما يغطي",
+      "bangla": "ইনস্যুরেন্সে এটা পড়ে না",
+      "english": "The insurance doesn't cover it",
+      "bn_transliteration": "আত-তা'মীন মা ইগাত্তি",
+      "en_transliteration": "at-taʾmīn mā yghaṭṭi",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-09",
+      "type": "phrase",
+      "arabic": "عطني الإقامة",
+      "bangla": "ইকামাটা দিন",
+      "english": "Give me your iqama",
+      "bn_transliteration": "আতিনি আল-ইগামা",
+      "en_transliteration": "ʿaṭni l-igāma",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-10",
+      "type": "phrase",
+      "arabic": "انتظر دورك",
+      "bangla": "আপনার পালা আসা পর্যন্ত অপেক্ষা করুন",
+      "english": "Wait for your turn",
+      "bn_transliteration": "ইনতাদির দোরাক",
+      "en_transliteration": "intaẓir dōrak",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-11",
+      "type": "phrase",
+      "arabic": "رقم الملف",
+      "bangla": "ফাইল নম্বর",
+      "english": "File number",
+      "bn_transliteration": "রাগম আল-মালাফ",
+      "en_transliteration": "ragm al-malaf",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-12",
+      "type": "word",
+      "arabic": "تحليل",
+      "bangla": "টেস্ট (রক্ত বা প্রস্রাব পরীক্ষা)",
+      "english": "A lab test",
+      "bn_transliteration": "তাহলীল",
+      "en_transliteration": "taḥlīl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l3-13",
+      "type": "word",
+      "arabic": "أشعة",
+      "bangla": "এক্স-রে",
+      "english": "X-ray",
+      "bn_transliteration": "আশিআ",
+      "en_transliteration": "ashiʿʿa",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-01",
+      "type": "phrase",
+      "arabic": "إيش فيك؟",
+      "bangla": "আপনার কী সমস্যা?",
+      "english": "What's wrong with you?",
+      "bn_transliteration": "এশ ফীক?",
+      "en_transliteration": "ēsh fīk?",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "ডাক্তার প্রথমে এটাই জিজ্ঞেস করেন। নারীকে: 'এশ ফীকি?'",
+      "note_en": "The doctor's first question. To a woman: ēsh fīki?"
+    },
+    {
+      "id": "hd-l4-02",
+      "type": "phrase",
+      "arabic": "وين يعورك؟",
+      "bangla": "কোথায় ব্যথা?",
+      "english": "Where does it hurt?",
+      "bn_transliteration": "ওয়েন ইআওয়িরাক?",
+      "en_transliteration": "wēn yʿawwirak?",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-03",
+      "type": "phrase",
+      "arabic": "من متى؟",
+      "bangla": "কবে থেকে?",
+      "english": "Since when?",
+      "bn_transliteration": "মিন মাতা?",
+      "en_transliteration": "min mata?",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-04",
+      "type": "phrase",
+      "arabic": "افتح فمك",
+      "bangla": "মুখ খুলুন",
+      "english": "Open your mouth",
+      "bn_transliteration": "ইফতাহ ফামাক",
+      "en_transliteration": "iftaḥ famak",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-05",
+      "type": "phrase",
+      "arabic": "خذ نفس",
+      "bangla": "শ্বাস নিন",
+      "english": "Take a breath",
+      "bn_transliteration": "খুদ নাফাস",
+      "en_transliteration": "khudh nafas",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-06",
+      "type": "phrase",
+      "arabic": "عندك حساسية؟",
+      "bangla": "আপনার কোনো অ্যালার্জি আছে?",
+      "english": "Do you have any allergies?",
+      "bn_transliteration": "ইনদাক হাসাসিয়া?",
+      "en_transliteration": "ʿindak ḥasāsiyya?",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-07",
+      "type": "phrase",
+      "arabic": "عندي سكر",
+      "bangla": "আমার ডায়াবেটিস আছে",
+      "english": "I have diabetes",
+      "bn_transliteration": "ইনদি সুক্কার",
+      "en_transliteration": "ʿindi sukkar",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "'সুক্কার' মানে চিনি, আবার ডায়াবেটিসও।",
+      "note_en": "sukkar means sugar, and also diabetes."
+    },
+    {
+      "id": "hd-l4-08",
+      "type": "phrase",
+      "arabic": "عندي ضغط",
+      "bangla": "আমার প্রেশার (উচ্চ রক্তচাপ) আছে",
+      "english": "I have high blood pressure",
+      "bn_transliteration": "ইনদি দাগত",
+      "en_transliteration": "ʿindi ḍaghṭ",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-09",
+      "type": "phrase",
+      "arabic": "آخذ دوا",
+      "bangla": "আমি ওষুধ খাই",
+      "english": "I take medicine",
+      "bn_transliteration": "আখুদ দাওয়া",
+      "en_transliteration": "ākhudh dawa",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-10",
+      "type": "phrase",
+      "arabic": "لازم ترتاح",
+      "bangla": "আপনাকে বিশ্রাম নিতে হবে",
+      "english": "You need to rest",
+      "bn_transliteration": "লাযিম তিরতাহ",
+      "en_transliteration": "lāzim tirtāḥ",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-11",
+      "type": "phrase",
+      "arabic": "إجازة مرضية",
+      "bangla": "অসুস্থতার ছুটি",
+      "english": "Sick leave",
+      "bn_transliteration": "ইজাযা মারাদিইয়া",
+      "en_transliteration": "ijāza maraḍiyya",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l4-12",
+      "type": "phrase",
+      "arabic": "أبغى تقرير طبي",
+      "bangla": "আমি মেডিকেল রিপোর্ট চাই",
+      "english": "I want a medical report",
+      "bn_transliteration": "আবগা তাগরীর তিব্বি",
+      "en_transliteration": "abgha tagrīr ṭibbi",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-01",
+      "type": "word",
+      "arabic": "الوصفة",
+      "bangla": "প্রেসক্রিপশন",
+      "english": "The prescription",
+      "bn_transliteration": "আল-ওয়াসফা",
+      "en_transliteration": "al-waṣfa",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-02",
+      "type": "phrase",
+      "arabic": "حبة الصبح وحبة بالليل",
+      "bangla": "সকালে একটা, রাতে একটা",
+      "english": "One pill in the morning, one at night",
+      "bn_transliteration": "হাব্বা আস-সুবহ ও হাব্বা বিল-লেইল",
+      "en_transliteration": "ḥabba aṣ-ṣubḥ w-ḥabba bil-lēl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-03",
+      "type": "phrase",
+      "arabic": "ثلاث مرات في اليوم",
+      "bangla": "দিনে তিনবার",
+      "english": "Three times a day",
+      "bn_transliteration": "সালাস মাররাত ফিল-ইয়োম",
+      "en_transliteration": "thalāth marrāt fil-yōm",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-04",
+      "type": "phrase",
+      "arabic": "قبل الأكل",
+      "bangla": "খাওয়ার আগে",
+      "english": "Before food",
+      "bn_transliteration": "গাবল আল-আকল",
+      "en_transliteration": "gabl al-akl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-05",
+      "type": "phrase",
+      "arabic": "بعد الأكل",
+      "bangla": "খাওয়ার পরে",
+      "english": "After food",
+      "bn_transliteration": "বা'দ আল-আকল",
+      "en_transliteration": "baʿd al-akl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-06",
+      "type": "phrase",
+      "arabic": "كم حبة؟",
+      "bangla": "কয়টা বড়ি?",
+      "english": "How many pills?",
+      "bn_transliteration": "কাম হাব্বা?",
+      "en_transliteration": "kam ḥabba?",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-07",
+      "type": "word",
+      "arabic": "مسكن",
+      "bangla": "ব্যথার ওষুধ",
+      "english": "Painkiller",
+      "bn_transliteration": "মুসাক্কিন",
+      "en_transliteration": "musakkin",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-08",
+      "type": "word",
+      "arabic": "شراب",
+      "bangla": "সিরাপ",
+      "english": "Syrup",
+      "bn_transliteration": "শারাব",
+      "en_transliteration": "sharāb",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "ওষুধের দোকানে 'শারাব' মানে সিরাপ।",
+      "note_en": "At the pharmacy, sharāb means syrup."
+    },
+    {
+      "id": "hd-l5-09",
+      "type": "word",
+      "arabic": "مرهم",
+      "bangla": "মলম",
+      "english": "Ointment",
+      "bn_transliteration": "মারহাম",
+      "en_transliteration": "marham",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-10",
+      "type": "word",
+      "arabic": "إبرة",
+      "bangla": "ইনজেকশন",
+      "english": "Injection",
+      "bn_transliteration": "ইবরা",
+      "en_transliteration": "ibra",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l6-01",
+      "type": "phrase",
+      "arabic": "اتصل بالإسعاف",
+      "bangla": "অ্যাম্বুলেন্স ডাকুন",
+      "english": "Call an ambulance",
+      "bn_transliteration": "ইত্তাসিল বিল-ইসআফ",
+      "en_transliteration": "ittaṣil bil-isʿāf",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "সৌদিতে অ্যাম্বুলেন্সের নম্বর ৯৯৭। অনেক শহরে ৯১১-ও চলে।",
+      "note_en": "The ambulance number in Saudi is 997. In many cities 911 works too."
+    },
+    {
+      "id": "hd-l6-02",
+      "type": "word",
+      "arabic": "الطوارئ",
+      "bangla": "জরুরি বিভাগ",
+      "english": "Emergency",
+      "bn_transliteration": "আত-তাওয়ারি",
+      "en_transliteration": "aṭ-ṭawāriʾ",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "অ্যাম্বুলেন্স: ৯৯৭।",
+      "note_en": "Ambulance: 997."
+    },
+    {
+      "id": "hd-l6-03",
+      "type": "phrase",
+      "arabic": "حالة طارئة",
+      "bangla": "জরুরি অবস্থা",
+      "english": "It's an emergency",
+      "bn_transliteration": "হালা তারিআ",
+      "en_transliteration": "ḥāla ṭāriʾa",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l6-04",
+      "type": "phrase",
+      "arabic": "ساعدوني",
+      "bangla": "আমাকে সাহায্য করুন!",
+      "english": "Help me!",
+      "bn_transliteration": "সাইদূনি",
+      "en_transliteration": "sāʿidūni",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l6-05",
+      "type": "phrase",
+      "arabic": "صار حادث",
+      "bangla": "দুর্ঘটনা হয়েছে",
+      "english": "There's been an accident",
+      "bn_transliteration": "সার হাদিস",
+      "en_transliteration": "ṣār ḥādith",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l6-06",
+      "type": "phrase",
+      "arabic": "طاح",
+      "bangla": "সে পড়ে গেছে",
+      "english": "He fell",
+      "bn_transliteration": "তাহ",
+      "en_transliteration": "ṭāḥ",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l6-07",
+      "type": "phrase",
+      "arabic": "ما يتنفس",
+      "bangla": "সে শ্বাস নিচ্ছে না",
+      "english": "He isn't breathing",
+      "bn_transliteration": "মা ইতনাফফাস",
+      "en_transliteration": "mā yitnaffas",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l6-08",
+      "type": "phrase",
+      "arabic": "ينزف",
+      "bangla": "রক্ত পড়ছে",
+      "english": "He's bleeding",
+      "bn_transliteration": "ইনযিফ",
+      "en_transliteration": "yinzif",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l6-09",
+      "type": "phrase",
+      "arabic": "انكسرت يده",
+      "bangla": "তার হাত ভেঙে গেছে",
+      "english": "His arm is broken",
+      "bn_transliteration": "ইনকাসারাত ইয়াদাহ",
+      "en_transliteration": "inkasarat yadah",
+      "category_ids": [
+        "health"
+      ]
+    }
+  ],
+  "course": {
+    "id": "hospital-doctor",
+    "title_bn": "হাসপাতাল ও ডাক্তার",
+    "title_en": "Hospital and doctor",
+    "description_bn": "শরীরের অঙ্গ, ব্যথা বোঝানো ('তিন দিন ধরে পিঠ ব্যথা'), রিসেপশন ও ইনস্যুরেন্স কার্ড, ডাক্তারের প্রশ্ন, ওষুধ খাওয়ার নিয়ম আর জরুরি অবস্থা।",
+    "description_en": "Body parts, describing pain (\"my back has hurt for three days\"), reception and the insurance card, the doctor's questions, how to take medicine, and emergencies.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "hospital-1",
+        "title_bn": "পাঠ ১: শরীরের অঙ্গ",
+        "title_en": "Lesson 1: Parts of the body",
+        "category_id": "health",
+        "item_ids": [
+          "hd-l1-01",
+          "hd-l1-02",
+          "hd-l1-03",
+          "hd-l1-04",
+          "hd-l1-05",
+          "hd-l1-06",
+          "hd-l1-07",
+          "hd-l1-08",
+          "hd-l1-09",
+          "hd-l1-10",
+          "hd-l1-11",
+          "hd-l1-12"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "hospital-2",
+        "title_bn": "পাঠ ২: ব্যথা ও অসুখ বোঝানো",
+        "title_en": "Lesson 2: Describing pain and illness",
+        "category_id": "health",
+        "item_ids": [
+          "hd-l2-01",
+          "hd-l2-02",
+          "hd-l2-03",
+          "hd-l2-04",
+          "hd-l2-05",
+          "hd-l2-06",
+          "hd-l2-07",
+          "hd-l2-08",
+          "hd-l2-09",
+          "hd-l2-10",
+          "hd-l2-11",
+          "hd-l2-12",
+          "hd-l2-13",
+          "hd-l2-14"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "hospital-3",
+        "title_bn": "পাঠ ৩: হাসপাতালের রিসেপশনে",
+        "title_en": "Lesson 3: At the hospital reception",
+        "category_id": "health",
+        "item_ids": [
+          "hd-l3-01",
+          "hd-l3-02",
+          "hd-l3-03",
+          "hd-l3-04",
+          "hd-l3-05",
+          "hd-l3-06",
+          "hd-l3-07",
+          "hd-l3-08",
+          "hd-l3-09",
+          "hd-l3-10",
+          "hd-l3-11",
+          "hd-l3-12",
+          "hd-l3-13"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "hospital-4",
+        "title_bn": "পাঠ ৪: ডাক্তারের সাথে",
+        "title_en": "Lesson 4: With the doctor",
+        "category_id": "health",
+        "item_ids": [
+          "hd-l4-01",
+          "hd-l4-02",
+          "hd-l4-03",
+          "hd-l4-04",
+          "hd-l4-05",
+          "hd-l4-06",
+          "hd-l4-07",
+          "hd-l4-08",
+          "hd-l4-09",
+          "hd-l4-10",
+          "hd-l4-11",
+          "hd-l4-12"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "hospital-5",
+        "title_bn": "পাঠ ৫: ওষুধ খাওয়ার নিয়ম",
+        "title_en": "Lesson 5: Taking your medicine",
+        "category_id": "health",
+        "item_ids": [
+          "hd-l5-01",
+          "hd-l5-02",
+          "hd-l5-03",
+          "hd-l5-04",
+          "hd-l5-05",
+          "hd-l5-06",
+          "hd-l5-07",
+          "hd-l5-08",
+          "hd-l5-09",
+          "hd-l5-10"
+        ],
+        "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "hospital-6",
+        "title_bn": "পাঠ ৬: জরুরি অবস্থা",
+        "title_en": "Lesson 6: Emergencies",
+        "category_id": "health",
+        "item_ids": [
+          "hd-l6-01",
+          "hd-l6-02",
+          "hd-l6-03",
+          "hd-l6-04",
+          "hd-l6-05",
+          "hd-l6-06",
+          "hd-l6-07",
+          "hd-l6-08",
+          "hd-l6-09"
+        ],
+        "order": 60,
+        "is_free": true
+      }
+    ]
+  }
+}

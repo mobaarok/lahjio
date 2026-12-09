@@ -37,6 +37,10 @@ CATEGORIES = {c[0]: c for c in [
     ("signs", "Signs and menus", "সাইন ও মেনু", 240),
     ("dates", "Days and dates", "বার, মাস ও তারিখ", 95),
     ("patterns", "Sentence patterns", "বাক্যের ছাঁচ", 250),
+    ("housing", "Housing and room", "বাসা ও রুম", 260),
+    ("religion", "Ramadan, Eid and mosque", "রমজান, ঈদ ও মসজিদ", 270),
+    ("calls", "Phone calls", "ফোনে কথা", 280),
+    ("family", "Family and small talk", "পরিবার ও আলাপ", 290),
 ]}
 
 
