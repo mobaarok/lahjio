@@ -12,4 +12,4 @@ Make code changes in the project directly rather than giving the user pieces to 
 
 **Why:** After Step 7 arrived as paste-in pieces, the user asked why it couldn't be added to the project directly. The older small-pieces habit came from chats where Claude couldn't edit files.
 
-**How to apply:** Still work one step at a time from [[lahjio-web-build-plan]], and explain what changed so the user can follow it.
+**How to apply:** Work one step at a time, and explain what changed so the user can follow it.

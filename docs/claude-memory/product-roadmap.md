@@ -12,7 +12,7 @@ Agreed on 2026-11-02. The user expects this plan to change as the app grows.
 
 Status on 2026-11-03: Phases 1, 3 and 4 are done, and the Phase 5 code is done. The Bangla/English interface and a premium landing page are live. Next is content, then Phase 2 audio upload, then real-user testing. The repo's CLAUDE.md "Project status" and "What to do next" sections hold the full details.
 
-1. **Phase 1, admin dashboard and Firestore content:** see [[phase-1-plan]]
+1. **Phase 1, admin dashboard and Firestore content:** built and live since November 2026
 2. **Phase 2, audio upload:** add recordings from the admin page. Confirm whether Firebase Storage needs the pay-as-you-go plan, and compare a free option such as Cloudinary. Still open: whether the user will add a payment card.
 3. **Phase 3, better learning:** practice only "জানি না" words, quizzes, a progress page with streaks, Bangla login and signup pages.
 4. **Phase 4, real lessons:** courses and topic lessons such as At the shop, Taxi and At work, with words, sentences, a short dialogue and a quiz, unlocking in order.

@@ -12,7 +12,7 @@ metadata:
 
 **Owner's rules for this work:**
 - Change the LOOK only. Keep the live site's content, texts, features and logic exactly; everything keeps working.
-- Never change Firestore data, fields or reads/writes (see [[vocabulary-3000-plan]] "never change the current database").
+- Never change Firestore data, fields or reads/writes.
 - Bangla and English only: turn off Hindi and Urdu by setting `enabled: false` for `hi` and `ur` in `src/i18n/locales.js` (keep hi.js/ur.js). Safe: the locale lives only in localStorage and `savedLocale()` in `context/LocaleContext.jsx` already falls back to bn for a disabled code.
 - Pronunciation (Bangla or English transliteration) and meaning BIG, Arabic SMALL everywhere; learners can't read Arabic. Exception: the Read Arabic course (`course.type === "reading"`, `arabicFirst`) keeps Arabic big, as now.
 - Mobile-first, smooth: keep the phone BottomNav (better than the design's top menu on phones), touch targets >= 44px.

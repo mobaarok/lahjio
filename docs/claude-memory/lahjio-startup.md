@@ -17,4 +17,4 @@ metadata:
 
 **Why:** This is the user's route to the goal in [[user-profile]], so the web app in this repo is more than a practice project.
 
-**How to apply:** Weigh product decisions against these learners and the later mobile app. The current web build is tracked in [[lahjio-web-build-plan]].
+**How to apply:** Weigh product decisions against these learners and the later mobile app. The current state is in CLAUDE.md.
