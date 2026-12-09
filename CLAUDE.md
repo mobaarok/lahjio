@@ -215,6 +215,8 @@ The published rules in `lahjio` match this file (2026-12-09, with the owner-only
 
 ## Working with the owner
 
+- Claude's notes on owner decisions, content rules and plans are in `docs/claude-memory/` (index: its `README.md`). Read only the note a task needs. Save new Lahjio notes there, not in the private memory.
+
 - They build step by step and like to test each step themselves before moving on.
 - Make code changes directly in the project, and explain what changed.
 - Ask before pushing, deploying, or writing to the real Firestore database.
