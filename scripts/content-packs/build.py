@@ -49,6 +49,14 @@ CATEGORIES = {c[0]: c for c in [
     ("weather", "Weather and seasons", "আবহাওয়া ও ঋতু", 350),
     ("police", "Police and lost things", "পুলিশ ও হারানো জিনিস", 360),
     ("remittance", "Sending money and post", "টাকা পাঠানো ও পোস্ট", 370),
+    ("office", "Office boy and tea boy", "অফিস বয় ও চা-বয়", 226),
+    ("warehouse", "Warehouse and store", "গুদাম ও স্টোর", 227),
+    ("mechanic", "Car workshop", "গাড়ির ওয়ার্কশপ", 228),
+    ("farm", "Farm and animals", "খামার ও পশু", 229),
+    ("maintenance", "Electrician and plumber", "ইলেকট্রিশিয়ান ও প্লাম্বার", 231),
+    ("supermarket", "Supermarket", "সুপারমার্কেট", 232),
+    ("petrol", "Petrol station and car wash", "পেট্রোল পাম্প ও কার ওয়াশ", 233),
+    ("hotel", "Hotel", "হোটেল", 234),
 ]}
 
 

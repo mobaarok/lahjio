@@ -1,0 +1,530 @@
+{
+  "name": "Job pack: Electrician and plumber",
+  "categories": [
+    {
+      "id": "maintenance",
+      "name_en": "Electrician and plumber",
+      "name_bn": "ইলেকট্রিশিয়ান ও প্লাম্বার",
+      "order": 231
+    }
+  ],
+  "items": [
+    {
+      "id": "je-l1-01",
+      "type": "word",
+      "arabic": "زرادية",
+      "bangla": "প্লায়ার্স",
+      "english": "Pliers",
+      "bn_transliteration": "যাররাদিইয়া",
+      "en_transliteration": "zarrādiyya",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l1-02",
+      "type": "phrase",
+      "arabic": "مفتاح انجليزي",
+      "bangla": "অ্যাডজাস্টেবল রেঞ্চ",
+      "english": "Adjustable spanner",
+      "bn_transliteration": "মিফতাহ ইনগলীযি",
+      "en_transliteration": "miftāḥ inglīzi",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l1-03",
+      "type": "phrase",
+      "arabic": "شريط لاصق",
+      "bangla": "টেপ",
+      "english": "Tape",
+      "bn_transliteration": "শারীত লাসিগ",
+      "en_transliteration": "sharīṭ lāṣig",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l1-04",
+      "type": "word",
+      "arabic": "عدة",
+      "bangla": "যন্ত্রপাতির বাক্স",
+      "english": "Toolkit",
+      "bn_transliteration": "ইদ্দা",
+      "en_transliteration": "ʿidda",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l1-05",
+      "type": "phrase",
+      "arabic": "جهاز فحص",
+      "bangla": "টেস্টার",
+      "english": "Tester",
+      "bn_transliteration": "জিহায ফাহস",
+      "en_transliteration": "jihāz faḥṣ",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l1-06",
+      "type": "word",
+      "arabic": "سليكون",
+      "bangla": "সিলিকন",
+      "english": "Silicone (sealant)",
+      "bn_transliteration": "সিলিকোন",
+      "en_transliteration": "silikōn",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l1-07",
+      "type": "word",
+      "arabic": "برغي",
+      "bangla": "স্ক্রু",
+      "english": "Screw",
+      "bn_transliteration": "বুরগি",
+      "en_transliteration": "burghi",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l1-08",
+      "type": "word",
+      "arabic": "منشار",
+      "bangla": "করাত",
+      "english": "Saw",
+      "bn_transliteration": "মিনশার",
+      "en_transliteration": "minshār",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-01",
+      "type": "word",
+      "arabic": "فيش",
+      "bangla": "প্লাগ / সকেট",
+      "english": "Plug, socket",
+      "bn_transliteration": "ফীশ",
+      "en_transliteration": "fīsh",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-02",
+      "type": "word",
+      "arabic": "سلك",
+      "bangla": "তার",
+      "english": "Wire",
+      "bn_transliteration": "সিলক",
+      "en_transliteration": "silk",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-03",
+      "type": "word",
+      "arabic": "لمبة",
+      "bangla": "বাতি (বাল্ব)",
+      "english": "Light bulb",
+      "bn_transliteration": "লামবা",
+      "en_transliteration": "lamba",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-04",
+      "type": "phrase",
+      "arabic": "اللمبة خربانة",
+      "bangla": "বাল্ব নষ্ট",
+      "english": "The light bulb is broken",
+      "bn_transliteration": "আল-লাম্বা খারবানা",
+      "en_transliteration": "al-lamba kharbāna",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-05",
+      "type": "phrase",
+      "arabic": "مفتاح النور",
+      "bangla": "লাইটের সুইচ",
+      "english": "Light switch",
+      "bn_transliteration": "মিফতাহ আন-নূর",
+      "en_transliteration": "miftāḥ an-nūr",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-06",
+      "type": "phrase",
+      "arabic": "لوحة الكهربا",
+      "bangla": "মেইন সুইচবোর্ড",
+      "english": "The electrical panel",
+      "bn_transliteration": "লোহাত আল-কাহরাবা",
+      "en_transliteration": "lōḥat al-kahraba",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-07",
+      "type": "phrase",
+      "arabic": "القاطع طاح",
+      "bangla": "ব্রেকার পড়ে গেছে",
+      "english": "The breaker has tripped",
+      "bn_transliteration": "আল-গাতি তাহ",
+      "en_transliteration": "al-gāṭiʿ ṭāḥ",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-08",
+      "type": "phrase",
+      "arabic": "طف الكهربا أول",
+      "bangla": "আগে বিদ্যুৎ বন্ধ করো",
+      "english": "Switch off the power first",
+      "bn_transliteration": "তাফফ আল-কাহরাবা আওয়াল",
+      "en_transliteration": "ṭaff al-kahraba awwal",
+      "category_ids": [
+        "maintenance"
+      ],
+      "note_bn": "তারে হাত দেওয়ার আগে সবসময় ব্রেকার বন্ধ করুন আর টেস্টার দিয়ে দেখে নিন।",
+      "note_en": "Before touching any wire, switch off the breaker and check with a tester."
+    },
+    {
+      "id": "je-l2-09",
+      "type": "word",
+      "arabic": "تماس",
+      "bangla": "শর্ট সার্কিট",
+      "english": "Short circuit",
+      "bn_transliteration": "তিমাস",
+      "en_transliteration": "timās",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l2-10",
+      "type": "phrase",
+      "arabic": "كم فولت؟",
+      "bangla": "কত ভোল্ট?",
+      "english": "How many volts?",
+      "bn_transliteration": "কাম ফোলত?",
+      "en_transliteration": "kam fōlt?",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l3-01",
+      "type": "word",
+      "arabic": "مواسير",
+      "bangla": "পাইপ",
+      "english": "Pipes",
+      "bn_transliteration": "মাওয়াসীর",
+      "en_transliteration": "mawāsīr",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l3-02",
+      "type": "phrase",
+      "arabic": "تسريب موية",
+      "bangla": "পানি লিক",
+      "english": "Water leak",
+      "bn_transliteration": "তাসরীব মোয়া",
+      "en_transliteration": "tasrīb moya",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l3-03",
+      "type": "phrase",
+      "arabic": "الحنفية تنقط",
+      "bangla": "কল থেকে ফোঁটা ফোঁটা পানি পড়ছে",
+      "english": "The tap is dripping",
+      "bn_transliteration": "আল-হানাফিইয়া তিনাগগিত",
+      "en_transliteration": "al-ḥanafiyya tnaggiṭ",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l3-04",
+      "type": "word",
+      "arabic": "السيفون",
+      "bangla": "ফ্লাশ",
+      "english": "The toilet flush",
+      "bn_transliteration": "আস-সিফোন",
+      "en_transliteration": "as-sīfōn",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l3-05",
+      "type": "word",
+      "arabic": "المحبس",
+      "bangla": "পানির ভালভ (মেইন)",
+      "english": "The stop valve",
+      "bn_transliteration": "আল-মাহবাস",
+      "en_transliteration": "al-maḥbas",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l3-06",
+      "type": "phrase",
+      "arabic": "سكر المحبس",
+      "bangla": "পানির ভালভ বন্ধ করো",
+      "english": "Turn off the water valve",
+      "bn_transliteration": "সাক্কির আল-মাহবাস",
+      "en_transliteration": "sakkir al-maḥbas",
+      "category_ids": [
+        "maintenance"
+      ],
+      "note_bn": "পাইপ খোলার আগে মেইন ভালভ বন্ধ করুন।",
+      "note_en": "Turn off the main valve before opening any pipe."
+    },
+    {
+      "id": "je-l3-07",
+      "type": "word",
+      "arabic": "الخزان",
+      "bangla": "পানির ট্যাংক",
+      "english": "The water tank",
+      "bn_transliteration": "আল-খায্যান",
+      "en_transliteration": "al-khazzān",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l3-08",
+      "type": "phrase",
+      "arabic": "الموية ضعيفة",
+      "bangla": "পানির চাপ কম",
+      "english": "The water pressure is low",
+      "bn_transliteration": "আল-মোয়া দাঈফা",
+      "en_transliteration": "al-moya ḍaʿīfa",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l4-01",
+      "type": "phrase",
+      "arabic": "طريق",
+      "bangla": "পথ দিন! (বাসায় ঢোকার আগে সংকেত)",
+      "english": "Make way! (warning before entering)",
+      "bn_transliteration": "তারীগ",
+      "en_transliteration": "ṭarīg",
+      "category_ids": [
+        "maintenance"
+      ],
+      "note_bn": "বাসায় ঢোকার আগে জোরে বলুন, যাতে বাসার মেয়েরা সরে যেতে পারে।",
+      "note_en": "Say it loudly before you enter a home, so the women of the house can move away."
+    },
+    {
+      "id": "je-l4-02",
+      "type": "phrase",
+      "arabic": "فيه أحد في البيت؟",
+      "bangla": "বাসায় কেউ আছেন?",
+      "english": "Is anyone home?",
+      "bn_transliteration": "ফি আহাদ ফিল-বেইত?",
+      "en_transliteration": "fīh aḥad fil-bēt?",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l4-03",
+      "type": "phrase",
+      "arabic": "وين المشكلة؟",
+      "bangla": "সমস্যাটা কোথায়?",
+      "english": "Where's the problem?",
+      "bn_transliteration": "ওয়েন আল-মুশকিলা?",
+      "en_transliteration": "wēn al-mushkila?",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l4-04",
+      "type": "phrase",
+      "arabic": "أحتاج قطعة",
+      "bangla": "একটা পার্টস লাগবে",
+      "english": "I need a part",
+      "bn_transliteration": "আহতাজ গিতআ",
+      "en_transliteration": "aḥtāj giṭʿa",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l4-05",
+      "type": "phrase",
+      "arabic": "أروح أجيبها وأرجع",
+      "bangla": "গিয়ে এনে ফিরে আসছি",
+      "english": "I'll go and get it and come back",
+      "bn_transliteration": "আরূহ আজীবহা ও আরজা",
+      "en_transliteration": "arūḥ ajībha w-arjaʿ",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l4-06",
+      "type": "phrase",
+      "arabic": "خلصت، جربها",
+      "bangla": "কাজ শেষ, চালিয়ে দেখুন",
+      "english": "Done, try it",
+      "bn_transliteration": "খালাসত, জাররিবহা",
+      "en_transliteration": "khalaṣt, jarribha",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l4-07",
+      "type": "phrase",
+      "arabic": "نظفت مكاني",
+      "bangla": "কাজের জায়গা পরিষ্কার করেছি",
+      "english": "I've cleaned up after myself",
+      "bn_transliteration": "নাযযাফত মাকানি",
+      "en_transliteration": "naẓẓaft makāni",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l4-08",
+      "type": "phrase",
+      "arabic": "الأجرة كم؟",
+      "bangla": "মজুরি কত?",
+      "english": "How much is the charge?",
+      "bn_transliteration": "আল-উজরা কাম?",
+      "en_transliteration": "al-ujra kam?",
+      "category_ids": [
+        "maintenance"
+      ]
+    },
+    {
+      "id": "je-l4-09",
+      "type": "phrase",
+      "arabic": "اشتريت القطعة بثلاثين",
+      "bangla": "পার্টস ত্রিশ রিয়ালে কিনেছি",
+      "english": "I bought the part for thirty",
+      "bn_transliteration": "ইশতারেইত আল-গিতআ বিসালাসীন",
+      "en_transliteration": "ishtarēt al-giṭʿa bthalāthīn",
+      "category_ids": [
+        "maintenance"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-maintenance",
+    "title_bn": "চাকরির প্যাক: ইলেকট্রিশিয়ান ও প্লাম্বার",
+    "title_en": "Job pack: Electrician and plumber",
+    "description_bn": "মেইনটেন্যান্স কর্মীর জন্য: যন্ত্রপাতি, বিদ্যুতের কাজ, পানি ও পাইপ আর কাস্টমারের বাসায় কাজ।",
+    "description_en": "For maintenance workers: tools, electrical work, water and pipes, and working in a customer's home.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "maintenance-1",
+        "title_bn": "পাঠ ১: যন্ত্রপাতি",
+        "title_en": "Lesson 1: Tools",
+        "category_id": "maintenance",
+        "item_ids": [
+          "je-l1-01",
+          "je-l1-02",
+          "je-l1-03",
+          "je-l1-04",
+          "je-l1-05",
+          "je-l1-06",
+          "je-l1-07",
+          "je-l1-08"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "maintenance-2",
+        "title_bn": "পাঠ ২: বিদ্যুৎ",
+        "title_en": "Lesson 2: Electricity",
+        "category_id": "maintenance",
+        "item_ids": [
+          "je-l2-01",
+          "je-l2-02",
+          "je-l2-03",
+          "je-l2-04",
+          "je-l2-05",
+          "je-l2-06",
+          "je-l2-07",
+          "je-l2-08",
+          "je-l2-09",
+          "je-l2-10"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "maintenance-3",
+        "title_bn": "পাঠ ৩: পানি ও পাইপ",
+        "title_en": "Lesson 3: Water and pipes",
+        "category_id": "maintenance",
+        "item_ids": [
+          "je-l3-01",
+          "je-l3-02",
+          "je-l3-03",
+          "je-l3-04",
+          "je-l3-05",
+          "je-l3-06",
+          "je-l3-07",
+          "je-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "maintenance-4",
+        "title_bn": "পাঠ ৪: কাস্টমারের বাসায়",
+        "title_en": "Lesson 4: At a customer's house",
+        "category_id": "maintenance",
+        "item_ids": [
+          "je-l4-01",
+          "je-l4-02",
+          "je-l4-03",
+          "je-l4-04",
+          "je-l4-05",
+          "je-l4-06",
+          "je-l4-07",
+          "je-l4-08",
+          "je-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

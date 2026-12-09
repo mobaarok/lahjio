@@ -1,0 +1,504 @@
+{
+  "name": "Job pack: Hotel staff",
+  "categories": [
+    {
+      "id": "hotel",
+      "name_en": "Hotel",
+      "name_bn": "হোটেল",
+      "order": 234
+    }
+  ],
+  "items": [
+    {
+      "id": "jh-l1-01",
+      "type": "word",
+      "arabic": "الفندق",
+      "bangla": "হোটেল",
+      "english": "The hotel",
+      "bn_transliteration": "আল-ফুনদুগ",
+      "en_transliteration": "al-fundug",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l1-02",
+      "type": "phrase",
+      "arabic": "غرفة مفردة",
+      "bangla": "সিঙ্গেল রুম",
+      "english": "Single room",
+      "bn_transliteration": "গুরফা মুফরাদা",
+      "en_transliteration": "ghurfa mufrada",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l1-03",
+      "type": "phrase",
+      "arabic": "غرفة مزدوجة",
+      "bangla": "ডাবল রুম",
+      "english": "Double room",
+      "bn_transliteration": "গুরফা মুযদাওয়াজা",
+      "en_transliteration": "ghurfa muzdawija",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l1-04",
+      "type": "word",
+      "arabic": "جناح",
+      "bangla": "স্যুইট",
+      "english": "Suite",
+      "bn_transliteration": "জানাহ",
+      "en_transliteration": "jināḥ",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l1-05",
+      "type": "phrase",
+      "arabic": "رقم الغرفة",
+      "bangla": "রুম নম্বর",
+      "english": "Room number",
+      "bn_transliteration": "রাগম আল-গুরফা",
+      "en_transliteration": "ragm al-ghurfa",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l1-06",
+      "type": "phrase",
+      "arabic": "كرت الغرفة",
+      "bangla": "রুমের কার্ড",
+      "english": "Room key card",
+      "bn_transliteration": "কার্ত আল-গুরফা",
+      "en_transliteration": "kart al-ghurfa",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l1-07",
+      "type": "phrase",
+      "arabic": "الكرت ما يفتح",
+      "bangla": "কার্ড দিয়ে দরজা খুলছে না",
+      "english": "The card won't open the door",
+      "bn_transliteration": "আল-কার্ত মা ইফতাহ",
+      "en_transliteration": "al-kart mā yiftaḥ",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l1-08",
+      "type": "phrase",
+      "arabic": "الفطور الساعة كم؟",
+      "bangla": "নাস্তা কয়টায়?",
+      "english": "What time is breakfast?",
+      "bn_transliteration": "আল-ফুতূর আস-সাআ কাম?",
+      "en_transliteration": "al-fuṭūr as-sāʿa kam?",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l1-09",
+      "type": "phrase",
+      "arabic": "مطل على الحرم",
+      "bangla": "হারাম শরীফের দিকে মুখ করা",
+      "english": "Overlooking the Haram",
+      "bn_transliteration": "মুতিল্ল আলাল-হারাম",
+      "en_transliteration": "muṭill ʿala l-ḥaram",
+      "category_ids": [
+        "hotel"
+      ],
+      "note_bn": "মক্কা-মদিনার হোটেলে হারামের দিকের রুমের দাম বেশি।",
+      "note_en": "In Makkah and Madinah, rooms facing the Haram cost more."
+    },
+    {
+      "id": "jh-l2-01",
+      "type": "word",
+      "arabic": "الحجز",
+      "bangla": "বুকিং",
+      "english": "The booking",
+      "bn_transliteration": "আল-হাজয",
+      "en_transliteration": "al-ḥajz",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l2-02",
+      "type": "phrase",
+      "arabic": "عندي حجز",
+      "bangla": "আমার বুকিং আছে",
+      "english": "I have a booking",
+      "bn_transliteration": "ইনদি হাজয",
+      "en_transliteration": "ʿindi ḥajz",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l2-03",
+      "type": "phrase",
+      "arabic": "باسم مين؟",
+      "bangla": "কার নামে?",
+      "english": "In whose name?",
+      "bn_transliteration": "বিসম মীন?",
+      "en_transliteration": "bism mīn?",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l2-04",
+      "type": "phrase",
+      "arabic": "الهوية أو الجواز",
+      "bangla": "আইডি বা পাসপোর্ট",
+      "english": "ID or passport",
+      "bn_transliteration": "আল-হাউইয়া আউ আল-জাওয়ায",
+      "en_transliteration": "al-hawiyya aw al-jawāz",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l2-05",
+      "type": "phrase",
+      "arabic": "كم ليلة؟",
+      "bangla": "কয় রাত?",
+      "english": "How many nights?",
+      "bn_transliteration": "কাম লেইলা?",
+      "en_transliteration": "kam lēla?",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l2-06",
+      "type": "phrase",
+      "arabic": "تسجيل الدخول",
+      "bangla": "চেক-ইন",
+      "english": "Check-in",
+      "bn_transliteration": "তাসজীল আদ-দুখূল",
+      "en_transliteration": "tasjīl ad-dukhūl",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l2-07",
+      "type": "phrase",
+      "arabic": "الخروج الساعة اثنعش",
+      "bangla": "চেক-আউট দুপুর বারোটায়",
+      "english": "Check-out is at twelve",
+      "bn_transliteration": "আল-খুরূজ আস-সাআ ইসনাশ",
+      "en_transliteration": "al-khurūj as-sāʿa ithnaʿsh",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l2-08",
+      "type": "phrase",
+      "arabic": "تبغى تمدد؟",
+      "bangla": "থাকার সময় বাড়াবেন?",
+      "english": "Do you want to extend your stay?",
+      "bn_transliteration": "তাবগা তিমাদ্দিদ?",
+      "en_transliteration": "tabgha tmaddid?",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l2-09",
+      "type": "phrase",
+      "arabic": "نشيل الشنط",
+      "bangla": "ব্যাগ আমরা তুলে দিচ্ছি",
+      "english": "We'll carry the bags",
+      "bn_transliteration": "নিশীল আশ-শুনাত",
+      "en_transliteration": "nishīl ash-shunaṭ",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l3-01",
+      "type": "phrase",
+      "arabic": "أقدر أنظف الغرفة؟",
+      "bangla": "রুম পরিষ্কার করতে পারি?",
+      "english": "May I clean the room?",
+      "bn_transliteration": "আগদার আনাযযিফ আল-গুরফা?",
+      "en_transliteration": "agdar anaẓẓif al-ghurfa?",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l3-02",
+      "type": "phrase",
+      "arabic": "لا تزعج",
+      "bangla": "বিরক্ত করবেন না",
+      "english": "Do not disturb",
+      "bn_transliteration": "লা তিয'ইজ",
+      "en_transliteration": "lā tizʿij",
+      "category_ids": [
+        "hotel"
+      ],
+      "note_bn": "দরজায় এই কার্ড ঝুললে নক করবেন না।",
+      "note_en": "If this sign is on the door, don't knock."
+    },
+    {
+      "id": "jh-l3-03",
+      "type": "phrase",
+      "arabic": "غير الشراشف",
+      "bangla": "চাদর বদলাও",
+      "english": "Change the sheets",
+      "bn_transliteration": "গাইয়ির আশ-শারাশিফ",
+      "en_transliteration": "ghayyir ash-sharāshif",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l3-04",
+      "type": "word",
+      "arabic": "فوط",
+      "bangla": "তোয়ালে",
+      "english": "Towels",
+      "bn_transliteration": "ফুওয়াত",
+      "en_transliteration": "fuwaṭ",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l3-05",
+      "type": "phrase",
+      "arabic": "مخدة زيادة",
+      "bangla": "বাড়তি বালিশ",
+      "english": "An extra pillow",
+      "bn_transliteration": "মাখাদ্দা যিয়াদা",
+      "en_transliteration": "makhadda ziyāda",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l3-06",
+      "type": "phrase",
+      "arabic": "شامبو وصابون",
+      "bangla": "শ্যাম্পু আর সাবান",
+      "english": "Shampoo and soap",
+      "bn_transliteration": "শাম্বু ওয়া সাবূন",
+      "en_transliteration": "shāmbu w-ṣābūn",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l3-07",
+      "type": "phrase",
+      "arabic": "لقيت شي في الغرفة",
+      "bangla": "রুমে একটা জিনিস পেয়েছি",
+      "english": "I found something in the room",
+      "bn_transliteration": "লিগীত শাই ফিল-গুরফা",
+      "en_transliteration": "ligīt shay fil-ghurfa",
+      "category_ids": [
+        "hotel"
+      ],
+      "note_bn": "রুমে কিছু পেলে সঙ্গে সঙ্গে রিসেপশনে জমা দিন।",
+      "note_en": "Hand anything you find in a room to reception straight away."
+    },
+    {
+      "id": "jh-l4-01",
+      "type": "phrase",
+      "arabic": "خدمة الغرف",
+      "bangla": "রুম সার্ভিস",
+      "english": "Room service",
+      "bn_transliteration": "খিদমাত আল-গুরাফ",
+      "en_transliteration": "khidmat al-ghuraf",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l4-02",
+      "type": "phrase",
+      "arabic": "الموية الحارة ما تشتغل",
+      "bangla": "গরম পানি আসছে না",
+      "english": "The hot water isn't working",
+      "bn_transliteration": "আল-মোয়া আল-হার্রা মা তিশতাগিল",
+      "en_transliteration": "al-moya al-ḥārra mā tishtaghil",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l4-03",
+      "type": "phrase",
+      "arabic": "كلمة سر الواي فاي؟",
+      "bangla": "ওয়াইফাইয়ের পাসওয়ার্ড কী?",
+      "english": "What's the Wi-Fi password?",
+      "bn_transliteration": "কিলমাত সির্র আল-ওয়াই ফাই?",
+      "en_transliteration": "kilmat sirr al-wāy fāy?",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l4-04",
+      "type": "phrase",
+      "arabic": "أبغى تاكسي للمطار",
+      "bangla": "এয়ারপোর্টের জন্য ট্যাক্সি চাই",
+      "english": "I want a taxi to the airport",
+      "bn_transliteration": "আবগা তাকসি লিল-মাতার",
+      "en_transliteration": "abgha taksi lil-maṭār",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l4-05",
+      "type": "phrase",
+      "arabic": "صحني الساعة خمس",
+      "bangla": "আমাকে পাঁচটায় ডেকে দেবেন",
+      "english": "Wake me at five",
+      "bn_transliteration": "সাহহিনি আস-সাআ খামস",
+      "en_transliteration": "ṣaḥḥini as-sāʿa khams",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l4-06",
+      "type": "phrase",
+      "arabic": "كلم الاستقبال",
+      "bangla": "রিসেপশনে ফোন করুন",
+      "english": "Call reception",
+      "bn_transliteration": "কাল্লিম আল-ইসতিগবাল",
+      "en_transliteration": "kallim al-istigbāl",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l4-07",
+      "type": "phrase",
+      "arabic": "أرسل لك أحد الحين",
+      "bangla": "এখনই কাউকে পাঠাচ্ছি",
+      "english": "I'll send someone now",
+      "bn_transliteration": "আরসিল লাক আহাদ আল-হীন",
+      "en_transliteration": "arsil lak aḥad al-ḥīn",
+      "category_ids": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "jh-l4-08",
+      "type": "phrase",
+      "arabic": "آسفين على الإزعاج",
+      "bangla": "অসুবিধার জন্য দুঃখিত",
+      "english": "Sorry for the trouble",
+      "bn_transliteration": "আসফীন আলাল-ইয'আজ",
+      "en_transliteration": "āsfīn ʿala l-izʿāj",
+      "category_ids": [
+        "hotel"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-hotel",
+    "title_bn": "চাকরির প্যাক: হোটেল স্টাফ",
+    "title_en": "Job pack: Hotel staff",
+    "description_bn": "হোটেল কর্মীর জন্য: রুম, চেক-ইন ও চেক-আউট, রুম পরিষ্কার আর মেহমানের অনুরোধ।",
+    "description_en": "For hotel staff: rooms, check-in and check-out, housekeeping, and guest requests.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "hotel-1",
+        "title_bn": "পাঠ ১: রুম",
+        "title_en": "Lesson 1: Rooms",
+        "category_id": "hotel",
+        "item_ids": [
+          "jh-l1-01",
+          "jh-l1-02",
+          "jh-l1-03",
+          "jh-l1-04",
+          "jh-l1-05",
+          "jh-l1-06",
+          "jh-l1-07",
+          "jh-l1-08",
+          "jh-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "hotel-2",
+        "title_bn": "পাঠ ২: চেক-ইন ও চেক-আউট",
+        "title_en": "Lesson 2: Check-in and check-out",
+        "category_id": "hotel",
+        "item_ids": [
+          "jh-l2-01",
+          "jh-l2-02",
+          "jh-l2-03",
+          "jh-l2-04",
+          "jh-l2-05",
+          "jh-l2-06",
+          "jh-l2-07",
+          "jh-l2-08",
+          "jh-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "hotel-3",
+        "title_bn": "পাঠ ৩: রুম পরিষ্কার",
+        "title_en": "Lesson 3: Housekeeping",
+        "category_id": "hotel",
+        "item_ids": [
+          "jh-l3-01",
+          "jh-l3-02",
+          "jh-l3-03",
+          "jh-l3-04",
+          "jh-l3-05",
+          "jh-l3-06",
+          "jh-l3-07"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "hotel-4",
+        "title_bn": "পাঠ ৪: মেহমানের অনুরোধ",
+        "title_en": "Lesson 4: Guest requests",
+        "category_id": "hotel",
+        "item_ids": [
+          "jh-l4-01",
+          "jh-l4-02",
+          "jh-l4-03",
+          "jh-l4-04",
+          "jh-l4-05",
+          "jh-l4-06",
+          "jh-l4-07",
+          "jh-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

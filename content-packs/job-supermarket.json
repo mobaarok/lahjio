@@ -1,0 +1,515 @@
+{
+  "name": "Job pack: Supermarket staff",
+  "categories": [
+    {
+      "id": "supermarket",
+      "name_en": "Supermarket",
+      "name_bn": "সুপারমার্কেট",
+      "order": 232
+    }
+  ],
+  "items": [
+    {
+      "id": "jk-l1-01",
+      "type": "phrase",
+      "arabic": "امسح الباركود",
+      "bangla": "বারকোড স্ক্যান করো",
+      "english": "Scan the barcode",
+      "bn_transliteration": "ইমসাহ আল-বারকোদ",
+      "en_transliteration": "imsaḥ al-bārkōd",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l1-02",
+      "type": "phrase",
+      "arabic": "الباركود ما يقرا",
+      "bangla": "বারকোড পড়ছে না",
+      "english": "The barcode won't scan",
+      "bn_transliteration": "আল-বারকোদ মা ইগরা",
+      "en_transliteration": "al-bārkōd mā yigra",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l1-03",
+      "type": "word",
+      "arabic": "المجموع",
+      "bangla": "মোট",
+      "english": "The total",
+      "bn_transliteration": "আল-মাজমূ",
+      "en_transliteration": "al-majmūʿ",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l1-04",
+      "type": "phrase",
+      "arabic": "تبغى كيس؟",
+      "bangla": "ব্যাগ লাগবে?",
+      "english": "Do you want a bag?",
+      "bn_transliteration": "তাবগা কীস?",
+      "en_transliteration": "tabgha kīs?",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l1-05",
+      "type": "word",
+      "arabic": "الضريبة",
+      "bangla": "ভ্যাট",
+      "english": "VAT",
+      "bn_transliteration": "আদ-দারীবা",
+      "en_transliteration": "aḍ-ḍarība",
+      "category_ids": [
+        "supermarket"
+      ],
+      "note_bn": "সৌদিতে ভ্যাট ১৫%।",
+      "note_en": "VAT in Saudi is 15%."
+    },
+    {
+      "id": "jk-l1-06",
+      "type": "word",
+      "arabic": "نقاط",
+      "bangla": "পয়েন্ট",
+      "english": "Loyalty points",
+      "bn_transliteration": "নুগাত",
+      "en_transliteration": "nugāṭ",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l1-07",
+      "type": "phrase",
+      "arabic": "الجهاز ما يشتغل",
+      "bangla": "মেশিন কাজ করছে না",
+      "english": "The machine isn't working",
+      "bn_transliteration": "আল-জিহায মা ইশতাগিল",
+      "en_transliteration": "al-jihāz mā yishtaghil",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l1-08",
+      "type": "phrase",
+      "arabic": "العملية انرفضت",
+      "bangla": "পেমেন্ট হয়নি (রিজেক্ট)",
+      "english": "The payment was declined",
+      "bn_transliteration": "আল-আমালিইয়া ইনরাফাদাত",
+      "en_transliteration": "al-ʿamaliyya inrafaḍat",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-01",
+      "type": "phrase",
+      "arabic": "وين ألقى الرز؟",
+      "bangla": "চাল কোথায় পাব?",
+      "english": "Where can I find rice?",
+      "bn_transliteration": "ওয়েন আলগা আর-রুয?",
+      "en_transliteration": "wēn algā r-ruzz?",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-02",
+      "type": "phrase",
+      "arabic": "الممر الثالث",
+      "bangla": "তিন নম্বর সারি",
+      "english": "Aisle three",
+      "bn_transliteration": "আল-মামার্র আস-সালিস",
+      "en_transliteration": "al-mamarr ath-thālith",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-03",
+      "type": "phrase",
+      "arabic": "قسم الخضار",
+      "bangla": "সবজির অংশ",
+      "english": "The vegetable section",
+      "bn_transliteration": "গিসম আল-খুদার",
+      "en_transliteration": "gism al-khuḍār",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-04",
+      "type": "phrase",
+      "arabic": "قسم المجمدات",
+      "bangla": "ফ্রোজেন অংশ",
+      "english": "The frozen section",
+      "bn_transliteration": "গিসম আল-মুজাম্মাদাত",
+      "en_transliteration": "gism al-mujammadāt",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-05",
+      "type": "phrase",
+      "arabic": "قسم المنظفات",
+      "bangla": "পরিষ্কারের জিনিসের অংশ",
+      "english": "The cleaning products section",
+      "bn_transliteration": "গিসম আল-মুনাযযিফাত",
+      "en_transliteration": "gism al-munaẓẓifāt",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-06",
+      "type": "phrase",
+      "arabic": "عند الثلاجات",
+      "bangla": "ফ্রিজগুলোর কাছে",
+      "english": "By the fridges",
+      "bn_transliteration": "ইনদ আস-সাল্লাজাত",
+      "en_transliteration": "ʿind ath-thallājāt",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-07",
+      "type": "phrase",
+      "arabic": "في آخر المحل",
+      "bangla": "দোকানের শেষ মাথায়",
+      "english": "At the back of the shop",
+      "bn_transliteration": "ফি আখির আল-মাহাল্ল",
+      "en_transliteration": "fi ākhir al-maḥall",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-08",
+      "type": "phrase",
+      "arabic": "تعال أوريك",
+      "bangla": "আসুন, দেখিয়ে দিই",
+      "english": "Come, I'll show you",
+      "bn_transliteration": "তাআল আওয়াররীক",
+      "en_transliteration": "taʿāl awarrīk",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l2-09",
+      "type": "phrase",
+      "arabic": "خلص، يجينا بكرة",
+      "bangla": "শেষ, কাল আবার আসবে",
+      "english": "It's sold out, more comes tomorrow",
+      "bn_transliteration": "খালাস, ইজীনা বুকরা",
+      "en_transliteration": "khalaṣ, yjīna bukra",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l3-01",
+      "type": "phrase",
+      "arabic": "رتب الرف",
+      "bangla": "তাক সাজাও",
+      "english": "Tidy the shelf",
+      "bn_transliteration": "রাত্তিব আর-রাফফ",
+      "en_transliteration": "rattib ar-raff",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l3-02",
+      "type": "phrase",
+      "arabic": "عبي الرف",
+      "bangla": "তাক ভরো",
+      "english": "Fill the shelf",
+      "bn_transliteration": "আব্বি আর-রাফফ",
+      "en_transliteration": "ʿabbi r-raff",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l3-03",
+      "type": "phrase",
+      "arabic": "الواجهة لقدام",
+      "bangla": "লেবেল সামনের দিকে রাখো",
+      "english": "Labels facing forward",
+      "bn_transliteration": "আল-ওয়াজিহা লিগুদ্দাম",
+      "en_transliteration": "al-wājiha ligiddām",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l3-04",
+      "type": "phrase",
+      "arabic": "السعر غلط",
+      "bangla": "দাম ভুল",
+      "english": "The price is wrong",
+      "bn_transliteration": "আস-সি'র গালাত",
+      "en_transliteration": "as-siʿr ghalaṭ",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l3-05",
+      "type": "phrase",
+      "arabic": "حط ملصق السعر",
+      "bangla": "দামের স্টিকার লাগাও",
+      "english": "Put the price sticker on",
+      "bn_transliteration": "হুত্ত মালসাগ আস-সি'র",
+      "en_transliteration": "ḥuṭṭ malṣag as-siʿr",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l3-06",
+      "type": "word",
+      "arabic": "الصلاحية",
+      "bangla": "মেয়াদ (ব্যবহারের সময়)",
+      "english": "Shelf life, use-by",
+      "bn_transliteration": "আস-সালাহিইয়া",
+      "en_transliteration": "aṣ-ṣalāḥiyya",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l3-07",
+      "type": "phrase",
+      "arabic": "منتهي الصلاحية",
+      "bangla": "মেয়াদ শেষ",
+      "english": "Expired",
+      "bn_transliteration": "মুনতাহি আস-সালাহিইয়া",
+      "en_transliteration": "muntahi ṣ-ṣalāḥiyya",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l3-08",
+      "type": "phrase",
+      "arabic": "شيل المنتهي",
+      "bangla": "মেয়াদোত্তীর্ণগুলো সরাও",
+      "english": "Remove the expired ones",
+      "bn_transliteration": "শীল আল-মুনতাহি",
+      "en_transliteration": "shīl al-muntahi",
+      "category_ids": [
+        "supermarket"
+      ],
+      "note_bn": "মেয়াদোত্তীর্ণ জিনিস তাকে থাকলে দোকানের বড় জরিমানা হয়।",
+      "note_en": "Expired goods on the shelf can bring the shop a big fine."
+    },
+    {
+      "id": "jk-l4-01",
+      "type": "phrase",
+      "arabic": "أبغى أرجع هذا",
+      "bangla": "এটা ফেরত দিতে চাই",
+      "english": "I want to return this",
+      "bn_transliteration": "আবগা আরাজ্জি হাযা",
+      "en_transliteration": "abgha arajjiʿ hādha",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l4-02",
+      "type": "phrase",
+      "arabic": "فيه عيب",
+      "bangla": "এতে সমস্যা (খুঁত) আছে",
+      "english": "It's faulty",
+      "bn_transliteration": "ফি আইব",
+      "en_transliteration": "fīh ʿēb",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l4-03",
+      "type": "phrase",
+      "arabic": "نبدله لك",
+      "bangla": "বদলে দিচ্ছি",
+      "english": "We'll exchange it for you",
+      "bn_transliteration": "নিবাদ্দিলাহ লাক",
+      "en_transliteration": "nibaddlah lak",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l4-04",
+      "type": "phrase",
+      "arabic": "نادي المشرف",
+      "bangla": "সুপারভাইজারকে ডাকো",
+      "english": "Call the supervisor",
+      "bn_transliteration": "নাদি আল-মুশরিফ",
+      "en_transliteration": "nādi l-mushrif",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l4-05",
+      "type": "phrase",
+      "arabic": "لحظة، أسأل",
+      "bangla": "এক মিনিট, জিজ্ঞেস করে আসি",
+      "english": "One moment, I'll ask",
+      "bn_transliteration": "লাহযা, আসআল",
+      "en_transliteration": "laḥẓa, asʾal",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l4-06",
+      "type": "phrase",
+      "arabic": "طلب أونلاين",
+      "bangla": "অনলাইন অর্ডার",
+      "english": "Online order",
+      "bn_transliteration": "তালাব অনলাইন",
+      "en_transliteration": "ṭalab onlāyn",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l4-07",
+      "type": "phrase",
+      "arabic": "توصيل للبيت",
+      "bangla": "বাসায় ডেলিভারি",
+      "english": "Home delivery",
+      "bn_transliteration": "তাওসীল লিল-বেইত",
+      "en_transliteration": "tawṣīl lil-bēt",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l4-08",
+      "type": "word",
+      "arabic": "البديل",
+      "bangla": "বিকল্প",
+      "english": "The substitute",
+      "bn_transliteration": "আল-বাদীল",
+      "en_transliteration": "al-badīl",
+      "category_ids": [
+        "supermarket"
+      ]
+    },
+    {
+      "id": "jk-l4-09",
+      "type": "phrase",
+      "arabic": "خلص هذا، نحط بديل؟",
+      "bangla": "এটা শেষ, বিকল্প দেব?",
+      "english": "This is out, shall we put a substitute?",
+      "bn_transliteration": "খালাস হাযা, নিহুত্ত বাদীল?",
+      "en_transliteration": "khalaṣ hādha, nḥuṭṭ badīl?",
+      "category_ids": [
+        "supermarket"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-supermarket",
+    "title_bn": "চাকরির প্যাক: সুপারমার্কেট",
+    "title_en": "Job pack: Supermarket staff",
+    "description_bn": "সুপারমার্কেটের ক্যাশিয়ার ও কর্মীর জন্য: ক্যাশ কাউন্টার, 'কোথায় পাব?', তাক ও দাম, আর ফেরত ও অনলাইন অর্ডার।",
+    "description_en": "For supermarket cashiers and staff: the till, \"where can I find...?\", shelves and prices, returns and online orders.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "supermarket-1",
+        "title_bn": "পাঠ ১: ক্যাশ কাউন্টারে",
+        "title_en": "Lesson 1: At the till",
+        "category_id": "supermarket",
+        "item_ids": [
+          "jk-l1-01",
+          "jk-l1-02",
+          "jk-l1-03",
+          "jk-l1-04",
+          "jk-l1-05",
+          "jk-l1-06",
+          "jk-l1-07",
+          "jk-l1-08"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "supermarket-2",
+        "title_bn": "পাঠ ২: কোথায় পাব?",
+        "title_en": "Lesson 2: Where can I find...?",
+        "category_id": "supermarket",
+        "item_ids": [
+          "jk-l2-01",
+          "jk-l2-02",
+          "jk-l2-03",
+          "jk-l2-04",
+          "jk-l2-05",
+          "jk-l2-06",
+          "jk-l2-07",
+          "jk-l2-08",
+          "jk-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "supermarket-3",
+        "title_bn": "পাঠ ৩: তাক ও দাম",
+        "title_en": "Lesson 3: Shelves and prices",
+        "category_id": "supermarket",
+        "item_ids": [
+          "jk-l3-01",
+          "jk-l3-02",
+          "jk-l3-03",
+          "jk-l3-04",
+          "jk-l3-05",
+          "jk-l3-06",
+          "jk-l3-07",
+          "jk-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "supermarket-4",
+        "title_bn": "পাঠ ৪: ফেরত ও অনলাইন অর্ডার",
+        "title_en": "Lesson 4: Returns and online orders",
+        "category_id": "supermarket",
+        "item_ids": [
+          "jk-l4-01",
+          "jk-l4-02",
+          "jk-l4-03",
+          "jk-l4-04",
+          "jk-l4-05",
+          "jk-l4-06",
+          "jk-l4-07",
+          "jk-l4-08",
+          "jk-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

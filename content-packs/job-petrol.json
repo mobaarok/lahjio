@@ -1,0 +1,467 @@
+{
+  "name": "Job pack: Petrol station and car wash",
+  "categories": [
+    {
+      "id": "petrol",
+      "name_en": "Petrol station and car wash",
+      "name_bn": "পেট্রোল পাম্প ও কার ওয়াশ",
+      "order": 233
+    }
+  ],
+  "items": [
+    {
+      "id": "jp-l1-01",
+      "type": "phrase",
+      "arabic": "محطة بنزين",
+      "bangla": "পেট্রোল পাম্প",
+      "english": "Petrol station",
+      "bn_transliteration": "মাহাত্তাত বানযীন",
+      "en_transliteration": "maḥaṭṭat banzīn",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l1-02",
+      "type": "phrase",
+      "arabic": "واحد وتسعين ولا خمسة وتسعين؟",
+      "bangla": "৯১ না ৯৫?",
+      "english": "91 or 95?",
+      "bn_transliteration": "ওয়াহিদ ও তিসঈন ওয়াল্লা খামসা ও তিসঈন?",
+      "en_transliteration": "wāḥid w-tisʿīn walla khamsa w-tisʿīn?",
+      "category_ids": [
+        "petrol"
+      ],
+      "note_bn": "৯১ সাধারণ পেট্রোল, ৯৫ দামি (প্রিমিয়াম)।",
+      "note_en": "91 is regular petrol; 95 is premium and costs more."
+    },
+    {
+      "id": "jp-l1-03",
+      "type": "word",
+      "arabic": "ديزل",
+      "bangla": "ডিজেল",
+      "english": "Diesel",
+      "bn_transliteration": "দীযল",
+      "en_transliteration": "dīzil",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l1-04",
+      "type": "phrase",
+      "arabic": "بخمسين",
+      "bangla": "৫০ রিয়ালের",
+      "english": "Fifty riyals' worth",
+      "bn_transliteration": "বিখামসীন",
+      "en_transliteration": "bkhamsīn",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l1-05",
+      "type": "phrase",
+      "arabic": "افتح الغطا",
+      "bangla": "ট্যাংকের ঢাকনা খুলুন",
+      "english": "Open the fuel cap",
+      "bn_transliteration": "ইফতাহ আল-গাতা",
+      "en_transliteration": "iftaḥ al-ghaṭa",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l1-06",
+      "type": "phrase",
+      "arabic": "طف المكينة",
+      "bangla": "ইঞ্জিন বন্ধ করুন",
+      "english": "Turn off the engine",
+      "bn_transliteration": "তাফফ আল-মাকীনা",
+      "en_transliteration": "ṭaff al-makīna",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l1-07",
+      "type": "phrase",
+      "arabic": "اللتر بكم؟",
+      "bangla": "লিটার কত?",
+      "english": "How much is a litre?",
+      "bn_transliteration": "আল-লিতর বিকাম?",
+      "en_transliteration": "al-litir bikam?",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l1-08",
+      "type": "phrase",
+      "arabic": "أشيك الزيت؟",
+      "bangla": "তেল চেক করব?",
+      "english": "Shall I check the oil?",
+      "bn_transliteration": "আশাইয়িক আয-যেইত?",
+      "en_transliteration": "ashayyik az-zēt?",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l1-09",
+      "type": "phrase",
+      "arabic": "أنظف الزجاج؟",
+      "bangla": "কাঁচ মুছে দেব?",
+      "english": "Shall I clean the windscreen?",
+      "bn_transliteration": "আনাযযিফ আয-যুজাজ?",
+      "en_transliteration": "anaẓẓif az-zujāj?",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l2-01",
+      "type": "word",
+      "arabic": "مدى",
+      "bangla": "মাদা (সৌদি ব্যাংক কার্ড)",
+      "english": "Mada (Saudi debit card)",
+      "bn_transliteration": "মাদা",
+      "en_transliteration": "mada",
+      "category_ids": [
+        "petrol"
+      ],
+      "note_bn": "সৌদির বেশিরভাগ ব্যাংক কার্ড 'মাদা'।",
+      "note_en": "Most Saudi bank cards are Mada cards."
+    },
+    {
+      "id": "jp-l2-02",
+      "type": "phrase",
+      "arabic": "حط البطاقة",
+      "bangla": "কার্ড লাগান",
+      "english": "Tap or insert the card",
+      "bn_transliteration": "হুত্ত আল-বিতাগা",
+      "en_transliteration": "ḥuṭṭ al-biṭāga",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l2-03",
+      "type": "phrase",
+      "arabic": "حول لي",
+      "bangla": "আমাকে ট্রান্সফার করুন",
+      "english": "Transfer it to me",
+      "bn_transliteration": "হাওয়িল লি",
+      "en_transliteration": "ḥawwil li",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l2-04",
+      "type": "phrase",
+      "arabic": "تبغى إيصال؟",
+      "bangla": "রসিদ লাগবে?",
+      "english": "Do you want a receipt?",
+      "bn_transliteration": "তাবগা ঈসাল?",
+      "en_transliteration": "tabgha īṣāl?",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l2-05",
+      "type": "phrase",
+      "arabic": "الحساب كم؟",
+      "bangla": "মোট বিল কত?",
+      "english": "How much is the bill?",
+      "bn_transliteration": "আল-হিসাব কাম?",
+      "en_transliteration": "al-ḥisāb kam?",
+      "category_ids": [
+        "petrol"
+      ],
+      "note_bn": "রেস্টুরেন্টে বা দোকানে সব মিলিয়ে কত হলো জানতে।",
+      "note_en": "To ask for the total in a restaurant or shop."
+    },
+    {
+      "id": "jp-l3-01",
+      "type": "phrase",
+      "arabic": "مغسلة سيارات",
+      "bangla": "কার ওয়াশ",
+      "english": "Car wash",
+      "bn_transliteration": "মাগসালাত সাইয়ারাত",
+      "en_transliteration": "maghsalat sayyārāt",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l3-02",
+      "type": "phrase",
+      "arabic": "غسيل برا وداخل",
+      "bangla": "বাইরে-ভেতরে ধোয়া",
+      "english": "Wash outside and inside",
+      "bn_transliteration": "গাসীল বাররা ও দাখিল",
+      "en_transliteration": "ghasīl barra w-dākhil",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l3-03",
+      "type": "phrase",
+      "arabic": "برا بس",
+      "bangla": "শুধু বাইরে",
+      "english": "Outside only",
+      "bn_transliteration": "বাররা বাস",
+      "en_transliteration": "barra bass",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l3-04",
+      "type": "word",
+      "arabic": "تلميع",
+      "bangla": "পলিশ",
+      "english": "Polish",
+      "bn_transliteration": "তালমী",
+      "en_transliteration": "talmīʿ",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l3-05",
+      "type": "word",
+      "arabic": "شفط",
+      "bangla": "ভ্যাকুয়াম (ভেতরের ধুলা টানা)",
+      "english": "Vacuuming",
+      "bn_transliteration": "শাফত",
+      "en_transliteration": "shafṭ",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l3-06",
+      "type": "phrase",
+      "arabic": "نظف الكفرات",
+      "bangla": "টায়ার পরিষ্কার করো",
+      "english": "Clean the tyres",
+      "bn_transliteration": "নাযযিফ আল-কাফারাত",
+      "en_transliteration": "naẓẓif al-kafarāt",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l3-07",
+      "type": "phrase",
+      "arabic": "غسيل المكينة",
+      "bangla": "ইঞ্জিন ধোয়া",
+      "english": "Engine wash",
+      "bn_transliteration": "গাসীল আল-মাকীনা",
+      "en_transliteration": "ghasīl al-makīna",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l3-08",
+      "type": "phrase",
+      "arabic": "نشف السيارة",
+      "bangla": "গাড়ি শুকাও",
+      "english": "Dry the car",
+      "bn_transliteration": "নাশশিফ আস-সাইয়ারা",
+      "en_transliteration": "nashshif as-sayyāra",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l3-09",
+      "type": "phrase",
+      "arabic": "امسح الطبلون",
+      "bangla": "ড্যাশবোর্ড মোছো",
+      "english": "Wipe the dashboard",
+      "bn_transliteration": "ইমসাহ আত-তাবলোন",
+      "en_transliteration": "imsaḥ aṭ-ṭablōn",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l4-01",
+      "type": "phrase",
+      "arabic": "قدم شوي",
+      "bangla": "একটু সামনে আসুন",
+      "english": "Move forward a little",
+      "bn_transliteration": "গাদ্দিম শুওয়াই",
+      "en_transliteration": "gaddim shway",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l4-02",
+      "type": "phrase",
+      "arabic": "ارجع لورا",
+      "bangla": "পেছনে যান",
+      "english": "Back up",
+      "bn_transliteration": "ইরজা লিওয়ারা",
+      "en_transliteration": "irjaʿ liwara",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l4-03",
+      "type": "phrase",
+      "arabic": "المفتاح معك؟",
+      "bangla": "চাবি আপনার কাছে?",
+      "english": "Do you have the key?",
+      "bn_transliteration": "আল-মিফতাহ মাআক?",
+      "en_transliteration": "al-miftāḥ maʿak?",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l4-04",
+      "type": "phrase",
+      "arabic": "كم دقيقة؟",
+      "bangla": "কত মিনিট লাগবে?",
+      "english": "How many minutes?",
+      "bn_transliteration": "কাম দাগীগা?",
+      "en_transliteration": "kam dagīga?",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l4-05",
+      "type": "phrase",
+      "arabic": "انتظر في الاستراحة",
+      "bangla": "বিশ্রামের জায়গায় অপেক্ষা করুন",
+      "english": "Wait in the waiting area",
+      "bn_transliteration": "ইনতাযির ফিল-ইসতিরাহা",
+      "en_transliteration": "intaẓir fil-istirāḥa",
+      "category_ids": [
+        "petrol"
+      ]
+    },
+    {
+      "id": "jp-l4-06",
+      "type": "phrase",
+      "arabic": "فيه خدش من قبل",
+      "bangla": "এই দাগ আগে থেকেই ছিল",
+      "english": "That scratch was already there",
+      "bn_transliteration": "ফি খাদশ মিন গাবল",
+      "en_transliteration": "fīh khadsh min gabl",
+      "category_ids": [
+        "petrol"
+      ],
+      "note_bn": "ধোয়ার আগে গাড়ির পুরনো দাগ কাস্টমারকে দেখিয়ে নিন।",
+      "note_en": "Point out old scratches to the customer before you start washing."
+    },
+    {
+      "id": "jp-l4-07",
+      "type": "phrase",
+      "arabic": "السيارة جاهزة",
+      "bangla": "গাড়ি রেডি",
+      "english": "The car is ready",
+      "bn_transliteration": "আস-সাইয়ারা জাহযা",
+      "en_transliteration": "as-sayyāra jāhza",
+      "category_ids": [
+        "petrol"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-petrol",
+    "title_bn": "চাকরির প্যাক: পেট্রোল পাম্প ও কার ওয়াশ",
+    "title_en": "Job pack: Petrol station and car wash",
+    "description_bn": "পেট্রোল পাম্প ও কার ওয়াশ কর্মীর জন্য: তেল দেওয়া, পেমেন্ট, গাড়ি ধোয়া আর কাস্টমারের সাথে কথা।",
+    "description_en": "For petrol station and car wash staff: filling up, payment, washing cars, and talking to customers.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "petrol-1",
+        "title_bn": "পাঠ ১: তেল দেওয়া",
+        "title_en": "Lesson 1: Filling up",
+        "category_id": "petrol",
+        "item_ids": [
+          "jp-l1-01",
+          "jp-l1-02",
+          "jp-l1-03",
+          "jp-l1-04",
+          "jp-l1-05",
+          "jp-l1-06",
+          "jp-l1-07",
+          "jp-l1-08",
+          "jp-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "petrol-2",
+        "title_bn": "পাঠ ২: পেমেন্ট",
+        "title_en": "Lesson 2: Payment",
+        "category_id": "petrol",
+        "item_ids": [
+          "jp-l2-01",
+          "jp-l2-02",
+          "jp-l2-03",
+          "jp-l2-04",
+          "jp-l2-05"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "petrol-3",
+        "title_bn": "পাঠ ৩: গাড়ি ধোয়া",
+        "title_en": "Lesson 3: Washing cars",
+        "category_id": "petrol",
+        "item_ids": [
+          "jp-l3-01",
+          "jp-l3-02",
+          "jp-l3-03",
+          "jp-l3-04",
+          "jp-l3-05",
+          "jp-l3-06",
+          "jp-l3-07",
+          "jp-l3-08",
+          "jp-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "petrol-4",
+        "title_bn": "পাঠ ৪: কাস্টমারের সাথে",
+        "title_en": "Lesson 4: With customers",
+        "category_id": "petrol",
+        "item_ids": [
+          "jp-l4-01",
+          "jp-l4-02",
+          "jp-l4-03",
+          "jp-l4-04",
+          "jp-l4-05",
+          "jp-l4-06",
+          "jp-l4-07"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

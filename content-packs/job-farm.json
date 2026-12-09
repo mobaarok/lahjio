@@ -1,0 +1,556 @@
+{
+  "name": "Job pack: Farm, shepherd and camels",
+  "categories": [
+    {
+      "id": "farm",
+      "name_en": "Farm and animals",
+      "name_bn": "খামার ও পশু",
+      "order": 229
+    }
+  ],
+  "items": [
+    {
+      "id": "ja-l1-01",
+      "type": "word",
+      "arabic": "الحلال",
+      "bangla": "পশুপাল (মালিকের পশু)",
+      "english": "Livestock",
+      "bn_transliteration": "আল-হালাল",
+      "en_transliteration": "al-ḥalāl",
+      "category_ids": [
+        "farm"
+      ],
+      "note_bn": "সৌদি পশুপালকেরা নিজেদের পশুকে 'আল-হালাল' বলে।",
+      "note_en": "Saudi herders call their animals al-ḥalāl."
+    },
+    {
+      "id": "ja-l1-02",
+      "type": "word",
+      "arabic": "غنم",
+      "bangla": "ভেড়া-ছাগলের পাল",
+      "english": "Sheep (a flock)",
+      "bn_transliteration": "গানাম",
+      "en_transliteration": "ghanam",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l1-03",
+      "type": "word",
+      "arabic": "خروف",
+      "bangla": "একটা ভেড়া",
+      "english": "A sheep",
+      "bn_transliteration": "খারূফ",
+      "en_transliteration": "kharūf",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l1-04",
+      "type": "word",
+      "arabic": "ماعز",
+      "bangla": "ছাগল",
+      "english": "Goats",
+      "bn_transliteration": "মাইয",
+      "en_transliteration": "māʿiz",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l1-05",
+      "type": "word",
+      "arabic": "إبل",
+      "bangla": "উটের পাল",
+      "english": "Camels (a herd)",
+      "bn_transliteration": "ইবিল",
+      "en_transliteration": "ibil",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l1-06",
+      "type": "word",
+      "arabic": "بعير",
+      "bangla": "একটা উট",
+      "english": "A camel",
+      "bn_transliteration": "বাঈর",
+      "en_transliteration": "baʿīr",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l1-07",
+      "type": "word",
+      "arabic": "ناقة",
+      "bangla": "উটনী (মাদি উট)",
+      "english": "She-camel",
+      "bn_transliteration": "নাগা",
+      "en_transliteration": "nāga",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l1-08",
+      "type": "word",
+      "arabic": "حوار",
+      "bangla": "উটের বাচ্চা",
+      "english": "Baby camel",
+      "bn_transliteration": "হুওয়ার",
+      "en_transliteration": "ḥuwār",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l1-09",
+      "type": "word",
+      "arabic": "كلب",
+      "bangla": "কুকুর",
+      "english": "Dog",
+      "bn_transliteration": "কালব",
+      "en_transliteration": "kalb",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l2-01",
+      "type": "word",
+      "arabic": "علف",
+      "bangla": "পশুখাদ্য",
+      "english": "Fodder, feed",
+      "bn_transliteration": "আলাফ",
+      "en_transliteration": "ʿalaf",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l2-02",
+      "type": "word",
+      "arabic": "برسيم",
+      "bangla": "বারসিম ঘাস (আলফালফা)",
+      "english": "Alfalfa",
+      "bn_transliteration": "বারসীম",
+      "en_transliteration": "barsīm",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l2-03",
+      "type": "word",
+      "arabic": "شعير",
+      "bangla": "যব",
+      "english": "Barley",
+      "bn_transliteration": "শাঈর",
+      "en_transliteration": "shaʿīr",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l2-04",
+      "type": "phrase",
+      "arabic": "أكل الغنم",
+      "bangla": "ভেড়াগুলোকে খাওয়াও",
+      "english": "Feed the sheep",
+      "bn_transliteration": "আক্কিল আল-গানাম",
+      "en_transliteration": "akkil al-ghanam",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l2-05",
+      "type": "phrase",
+      "arabic": "اسق الإبل",
+      "bangla": "উটগুলোকে পানি খাওয়াও",
+      "english": "Water the camels",
+      "bn_transliteration": "ইসগি আল-ইবিল",
+      "en_transliteration": "isgi l-ibil",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l2-06",
+      "type": "phrase",
+      "arabic": "الحوض فاضي",
+      "bangla": "পানির হাউজ খালি",
+      "english": "The trough is empty",
+      "bn_transliteration": "আল-হোদ ফাদি",
+      "en_transliteration": "al-ḥōḍ fāḍi",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l2-07",
+      "type": "word",
+      "arabic": "الوايت",
+      "bangla": "পানির ট্যাংকার",
+      "english": "The water tanker",
+      "bn_transliteration": "আল-ওয়াইত",
+      "en_transliteration": "al-wāyt",
+      "category_ids": [
+        "farm"
+      ],
+      "note_bn": "পানির ট্যাংকার ট্রাককে সৌদিরা 'ওয়াইত' বলে।",
+      "note_en": "Saudis call a water tanker truck wāyt."
+    },
+    {
+      "id": "ja-l2-08",
+      "type": "phrase",
+      "arabic": "مرتين في اليوم",
+      "bangla": "দিনে দুবার",
+      "english": "Twice a day",
+      "bn_transliteration": "মাররাতেইন ফিল-ইয়োম",
+      "en_transliteration": "marratēn fil-yōm",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l2-09",
+      "type": "phrase",
+      "arabic": "احلب الناقة",
+      "bangla": "উটনীর দুধ দোয়াও",
+      "english": "Milk the she-camel",
+      "bn_transliteration": "ইহলিব আন-নাগা",
+      "en_transliteration": "iḥlib an-nāga",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-01",
+      "type": "word",
+      "arabic": "المزرعة",
+      "bangla": "খামার",
+      "english": "The farm",
+      "bn_transliteration": "আল-মাযরাআ",
+      "en_transliteration": "al-mazraʿa",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-02",
+      "type": "word",
+      "arabic": "النخل",
+      "bangla": "খেজুর গাছ",
+      "english": "Date palms",
+      "bn_transliteration": "আন-নাখল",
+      "en_transliteration": "an-nakhl",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-03",
+      "type": "phrase",
+      "arabic": "اسق النخل",
+      "bangla": "খেজুর গাছে পানি দাও",
+      "english": "Water the palms",
+      "bn_transliteration": "ইসগি আন-নাখল",
+      "en_transliteration": "isgi n-nakhl",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-04",
+      "type": "word",
+      "arabic": "الصرام",
+      "bangla": "খেজুর কাটার মৌসুম",
+      "english": "The date harvest",
+      "bn_transliteration": "আস-সিরাম",
+      "en_transliteration": "aṣ-ṣirām",
+      "category_ids": [
+        "farm"
+      ],
+      "note_bn": "খেজুর কাটা হয় গ্রীষ্মের শেষে, তখন কাজ অনেক বেশি।",
+      "note_en": "Dates are harvested in late summer, the busiest time."
+    },
+    {
+      "id": "ja-l3-05",
+      "type": "word",
+      "arabic": "السماد",
+      "bangla": "সার",
+      "english": "Fertiliser",
+      "bn_transliteration": "আস-সামাদ",
+      "en_transliteration": "as-samād",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-06",
+      "type": "word",
+      "arabic": "الحظيرة",
+      "bangla": "খোঁয়াড় / শেড",
+      "english": "The pen, the shed",
+      "bn_transliteration": "আল-হাযীরা",
+      "en_transliteration": "al-ḥaẓīra",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-07",
+      "type": "phrase",
+      "arabic": "نظف الحظيرة",
+      "bangla": "খোঁয়াড় পরিষ্কার করো",
+      "english": "Clean the pen",
+      "bn_transliteration": "নাযযিফ আল-হাযীরা",
+      "en_transliteration": "naẓẓif al-ḥaẓīra",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-08",
+      "type": "phrase",
+      "arabic": "سكر الباب زين",
+      "bangla": "দরজা ভালো করে বন্ধ করো",
+      "english": "Shut the gate properly",
+      "bn_transliteration": "সাক্কির আল-বাব যেইন",
+      "en_transliteration": "sakkir al-bāb zēn",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-09",
+      "type": "word",
+      "arabic": "المضخة",
+      "bangla": "পানির পাম্প",
+      "english": "The water pump",
+      "bn_transliteration": "আল-মাদাখখা",
+      "en_transliteration": "al-maḍakhkha",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l3-10",
+      "type": "word",
+      "arabic": "البير",
+      "bangla": "কুয়া",
+      "english": "The well",
+      "bn_transliteration": "আল-বীর",
+      "en_transliteration": "al-bīr",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-01",
+      "type": "phrase",
+      "arabic": "طلع الغنم ترعى",
+      "bangla": "ভেড়া চরাতে নিয়ে যাও",
+      "english": "Take the sheep out to graze",
+      "bn_transliteration": "তাল্লি আল-গানাম তিরআ",
+      "en_transliteration": "ṭalliʿ al-ghanam tirʿa",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-02",
+      "type": "phrase",
+      "arabic": "رجعها قبل المغرب",
+      "bangla": "মাগরিবের আগে ফিরিয়ে আনো",
+      "english": "Bring them back before sunset",
+      "bn_transliteration": "রাজ্জিআহা গাবল আল-মাগরিব",
+      "en_transliteration": "rajjiʿha gabl al-maghrib",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-03",
+      "type": "phrase",
+      "arabic": "لا تبعد",
+      "bangla": "বেশি দূরে যেও না",
+      "english": "Don't go far",
+      "bn_transliteration": "লা তিব'ইদ",
+      "en_transliteration": "lā tibʿid",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-04",
+      "type": "phrase",
+      "arabic": "عدها",
+      "bangla": "গুনে দেখো",
+      "english": "Count them",
+      "bn_transliteration": "ইদ্দাহা",
+      "en_transliteration": "ʿiddha",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-05",
+      "type": "phrase",
+      "arabic": "واحد ناقص",
+      "bangla": "একটা কম",
+      "english": "One is missing",
+      "bn_transliteration": "ওয়াহিদ নাগিস",
+      "en_transliteration": "wāḥid nāgiṣ",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-06",
+      "type": "phrase",
+      "arabic": "فيه وحدة مريضة",
+      "bangla": "একটা অসুস্থ",
+      "english": "One of them is sick",
+      "bn_transliteration": "ফি ওয়াহদা মারীদা",
+      "en_transliteration": "fīh waḥda marīḍa",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-07",
+      "type": "phrase",
+      "arabic": "اتصل بالبيطري",
+      "bangla": "পশু ডাক্তার ডাকো",
+      "english": "Call the vet",
+      "bn_transliteration": "ইত্তাসিল বিল-বেইতারি",
+      "en_transliteration": "ittaṣil bil-bēṭari",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-08",
+      "type": "phrase",
+      "arabic": "ولدت",
+      "bangla": "বাচ্চা দিয়েছে",
+      "english": "She has given birth",
+      "bn_transliteration": "উলদাত",
+      "en_transliteration": "wildat",
+      "category_ids": [
+        "farm"
+      ]
+    },
+    {
+      "id": "ja-l4-09",
+      "type": "phrase",
+      "arabic": "لا تضربها",
+      "bangla": "মেরো না",
+      "english": "Don't hit her",
+      "bn_transliteration": "লা তিদরিবহা",
+      "en_transliteration": "lā tiḍribha",
+      "category_ids": [
+        "farm"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-farm",
+    "title_bn": "চাকরির প্যাক: খামার, রাখাল ও উট",
+    "title_en": "Job pack: Farm, shepherd and camels",
+    "description_bn": "খামার ও রাখালের কাজের জন্য: পশুর নাম, খাবার ও পানি, খামারের কাজ আর মালিকের নির্দেশ।",
+    "description_en": "For farm workers and shepherds: animals, feed and water, farm work, and the owner's instructions.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "farm-1",
+        "title_bn": "পাঠ ১: পশু",
+        "title_en": "Lesson 1: Animals",
+        "category_id": "farm",
+        "item_ids": [
+          "ja-l1-01",
+          "ja-l1-02",
+          "ja-l1-03",
+          "ja-l1-04",
+          "ja-l1-05",
+          "ja-l1-06",
+          "ja-l1-07",
+          "ja-l1-08",
+          "ja-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "farm-2",
+        "title_bn": "পাঠ ২: খাবার ও পানি",
+        "title_en": "Lesson 2: Feed and water",
+        "category_id": "farm",
+        "item_ids": [
+          "ja-l2-01",
+          "ja-l2-02",
+          "ja-l2-03",
+          "ja-l2-04",
+          "ja-l2-05",
+          "ja-l2-06",
+          "ja-l2-07",
+          "ja-l2-08",
+          "ja-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "farm-3",
+        "title_bn": "পাঠ ৩: খামারের কাজ",
+        "title_en": "Lesson 3: Farm work",
+        "category_id": "farm",
+        "item_ids": [
+          "ja-l3-01",
+          "ja-l3-02",
+          "ja-l3-03",
+          "ja-l3-04",
+          "ja-l3-05",
+          "ja-l3-06",
+          "ja-l3-07",
+          "ja-l3-08",
+          "ja-l3-09",
+          "ja-l3-10"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "farm-4",
+        "title_bn": "পাঠ ৪: মালিকের নির্দেশ",
+        "title_en": "Lesson 4: The owner's instructions",
+        "category_id": "farm",
+        "item_ids": [
+          "ja-l4-01",
+          "ja-l4-02",
+          "ja-l4-03",
+          "ja-l4-04",
+          "ja-l4-05",
+          "ja-l4-06",
+          "ja-l4-07",
+          "ja-l4-08",
+          "ja-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

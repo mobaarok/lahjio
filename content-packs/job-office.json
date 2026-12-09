@@ -1,0 +1,510 @@
+{
+  "name": "Job pack: Office boy and tea boy",
+  "categories": [
+    {
+      "id": "office",
+      "name_en": "Office boy and tea boy",
+      "name_bn": "অফিস বয় ও চা-বয়",
+      "order": 226
+    }
+  ],
+  "items": [
+    {
+      "id": "jt-l1-01",
+      "type": "word",
+      "arabic": "دلة",
+      "bangla": "দাল্লা (আরবি কফির পাত্র)",
+      "english": "Arabic coffee pot",
+      "bn_transliteration": "দাল্লা",
+      "en_transliteration": "dalla",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l1-02",
+      "type": "word",
+      "arabic": "فناجيل",
+      "bangla": "ছোট কফির কাপ (ফিনজান)",
+      "english": "Small coffee cups",
+      "bn_transliteration": "ফানাজীল",
+      "en_transliteration": "fanājīl",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l1-03",
+      "type": "phrase",
+      "arabic": "شاهي بالنعناع",
+      "bangla": "পুদিনা চা",
+      "english": "Mint tea",
+      "bn_transliteration": "শাহি বিন-না'না",
+      "en_transliteration": "shāhi bin-naʿnāʿ",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l1-04",
+      "type": "phrase",
+      "arabic": "شاهي حليب",
+      "bangla": "দুধ চা",
+      "english": "Tea with milk",
+      "bn_transliteration": "শাহি হালীব",
+      "en_transliteration": "shāhi ḥalīb",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l1-05",
+      "type": "phrase",
+      "arabic": "سكر خفيف",
+      "bangla": "চিনি কম",
+      "english": "Not much sugar",
+      "bn_transliteration": "সুক্কার খাফীফ",
+      "en_transliteration": "sukkar khafīf",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l1-06",
+      "type": "phrase",
+      "arabic": "قهوة تركية",
+      "bangla": "টার্কিশ কফি",
+      "english": "Turkish coffee",
+      "bn_transliteration": "গাহওয়া তুরকিইয়া",
+      "en_transliteration": "gahwa turkiyya",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l1-07",
+      "type": "word",
+      "arabic": "نسكافيه",
+      "bangla": "নেসক্যাফে",
+      "english": "Instant coffee (Nescafé)",
+      "bn_transliteration": "নিসকাফে",
+      "en_transliteration": "niskāfē",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l1-08",
+      "type": "phrase",
+      "arabic": "سخن الموية",
+      "bangla": "পানি গরম করো",
+      "english": "Heat the water",
+      "bn_transliteration": "সাখখিন আল-মোয়া",
+      "en_transliteration": "sakhkhin al-moya",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l1-09",
+      "type": "phrase",
+      "arabic": "القهوة جاهزة",
+      "bangla": "কফি রেডি",
+      "english": "The coffee is ready",
+      "bn_transliteration": "আল-গাহওয়া জাহযা",
+      "en_transliteration": "al-gahwa jāhza",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l2-01",
+      "type": "phrase",
+      "arabic": "صب القهوة",
+      "bangla": "কফি ঢালো",
+      "english": "Pour the coffee",
+      "bn_transliteration": "সুব্ব আল-গাহওয়া",
+      "en_transliteration": "ṣubb al-gahwa",
+      "category_ids": [
+        "office"
+      ],
+      "note_bn": "দাল্লা বাঁ হাতে, কাপ ডান হাতে। কাপে অল্প করে ঢালুন। মেহমান কাপ নাড়ালে বুঝবেন আর লাগবে না।",
+      "note_en": "Pot in the left hand, cup in the right. Pour only a little. When a guest shakes the cup, they've had enough."
+    },
+    {
+      "id": "jt-l2-02",
+      "type": "phrase",
+      "arabic": "ابدأ من اليمين",
+      "bangla": "ডান দিক থেকে শুরু করো",
+      "english": "Start from the right",
+      "bn_transliteration": "ইবদা মিন আল-ইয়ামীন",
+      "en_transliteration": "ibdaʾ min al-yamīn",
+      "category_ids": [
+        "office"
+      ],
+      "note_bn": "সৌদিতে পরিবেশন ডান দিক থেকে, অথবা সবচেয়ে সম্মানিত মেহমান থেকে।",
+      "note_en": "In Saudi you serve from the right, or the most senior guest first."
+    },
+    {
+      "id": "jt-l2-03",
+      "type": "phrase",
+      "arabic": "الضيوف وصلوا",
+      "bangla": "মেহমান এসেছে",
+      "english": "The guests have arrived",
+      "bn_transliteration": "আদ-দুয়ূফ ওয়াসালু",
+      "en_transliteration": "aḍ-ḍuyūf waṣalu",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l2-04",
+      "type": "phrase",
+      "arabic": "قدم للضيوف",
+      "bangla": "মেহমানদের দাও",
+      "english": "Serve the guests",
+      "bn_transliteration": "গাদ্দিম লিদ-দুয়ূফ",
+      "en_transliteration": "gaddim liḍ-ḍuyūf",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l2-05",
+      "type": "phrase",
+      "arabic": "جيب تمر",
+      "bangla": "খেজুর আনো",
+      "english": "Bring dates",
+      "bn_transliteration": "জীব তামর",
+      "en_transliteration": "jīb tamr",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l2-06",
+      "type": "phrase",
+      "arabic": "شيل الفناجيل",
+      "bangla": "কাপগুলো সরাও",
+      "english": "Clear the cups",
+      "bn_transliteration": "শীল আল-ফানাজীল",
+      "en_transliteration": "shīl al-fanājīl",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l2-07",
+      "type": "phrase",
+      "arabic": "غرفة الاجتماعات",
+      "bangla": "মিটিং রুম",
+      "english": "Meeting room",
+      "bn_transliteration": "গুরফাত আল-ইজতিমাআত",
+      "en_transliteration": "ghurfat al-ijtimāʿāt",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l2-08",
+      "type": "phrase",
+      "arabic": "الاجتماع الساعة عشر",
+      "bangla": "মিটিং দশটায়",
+      "english": "The meeting is at ten",
+      "bn_transliteration": "আল-ইজতিমা আস-সাআ আশর",
+      "en_transliteration": "al-ijtimāʿ as-sāʿa ʿashr",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l2-09",
+      "type": "phrase",
+      "arabic": "رتب الكراسي",
+      "bangla": "চেয়ারগুলো গুছিয়ে রাখো",
+      "english": "Arrange the chairs",
+      "bn_transliteration": "রাত্তিব আল-কারাসি",
+      "en_transliteration": "rattib al-karāsi",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l3-01",
+      "type": "word",
+      "arabic": "المكتب",
+      "bangla": "অফিস / ডেস্ক",
+      "english": "The office, the desk",
+      "bn_transliteration": "আল-মাকতাব",
+      "en_transliteration": "al-maktab",
+      "category_ids": [
+        "office"
+      ],
+      "note_bn": "'মাকতাব' মানে অফিস, আবার টেবিল-ডেস্কও।",
+      "note_en": "maktab means an office, and also a desk."
+    },
+    {
+      "id": "jt-l3-02",
+      "type": "phrase",
+      "arabic": "فضي سلة الزبالة",
+      "bangla": "ময়লার ঝুড়ি খালি করো",
+      "english": "Empty the bin",
+      "bn_transliteration": "ফাদ্দি সাল্লাত আয-যিবালা",
+      "en_transliteration": "faḍḍi sallat az-zibāla",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l3-03",
+      "type": "phrase",
+      "arabic": "لا تلمس الأوراق",
+      "bangla": "কাগজে হাত দিও না",
+      "english": "Don't touch the papers",
+      "bn_transliteration": "লা তিলমিস আল-আওরাগ",
+      "en_transliteration": "lā tilmis al-awrāg",
+      "category_ids": [
+        "office"
+      ],
+      "note_bn": "ম্যানেজারের টেবিলের কাগজ কখনো সরাবেন না, শুধু চারপাশ মুছুন।",
+      "note_en": "Never move papers on a manager's desk; only wipe around them."
+    },
+    {
+      "id": "jt-l3-04",
+      "type": "word",
+      "arabic": "الطابعة",
+      "bangla": "প্রিন্টার",
+      "english": "The printer",
+      "bn_transliteration": "আত-তাবিআ",
+      "en_transliteration": "aṭ-ṭābiʿa",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l3-05",
+      "type": "phrase",
+      "arabic": "ورق الطابعة خلص",
+      "bangla": "প্রিন্টারের কাগজ শেষ",
+      "english": "The printer paper has run out",
+      "bn_transliteration": "ওয়ারাগ আত-তাবিআ খালাস",
+      "en_transliteration": "warag aṭ-ṭābiʿa khalaṣ",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l3-06",
+      "type": "phrase",
+      "arabic": "المدير موجود؟",
+      "bangla": "ম্যানেজার আছেন?",
+      "english": "Is the manager in?",
+      "bn_transliteration": "আল-মুদীর মাওজূদ?",
+      "en_transliteration": "al-mudīr mawjūd?",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l3-07",
+      "type": "phrase",
+      "arabic": "المطبخ لازم يكون نظيف",
+      "bangla": "রান্নাঘর পরিষ্কার রাখতে হবে",
+      "english": "The kitchen must be kept clean",
+      "bn_transliteration": "আল-মাতবাখ লাযিম ইকূন নাযীফ",
+      "en_transliteration": "al-maṭbakh lāzim ykūn naẓīf",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l4-01",
+      "type": "phrase",
+      "arabic": "روح البنك",
+      "bangla": "ব্যাংকে যাও",
+      "english": "Go to the bank",
+      "bn_transliteration": "রূহ আল-বাঙ্ক",
+      "en_transliteration": "rūḥ al-bank",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l4-02",
+      "type": "phrase",
+      "arabic": "وصل هذي الأوراق",
+      "bangla": "এই কাগজগুলো পৌঁছে দাও",
+      "english": "Deliver these papers",
+      "bn_transliteration": "ওয়াসসিল হাযি আল-আওরাগ",
+      "en_transliteration": "waṣṣil hādhi l-awrāg",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l4-03",
+      "type": "phrase",
+      "arabic": "صور لي هذي",
+      "bangla": "এগুলো ফটোকপি করে দাও",
+      "english": "Copy these for me",
+      "bn_transliteration": "সাউয়ির লি হাযি",
+      "en_transliteration": "ṣawwir li hādhi",
+      "category_ids": [
+        "office"
+      ],
+      "note_bn": "'সাউয়ির' মানে ছবি তোলা, আবার ফটোকপি করাও।",
+      "note_en": "ṣawwir means to take a photo, and also to photocopy."
+    },
+    {
+      "id": "jt-l4-04",
+      "type": "phrase",
+      "arabic": "كم نسخة؟",
+      "bangla": "কয় কপি?",
+      "english": "How many copies?",
+      "bn_transliteration": "কাম নুসখা?",
+      "en_transliteration": "kam nuskha?",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l4-05",
+      "type": "phrase",
+      "arabic": "جيب غدا للموظفين",
+      "bangla": "কর্মীদের জন্য দুপুরের খাবার আনো",
+      "english": "Bring lunch for the staff",
+      "bn_transliteration": "জীব গাদা লিল-মুওয়াযযাফীন",
+      "en_transliteration": "jīb ghada lil-muwaẓẓafīn",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l4-06",
+      "type": "phrase",
+      "arabic": "هذي الفلوس والباقي رجعه",
+      "bangla": "এই টাকা, বাকিটা ফেরত দিও",
+      "english": "Here's the money, bring back the change",
+      "bn_transliteration": "হাযি আল-ফুলূস ওয়াল-বাগি রাজ্জিআহ",
+      "en_transliteration": "hādhi l-flūs wal-bāgi rajjʿah",
+      "category_ids": [
+        "office"
+      ]
+    },
+    {
+      "id": "jt-l4-07",
+      "type": "phrase",
+      "arabic": "خذ الفاتورة",
+      "bangla": "রসিদ নিয়ে আসো",
+      "english": "Get the receipt",
+      "bn_transliteration": "খুদ আল-ফাতূরা",
+      "en_transliteration": "khudh al-fātūra",
+      "category_ids": [
+        "office"
+      ],
+      "note_bn": "বাকি টাকার সাথে সবসময় রসিদ ফেরত দিন, এতে বিশ্বাস বাড়ে।",
+      "note_en": "Always bring the receipt back with the change. It builds trust."
+    },
+    {
+      "id": "jt-l4-08",
+      "type": "phrase",
+      "arabic": "أي خدمة؟",
+      "bangla": "আর কিছু লাগবে?",
+      "english": "Anything else I can do?",
+      "bn_transliteration": "আই খিদমা?",
+      "en_transliteration": "ay khidma?",
+      "category_ids": [
+        "office"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-office",
+    "title_bn": "চাকরির প্যাক: অফিস বয় ও চা-বয়",
+    "title_en": "Job pack: Office boy and tea boy",
+    "description_bn": "অফিস বয়ের জন্য: চা-কফি বানানো, মেহমানদের পরিবেশন, অফিস পরিষ্কার আর বাইরের কাজ।",
+    "description_en": "For office boys: making tea and coffee, serving guests, cleaning the office, and errands.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "office-1",
+        "title_bn": "পাঠ ১: চা ও কফি",
+        "title_en": "Lesson 1: Tea and coffee",
+        "category_id": "office",
+        "item_ids": [
+          "jt-l1-01",
+          "jt-l1-02",
+          "jt-l1-03",
+          "jt-l1-04",
+          "jt-l1-05",
+          "jt-l1-06",
+          "jt-l1-07",
+          "jt-l1-08",
+          "jt-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "office-2",
+        "title_bn": "পাঠ ২: মেহমানদের পরিবেশন",
+        "title_en": "Lesson 2: Serving guests",
+        "category_id": "office",
+        "item_ids": [
+          "jt-l2-01",
+          "jt-l2-02",
+          "jt-l2-03",
+          "jt-l2-04",
+          "jt-l2-05",
+          "jt-l2-06",
+          "jt-l2-07",
+          "jt-l2-08",
+          "jt-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "office-3",
+        "title_bn": "পাঠ ৩: অফিস পরিষ্কার",
+        "title_en": "Lesson 3: Cleaning the office",
+        "category_id": "office",
+        "item_ids": [
+          "jt-l3-01",
+          "jt-l3-02",
+          "jt-l3-03",
+          "jt-l3-04",
+          "jt-l3-05",
+          "jt-l3-06",
+          "jt-l3-07"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "office-4",
+        "title_bn": "পাঠ ৪: বাইরের কাজ",
+        "title_en": "Lesson 4: Errands",
+        "category_id": "office",
+        "item_ids": [
+          "jt-l4-01",
+          "jt-l4-02",
+          "jt-l4-03",
+          "jt-l4-04",
+          "jt-l4-05",
+          "jt-l4-06",
+          "jt-l4-07",
+          "jt-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

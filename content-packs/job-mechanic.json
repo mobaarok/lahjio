@@ -1,0 +1,554 @@
+{
+  "name": "Job pack: Mechanic and car workshop",
+  "categories": [
+    {
+      "id": "mechanic",
+      "name_en": "Car workshop",
+      "name_bn": "গাড়ির ওয়ার্কশপ",
+      "order": 228
+    }
+  ],
+  "items": [
+    {
+      "id": "jm-l1-01",
+      "type": "word",
+      "arabic": "المكينة",
+      "bangla": "ইঞ্জিন",
+      "english": "The engine",
+      "bn_transliteration": "আল-মাকীনা",
+      "en_transliteration": "al-makīna",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-02",
+      "type": "word",
+      "arabic": "الرديتر",
+      "bangla": "রেডিয়েটর",
+      "english": "The radiator",
+      "bn_transliteration": "আর-রাদিয়েতর",
+      "en_transliteration": "ar-radyētar",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-03",
+      "type": "word",
+      "arabic": "القير",
+      "bangla": "গিয়ারবক্স",
+      "english": "The gearbox",
+      "bn_transliteration": "আল-গীর",
+      "en_transliteration": "al-gēr",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-04",
+      "type": "word",
+      "arabic": "الدينمو",
+      "bangla": "ডায়নামো (অল্টারনেটর)",
+      "english": "The alternator",
+      "bn_transliteration": "আদ-দাইনামো",
+      "en_transliteration": "ad-daynamo",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-05",
+      "type": "word",
+      "arabic": "السلف",
+      "bangla": "স্টার্টার মোটর",
+      "english": "The starter motor",
+      "bn_transliteration": "আস-সিলফ",
+      "en_transliteration": "as-silf",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-06",
+      "type": "word",
+      "arabic": "البواجي",
+      "bangla": "স্পার্ক প্লাগ",
+      "english": "Spark plugs",
+      "bn_transliteration": "আল-বাওয়াজি",
+      "en_transliteration": "al-bawāji",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-07",
+      "type": "word",
+      "arabic": "الكلتش",
+      "bangla": "ক্লাচ",
+      "english": "The clutch",
+      "bn_transliteration": "আল-কালাচ",
+      "en_transliteration": "al-klatsh",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-08",
+      "type": "word",
+      "arabic": "الشكمان",
+      "bangla": "সাইলেন্সার (এক্সজস্ট)",
+      "english": "The exhaust",
+      "bn_transliteration": "আশ-শাকমান",
+      "en_transliteration": "ash-shakmān",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-09",
+      "type": "phrase",
+      "arabic": "قطع غيار",
+      "bangla": "খুচরা যন্ত্রাংশ",
+      "english": "Spare parts",
+      "bn_transliteration": "গিতা গিয়ার",
+      "en_transliteration": "giṭaʿ ghiyār",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l1-10",
+      "type": "phrase",
+      "arabic": "أصلي ولا تجاري؟",
+      "bangla": "আসল (কোম্পানির) না বাজারি?",
+      "english": "Genuine or aftermarket?",
+      "bn_transliteration": "আসলি ওয়াল্লা তিজারি?",
+      "en_transliteration": "aṣli walla tijāri?",
+      "category_ids": [
+        "mechanic"
+      ],
+      "note_bn": "'আসলি' কোম্পানির পার্টস, দাম বেশি। 'তিজারি' বাজারের, সস্তা। কাস্টমারকে দুটোর দাম বলুন।",
+      "note_en": "aṣli is the maker's part and costs more; tijāri is cheaper. Give the customer both prices."
+    },
+    {
+      "id": "jm-l2-01",
+      "type": "phrase",
+      "arabic": "السيارة ما تشتغل",
+      "bangla": "গাড়ি স্টার্ট নিচ্ছে না",
+      "english": "The car won't start",
+      "bn_transliteration": "আস-সাইয়ারা মা তিশতাগিল",
+      "en_transliteration": "as-sayyāra mā tishtaghil",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l2-02",
+      "type": "phrase",
+      "arabic": "فيه صوت",
+      "bangla": "একটা আওয়াজ হচ্ছে",
+      "english": "There's a noise",
+      "bn_transliteration": "ফি সোত",
+      "en_transliteration": "fīh ṣōt",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l2-03",
+      "type": "phrase",
+      "arabic": "تسخن",
+      "bangla": "গরম হয়ে যায়",
+      "english": "It overheats",
+      "bn_transliteration": "তিসখান",
+      "en_transliteration": "tiskhan",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l2-04",
+      "type": "phrase",
+      "arabic": "تهز",
+      "bangla": "কাঁপে",
+      "english": "It shakes",
+      "bn_transliteration": "তিহিয্য",
+      "en_transliteration": "tihizz",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l2-05",
+      "type": "phrase",
+      "arabic": "لمبة المكينة شابة",
+      "bangla": "ইঞ্জিনের বাতি জ্বলছে",
+      "english": "The engine light is on",
+      "bn_transliteration": "লামবাত আল-মাকীনা শাব্বা",
+      "en_transliteration": "lambat al-makīna shābba",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l2-06",
+      "type": "phrase",
+      "arabic": "تسرب زيت",
+      "bangla": "তেল লিক করছে",
+      "english": "Oil leak",
+      "bn_transliteration": "তাসাররুব যেইত",
+      "en_transliteration": "tasarrub zēt",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l2-07",
+      "type": "phrase",
+      "arabic": "الفرامل تصفر",
+      "bangla": "ব্রেকে চিঁ চিঁ শব্দ",
+      "english": "The brakes squeal",
+      "bn_transliteration": "আল-ফারামিল তিসাফফির",
+      "en_transliteration": "al-farāmil tṣaffir",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l2-08",
+      "type": "phrase",
+      "arabic": "من متى المشكلة؟",
+      "bangla": "সমস্যাটা কবে থেকে?",
+      "english": "Since when has it had the problem?",
+      "bn_transliteration": "মিন মাতা আল-মুশকিলা?",
+      "en_transliteration": "min mata l-mushkila?",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l2-09",
+      "type": "phrase",
+      "arabic": "أفحصها لك",
+      "bangla": "আমি চেক করে দেখছি",
+      "english": "I'll check it for you",
+      "bn_transliteration": "আফহাসহা লাক",
+      "en_transliteration": "afḥaṣha lak",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-01",
+      "type": "phrase",
+      "arabic": "غيار زيت",
+      "bangla": "তেল বদল",
+      "english": "Oil change",
+      "bn_transliteration": "গিয়ার যেইত",
+      "en_transliteration": "ghiyār zēt",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-02",
+      "type": "word",
+      "arabic": "فلتر",
+      "bangla": "ফিল্টার",
+      "english": "Filter",
+      "bn_transliteration": "ফিলতার",
+      "en_transliteration": "filtar",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-03",
+      "type": "phrase",
+      "arabic": "كم كيلو مشت؟",
+      "bangla": "কত কিলো চলেছে?",
+      "english": "How many kilometres has it done?",
+      "bn_transliteration": "কাম কীলো মাশাত?",
+      "en_transliteration": "kam kīlu mashat?",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-04",
+      "type": "phrase",
+      "arabic": "كل خمسة آلاف كيلو",
+      "bangla": "প্রতি পাঁচ হাজার কিলোতে",
+      "english": "Every five thousand kilometres",
+      "bn_transliteration": "কুল্ল খামসাত আলাফ কীলো",
+      "en_transliteration": "kill khamsat ālāf kīlu",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-05",
+      "type": "word",
+      "arabic": "الكفرات",
+      "bangla": "টায়ারগুলো",
+      "english": "The tyres",
+      "bn_transliteration": "আল-কাফারাত",
+      "en_transliteration": "al-kafarāt",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-06",
+      "type": "word",
+      "arabic": "ترصيص",
+      "bangla": "হুইল ব্যালান্সিং",
+      "english": "Wheel balancing",
+      "bn_transliteration": "তারসীস",
+      "en_transliteration": "tarṣīṣ",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-07",
+      "type": "phrase",
+      "arabic": "وزن أذرعة",
+      "bangla": "হুইল অ্যালাইনমেন্ট",
+      "english": "Wheel alignment",
+      "bn_transliteration": "ওয়াযন আযরিআ",
+      "en_transliteration": "wazn adhriʿa",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-08",
+      "type": "phrase",
+      "arabic": "عبي هوا",
+      "bangla": "চাকায় হাওয়া দাও",
+      "english": "Put air in",
+      "bn_transliteration": "আব্বি হাওয়া",
+      "en_transliteration": "ʿabbi hawa",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l3-09",
+      "type": "phrase",
+      "arabic": "كفر الاحتياط",
+      "bangla": "স্টেপনি (অতিরিক্ত টায়ার)",
+      "english": "The spare tyre",
+      "bn_transliteration": "কাফার আল-ইহতিয়াত",
+      "en_transliteration": "kafar al-iḥtiyāṭ",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l4-01",
+      "type": "phrase",
+      "arabic": "كم التكلفة؟",
+      "bangla": "খরচ কত পড়বে?",
+      "english": "How much will it cost?",
+      "bn_transliteration": "কাম আত-তাকলিফা?",
+      "en_transliteration": "kam at-taklifa?",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l4-02",
+      "type": "phrase",
+      "arabic": "أجرة اليد",
+      "bangla": "মজুরি",
+      "english": "Labour charge",
+      "bn_transliteration": "উজরাত আল-ইয়াদ",
+      "en_transliteration": "ujrat al-yad",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l4-03",
+      "type": "phrase",
+      "arabic": "القطعة بمية والشغل بخمسين",
+      "bangla": "পার্টস ১০০, মজুরি ৫০",
+      "english": "The part is 100 and the labour 50",
+      "bn_transliteration": "আল-গিতআ বিমিয়া ওয়াশ-শুগুল বিখামসীন",
+      "en_transliteration": "al-giṭʿa bimiya wash-shughul bkhamsīn",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l4-04",
+      "type": "phrase",
+      "arabic": "نحتاج نطلب القطعة",
+      "bangla": "পার্টসটা অর্ডার করতে হবে",
+      "english": "We need to order the part",
+      "bn_transliteration": "নিহতাজ নুতলুব আল-গিতআ",
+      "en_transliteration": "niḥtāj nuṭlub al-giṭʿa",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l4-05",
+      "type": "phrase",
+      "arabic": "أبغى موافقتك أول",
+      "bangla": "আগে আপনার অনুমতি চাই",
+      "english": "I need your approval first",
+      "bn_transliteration": "আবগা মুওয়াফাগাতাক আওয়াল",
+      "en_transliteration": "abgha muwāfagtak awwal",
+      "category_ids": [
+        "mechanic"
+      ],
+      "note_bn": "বাড়তি কাজ বা পার্টসের আগে সবসময় মালিককে জিজ্ঞেস করুন।",
+      "note_en": "Always ask the owner before extra work or parts."
+    },
+    {
+      "id": "jm-l4-06",
+      "type": "phrase",
+      "arabic": "تجهز العصر",
+      "bangla": "আসরের সময় রেডি হবে",
+      "english": "It'll be ready in the afternoon",
+      "bn_transliteration": "তিজহায আল-আসর",
+      "en_transliteration": "tijhaz al-ʿaṣr",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l4-07",
+      "type": "phrase",
+      "arabic": "خلصت السيارة",
+      "bangla": "গাড়ি রেডি",
+      "english": "The car is done",
+      "bn_transliteration": "খিলসাত আস-সাইয়ারা",
+      "en_transliteration": "khilṣat as-sayyāra",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l4-08",
+      "type": "phrase",
+      "arabic": "جربها",
+      "bangla": "চালিয়ে দেখুন",
+      "english": "Try it out",
+      "bn_transliteration": "জাররিবহা",
+      "en_transliteration": "jarribha",
+      "category_ids": [
+        "mechanic"
+      ]
+    },
+    {
+      "id": "jm-l4-09",
+      "type": "phrase",
+      "arabic": "ضمان على الشغل",
+      "bangla": "কাজের ওয়ারেন্টি",
+      "english": "Warranty on the work",
+      "bn_transliteration": "দামান আলাশ-শুগুল",
+      "en_transliteration": "ḍamān ʿala sh-shughul",
+      "category_ids": [
+        "mechanic"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-mechanic",
+    "title_bn": "চাকরির প্যাক: মেকানিক ও গাড়ির ওয়ার্কশপ",
+    "title_en": "Job pack: Mechanic and car workshop",
+    "description_bn": "মেকানিকের জন্য: গাড়ির যন্ত্রাংশ, কাস্টমারের সমস্যা বোঝা, তেল বদল ও টায়ার, আর বিল ও কাস্টমার।",
+    "description_en": "For mechanics: car parts, understanding the customer's problem, oil changes and tyres, and the bill.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "mechanic-1",
+        "title_bn": "পাঠ ১: গাড়ির যন্ত্রাংশ",
+        "title_en": "Lesson 1: Car parts",
+        "category_id": "mechanic",
+        "item_ids": [
+          "jm-l1-01",
+          "jm-l1-02",
+          "jm-l1-03",
+          "jm-l1-04",
+          "jm-l1-05",
+          "jm-l1-06",
+          "jm-l1-07",
+          "jm-l1-08",
+          "jm-l1-09",
+          "jm-l1-10"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "mechanic-2",
+        "title_bn": "পাঠ ২: কী সমস্যা?",
+        "title_en": "Lesson 2: What's the problem?",
+        "category_id": "mechanic",
+        "item_ids": [
+          "jm-l2-01",
+          "jm-l2-02",
+          "jm-l2-03",
+          "jm-l2-04",
+          "jm-l2-05",
+          "jm-l2-06",
+          "jm-l2-07",
+          "jm-l2-08",
+          "jm-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "mechanic-3",
+        "title_bn": "পাঠ ৩: তেল, টায়ার ও সার্ভিস",
+        "title_en": "Lesson 3: Oil, tyres and service",
+        "category_id": "mechanic",
+        "item_ids": [
+          "jm-l3-01",
+          "jm-l3-02",
+          "jm-l3-03",
+          "jm-l3-04",
+          "jm-l3-05",
+          "jm-l3-06",
+          "jm-l3-07",
+          "jm-l3-08",
+          "jm-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "mechanic-4",
+        "title_bn": "পাঠ ৪: বিল ও কাস্টমার",
+        "title_en": "Lesson 4: The bill and the customer",
+        "category_id": "mechanic",
+        "item_ids": [
+          "jm-l4-01",
+          "jm-l4-02",
+          "jm-l4-03",
+          "jm-l4-04",
+          "jm-l4-05",
+          "jm-l4-06",
+          "jm-l4-07",
+          "jm-l4-08",
+          "jm-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

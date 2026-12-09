@@ -1,0 +1,571 @@
+{
+  "name": "Job pack: Storekeeper and warehouse",
+  "categories": [
+    {
+      "id": "warehouse",
+      "name_en": "Warehouse and store",
+      "name_bn": "গুদাম ও স্টোর",
+      "order": 227
+    }
+  ],
+  "items": [
+    {
+      "id": "jw-l1-01",
+      "type": "word",
+      "arabic": "المستودع",
+      "bangla": "গুদাম / স্টোররুম",
+      "english": "The stockroom",
+      "bn_transliteration": "আল-মুসতাওদা",
+      "en_transliteration": "al-mustawdaʿ",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-02",
+      "type": "word",
+      "arabic": "المخزن",
+      "bangla": "স্টোর রুম",
+      "english": "The storeroom",
+      "bn_transliteration": "আল-মাখযান",
+      "en_transliteration": "al-makhzan",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-03",
+      "type": "word",
+      "arabic": "البضاعة",
+      "bangla": "মাল (পণ্য)",
+      "english": "The goods",
+      "bn_transliteration": "আল-বিদাআ",
+      "en_transliteration": "al-biḍāʿa",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-04",
+      "type": "word",
+      "arabic": "المخزون",
+      "bangla": "স্টক (মজুদ)",
+      "english": "Stock, inventory",
+      "bn_transliteration": "আল-মাখযূন",
+      "en_transliteration": "al-makhzūn",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-05",
+      "type": "word",
+      "arabic": "رف",
+      "bangla": "তাক",
+      "english": "Shelf",
+      "bn_transliteration": "রাফফ",
+      "en_transliteration": "raff",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-06",
+      "type": "phrase",
+      "arabic": "الرف الفوقاني",
+      "bangla": "ওপরের তাক",
+      "english": "The top shelf",
+      "bn_transliteration": "আর-রাফফ আল-ফোগানি",
+      "en_transliteration": "ar-raff al-fōgāni",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-07",
+      "type": "word",
+      "arabic": "كرتونة",
+      "bangla": "একটা কার্টন",
+      "english": "A carton",
+      "bn_transliteration": "কারতূনা",
+      "en_transliteration": "kartūna",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-08",
+      "type": "word",
+      "arabic": "طبلية",
+      "bangla": "প্যালেট",
+      "english": "Pallet",
+      "bn_transliteration": "তাবলিইয়া",
+      "en_transliteration": "ṭabliyya",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-09",
+      "type": "word",
+      "arabic": "الصنف",
+      "bangla": "আইটেম (পণ্যের ধরন)",
+      "english": "Item, product line",
+      "bn_transliteration": "আস-সিনফ",
+      "en_transliteration": "aṣ-ṣinf",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l1-10",
+      "type": "phrase",
+      "arabic": "كود الصنف",
+      "bangla": "আইটেম কোড",
+      "english": "Item code",
+      "bn_transliteration": "কোদ আস-সিনফ",
+      "en_transliteration": "kōd aṣ-ṣinf",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-01",
+      "type": "word",
+      "arabic": "جرد",
+      "bangla": "স্টক গণনা",
+      "english": "Stocktake",
+      "bn_transliteration": "জারদ",
+      "en_transliteration": "jard",
+      "category_ids": [
+        "warehouse"
+      ],
+      "note_bn": "মাসের শেষে বা বছরে একবার সব জিনিস গোনা হয়।",
+      "note_en": "All items are counted, monthly or once a year."
+    },
+    {
+      "id": "jw-l2-02",
+      "type": "phrase",
+      "arabic": "عد الكراتين",
+      "bangla": "কার্টনগুলো গোনো",
+      "english": "Count the cartons",
+      "bn_transliteration": "ইদ্দ আল-কারাতীন",
+      "en_transliteration": "ʿidd al-karātīn",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-03",
+      "type": "phrase",
+      "arabic": "كم حبة في الكرتون؟",
+      "bangla": "এক কার্টনে কয় পিস?",
+      "english": "How many pieces in a carton?",
+      "bn_transliteration": "কাম হাব্বা ফিল-কারতূন?",
+      "en_transliteration": "kam ḥabba fil-kartūn?",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-04",
+      "type": "phrase",
+      "arabic": "العدد ناقص",
+      "bangla": "সংখ্যা কম",
+      "english": "The count is short",
+      "bn_transliteration": "আল-আদাদ নাগিস",
+      "en_transliteration": "al-ʿadad nāgiṣ",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-05",
+      "type": "phrase",
+      "arabic": "العدد زايد",
+      "bangla": "সংখ্যা বেশি",
+      "english": "There are extra",
+      "bn_transliteration": "আল-আদাদ যায়িদ",
+      "en_transliteration": "al-ʿadad zāyid",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-06",
+      "type": "phrase",
+      "arabic": "سجل في الدفتر",
+      "bangla": "খাতায় লেখো",
+      "english": "Write it in the book",
+      "bn_transliteration": "সাজ্জিল ফিদ-দাফতার",
+      "en_transliteration": "sajjil fid-daftar",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-07",
+      "type": "phrase",
+      "arabic": "في السيستم",
+      "bangla": "সিস্টেমে",
+      "english": "In the system",
+      "bn_transliteration": "ফিস-সিসতাম",
+      "en_transliteration": "fis-sistam",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-08",
+      "type": "phrase",
+      "arabic": "رصيد المخزون",
+      "bangla": "স্টকে কত আছে (ব্যালেন্স)",
+      "english": "Stock balance (stock on hand)",
+      "bn_transliteration": "রাসীদ আল-মাখযূন",
+      "en_transliteration": "raṣīd al-makhzūn",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-09",
+      "type": "phrase",
+      "arabic": "خلص من المخزون",
+      "bangla": "স্টক শেষ",
+      "english": "It's out of stock",
+      "bn_transliteration": "খালাস মিন আল-মাখযূন",
+      "en_transliteration": "khalaṣ min al-makhzūn",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l2-10",
+      "type": "phrase",
+      "arabic": "اطلب زيادة",
+      "bangla": "আরও অর্ডার করো",
+      "english": "Order more",
+      "bn_transliteration": "উতলুব যিয়াদা",
+      "en_transliteration": "uṭlub ziyāda",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l3-01",
+      "type": "phrase",
+      "arabic": "استلام البضاعة",
+      "bangla": "মাল গ্রহণ",
+      "english": "Receiving goods",
+      "bn_transliteration": "ইসতিলাম আল-বিদাআ",
+      "en_transliteration": "istilām al-biḍāʿa",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l3-02",
+      "type": "phrase",
+      "arabic": "الشحنة وصلت",
+      "bangla": "চালান এসে গেছে",
+      "english": "The shipment has arrived",
+      "bn_transliteration": "আশ-শাহনা ওয়াসালাত",
+      "en_transliteration": "ash-shaḥna waṣalat",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l3-03",
+      "type": "phrase",
+      "arabic": "نزل البضاعة",
+      "bangla": "মাল নামাও",
+      "english": "Unload the goods",
+      "bn_transliteration": "নাযযিল আল-বিদাআ",
+      "en_transliteration": "nazzil al-biḍāʿa",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l3-04",
+      "type": "phrase",
+      "arabic": "حمل الشاحنة",
+      "bangla": "ট্রাকে মাল তোলো",
+      "english": "Load the truck",
+      "bn_transliteration": "হাম্মিল আশ-শাহিনা",
+      "en_transliteration": "ḥammil ash-shāḥina",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l3-05",
+      "type": "phrase",
+      "arabic": "طابق مع الفاتورة",
+      "bangla": "চালানের সাথে মিলিয়ে দেখো",
+      "english": "Check it against the invoice",
+      "bn_transliteration": "তাবিগ মাআ আল-ফাতূরা",
+      "en_transliteration": "ṭābig maʿ al-fātūra",
+      "category_ids": [
+        "warehouse"
+      ],
+      "note_bn": "সই করার আগে গুনে দেখুন। সই করার পর কম পেলে দায় আপনার।",
+      "note_en": "Count before you sign. If something is missing after you sign, it's on you."
+    },
+    {
+      "id": "jw-l3-06",
+      "type": "phrase",
+      "arabic": "وقع على الاستلام",
+      "bangla": "রিসিভে সই করো",
+      "english": "Sign for the delivery",
+      "bn_transliteration": "ওয়াগগি আলাল-ইসতিলাম",
+      "en_transliteration": "waggiʿ ʿala l-istilām",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l3-07",
+      "type": "phrase",
+      "arabic": "سند صرف",
+      "bangla": "ইস্যু স্লিপ (মাল বের করার কাগজ)",
+      "english": "Issue voucher",
+      "bn_transliteration": "সানাদ সারফ",
+      "en_transliteration": "sanad ṣarf",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l3-08",
+      "type": "phrase",
+      "arabic": "تاريخ الانتهاء",
+      "bangla": "মেয়াদ শেষের তারিখ",
+      "english": "Expiry date",
+      "bn_transliteration": "তারীখ আল-ইনতিহা",
+      "en_transliteration": "tārīkh al-intihāʾ",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l3-09",
+      "type": "phrase",
+      "arabic": "القديم أول",
+      "bangla": "পুরনোটা আগে",
+      "english": "Old stock first",
+      "bn_transliteration": "আল-গাদীম আওয়াল",
+      "en_transliteration": "al-gadīm awwal",
+      "category_ids": [
+        "warehouse"
+      ],
+      "note_bn": "নতুন মাল পেছনে রাখুন, যাতে পুরনোটা আগে বের হয়।",
+      "note_en": "Put new stock behind the old, so the old goes out first."
+    },
+    {
+      "id": "jw-l4-01",
+      "type": "phrase",
+      "arabic": "رافعة شوكية",
+      "bangla": "ফর্কলিফট",
+      "english": "Forklift",
+      "bn_transliteration": "রাফিআ শাওকিইয়া",
+      "en_transliteration": "rāfiʿa shawkiyya",
+      "category_ids": [
+        "warehouse"
+      ],
+      "note_bn": "অনেকে ইংরেজিতে 'ফর্কলিফট'ও বলে। লাইসেন্স ছাড়া চালাবেন না।",
+      "note_en": "Many people just say forklift. Don't drive one without a licence."
+    },
+    {
+      "id": "jw-l4-02",
+      "type": "phrase",
+      "arabic": "عندك رخصة رافعة؟",
+      "bangla": "ফর্কলিফটের লাইসেন্স আছে?",
+      "english": "Do you have a forklift licence?",
+      "bn_transliteration": "ইনদাক রুখসাত রাফিআ?",
+      "en_transliteration": "ʿindak rukhṣat rāfiʿa?",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l4-03",
+      "type": "word",
+      "arabic": "الجك",
+      "bangla": "হ্যান্ড প্যালেট জ্যাক",
+      "english": "The pallet jack",
+      "bn_transliteration": "আল-জাক",
+      "en_transliteration": "al-jak",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l4-04",
+      "type": "phrase",
+      "arabic": "شيلوه اثنين",
+      "bangla": "দুজনে মিলে তোলো",
+      "english": "Lift it with two people",
+      "bn_transliteration": "শীলূহ ইসনেইন",
+      "en_transliteration": "shīlūh ithnēn",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l4-05",
+      "type": "phrase",
+      "arabic": "لا ترص فوق بعض كثير",
+      "bangla": "বেশি উঁচু করে সাজিও না",
+      "english": "Don't stack too high",
+      "bn_transliteration": "লা তিরুস্স ফোগ বা'দ কাসীর",
+      "en_transliteration": "lā turuṣṣ fōg baʿḍ kathīr",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l4-06",
+      "type": "phrase",
+      "arabic": "فيه كرتون مكسور",
+      "bangla": "একটা কার্টন ভাঙা",
+      "english": "There's a broken carton",
+      "bn_transliteration": "ফি কারতূন মাকসূর",
+      "en_transliteration": "fīh kartūn maksūr",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l4-07",
+      "type": "word",
+      "arabic": "تالف",
+      "bangla": "নষ্ট (ড্যামেজ)",
+      "english": "Damaged",
+      "bn_transliteration": "তালিফ",
+      "en_transliteration": "tālif",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l4-08",
+      "type": "phrase",
+      "arabic": "البضاعة التالفة على جنب",
+      "bangla": "নষ্ট মাল আলাদা রাখো",
+      "english": "Put damaged goods aside",
+      "bn_transliteration": "আল-বিদাআ আত-তালফা আলা জাম্ব",
+      "en_transliteration": "al-biḍāʿa at-tālfa ʿala jamb",
+      "category_ids": [
+        "warehouse"
+      ]
+    },
+    {
+      "id": "jw-l4-09",
+      "type": "phrase",
+      "arabic": "صور الضرر",
+      "bangla": "ক্ষতির ছবি তোলো",
+      "english": "Photograph the damage",
+      "bn_transliteration": "সাউয়ির আদ-দারার",
+      "en_transliteration": "ṣawwir aḍ-ḍarar",
+      "category_ids": [
+        "warehouse"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-warehouse",
+    "title_bn": "চাকরির প্যাক: স্টোরকিপার ও গুদাম",
+    "title_en": "Job pack: Storekeeper and warehouse",
+    "description_bn": "স্টোরকিপার ও গুদামকর্মীর জন্য: স্টক, গণনা, মাল গ্রহণ ও পাঠানো, ফর্কলিফট আর নষ্ট মাল।",
+    "description_en": "For storekeepers and warehouse staff: stock, counting, receiving and sending goods, the forklift, and damaged items.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "warehouse-1",
+        "title_bn": "পাঠ ১: গুদাম ও স্টক",
+        "title_en": "Lesson 1: The warehouse and stock",
+        "category_id": "warehouse",
+        "item_ids": [
+          "jw-l1-01",
+          "jw-l1-02",
+          "jw-l1-03",
+          "jw-l1-04",
+          "jw-l1-05",
+          "jw-l1-06",
+          "jw-l1-07",
+          "jw-l1-08",
+          "jw-l1-09",
+          "jw-l1-10"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "warehouse-2",
+        "title_bn": "পাঠ ২: গণনা ও হিসাব",
+        "title_en": "Lesson 2: Counting and records",
+        "category_id": "warehouse",
+        "item_ids": [
+          "jw-l2-01",
+          "jw-l2-02",
+          "jw-l2-03",
+          "jw-l2-04",
+          "jw-l2-05",
+          "jw-l2-06",
+          "jw-l2-07",
+          "jw-l2-08",
+          "jw-l2-09",
+          "jw-l2-10"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "warehouse-3",
+        "title_bn": "পাঠ ৩: মাল গ্রহণ ও পাঠানো",
+        "title_en": "Lesson 3: Receiving and sending goods",
+        "category_id": "warehouse",
+        "item_ids": [
+          "jw-l3-01",
+          "jw-l3-02",
+          "jw-l3-03",
+          "jw-l3-04",
+          "jw-l3-05",
+          "jw-l3-06",
+          "jw-l3-07",
+          "jw-l3-08",
+          "jw-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "warehouse-4",
+        "title_bn": "পাঠ ৪: ফর্কলিফট, নিরাপত্তা ও নষ্ট মাল",
+        "title_en": "Lesson 4: Forklift, safety and damage",
+        "category_id": "warehouse",
+        "item_ids": [
+          "jw-l4-01",
+          "jw-l4-02",
+          "jw-l4-03",
+          "jw-l4-04",
+          "jw-l4-05",
+          "jw-l4-06",
+          "jw-l4-07",
+          "jw-l4-08",
+          "jw-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}
