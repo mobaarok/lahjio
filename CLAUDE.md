@@ -30,7 +30,7 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 - **Testing setup:** local Firebase emulators with seed data and test accounts
 - **Backup and restore scripts** (`npm run backup`, `npm run restore`) for moving a whole Firebase project
 
-**Firebase project:** `lahjio` (Firestore in `nam5`), since 2026-11-09. Everything was moved from the old project `lahjio-beta` (the owner deleted it in the Firebase Console on 2026-12-09; Google can restore it until about 2027-01-08, after that the local backup below is the only copy): all 979 documents and the 4 login accounts with the same user ids, so progress and admin access carried over. The one email/password account came over without its password and needs "Forgot password" once. The backup used for the move is in `backups/lahjio-beta-2026-11-09/` (not in git).
+**Firebase project:** `lahjio` (Firestore in `nam5`), since 2026-11-09. Everything was moved from the old project `lahjio-beta` (the owner deleted it in the Firebase Console on 2026-12-09; Google can restore it until about 2027-01-08; the local backup of it was deleted by the owner on 2026-12-10, so after that date there is no copy): all 979 documents and the 4 login accounts with the same user ids, so progress and admin access carried over. The one email/password account came over without its password and needs "Forgot password" once.
 
 **Real Firestore content** (replaced on 2026-11-04: all old courses, items and categories were deleted with Start fresh):
 
