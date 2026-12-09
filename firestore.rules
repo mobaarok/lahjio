@@ -10,16 +10,32 @@ service cloud.firestore {
       return signedIn() && request.auth.uid == userId;
     }
 
-    // Admins are added by hand in the Firebase Console, never from the app
+    // A user is an admin if admins/{uid} exists
     function isAdmin() {
       return signedIn() &&
         exists(/databases/$(database)/documents/admins/$(request.auth.uid));
     }
 
-    // Each user can only check their own admin document
+    // The Lahjio owner: an admin whose admins/{uid} has owner: true.
+    // That field is set by hand in the Firebase Console, never from the app.
+    function isLahjioOwner() {
+      return isAdmin() &&
+        get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.get("owner", false) == true;
+    }
+
+    // Admins can see the admin list (Admin > Admins); everyone can check
+    // their own admin document. Only the owner adds or removes admins.
     match /admins/{userId} {
-      allow read: if isOwner(userId);
-      allow write: if false;
+      allow read: if isOwner(userId) || isAdmin();
+      // Never themself, never another owner, and signed with their own uid
+      allow create: if isLahjioOwner() &&
+        request.auth.uid != userId &&
+        request.resource.data.keys().hasOnly(["email", "name", "added_by", "added_at"]) &&
+        request.resource.data.added_by == request.auth.uid &&
+        request.resource.data.added_at == request.time;
+      allow update: if false;
+      // The owner can't remove themself, so there is always an owner admin
+      allow delete: if isLahjioOwner() && request.auth.uid != userId;
     }
 
     // Words and phrases: learners see published ones, admins see all

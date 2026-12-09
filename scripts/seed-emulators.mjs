@@ -41,14 +41,17 @@ async function createAccount({ email, password, displayName }) {
   return (await signIn.json()).localId;
 }
 
-// The admins collection can't be written from the app (rules say no), so the
-// script writes it directly with the emulator's "owner" access
+// Only the owner can add admins from the app, and the owner flag is set by
+// hand in the Console, so the script writes it directly with the emulator's
+// "owner" access. The test admin is the owner (owner: true), like the real one.
 async function makeAdmin(uid) {
   const url = `${FIRESTORE_URL}/v1/projects/${PROJECT_ID}/databases/(default)/documents/admins/${uid}`;
   const response = await fetch(url, {
     method: "PATCH",
     headers: { Authorization: "Bearer owner", "Content-Type": "application/json" },
-    body: JSON.stringify({ fields: { email: { stringValue: accounts.admin.email } } }),
+    body: JSON.stringify({
+      fields: { email: { stringValue: accounts.admin.email }, owner: { booleanValue: true } },
+    }),
   });
   if (!response.ok) throw new Error(`Couldn't create the admin: ${await response.text()}`);
 }

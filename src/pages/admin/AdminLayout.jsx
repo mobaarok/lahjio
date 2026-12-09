@@ -10,6 +10,7 @@ const tabs = [
   { to: "/admin/courses", label: "Courses" },
   { to: "/admin/analytics", label: "Analytics" },
   { to: "/admin/users", label: "Users" },
+  { to: "/admin/admins", label: "Admins" },
   { to: "/admin/feedback", label: "Feedback" },
   { to: "/admin/import", label: "Import" },
 ];

@@ -33,6 +33,7 @@ const AdminFeedback = lazy(() => import("./pages/admin/AdminFeedback"));
 const AdminImport = lazy(() => import("./pages/admin/AdminImport"));
 const AdminAnalytics = lazy(() => import("./pages/admin/AdminAnalytics"));
 const AdminUsers = lazy(() => import("./pages/admin/AdminUsers"));
+const AdminAdmins = lazy(() => import("./pages/admin/AdminAdmins"));
 
 // A new key per lesson resets the lesson's state when moving to the next one
 function LessonPage() {
@@ -87,6 +88,7 @@ export default function App() {
           <Route path="import" element={<AdminImport />} />
           <Route path="analytics" element={<AdminAnalytics />} />
           <Route path="users" element={<AdminUsers />} />
+          <Route path="admins" element={<AdminAdmins />} />
         </Route>
 
         <Route path="*" element={<NotFound />} />
