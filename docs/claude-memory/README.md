@@ -18,10 +18,7 @@ same frontmatter), and add a line to this list.
 - [audio-backlog.md](audio-backlog.md): 1,173 items still need audio (2026-12-10); recipe in `AUDIO.md`
 - [bold-redesign-version2.md](bold-redesign-version2.md): the live design and the owner's rules for the look
 
-**Plans and history** (some are old; `CLAUDE.md` is the up-to-date source)
+**Plans and history** (`CLAUDE.md` is the up-to-date source)
 - [lahjio-startup.md](lahjio-startup.md): the startup idea
 - [product-roadmap.md](product-roadmap.md): the six agreed phases
 - [database-design.md](database-design.md): the agreed Firestore design
-- [lahjio-web-build-plan.md](lahjio-web-build-plan.md): first build plan, all 15 steps done by 2026-11-02 (old)
-- [phase-1-plan.md](phase-1-plan.md): Phase 1, built and deployed in November (its "pending" items are done)
-- [vocabulary-3000-plan.md](vocabulary-3000-plan.md): 3,000-word path; its files were deleted on 2026-12-05 (old)
