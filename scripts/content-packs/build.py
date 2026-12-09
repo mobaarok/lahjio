@@ -41,6 +41,14 @@ CATEGORIES = {c[0]: c for c in [
     ("religion", "Ramadan, Eid and mosque", "রমজান, ঈদ ও মসজিদ", 270),
     ("calls", "Phone calls", "ফোনে কথা", 280),
     ("family", "Family and small talk", "পরিবার ও আলাপ", 290),
+    ("offices", "Iqama and government offices", "ইকামা ও সরকারি অফিস", 300),
+    ("city", "Getting around the city", "শহরে চলাফেরা", 310),
+    ("services", "Barber, laundry and repairs", "নাপিত, লন্ড্রি ও মেরামত", 320),
+    ("clothes", "Clothes and the mall", "কাপড় ও মল", 330),
+    ("cooking", "Cooking at home", "বাসায় রান্না", 340),
+    ("weather", "Weather and seasons", "আবহাওয়া ও ঋতু", 350),
+    ("police", "Police and lost things", "পুলিশ ও হারানো জিনিস", 360),
+    ("remittance", "Sending money and post", "টাকা পাঠানো ও পোস্ট", 370),
 ]}
 
 

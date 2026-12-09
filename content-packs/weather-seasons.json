@@ -1,0 +1,615 @@
+{
+  "name": "Weather and seasons",
+  "categories": [
+    {
+      "id": "weather",
+      "name_en": "Weather and seasons",
+      "name_bn": "আবহাওয়া ও ঋতু",
+      "order": 350
+    }
+  ],
+  "items": [
+    {
+      "id": "wt-l1-01",
+      "type": "word",
+      "arabic": "الجو",
+      "bangla": "আবহাওয়া",
+      "english": "The weather",
+      "bn_transliteration": "আল-জাও",
+      "en_transliteration": "al-jaww",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l1-02",
+      "type": "phrase",
+      "arabic": "الحر شديد",
+      "bangla": "খুব গরম",
+      "english": "It's very hot",
+      "bn_transliteration": "আল-হার্র শাদীদ",
+      "en_transliteration": "al-ḥarr shadīd",
+      "category_ids": [
+        "weather"
+      ],
+      "note_bn": "গ্রীষ্মে (১৫ জুন – ১৫ সেপ্টেম্বর) দুপুর ১২টা-৩টা রোদে কাজ নিষেধ।",
+      "note_en": "In summer (15 June to 15 September) outdoor work from 12 to 3 pm is banned."
+    },
+    {
+      "id": "wt-l1-03",
+      "type": "word",
+      "arabic": "برد",
+      "bangla": "ঠান্ডা",
+      "english": "Cold (the cold)",
+      "bn_transliteration": "বারদ",
+      "en_transliteration": "bard",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l1-04",
+      "type": "phrase",
+      "arabic": "الجو بارد",
+      "bangla": "আবহাওয়া ঠান্ডা",
+      "english": "It's cold",
+      "bn_transliteration": "আল-জাও বারিদ",
+      "en_transliteration": "al-jaww bārid",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l1-05",
+      "type": "word",
+      "arabic": "رطوبة",
+      "bangla": "আর্দ্রতা (ভ্যাপসা গরম)",
+      "english": "Humidity",
+      "bn_transliteration": "রুতূবা",
+      "en_transliteration": "ruṭūba",
+      "category_ids": [
+        "weather"
+      ],
+      "note_bn": "জেদ্দা ও দাম্মামে ভ্যাপসা গরম, রিয়াদে শুকনো গরম।",
+      "note_en": "Jeddah and Dammam are humid; Riyadh is dry."
+    },
+    {
+      "id": "wt-l1-06",
+      "type": "phrase",
+      "arabic": "درجة الحرارة",
+      "bangla": "তাপমাত্রা",
+      "english": "Temperature",
+      "bn_transliteration": "দারাজাত আল-হারারা",
+      "en_transliteration": "darajat al-ḥarāra",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l1-07",
+      "type": "phrase",
+      "arabic": "خمسين درجة",
+      "bangla": "পঞ্চাশ ডিগ্রি",
+      "english": "Fifty degrees",
+      "bn_transliteration": "খামসীন দারাজা",
+      "en_transliteration": "khamsīn daraja",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l1-08",
+      "type": "phrase",
+      "arabic": "الشمس حارة",
+      "bangla": "রোদ খুব কড়া",
+      "english": "The sun is strong",
+      "bn_transliteration": "আশ-শামস হার্রা",
+      "en_transliteration": "ash-shams ḥārra",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l1-09",
+      "type": "word",
+      "arabic": "ظل",
+      "bangla": "ছায়া",
+      "english": "Shade",
+      "bn_transliteration": "যিল্ল",
+      "en_transliteration": "ẓill",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l2-01",
+      "type": "word",
+      "arabic": "غبار",
+      "bangla": "ধুলা",
+      "english": "Dust",
+      "bn_transliteration": "গুবার",
+      "en_transliteration": "ghubār",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l2-02",
+      "type": "phrase",
+      "arabic": "عاصفة ترابية",
+      "bangla": "ধুলিঝড়",
+      "english": "Dust storm",
+      "bn_transliteration": "আসিফা তুরাবিইয়া",
+      "en_transliteration": "ʿāṣifa turābiyya",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l2-03",
+      "type": "phrase",
+      "arabic": "الجو مغبر",
+      "bangla": "ধুলোময় আবহাওয়া",
+      "english": "It's dusty",
+      "bn_transliteration": "আল-জাও মুগাব্বির",
+      "en_transliteration": "al-jaww mughabbir",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l2-04",
+      "type": "phrase",
+      "arabic": "هوا قوي",
+      "bangla": "জোরে বাতাস",
+      "english": "Strong wind",
+      "bn_transliteration": "হাওয়া গাউই",
+      "en_transliteration": "hawa gawi",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l2-05",
+      "type": "phrase",
+      "arabic": "سكر الدريشة",
+      "bangla": "জানালা বন্ধ করো",
+      "english": "Shut the window",
+      "bn_transliteration": "সাক্কির আদ-দারীশা",
+      "en_transliteration": "sakkir ad-darīsha",
+      "category_ids": [
+        "weather"
+      ],
+      "note_bn": "সৌদিরা জানালাকে 'দারীশা' বলে।",
+      "note_en": "Saudis call a window darīsha."
+    },
+    {
+      "id": "wt-l2-06",
+      "type": "phrase",
+      "arabic": "البس كمامة",
+      "bangla": "মাস্ক পরুন",
+      "english": "Wear a mask",
+      "bn_transliteration": "ইলবাস কাম্মামা",
+      "en_transliteration": "ilbas kammāma",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l2-07",
+      "type": "phrase",
+      "arabic": "الرؤية ضعيفة",
+      "bangla": "কিছু দেখা যাচ্ছে না (দৃশ্যমানতা কম)",
+      "english": "Visibility is poor",
+      "bn_transliteration": "আর-রু'ইয়া দাঈফা",
+      "en_transliteration": "ar-ruʾya ḍaʿīfa",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l2-08",
+      "type": "phrase",
+      "arabic": "عندي ربو",
+      "bangla": "আমার হাঁপানি আছে",
+      "english": "I have asthma",
+      "bn_transliteration": "ইনদি রাবউ",
+      "en_transliteration": "ʿindi rabw",
+      "category_ids": [
+        "weather"
+      ],
+      "note_bn": "ধুলিঝড়ে হাঁপানির রোগীরা ঘরে থাকুন।",
+      "note_en": "If you have asthma, stay indoors in a dust storm."
+    },
+    {
+      "id": "wt-l3-01",
+      "type": "word",
+      "arabic": "مطر",
+      "bangla": "বৃষ্টি",
+      "english": "Rain",
+      "bn_transliteration": "মাতার",
+      "en_transliteration": "maṭar",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l3-02",
+      "type": "phrase",
+      "arabic": "تمطر",
+      "bangla": "বৃষ্টি হচ্ছে",
+      "english": "It's raining",
+      "bn_transliteration": "তুমতির",
+      "en_transliteration": "tumṭir",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l3-03",
+      "type": "word",
+      "arabic": "غيم",
+      "bangla": "মেঘ",
+      "english": "Clouds",
+      "bn_transliteration": "গেইম",
+      "en_transliteration": "ghēm",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l3-04",
+      "type": "word",
+      "arabic": "رعد",
+      "bangla": "মেঘের গর্জন",
+      "english": "Thunder",
+      "bn_transliteration": "রা'দ",
+      "en_transliteration": "raʿd",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l3-05",
+      "type": "word",
+      "arabic": "برق",
+      "bangla": "বিদ্যুৎ চমক",
+      "english": "Lightning",
+      "bn_transliteration": "বারগ",
+      "en_transliteration": "barg",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l3-06",
+      "type": "word",
+      "arabic": "سيول",
+      "bangla": "পানির ঢল (হঠাৎ বন্যা)",
+      "english": "Flash floods",
+      "bn_transliteration": "সুয়ূল",
+      "en_transliteration": "suyūl",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l3-07",
+      "type": "phrase",
+      "arabic": "لا تقطع الوادي",
+      "bangla": "ওয়াদি (শুকনো নদী) পার হবেন না",
+      "english": "Don't cross the valley",
+      "bn_transliteration": "লা তিগতা আল-ওয়াদি",
+      "en_transliteration": "lā tigṭaʿ al-wādi",
+      "category_ids": [
+        "weather"
+      ],
+      "note_bn": "বৃষ্টির সময় শুকনো নদীপথে হঠাৎ পানি আসে। গাড়ি নিয়েও পার হবেন না।",
+      "note_en": "In rain, dry valleys flood suddenly. Don't cross, even by car."
+    },
+    {
+      "id": "wt-l3-08",
+      "type": "phrase",
+      "arabic": "الشوارع غرقت",
+      "bangla": "রাস্তায় পানি জমে গেছে",
+      "english": "The streets are flooded",
+      "bn_transliteration": "আশ-শাওয়ারি গিরগাত",
+      "en_transliteration": "ash-shawāriʿ girgat",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l3-09",
+      "type": "phrase",
+      "arabic": "اللهم صيبا نافعا",
+      "bangla": "হে আল্লাহ, উপকারী বৃষ্টি দাও",
+      "english": "O God, make it a beneficial rain",
+      "bn_transliteration": "আল্লাহুম্মা সাইয়িবান নাফিআ",
+      "en_transliteration": "allāhumma ṣayyiban nāfiʿā",
+      "category_ids": [
+        "weather"
+      ],
+      "note_bn": "বৃষ্টি শুরু হলে এই দোয়া পড়া হয়।",
+      "note_en": "Said when the rain starts."
+    },
+    {
+      "id": "wt-l4-01",
+      "type": "word",
+      "arabic": "الصيف",
+      "bangla": "গ্রীষ্মকাল",
+      "english": "Summer",
+      "bn_transliteration": "আস-সেইফ",
+      "en_transliteration": "aṣ-ṣēf",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l4-02",
+      "type": "word",
+      "arabic": "الشتا",
+      "bangla": "শীতকাল",
+      "english": "Winter",
+      "bn_transliteration": "আশ-শিতা",
+      "en_transliteration": "ash-shita",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l4-03",
+      "type": "word",
+      "arabic": "الربيع",
+      "bangla": "বসন্তকাল",
+      "english": "Spring",
+      "bn_transliteration": "আর-রাবী",
+      "en_transliteration": "ar-rabīʿ",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l4-04",
+      "type": "word",
+      "arabic": "الخريف",
+      "bangla": "শরৎকাল",
+      "english": "Autumn",
+      "bn_transliteration": "আল-খারীফ",
+      "en_transliteration": "al-kharīf",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l4-05",
+      "type": "phrase",
+      "arabic": "الجو يبرد بالليل",
+      "bangla": "রাতে ঠান্ডা পড়ে",
+      "english": "It gets cold at night",
+      "bn_transliteration": "আল-জাও ইবরুদ বিল-লেইল",
+      "en_transliteration": "al-jaww yibrud bil-lēl",
+      "category_ids": [
+        "weather"
+      ],
+      "note_bn": "শীতে মরুভূমির রাত বেশ ঠান্ডা, গরম কাপড় রাখুন।",
+      "note_en": "Desert nights are cold in winter. Keep warm clothes."
+    },
+    {
+      "id": "wt-l4-06",
+      "type": "word",
+      "arabic": "دفاية",
+      "bangla": "হিটার",
+      "english": "Heater",
+      "bn_transliteration": "দাফফায়া",
+      "en_transliteration": "daffāya",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l5-01",
+      "type": "phrase",
+      "arabic": "أنا حران",
+      "bangla": "আমার গরম লাগছে",
+      "english": "I'm hot",
+      "bn_transliteration": "আনা হাররান",
+      "en_transliteration": "ana ḥarrān",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l5-02",
+      "type": "phrase",
+      "arabic": "أنا بردان",
+      "bangla": "আমার শীত লাগছে",
+      "english": "I'm cold",
+      "bn_transliteration": "আনা বারদান",
+      "en_transliteration": "ana bardān",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l5-03",
+      "type": "word",
+      "arabic": "عرقان",
+      "bangla": "ঘেমে গেছি",
+      "english": "Sweaty",
+      "bn_transliteration": "আরগান",
+      "en_transliteration": "ʿargān",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l5-04",
+      "type": "phrase",
+      "arabic": "تعبان من الحر",
+      "bangla": "গরমে ক্লান্ত",
+      "english": "Tired from the heat",
+      "bn_transliteration": "তাআবান মিন আল-হার্র",
+      "en_transliteration": "taʿbān min al-ḥarr",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l5-05",
+      "type": "phrase",
+      "arabic": "اشرب موية كثير",
+      "bangla": "বেশি করে পানি খান",
+      "english": "Drink plenty of water",
+      "bn_transliteration": "ইশরাব মোয়া কাসীর",
+      "en_transliteration": "ishrab moya kathīr",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l5-06",
+      "type": "phrase",
+      "arabic": "ضربة شمس",
+      "bangla": "হিট স্ট্রোক",
+      "english": "Sunstroke",
+      "bn_transliteration": "দারবাত শামস",
+      "en_transliteration": "ḍarbat shams",
+      "category_ids": [
+        "weather"
+      ],
+      "note_bn": "মাথা ঘোরা, বমি বা ঘাম বন্ধ হলে ছায়ায় যান, পানি খান আর সাহায্য চান।",
+      "note_en": "Dizziness, vomiting or no sweating: get into the shade, drink water and get help."
+    },
+    {
+      "id": "wt-l5-07",
+      "type": "phrase",
+      "arabic": "الجو اليوم كيف؟",
+      "bangla": "আজ আবহাওয়া কেমন?",
+      "english": "What's the weather like today?",
+      "bn_transliteration": "আল-জাও আল-ইয়োম কেইফ?",
+      "en_transliteration": "al-jaww al-yōm kēf?",
+      "category_ids": [
+        "weather"
+      ]
+    },
+    {
+      "id": "wt-l5-08",
+      "type": "phrase",
+      "arabic": "بكرة بيصير غبار",
+      "bangla": "কাল ধুলা হবে",
+      "english": "There'll be dust tomorrow",
+      "bn_transliteration": "বুকরা বিইসীর গুবার",
+      "en_transliteration": "bukra biyṣīr ghubār",
+      "category_ids": [
+        "weather"
+      ]
+    }
+  ],
+  "course": {
+    "id": "weather-seasons",
+    "title_bn": "আবহাওয়া ও ঋতু",
+    "title_en": "Weather and seasons",
+    "description_bn": "কড়া গরম, ধুলিঝড়, বৃষ্টি ও বন্যা, ঋতু আর শরীরের অবস্থা বোঝানো ('আমার গরম লাগছে')।",
+    "description_en": "Strong heat, dust storms, rain and floods, the seasons, and saying how you feel (\"I'm hot\").",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "weather-1",
+        "title_bn": "পাঠ ১: গরম ও ঠান্ডা",
+        "title_en": "Lesson 1: Hot and cold",
+        "category_id": "weather",
+        "item_ids": [
+          "wt-l1-01",
+          "wt-l1-02",
+          "wt-l1-03",
+          "wt-l1-04",
+          "wt-l1-05",
+          "wt-l1-06",
+          "wt-l1-07",
+          "wt-l1-08",
+          "wt-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "weather-2",
+        "title_bn": "পাঠ ২: ধুলা ও বাতাস",
+        "title_en": "Lesson 2: Dust and wind",
+        "category_id": "weather",
+        "item_ids": [
+          "wt-l2-01",
+          "wt-l2-02",
+          "wt-l2-03",
+          "wt-l2-04",
+          "wt-l2-05",
+          "wt-l2-06",
+          "wt-l2-07",
+          "wt-l2-08"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "weather-3",
+        "title_bn": "পাঠ ৩: বৃষ্টি",
+        "title_en": "Lesson 3: Rain",
+        "category_id": "weather",
+        "item_ids": [
+          "wt-l3-01",
+          "wt-l3-02",
+          "wt-l3-03",
+          "wt-l3-04",
+          "wt-l3-05",
+          "wt-l3-06",
+          "wt-l3-07",
+          "wt-l3-08",
+          "wt-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "weather-4",
+        "title_bn": "পাঠ ৪: ঋতু",
+        "title_en": "Lesson 4: The seasons",
+        "category_id": "weather",
+        "item_ids": [
+          "wt-l4-01",
+          "wt-l4-02",
+          "wt-l4-03",
+          "wt-l4-04",
+          "wt-l4-05",
+          "wt-l4-06"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "weather-5",
+        "title_bn": "পাঠ ৫: শরীর কেমন লাগছে",
+        "title_en": "Lesson 5: How you feel",
+        "category_id": "weather",
+        "item_ids": [
+          "wt-l5-01",
+          "wt-l5-02",
+          "wt-l5-03",
+          "wt-l5-04",
+          "wt-l5-05",
+          "wt-l5-06",
+          "wt-l5-07",
+          "wt-l5-08"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,631 @@
+{
+  "name": "Clothes and the mall",
+  "categories": [
+    {
+      "id": "clothes",
+      "name_en": "Clothes and the mall",
+      "name_bn": "কাপড় ও মল",
+      "order": 330
+    }
+  ],
+  "items": [
+    {
+      "id": "cm-l1-01",
+      "type": "word",
+      "arabic": "ثوب",
+      "bangla": "থোব (লম্বা জামা)",
+      "english": "Thobe",
+      "bn_transliteration": "সোব",
+      "en_transliteration": "thōb",
+      "category_ids": [
+        "clothes"
+      ],
+      "note_bn": "সৌদি পুরুষদের লম্বা সাদা জামা। শীতে রঙিন মোটা থোবও পরে।",
+      "note_en": "The long white robe Saudi men wear. In winter they also wear thicker coloured ones."
+    },
+    {
+      "id": "cm-l1-02",
+      "type": "word",
+      "arabic": "شماغ",
+      "bangla": "শেমাগ (লাল-সাদা রুমাল)",
+      "english": "Shemagh (red and white headscarf)",
+      "bn_transliteration": "শিমাগ",
+      "en_transliteration": "shmāgh",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l1-03",
+      "type": "word",
+      "arabic": "غترة",
+      "bangla": "গুতরা (সাদা রুমাল)",
+      "english": "Ghutra (white headscarf)",
+      "bn_transliteration": "গুতরা",
+      "en_transliteration": "ghutra",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l1-04",
+      "type": "word",
+      "arabic": "قميص",
+      "bangla": "শার্ট",
+      "english": "Shirt",
+      "bn_transliteration": "গামীস",
+      "en_transliteration": "gamīṣ",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l1-05",
+      "type": "word",
+      "arabic": "بنطلون",
+      "bangla": "প্যান্ট",
+      "english": "Trousers",
+      "bn_transliteration": "বানতালূন",
+      "en_transliteration": "banṭalūn",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l1-06",
+      "type": "word",
+      "arabic": "فنيلة",
+      "bangla": "গেঞ্জি / টি-শার্ট",
+      "english": "Undershirt, T-shirt",
+      "bn_transliteration": "ফানীলা",
+      "en_transliteration": "fanīla",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l1-07",
+      "type": "word",
+      "arabic": "جاكيت",
+      "bangla": "জ্যাকেট",
+      "english": "Jacket",
+      "bn_transliteration": "জাকেত",
+      "en_transliteration": "jākēt",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l1-08",
+      "type": "word",
+      "arabic": "جزمة",
+      "bangla": "জুতা",
+      "english": "Shoes",
+      "bn_transliteration": "জাযমা",
+      "en_transliteration": "jazma",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l1-09",
+      "type": "word",
+      "arabic": "نعال",
+      "bangla": "স্যান্ডেল / চপ্পল",
+      "english": "Sandals, flip-flops",
+      "bn_transliteration": "নিআল",
+      "en_transliteration": "niʿāl",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l1-10",
+      "type": "word",
+      "arabic": "عباية",
+      "bangla": "আবায়া",
+      "english": "Abaya",
+      "bn_transliteration": "আবায়া",
+      "en_transliteration": "ʿabāya",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-01",
+      "type": "phrase",
+      "arabic": "كم مقاسك؟",
+      "bangla": "আপনার সাইজ কত?",
+      "english": "What's your size?",
+      "bn_transliteration": "কাম মাগাসাক?",
+      "en_transliteration": "kam magāsak?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-02",
+      "type": "phrase",
+      "arabic": "فيه مقاس أكبر؟",
+      "bangla": "আরও বড় সাইজ আছে?",
+      "english": "Is there a bigger size?",
+      "bn_transliteration": "ফি মাগাস আকবার?",
+      "en_transliteration": "fīh magās akbar?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-03",
+      "type": "word",
+      "arabic": "أصغر",
+      "bangla": "আরও ছোট",
+      "english": "Smaller",
+      "bn_transliteration": "আসগার",
+      "en_transliteration": "aṣghar",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-04",
+      "type": "word",
+      "arabic": "واسع",
+      "bangla": "ঢিলা (বড়)",
+      "english": "Loose, too big",
+      "bn_transliteration": "ওয়াসি",
+      "en_transliteration": "wāsiʿ",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-05",
+      "type": "word",
+      "arabic": "ضيق",
+      "bangla": "টাইট",
+      "english": "Tight",
+      "bn_transliteration": "দাইয়িগ",
+      "en_transliteration": "ḍayyig",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-06",
+      "type": "word",
+      "arabic": "أبيض",
+      "bangla": "সাদা",
+      "english": "White",
+      "bn_transliteration": "আবইয়াদ",
+      "en_transliteration": "abyaḍ",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-07",
+      "type": "word",
+      "arabic": "أسود",
+      "bangla": "কালো",
+      "english": "Black",
+      "bn_transliteration": "আসওয়াদ",
+      "en_transliteration": "aswad",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-08",
+      "type": "word",
+      "arabic": "أحمر",
+      "bangla": "লাল",
+      "english": "Red",
+      "bn_transliteration": "আহমার",
+      "en_transliteration": "aḥmar",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-09",
+      "type": "word",
+      "arabic": "أزرق",
+      "bangla": "নীল",
+      "english": "Blue",
+      "bn_transliteration": "আযরাগ",
+      "en_transliteration": "azrag",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l2-10",
+      "type": "phrase",
+      "arabic": "فيه لون ثاني؟",
+      "bangla": "অন্য রঙ আছে?",
+      "english": "Is there another colour?",
+      "bn_transliteration": "ফি লোন সানি?",
+      "en_transliteration": "fīh lōn thāni?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l3-01",
+      "type": "phrase",
+      "arabic": "وين غرفة القياس؟",
+      "bangla": "ট্রায়াল রুম কোথায়?",
+      "english": "Where's the fitting room?",
+      "bn_transliteration": "ওয়েন গুরফাত আল-গিয়াস?",
+      "en_transliteration": "wēn ghurfat al-giyās?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l3-02",
+      "type": "phrase",
+      "arabic": "أقدر أجربه؟",
+      "bangla": "পরে দেখতে পারি?",
+      "english": "Can I try it on?",
+      "bn_transliteration": "আগদার আজাররিবাহ?",
+      "en_transliteration": "agdar ajarribah?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l3-03",
+      "type": "phrase",
+      "arabic": "جا علي",
+      "bangla": "আমার গায়ে ফিট হয়েছে",
+      "english": "It fits me",
+      "bn_transliteration": "জা আলাইয়া",
+      "en_transliteration": "jā ʿalayy",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l3-04",
+      "type": "phrase",
+      "arabic": "ما جا علي",
+      "bangla": "ফিট হয়নি",
+      "english": "It doesn't fit me",
+      "bn_transliteration": "মা জা আলাইয়া",
+      "en_transliteration": "mā jā ʿalayy",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l3-05",
+      "type": "phrase",
+      "arabic": "حلو عليك",
+      "bangla": "আপনাকে মানিয়েছে",
+      "english": "It looks good on you",
+      "bn_transliteration": "হিলু আলেইক",
+      "en_transliteration": "ḥilw ʿalēk",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l3-06",
+      "type": "word",
+      "arabic": "قطن",
+      "bangla": "সুতি",
+      "english": "Cotton",
+      "bn_transliteration": "গুতন",
+      "en_transliteration": "guṭn",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l3-07",
+      "type": "phrase",
+      "arabic": "هذا أصلي؟",
+      "bangla": "এটা কি আসল?",
+      "english": "Is this original?",
+      "bn_transliteration": "হাযা আসলি?",
+      "en_transliteration": "hādha aṣli?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l3-08",
+      "type": "phrase",
+      "arabic": "آخذ الاثنين",
+      "bangla": "দুটোই নেব",
+      "english": "I'll take both",
+      "bn_transliteration": "আখুদ আল-ইসনেইন",
+      "en_transliteration": "ākhudh al-ithnēn",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l4-01",
+      "type": "word",
+      "arabic": "تخفيضات",
+      "bangla": "সেল / ছাড়",
+      "english": "Sales, discounts",
+      "bn_transliteration": "তাখফীদাত",
+      "en_transliteration": "takhfīḍāt",
+      "category_ids": [
+        "clothes"
+      ],
+      "note_bn": "বড় সেল হয় ঈদের আগে, জাতীয় দিবসে (২৩ সেপ্টেম্বর) আর 'হোয়াইট ফ্রাইডে'-তে।",
+      "note_en": "Big sales come before Eid, on National Day (23 September) and on \"White Friday\"."
+    },
+    {
+      "id": "cm-l4-02",
+      "type": "phrase",
+      "arabic": "عليه خصم؟",
+      "bangla": "এতে ছাড় আছে?",
+      "english": "Is there a discount on it?",
+      "bn_transliteration": "আলেইহ খাসম?",
+      "en_transliteration": "ʿalēh khaṣm?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l4-03",
+      "type": "phrase",
+      "arabic": "أبغى أبدله",
+      "bangla": "আমি এটা বদলাতে চাই",
+      "english": "I want to exchange it",
+      "bn_transliteration": "আবগা আবাদ্দিলাহ",
+      "en_transliteration": "abgha abaddlah",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l4-04",
+      "type": "phrase",
+      "arabic": "معك الفاتورة؟",
+      "bangla": "রসিদ আছে?",
+      "english": "Do you have the receipt?",
+      "bn_transliteration": "মাআক আল-ফাতূরা?",
+      "en_transliteration": "maʿak al-fātūra?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l4-05",
+      "type": "phrase",
+      "arabic": "ما ينرجع",
+      "bangla": "এটা ফেরত হয় না",
+      "english": "It can't be returned",
+      "bn_transliteration": "মা ইনরিজি",
+      "en_transliteration": "mā yinrijiʿ",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l4-06",
+      "type": "phrase",
+      "arabic": "خلال سبعة أيام",
+      "bangla": "সাত দিনের মধ্যে",
+      "english": "Within seven days",
+      "bn_transliteration": "খিলাল সাবআত আইয়াম",
+      "en_transliteration": "khilāl sabʿat ayyām",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l4-07",
+      "type": "word",
+      "arabic": "مستعمل",
+      "bangla": "ব্যবহার করা (পুরনো)",
+      "english": "Used, second-hand",
+      "bn_transliteration": "মুসতা'মাল",
+      "en_transliteration": "mustaʿmal",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l5-01",
+      "type": "word",
+      "arabic": "المول",
+      "bangla": "মল",
+      "english": "The mall",
+      "bn_transliteration": "আল-মোল",
+      "en_transliteration": "al-mōl",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l5-02",
+      "type": "phrase",
+      "arabic": "الدرج الكهربائي",
+      "bangla": "চলন্ত সিঁড়ি",
+      "english": "The escalator",
+      "bn_transliteration": "আদ-দারাজ আল-কাহরাবাঈ",
+      "en_transliteration": "ad-daraj al-kahrabāʾi",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l5-03",
+      "type": "phrase",
+      "arabic": "المحل يفتح متى؟",
+      "bangla": "দোকান কখন খোলে?",
+      "english": "When does the shop open?",
+      "bn_transliteration": "আল-মাহাল্ল ইফতাহ মাতা?",
+      "en_transliteration": "al-maḥall yiftaḥ mata?",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l5-04",
+      "type": "phrase",
+      "arabic": "مسكر للصلاة",
+      "bangla": "নামাযের জন্য বন্ধ",
+      "english": "Closed for prayer",
+      "bn_transliteration": "মুসাক্কার লিস-সালা",
+      "en_transliteration": "musakkar liṣ-ṣalāh",
+      "category_ids": [
+        "clothes"
+      ],
+      "note_bn": "অনেক দোকান নামাযের সময় কিছুক্ষণ বন্ধ থাকে।",
+      "note_en": "Many shops still close for a short time at prayer times."
+    },
+    {
+      "id": "cm-l5-05",
+      "type": "phrase",
+      "arabic": "المطاعم فوق",
+      "bangla": "রেস্টুরেন্টগুলো ওপরে",
+      "english": "The restaurants are upstairs",
+      "bn_transliteration": "আল-মাতাইম ফোগ",
+      "en_transliteration": "al-maṭāʿim fōg",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l5-06",
+      "type": "word",
+      "arabic": "عربانة",
+      "bangla": "ট্রলি",
+      "english": "Trolley",
+      "bn_transliteration": "আরবানা",
+      "en_transliteration": "ʿarbāna",
+      "category_ids": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "cm-l5-07",
+      "type": "word",
+      "arabic": "الكاشير",
+      "bangla": "ক্যাশিয়ার",
+      "english": "The cashier",
+      "bn_transliteration": "আল-কাশীর",
+      "en_transliteration": "al-kāshīr",
+      "category_ids": [
+        "clothes"
+      ]
+    }
+  ],
+  "course": {
+    "id": "clothes-mall",
+    "title_bn": "কাপড় ও মল",
+    "title_en": "Clothes and the mall",
+    "description_bn": "থোব-শেমাগসহ কাপড়ের নাম, সাইজ ও রঙ, ট্রায়াল দেওয়া, সেল-ছাড়, ফেরত-বদল আর মলে ঘোরা।",
+    "description_en": "Clothes including the thobe and shemagh, sizes and colours, trying things on, sales, returns and exchanges, and finding your way in the mall.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "clothes-1",
+        "title_bn": "পাঠ ১: কাপড়ের নাম",
+        "title_en": "Lesson 1: Clothes",
+        "category_id": "clothes",
+        "item_ids": [
+          "cm-l1-01",
+          "cm-l1-02",
+          "cm-l1-03",
+          "cm-l1-04",
+          "cm-l1-05",
+          "cm-l1-06",
+          "cm-l1-07",
+          "cm-l1-08",
+          "cm-l1-09",
+          "cm-l1-10"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "clothes-2",
+        "title_bn": "পাঠ ২: সাইজ ও রঙ",
+        "title_en": "Lesson 2: Sizes and colours",
+        "category_id": "clothes",
+        "item_ids": [
+          "cm-l2-01",
+          "cm-l2-02",
+          "cm-l2-03",
+          "cm-l2-04",
+          "cm-l2-05",
+          "cm-l2-06",
+          "cm-l2-07",
+          "cm-l2-08",
+          "cm-l2-09",
+          "cm-l2-10"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "clothes-3",
+        "title_bn": "পাঠ ৩: পরে দেখা ও কেনা",
+        "title_en": "Lesson 3: Trying on and buying",
+        "category_id": "clothes",
+        "item_ids": [
+          "cm-l3-01",
+          "cm-l3-02",
+          "cm-l3-03",
+          "cm-l3-04",
+          "cm-l3-05",
+          "cm-l3-06",
+          "cm-l3-07",
+          "cm-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "clothes-4",
+        "title_bn": "পাঠ ৪: সেল, ফেরত ও বদল",
+        "title_en": "Lesson 4: Sales, returns and exchanges",
+        "category_id": "clothes",
+        "item_ids": [
+          "cm-l4-01",
+          "cm-l4-02",
+          "cm-l4-03",
+          "cm-l4-04",
+          "cm-l4-05",
+          "cm-l4-06",
+          "cm-l4-07"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "clothes-5",
+        "title_bn": "পাঠ ৫: মলে",
+        "title_en": "Lesson 5: At the mall",
+        "category_id": "clothes",
+        "item_ids": [
+          "cm-l5-01",
+          "cm-l5-02",
+          "cm-l5-03",
+          "cm-l5-04",
+          "cm-l5-05",
+          "cm-l5-06",
+          "cm-l5-07"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

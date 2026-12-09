@@ -1,0 +1,527 @@
+{
+  "name": "Sending money and post",
+  "categories": [
+    {
+      "id": "remittance",
+      "name_en": "Sending money and post",
+      "name_bn": "টাকা পাঠানো ও পোস্ট",
+      "order": 370
+    }
+  ],
+  "items": [
+    {
+      "id": "sm-l1-01",
+      "type": "phrase",
+      "arabic": "أبغى أحول لبنغلاديش",
+      "bangla": "বাংলাদেশে টাকা পাঠাতে চাই",
+      "english": "I want to send money to Bangladesh",
+      "bn_transliteration": "আবগা আহাওয়িল লি-বাংলাদেশ",
+      "en_transliteration": "abgha aḥawwil li-banglādēsh",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l1-02",
+      "type": "word",
+      "arabic": "المستفيد",
+      "bangla": "প্রাপক (যে টাকা পাবে)",
+      "english": "The recipient",
+      "bn_transliteration": "আল-মুসতাফীদ",
+      "en_transliteration": "al-mustafīd",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l1-03",
+      "type": "phrase",
+      "arabic": "اسم المستفيد",
+      "bangla": "প্রাপকের নাম",
+      "english": "The recipient's name",
+      "bn_transliteration": "ইসম আল-মুসতাফীদ",
+      "en_transliteration": "ism al-mustafīd",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "নাম ঠিক যেমন আইডি বা ব্যাংকে লেখা, তেমনই দিন। এক অক্ষর ভুল হলেও টাকা আটকে যায়।",
+      "note_en": "Give the name exactly as on their ID or bank account. One wrong letter can hold up the money."
+    },
+    {
+      "id": "sm-l1-04",
+      "type": "phrase",
+      "arabic": "استلام نقدي",
+      "bangla": "নগদ তোলা (ক্যাশ পিকআপ)",
+      "english": "Cash pickup",
+      "bn_transliteration": "ইসতিলাম নাগদি",
+      "en_transliteration": "istilām nagdi",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l1-05",
+      "type": "phrase",
+      "arabic": "إيداع في الحساب",
+      "bangla": "অ্যাকাউন্টে জমা",
+      "english": "Deposit to an account",
+      "bn_transliteration": "ঈদা ফিল-হিসাব",
+      "en_transliteration": "īdāʿ fil-ḥisāb",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l1-06",
+      "type": "phrase",
+      "arabic": "على بكاش",
+      "bangla": "বিকাশে",
+      "english": "To bKash",
+      "bn_transliteration": "আলা বিকাশ",
+      "en_transliteration": "ʿala bikāsh",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "অনেক সৌদি রেমিট্যান্স অ্যাপ সরাসরি বিকাশে টাকা পাঠায়।",
+      "note_en": "Many Saudi transfer apps send straight to a bKash wallet."
+    },
+    {
+      "id": "sm-l1-07",
+      "type": "word",
+      "arabic": "حوالة",
+      "bangla": "ট্রান্সফার (রেমিট্যান্স)",
+      "english": "Transfer, remittance",
+      "bn_transliteration": "হাওয়ালা",
+      "en_transliteration": "ḥawāla",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l1-08",
+      "type": "phrase",
+      "arabic": "الحوالة وصلت؟",
+      "bangla": "টাকা পৌঁছেছে?",
+      "english": "Has the transfer arrived?",
+      "bn_transliteration": "আল-হাওয়ালা ওয়াসালাত?",
+      "en_transliteration": "al-ḥawāla waṣalat?",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l1-09",
+      "type": "phrase",
+      "arabic": "رقم الحوالة",
+      "bangla": "ট্রান্সফার নম্বর",
+      "english": "Transfer number",
+      "bn_transliteration": "রাগম আল-হাওয়ালা",
+      "en_transliteration": "ragm al-ḥawāla",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l2-01",
+      "type": "phrase",
+      "arabic": "سعر الصرف",
+      "bangla": "রেট (বিনিময় হার)",
+      "english": "Exchange rate",
+      "bn_transliteration": "সি'র আস-সারফ",
+      "en_transliteration": "siʿr aṣ-ṣarf",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l2-02",
+      "type": "phrase",
+      "arabic": "السعر اليوم كم؟",
+      "bangla": "আজকের রেট কত?",
+      "english": "What's the rate today?",
+      "bn_transliteration": "আস-সি'র আল-ইয়োম কাম?",
+      "en_transliteration": "as-siʿr al-yōm kam?",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l2-03",
+      "type": "phrase",
+      "arabic": "الريال بكم تاكا؟",
+      "bangla": "এক রিয়ালে কত টাকা?",
+      "english": "How many taka for a riyal?",
+      "bn_transliteration": "আর-রিয়াল বিকাম তাকা?",
+      "en_transliteration": "ar-riyāl bikam taka?",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l2-04",
+      "type": "phrase",
+      "arabic": "بدون رسوم",
+      "bangla": "ফি ছাড়া",
+      "english": "No fees",
+      "bn_transliteration": "বিদূন রুসূম",
+      "en_transliteration": "bidūn rusūm",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l2-05",
+      "type": "phrase",
+      "arabic": "السعر نزل",
+      "bangla": "রেট কমেছে",
+      "english": "The rate went down",
+      "bn_transliteration": "আস-সি'র নিযিল",
+      "en_transliteration": "as-siʿr nizil",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l2-06",
+      "type": "phrase",
+      "arabic": "السعر طلع",
+      "bangla": "রেট বেড়েছে",
+      "english": "The rate went up",
+      "bn_transliteration": "আস-সি'র তিলি",
+      "en_transliteration": "as-siʿr ṭiliʿ",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l2-07",
+      "type": "phrase",
+      "arabic": "بنتظر السعر يطلع",
+      "bangla": "রেট বাড়ার জন্য অপেক্ষা করব",
+      "english": "I'll wait for the rate to go up",
+      "bn_transliteration": "বানতাযির আস-সি'র ইতলা",
+      "en_transliteration": "bantaẓir as-siʿr yiṭlaʿ",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l2-08",
+      "type": "phrase",
+      "arabic": "تطبيق التحويل",
+      "bangla": "রেমিট্যান্স অ্যাপ",
+      "english": "Transfer app",
+      "bn_transliteration": "তাতবীগ আত-তাহউীল",
+      "en_transliteration": "taṭbīg at-taḥwīl",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "ফি আর রেট দুটোই মিলিয়ে দেখুন: কম ফি মানেই বেশি টাকা নয়।",
+      "note_en": "Compare both the fee and the rate: a low fee doesn't always mean more money."
+    },
+    {
+      "id": "sm-l3-01",
+      "type": "phrase",
+      "arabic": "التحويل ما وصل",
+      "bangla": "টাকা পৌঁছায়নি",
+      "english": "The transfer didn't arrive",
+      "bn_transliteration": "আত-তাহউীল মা ওয়াসাল",
+      "en_transliteration": "at-taḥwīl mā waṣal",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l3-02",
+      "type": "phrase",
+      "arabic": "الحوالة معلقة",
+      "bangla": "ট্রান্সফার আটকে আছে",
+      "english": "The transfer is on hold",
+      "bn_transliteration": "আল-হাওয়ালা মুআল্লাগা",
+      "en_transliteration": "al-ḥawāla muʿallaga",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l3-03",
+      "type": "phrase",
+      "arabic": "أبغى ألغي الحوالة",
+      "bangla": "ট্রান্সফার বাতিল করতে চাই",
+      "english": "I want to cancel the transfer",
+      "bn_transliteration": "আবগা আলগি আল-হাওয়ালা",
+      "en_transliteration": "abgha alghi l-ḥawāla",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l3-04",
+      "type": "phrase",
+      "arabic": "حدث بياناتك",
+      "bangla": "আপনার তথ্য আপডেট করুন",
+      "english": "Update your details",
+      "bn_transliteration": "হাদ্দিস বায়ানাতাক",
+      "en_transliteration": "ḥaddith bayānātak",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "ইকামা নবায়নের পর ব্যাংকেও আপডেট করুন, নইলে ট্রান্সফার আটকে যায়।",
+      "note_en": "After renewing your iqama, update it at the bank too, or transfers get blocked."
+    },
+    {
+      "id": "sm-l3-05",
+      "type": "word",
+      "arabic": "إيصال",
+      "bangla": "রসিদ",
+      "english": "A receipt",
+      "bn_transliteration": "ঈসাল",
+      "en_transliteration": "īṣāl",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l3-06",
+      "type": "phrase",
+      "arabic": "احتفظ بالإيصال",
+      "bangla": "রসিদ রেখে দিন",
+      "english": "Keep the receipt",
+      "bn_transliteration": "ইহতাফিয বিল-ঈসাল",
+      "en_transliteration": "iḥtafiẓ bil-īṣāl",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l3-07",
+      "type": "phrase",
+      "arabic": "التحويل برا البنك ممنوع",
+      "bangla": "ব্যাংকের বাইরে টাকা পাঠানো (হুন্ডি) নিষেধ",
+      "english": "Sending money outside the banks is illegal",
+      "bn_transliteration": "আত-তাহউীল বাররা আল-বাঙ্ক মামনূ",
+      "en_transliteration": "at-taḥwīl barra l-bank mamnūʿ",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "হুন্ডিতে টাকা পাঠালে জেল, জরিমানা ও দেশে ফেরত পাঠানো হতে পারে।",
+      "note_en": "Sending money through hundi can bring jail, a fine and deportation."
+    },
+    {
+      "id": "sm-l4-01",
+      "type": "word",
+      "arabic": "البريد",
+      "bangla": "ডাক (পোস্ট অফিস)",
+      "english": "The post, post office",
+      "bn_transliteration": "আল-বারীদ",
+      "en_transliteration": "al-barīd",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "সৌদি পোস্টের নতুন নাম SPL।",
+      "note_en": "Saudi Post is now called SPL."
+    },
+    {
+      "id": "sm-l4-02",
+      "type": "word",
+      "arabic": "طرد",
+      "bangla": "পার্সেল",
+      "english": "Parcel",
+      "bn_transliteration": "তারদ",
+      "en_transliteration": "ṭard",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l4-03",
+      "type": "phrase",
+      "arabic": "أبغى أرسل طرد لبنغلاديش",
+      "bangla": "বাংলাদেশে একটা পার্সেল পাঠাতে চাই",
+      "english": "I want to send a parcel to Bangladesh",
+      "bn_transliteration": "আবগা আরসিল তারদ লি-বাংলাদেশ",
+      "en_transliteration": "abgha arsil ṭard li-banglādēsh",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l4-04",
+      "type": "phrase",
+      "arabic": "الوزن كم؟",
+      "bangla": "ওজন কত?",
+      "english": "How much does it weigh?",
+      "bn_transliteration": "আল-ওয়াযন কাম?",
+      "en_transliteration": "al-wazn kam?",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l4-05",
+      "type": "phrase",
+      "arabic": "بالكيلو",
+      "bangla": "কেজি হিসেবে",
+      "english": "By the kilo",
+      "bn_transliteration": "বিল-কিলো",
+      "en_transliteration": "bil-kīlu",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l4-06",
+      "type": "phrase",
+      "arabic": "العنوان الوطني",
+      "bangla": "ন্যাশনাল অ্যাড্রেস",
+      "english": "National Address",
+      "bn_transliteration": "আল-উনওয়ান আল-ওয়াতানি",
+      "en_transliteration": "al-ʿunwān al-waṭani",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "সৌদির সরকারি ঠিকানা ব্যবস্থা। ডেলিভারি ও অনেক কাজে লাগে।",
+      "note_en": "Saudi Arabia's official address system. Deliveries and many services need it."
+    },
+    {
+      "id": "sm-l4-07",
+      "type": "phrase",
+      "arabic": "رقم التتبع",
+      "bangla": "ট্র্যাকিং নম্বর",
+      "english": "Tracking number",
+      "bn_transliteration": "রাগম আত-তাতাব্বু",
+      "en_transliteration": "ragm at-tatabbuʿ",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l4-08",
+      "type": "phrase",
+      "arabic": "كم يوم يوصل؟",
+      "bangla": "পৌঁছাতে কত দিন লাগবে?",
+      "english": "How many days to arrive?",
+      "bn_transliteration": "কাম ইয়োম ইউসাল?",
+      "en_transliteration": "kam yōm yūṣal?",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l4-09",
+      "type": "phrase",
+      "arabic": "شركة شحن",
+      "bangla": "কার্গো কোম্পানি",
+      "english": "Cargo company",
+      "bn_transliteration": "শারিকাত শাহন",
+      "en_transliteration": "sharikat shaḥn",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "অনেক প্রবাসী কার্গো কোম্পানি দিয়ে সমুদ্রপথে বাক্স পাঠায় ('ডোর টু ডোর')।",
+      "note_en": "Many expats send boxes by sea with cargo companies (\"door to door\")."
+    },
+    {
+      "id": "sm-l4-10",
+      "type": "word",
+      "arabic": "كرتون",
+      "bangla": "কার্টন / বাক্স",
+      "english": "Box, carton",
+      "bn_transliteration": "কারতূন",
+      "en_transliteration": "kartūn",
+      "category_ids": [
+        "remittance"
+      ]
+    }
+  ],
+  "course": {
+    "id": "sending-money",
+    "title_bn": "টাকা পাঠানো ও পোস্ট",
+    "title_en": "Sending money and post",
+    "description_bn": "দেশে টাকা পাঠানো (ব্যাংক ও বিকাশ), রেট ও ফি, ট্রান্সফারের সমস্যা, আর পোস্ট অফিস ও কার্গোতে পার্সেল পাঠানো।",
+    "description_en": "Sending money home (bank and bKash), the rate and fees, transfer problems, and sending parcels by post or cargo.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "remittance-1",
+        "title_bn": "পাঠ ১: টাকা পাঠানোর দোকানে",
+        "title_en": "Lesson 1: At the transfer counter",
+        "category_id": "remittance",
+        "item_ids": [
+          "sm-l1-01",
+          "sm-l1-02",
+          "sm-l1-03",
+          "sm-l1-04",
+          "sm-l1-05",
+          "sm-l1-06",
+          "sm-l1-07",
+          "sm-l1-08",
+          "sm-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "remittance-2",
+        "title_bn": "পাঠ ২: রেট ও ফি",
+        "title_en": "Lesson 2: The rate and fees",
+        "category_id": "remittance",
+        "item_ids": [
+          "sm-l2-01",
+          "sm-l2-02",
+          "sm-l2-03",
+          "sm-l2-04",
+          "sm-l2-05",
+          "sm-l2-06",
+          "sm-l2-07",
+          "sm-l2-08"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "remittance-3",
+        "title_bn": "পাঠ ৩: ট্রান্সফারের সমস্যা",
+        "title_en": "Lesson 3: Transfer problems",
+        "category_id": "remittance",
+        "item_ids": [
+          "sm-l3-01",
+          "sm-l3-02",
+          "sm-l3-03",
+          "sm-l3-04",
+          "sm-l3-05",
+          "sm-l3-06",
+          "sm-l3-07"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "remittance-4",
+        "title_bn": "পাঠ ৪: পোস্ট ও পার্সেল",
+        "title_en": "Lesson 4: Post and parcels",
+        "category_id": "remittance",
+        "item_ids": [
+          "sm-l4-01",
+          "sm-l4-02",
+          "sm-l4-03",
+          "sm-l4-04",
+          "sm-l4-05",
+          "sm-l4-06",
+          "sm-l4-07",
+          "sm-l4-08",
+          "sm-l4-09",
+          "sm-l4-10"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

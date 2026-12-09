@@ -1,0 +1,1066 @@
+{
+  "name": "Iqama, Absher and offices",
+  "categories": [
+    {
+      "id": "offices",
+      "name_en": "Iqama and government offices",
+      "name_bn": "ইকামা ও সরকারি অফিস",
+      "order": 300
+    }
+  ],
+  "items": [
+    {
+      "id": "io-l1-01",
+      "type": "word",
+      "arabic": "الإقامة",
+      "bangla": "ইকামা",
+      "english": "Iqama (residence permit)",
+      "bn_transliteration": "আল-ইগামা",
+      "en_transliteration": "al-igāma",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "সবসময় সাথে রাখুন — পুলিশ চাইতে পারে।",
+      "note_en": "Always carry it. Police can ask to see it."
+    },
+    {
+      "id": "io-l1-02",
+      "type": "word",
+      "arabic": "الجواز",
+      "bangla": "পাসপোর্ট",
+      "english": "Passport",
+      "bn_transliteration": "আল-জাওয়ায",
+      "en_transliteration": "al-jawāz",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l1-03",
+      "type": "word",
+      "arabic": "الكفيل",
+      "bangla": "কফিল (স্পন্সর)",
+      "english": "The sponsor",
+      "bn_transliteration": "আল-কাফীল",
+      "en_transliteration": "al-kafīl",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l1-04",
+      "type": "phrase",
+      "arabic": "تجديد الإقامة",
+      "bangla": "ইকামা নবায়ন",
+      "english": "Iqama renewal",
+      "bn_transliteration": "তাজদীদ আল-ইগামা",
+      "en_transliteration": "tajdīd al-igāma",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l1-05",
+      "type": "phrase",
+      "arabic": "الإقامة تخلص متى؟",
+      "bangla": "ইকামার মেয়াদ কবে শেষ?",
+      "english": "When does the iqama expire?",
+      "bn_transliteration": "আল-ইগামা তিখলাস মাতা?",
+      "en_transliteration": "al-igāma tikhlaṣ mata?",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l1-06",
+      "type": "phrase",
+      "arabic": "هوية مقيم",
+      "bangla": "মুকীম পরিচয়পত্র (ইকামার নতুন নাম)",
+      "english": "Resident ID (the iqama's official name)",
+      "bn_transliteration": "হাউইয়াত মুগীম",
+      "en_transliteration": "hawiyyat mugīm",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "ইকামা কার্ডের সরকারি নাম এখন 'হাউইয়াত মুগীম'। লোকে মুখে এখনো 'ইগামা' বলে।",
+      "note_en": "The card's official name is now hawiyyat mugīm, but people still say igāma."
+    },
+    {
+      "id": "io-l1-07",
+      "type": "phrase",
+      "arabic": "رقم الإقامة",
+      "bangla": "ইকামা নম্বর",
+      "english": "Iqama number",
+      "bn_transliteration": "রাগম আল-ইগামা",
+      "en_transliteration": "ragm al-igāma",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "প্রায় সব অফিসে আগে এটাই চায়। মুখস্থ রাখুন।",
+      "note_en": "Almost every office asks for this first. Learn it by heart."
+    },
+    {
+      "id": "io-l1-08",
+      "type": "word",
+      "arabic": "الأوراق",
+      "bangla": "কাগজপত্র",
+      "english": "The papers, documents",
+      "bn_transliteration": "আল-আওরাগ",
+      "en_transliteration": "al-awrāg",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l1-09",
+      "type": "phrase",
+      "arabic": "الأوراق كاملة؟",
+      "bangla": "কাগজপত্র সব ঠিক আছে তো?",
+      "english": "Are the papers complete?",
+      "bn_transliteration": "আল-আওরাগ কামলা?",
+      "en_transliteration": "al-awrāg kāmla?",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l1-10",
+      "type": "phrase",
+      "arabic": "ناقص ورقة",
+      "bangla": "একটা কাগজ কম আছে",
+      "english": "One paper is missing",
+      "bn_transliteration": "নাগিস ওয়ারগা",
+      "en_transliteration": "nāgiṣ warga",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l1-11",
+      "type": "phrase",
+      "arabic": "الأصل والصورة",
+      "bangla": "আসল কপি আর ফটোকপি",
+      "english": "The original and a copy",
+      "bn_transliteration": "আল-আসল ওয়াস-সূরা",
+      "en_transliteration": "al-aṣl waṣ-ṣūra",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "'সূরা' মানে ছবি, আবার ফটোকপিও।",
+      "note_en": "ṣūra means a photo, and also a photocopy."
+    },
+    {
+      "id": "io-l1-12",
+      "type": "phrase",
+      "arabic": "صورة شخصية",
+      "bangla": "পাসপোর্ট সাইজ ছবি",
+      "english": "Passport photo",
+      "bn_transliteration": "সূরা শাখসিইয়া",
+      "en_transliteration": "ṣūra shakhṣiyya",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "সাদা ব্যাকগ্রাউন্ডের ছবি চায়। স্টুডিওতে 'সূরা লিল-জাওয়ায' বললেও বোঝে।",
+      "note_en": "They want a white background. At a studio you can also say ṣūra lil-jawāz."
+    },
+    {
+      "id": "io-l2-01",
+      "type": "phrase",
+      "arabic": "تطبيق أبشر",
+      "bangla": "আবশির অ্যাপ (সরকারি অ্যাপ)",
+      "english": "The Absher app (government app)",
+      "bn_transliteration": "তাতবীগ আবশির",
+      "en_transliteration": "taṭbīg abshir",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "ইকামা, ভিসা, জরিমানা — প্রায় সবকিছু এই অ্যাপে। 'আবশির' কথাটার মানে 'অবশ্যই, খুশি মনে'।",
+      "note_en": "Iqama, visas, fines: almost everything is in this app. The word abshir also means \"sure, gladly\"."
+    },
+    {
+      "id": "io-l2-02",
+      "type": "phrase",
+      "arabic": "حساب أبشر",
+      "bangla": "আবশির অ্যাকাউন্ট",
+      "english": "Absher account",
+      "bn_transliteration": "হিসাব আবশির",
+      "en_transliteration": "ḥisāb abshir",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l2-03",
+      "type": "phrase",
+      "arabic": "سجل دخول",
+      "bangla": "লগইন করুন",
+      "english": "Log in",
+      "bn_transliteration": "সাজ্জিল দুখূল",
+      "en_transliteration": "sajjil dukhūl",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l2-04",
+      "type": "phrase",
+      "arabic": "رمز التحقق",
+      "bangla": "ভেরিফিকেশন কোড (OTP)",
+      "english": "Verification code",
+      "bn_transliteration": "রামায আত-তাহাগগুগ",
+      "en_transliteration": "ramz at-taḥagguq",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "এই কোড কাউকে বলবেন না — অফিসের লোক পরিচয় দিলেও না। প্রতারকরা এভাবেই টাকা চুরি করে।",
+      "note_en": "Never tell anyone this code, even someone who says they're from an office. Scammers steal money this way."
+    },
+    {
+      "id": "io-l2-05",
+      "type": "phrase",
+      "arabic": "ما وصلني رمز",
+      "bangla": "আমার কাছে কোড আসেনি",
+      "english": "I didn't get a code",
+      "bn_transliteration": "মা ওয়াসালনি রামায",
+      "en_transliteration": "mā waṣalni ramz",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l2-06",
+      "type": "phrase",
+      "arabic": "قدم طلب",
+      "bangla": "আবেদন করুন",
+      "english": "Submit an application",
+      "bn_transliteration": "গাদ্দিম তালাব",
+      "en_transliteration": "gaddim ṭalab",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l2-07",
+      "type": "phrase",
+      "arabic": "الطلب تحت الإجراء",
+      "bangla": "আবেদন প্রক্রিয়াধীন আছে",
+      "english": "The application is being processed",
+      "bn_transliteration": "আত-তালাব তাহত আল-ইজরা",
+      "en_transliteration": "aṭ-ṭalab taḥt al-ijrāʾ",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l2-08",
+      "type": "phrase",
+      "arabic": "انقبل الطلب",
+      "bangla": "আবেদন মঞ্জুর হয়েছে",
+      "english": "The application was accepted",
+      "bn_transliteration": "ইনগিবাল আত-তালাব",
+      "en_transliteration": "ingibal aṭ-ṭalab",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l2-09",
+      "type": "phrase",
+      "arabic": "انرفض الطلب",
+      "bangla": "আবেদন বাতিল হয়েছে",
+      "english": "The application was rejected",
+      "bn_transliteration": "ইনরাফাদ আত-তালাব",
+      "en_transliteration": "inrafaḍ aṭ-ṭalab",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l2-10",
+      "type": "word",
+      "arabic": "رسوم",
+      "bangla": "ফি / চার্জ",
+      "english": "Fees",
+      "bn_transliteration": "রুসূম",
+      "en_transliteration": "rusūm",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l2-11",
+      "type": "phrase",
+      "arabic": "سدد الرسوم",
+      "bangla": "ফি পরিশোধ করুন",
+      "english": "Pay the fees",
+      "bn_transliteration": "সাদ্দিদ আর-রুসূম",
+      "en_transliteration": "saddid ar-rusūm",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "সরকারি ফি সাধারণত ব্যাংকের অ্যাপে 'সাদাদ' দিয়ে দেওয়া হয়।",
+      "note_en": "Government fees are usually paid through SADAD in your bank app."
+    },
+    {
+      "id": "io-l2-12",
+      "type": "word",
+      "arabic": "مقيم",
+      "bangla": "প্রবাসী (মুকীম)",
+      "english": "Resident (foreigner living here)",
+      "bn_transliteration": "মুগীম",
+      "en_transliteration": "mugīm",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l3-01",
+      "type": "phrase",
+      "arabic": "خروج وعودة",
+      "bangla": "এক্সিট রি-এন্ট্রি ভিসা",
+      "english": "Exit re-entry visa",
+      "bn_transliteration": "খুরূজ ওয়া আওদা",
+      "en_transliteration": "khurūj w-ʿawda",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "দেশে ছুটিতে যেতে এই ভিসা লাগে — কফিল 'আবশির' দিয়ে দেয়।",
+      "note_en": "You need it to go home on leave. Your sponsor issues it through Absher."
+    },
+    {
+      "id": "io-l3-02",
+      "type": "word",
+      "arabic": "تأشيرة",
+      "bangla": "ভিসা",
+      "english": "Visa",
+      "bn_transliteration": "তা'শীরা",
+      "en_transliteration": "taʾshīra",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l3-03",
+      "type": "phrase",
+      "arabic": "طلع لي خروج وعودة",
+      "bangla": "আমাকে একটা এক্সিট রি-এন্ট্রি দিন",
+      "english": "Please issue me an exit re-entry",
+      "bn_transliteration": "তাল্লি লি খুরূজ ওয়া আওদা",
+      "en_transliteration": "ṭalliʿ li khurūj w-ʿawda",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "কফিল বা কোম্পানির অফিসকে বলুন।",
+      "note_en": "Say this to your sponsor or the company office."
+    },
+    {
+      "id": "io-l3-04",
+      "type": "phrase",
+      "arabic": "مفرد ولا متعدد؟",
+      "bangla": "একবারের না একাধিকবারের?",
+      "english": "Single or multiple?",
+      "bn_transliteration": "মুফরাদ ওয়াল্লা মুতাআদ্দিদ?",
+      "en_transliteration": "mufrad walla mutaʿaddid?",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "'মুফরাদ' ভিসায় একবার যাওয়া-আসা, 'মুতাআদ্দিদ' ভিসায় কয়েকবার।",
+      "note_en": "Single lets you leave and return once; multiple lets you go several times."
+    },
+    {
+      "id": "io-l3-05",
+      "type": "phrase",
+      "arabic": "كم شهر التأشيرة؟",
+      "bangla": "ভিসা কত মাসের?",
+      "english": "How many months is the visa?",
+      "bn_transliteration": "কাম শাহার আত-তা'শীরা?",
+      "en_transliteration": "kam shahar at-taʾshīra?",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l3-06",
+      "type": "phrase",
+      "arabic": "لازم ترجع قبل ما تخلص التأشيرة",
+      "bangla": "ভিসার মেয়াদ শেষ হওয়ার আগেই ফিরতে হবে",
+      "english": "You must come back before the visa ends",
+      "bn_transliteration": "লাযিম তিরজা গাবল মা তিখলাস আত-তা'শীরা",
+      "en_transliteration": "lāzim tirjaʿ gabl mā tikhlaṣ at-taʾshīra",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "সময়মতো না ফিরলে কয়েক বছর একই কফিল ছাড়া সৌদিতে ফেরা আটকে যেতে পারে।",
+      "note_en": "If you don't return in time, you can be barred from coming back for years, except with the same sponsor."
+    },
+    {
+      "id": "io-l3-07",
+      "type": "phrase",
+      "arabic": "مدد التأشيرة",
+      "bangla": "ভিসার মেয়াদ বাড়ান",
+      "english": "Extend the visa",
+      "bn_transliteration": "মাদ্দিদ আত-তা'শীরা",
+      "en_transliteration": "maddid at-taʾshīra",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l3-08",
+      "type": "phrase",
+      "arabic": "خروج نهائي",
+      "bangla": "ফাইনাল এক্সিট (একেবারে দেশে ফেরা)",
+      "english": "Final exit",
+      "bn_transliteration": "খুরূজ নিহাঈ",
+      "en_transliteration": "khurūj nihāʾi",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "একেবারে চলে যাওয়ার আগে বেতন আর চাকরি শেষের পাওনা বুঝে নিন।",
+      "note_en": "Before you leave for good, collect your salary and end-of-service pay."
+    },
+    {
+      "id": "io-l3-09",
+      "type": "phrase",
+      "arabic": "أبغى خروج نهائي",
+      "bangla": "আমি ফাইনাল এক্সিট চাই",
+      "english": "I want a final exit",
+      "bn_transliteration": "আবগা খুরূজ নিহাঈ",
+      "en_transliteration": "abgha khurūj nihāʾi",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l3-10",
+      "type": "word",
+      "arabic": "المطار",
+      "bangla": "বিমানবন্দর",
+      "english": "The airport",
+      "bn_transliteration": "আল-মাতার",
+      "en_transliteration": "al-maṭār",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l3-11",
+      "type": "word",
+      "arabic": "ختم",
+      "bangla": "সিল",
+      "english": "Stamp",
+      "bn_transliteration": "খাতম",
+      "en_transliteration": "khatm",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l4-01",
+      "type": "word",
+      "arabic": "الجوازات",
+      "bangla": "পাসপোর্ট অফিস",
+      "english": "Passport office (Jawazat)",
+      "bn_transliteration": "আল-জাওয়াযাত",
+      "en_transliteration": "al-jawāzāt",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l4-02",
+      "type": "phrase",
+      "arabic": "عندي موعد",
+      "bangla": "আমার অ্যাপয়েন্টমেন্ট আছে",
+      "english": "I have an appointment",
+      "bn_transliteration": "ইনদি মাওইদ",
+      "en_transliteration": "ʿindi mawʿid",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l4-03",
+      "type": "phrase",
+      "arabic": "انتظر دورك",
+      "bangla": "আপনার পালা আসা পর্যন্ত অপেক্ষা করুন",
+      "english": "Wait for your turn",
+      "bn_transliteration": "ইনতাদির দোরাক",
+      "en_transliteration": "intaẓir dōrak",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l4-04",
+      "type": "phrase",
+      "arabic": "خذ رقم",
+      "bangla": "নম্বর (টোকেন) নিন",
+      "english": "Take a number",
+      "bn_transliteration": "খুদ রাগম",
+      "en_transliteration": "khudh ragm",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "দরজার পাশের মেশিন থেকে টোকেন নিন, তারপর স্ক্রিনে নম্বর দেখুন।",
+      "note_en": "Take a ticket from the machine by the door, then watch for your number on the screen."
+    },
+    {
+      "id": "io-l4-05",
+      "type": "phrase",
+      "arabic": "دوري متى؟",
+      "bangla": "আমার পালা কখন?",
+      "english": "When is my turn?",
+      "bn_transliteration": "দোরি মাতা?",
+      "en_transliteration": "dōri mata?",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l4-06",
+      "type": "word",
+      "arabic": "الشباك",
+      "bangla": "কাউন্টার",
+      "english": "The counter",
+      "bn_transliteration": "আশ-শুব্বাক",
+      "en_transliteration": "ash-shubbāk",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "'শুব্বাক খামসা' = ৫ নম্বর কাউন্টার।",
+      "note_en": "shubbāk khamsa = counter number 5."
+    },
+    {
+      "id": "io-l4-07",
+      "type": "phrase",
+      "arabic": "الدور الثاني",
+      "bangla": "দোতলা",
+      "english": "The second floor",
+      "bn_transliteration": "আদ-দোর আস-সানি",
+      "en_transliteration": "ad-dōr ath-thāni",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "'দোর' মানে পালা, আবার তলাও।",
+      "note_en": "dōr means a turn, and also a floor."
+    },
+    {
+      "id": "io-l4-08",
+      "type": "word",
+      "arabic": "المعاملة",
+      "bangla": "কাজের ফাইল / আবেদন",
+      "english": "Your paperwork, your case",
+      "bn_transliteration": "আল-মুআমালা",
+      "en_transliteration": "al-muʿāmala",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "অফিসে খুব শোনা যায়: যে কাজে এসেছেন, সেটাই 'মুআমালা'।",
+      "note_en": "You hear it all the time: whatever you came to get done is your muʿāmala."
+    },
+    {
+      "id": "io-l4-09",
+      "type": "phrase",
+      "arabic": "المعاملة خلصت؟",
+      "bangla": "আমার কাজটা হয়েছে?",
+      "english": "Is my paperwork done?",
+      "bn_transliteration": "আল-মুআমালা খালাসাত?",
+      "en_transliteration": "al-muʿāmala khalaṣat?",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l4-10",
+      "type": "phrase",
+      "arabic": "عبي النموذج",
+      "bangla": "ফর্মটা পূরণ করুন",
+      "english": "Fill in the form",
+      "bn_transliteration": "আব্বি আন-নামূযাজ",
+      "en_transliteration": "ʿabbi n-namūdhaj",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l4-11",
+      "type": "phrase",
+      "arabic": "وقع هنا",
+      "bangla": "এখানে সই করুন",
+      "english": "Sign here",
+      "bn_transliteration": "ওয়াগগি হিনা",
+      "en_transliteration": "waggiʿ hina",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l4-12",
+      "type": "phrase",
+      "arabic": "النظام واقف",
+      "bangla": "সিস্টেম বন্ধ (কাজ করছে না)",
+      "english": "The system is down",
+      "bn_transliteration": "আন-নিযাম ওয়াগিফ",
+      "en_transliteration": "an-niẓām wāgif",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "কম্পিউটার কাজ না করলে এটা শুনবেন। সাধারণত একটু পরে আবার আসতে বলে।",
+      "note_en": "You'll hear this when the computers aren't working. Usually they ask you to come back later."
+    },
+    {
+      "id": "io-l4-13",
+      "type": "phrase",
+      "arabic": "راجعنا بكرة",
+      "bangla": "কাল আবার আসুন",
+      "english": "Come back to us tomorrow",
+      "bn_transliteration": "রাজিনা বুকরা",
+      "en_transliteration": "rājiʿna bukra",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-01",
+      "type": "phrase",
+      "arabic": "نقل كفالة",
+      "bangla": "কফিল বদল",
+      "english": "Sponsorship transfer",
+      "bn_transliteration": "নাগল কাফালা",
+      "en_transliteration": "nagl kafāla",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-02",
+      "type": "phrase",
+      "arabic": "مكتب العمل",
+      "bangla": "শ্রম অফিস",
+      "english": "Labour office",
+      "bn_transliteration": "মাকতাব আল-আমাল",
+      "en_transliteration": "maktab al-ʿamal",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "বেতন বা চুক্তি নিয়ে সমস্যা হলে এখানে অভিযোগ করা যায়।",
+      "note_en": "You can complain here about pay or contract problems."
+    },
+    {
+      "id": "io-l5-03",
+      "type": "word",
+      "arabic": "حقوقي",
+      "bangla": "আমার পাওনা / অধিকার",
+      "english": "My dues, my rights",
+      "bn_transliteration": "হুগূগি",
+      "en_transliteration": "ḥugūgi",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-04",
+      "type": "phrase",
+      "arabic": "عقد العمل",
+      "bangla": "কাজের চুক্তিপত্র",
+      "english": "Work contract",
+      "bn_transliteration": "আগদ আল-আমাল",
+      "en_transliteration": "ʿagd al-ʿamal",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "চুক্তি 'কিওয়া' অ্যাপে দেখা যায়। সই করার আগে বেতন আর কাজ মিলিয়ে নিন।",
+      "note_en": "You can see your contract in the Qiwa app. Check the pay and the job before you sign."
+    },
+    {
+      "id": "io-l5-05",
+      "type": "word",
+      "arabic": "المهنة",
+      "bangla": "পেশা (ইকামায় লেখা)",
+      "english": "Profession (on the iqama)",
+      "bn_transliteration": "আল-মিহনা",
+      "en_transliteration": "al-mihna",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "ইকামায় লেখা পেশার বাইরে অন্য কাজ করলে জরিমানা হতে পারে।",
+      "note_en": "Working in a job other than the one on your iqama can bring a fine."
+    },
+    {
+      "id": "io-l5-06",
+      "type": "phrase",
+      "arabic": "تغيير المهنة",
+      "bangla": "পেশা পরিবর্তন",
+      "english": "Change of profession",
+      "bn_transliteration": "তাগঈর আল-মিহনা",
+      "en_transliteration": "taghyīr al-mihna",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-07",
+      "type": "word",
+      "arabic": "شكوى",
+      "bangla": "অভিযোগ",
+      "english": "Complaint",
+      "bn_transliteration": "শাকওয়া",
+      "en_transliteration": "shakwa",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-08",
+      "type": "phrase",
+      "arabic": "أبغى أقدم شكوى",
+      "bangla": "আমি অভিযোগ করতে চাই",
+      "english": "I want to make a complaint",
+      "bn_transliteration": "আবগা আগাদ্দিম শাকওয়া",
+      "en_transliteration": "abgha agaddim shakwa",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-09",
+      "type": "phrase",
+      "arabic": "الكفيل ما جدد الإقامة",
+      "bangla": "কফিল ইকামা নবায়ন করেনি",
+      "english": "The sponsor didn't renew the iqama",
+      "bn_transliteration": "আল-কাফীল মা জাদ্দাদ আল-ইগামা",
+      "en_transliteration": "al-kafīl mā jaddad al-igāma",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-10",
+      "type": "phrase",
+      "arabic": "الراتب ما نزل من ثلاث شهور",
+      "bangla": "তিন মাস ধরে বেতন আসেনি",
+      "english": "The salary hasn't come for three months",
+      "bn_transliteration": "আর-রাতিব মা নিযিল মিন সালাস শুহূর",
+      "en_transliteration": "ar-rātib mā nizil min thalāth shuhūr",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-11",
+      "type": "word",
+      "arabic": "محامي",
+      "bangla": "উকিল",
+      "english": "Lawyer",
+      "bn_transliteration": "মুহামি",
+      "en_transliteration": "muḥāmi",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l5-12",
+      "type": "phrase",
+      "arabic": "أبغى مترجم",
+      "bangla": "আমি একজন দোভাষী চাই",
+      "english": "I want a translator",
+      "bn_transliteration": "আবগা মুতারজিম",
+      "en_transliteration": "abgha mutarjim",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "অফিস বা কোর্টে কথা বুঝতে না পারলে এটা বলুন।",
+      "note_en": "Say this at an office or court when you can't follow what's being said."
+    },
+    {
+      "id": "io-l6-01",
+      "type": "phrase",
+      "arabic": "ضاعت إقامتي",
+      "bangla": "আমার ইকামা হারিয়ে গেছে",
+      "english": "I've lost my iqama",
+      "bn_transliteration": "দাআত ইগামতি",
+      "en_transliteration": "ḍāʿat igāmti",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l6-02",
+      "type": "phrase",
+      "arabic": "بدل فاقد",
+      "bangla": "হারানো কার্ডের বদলে নতুন কার্ড",
+      "english": "Replacement for a lost card",
+      "bn_transliteration": "বাদাল ফাগিদ",
+      "en_transliteration": "badal fāgid",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "হারানো ইকামার নতুন কার্ড এই নামে আবশির থেকে আবেদন করা হয়, ফি লাগে।",
+      "note_en": "A new card for a lost iqama is applied for under this name in Absher, and there's a fee."
+    },
+    {
+      "id": "io-l6-03",
+      "type": "word",
+      "arabic": "الشرطة",
+      "bangla": "পুলিশ",
+      "english": "The police",
+      "bn_transliteration": "আশ-শুরতা",
+      "en_transliteration": "ash-shurṭa",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l6-04",
+      "type": "word",
+      "arabic": "بلاغ",
+      "bangla": "অভিযোগ / রিপোর্ট (পুলিশে)",
+      "english": "A report (to the police)",
+      "bn_transliteration": "বালাগ",
+      "en_transliteration": "balāgh",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l6-05",
+      "type": "phrase",
+      "arabic": "أبغى أسوي بلاغ",
+      "bangla": "আমি রিপোর্ট করতে চাই",
+      "english": "I want to file a report",
+      "bn_transliteration": "আবগা আসাওয়ি বালাগ",
+      "en_transliteration": "abgha asawwi balāgh",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l6-06",
+      "type": "phrase",
+      "arabic": "انسرقت محفظتي",
+      "bangla": "আমার মানিব্যাগ চুরি হয়েছে",
+      "english": "My wallet was stolen",
+      "bn_transliteration": "ইনসারাগাত মাহফাযতি",
+      "en_transliteration": "insaragat maḥfaẓti",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l6-07",
+      "type": "phrase",
+      "arabic": "وين إقامتك؟",
+      "bangla": "আপনার ইকামা কোথায়?",
+      "english": "Where's your iqama?",
+      "bn_transliteration": "ওয়েন ইগামতাক?",
+      "en_transliteration": "wēn igāmtak?",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "চেকপয়েন্টে পুলিশ এটা জিজ্ঞেস করে।",
+      "note_en": "Police ask this at checkpoints."
+    },
+    {
+      "id": "io-l6-08",
+      "type": "phrase",
+      "arabic": "الهوية الرقمية",
+      "bangla": "ডিজিটাল আইডি (আবশিরে)",
+      "english": "Digital ID (in Absher)",
+      "bn_transliteration": "আল-হাউইয়া আর-রাগামিইয়া",
+      "en_transliteration": "al-hawiyya ar-ragamiyya",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "কার্ড সাথে না থাকলে আবশির অ্যাপে ডিজিটাল আইডি দেখাতে পারেন।",
+      "note_en": "If you don't have the card on you, you can show the digital ID in the Absher app."
+    },
+    {
+      "id": "io-l6-09",
+      "type": "word",
+      "arabic": "السفارة",
+      "bangla": "দূতাবাস",
+      "english": "The embassy",
+      "bn_transliteration": "আস-সাফারা",
+      "en_transliteration": "as-safāra",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "বাংলাদেশ দূতাবাস রিয়াদে, কনস্যুলেট জেদ্দায়।",
+      "note_en": "The Bangladesh embassy is in Riyadh, and the consulate is in Jeddah."
+    },
+    {
+      "id": "io-l6-10",
+      "type": "phrase",
+      "arabic": "جوازي انتهى",
+      "bangla": "আমার পাসপোর্টের মেয়াদ শেষ",
+      "english": "My passport has expired",
+      "bn_transliteration": "জাওয়াযি ইনতাহা",
+      "en_transliteration": "jawāzi intaha",
+      "category_ids": [
+        "offices"
+      ]
+    },
+    {
+      "id": "io-l6-11",
+      "type": "phrase",
+      "arabic": "تجديد الجواز",
+      "bangla": "পাসপোর্ট নবায়ন",
+      "english": "Passport renewal",
+      "bn_transliteration": "তাজদীদ আল-জাওয়ায",
+      "en_transliteration": "tajdīd al-jawāz",
+      "category_ids": [
+        "offices"
+      ],
+      "note_bn": "পাসপোর্ট নবায়ন হয় নিজের দেশের দূতাবাসে, জাওয়াযাতে নয়।",
+      "note_en": "Passports are renewed at your own country's embassy, not at the Jawazat."
+    }
+  ],
+  "course": {
+    "id": "iqama-offices",
+    "title_bn": "ইকামা, আবশির ও সরকারি অফিস",
+    "title_en": "Iqama, Absher and offices",
+    "description_bn": "ইকামা ও কাগজপত্র, আবশির অ্যাপ, ছুটির এক্সিট রি-এন্ট্রি ও ফাইনাল এক্সিট, জাওয়াযাত অফিসের লাইন, কফিল ও শ্রম অফিস, আর ইকামা হারালে পুলিশ ও দূতাবাস।",
+    "description_en": "Your iqama and papers, the Absher app, exit re-entry and final exit, queues at the Jawazat, the sponsor and the labour office, and what to say if you lose your iqama: police and the embassy.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "offices-1",
+        "title_bn": "পাঠ ১: ইকামা ও কাগজপত্র",
+        "title_en": "Lesson 1: Your iqama and papers",
+        "category_id": "offices",
+        "item_ids": [
+          "io-l1-01",
+          "io-l1-02",
+          "io-l1-03",
+          "io-l1-04",
+          "io-l1-05",
+          "io-l1-06",
+          "io-l1-07",
+          "io-l1-08",
+          "io-l1-09",
+          "io-l1-10",
+          "io-l1-11",
+          "io-l1-12"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "offices-2",
+        "title_bn": "পাঠ ২: আবশির ও অনলাইন আবেদন",
+        "title_en": "Lesson 2: Absher and applying online",
+        "category_id": "offices",
+        "item_ids": [
+          "io-l2-01",
+          "io-l2-02",
+          "io-l2-03",
+          "io-l2-04",
+          "io-l2-05",
+          "io-l2-06",
+          "io-l2-07",
+          "io-l2-08",
+          "io-l2-09",
+          "io-l2-10",
+          "io-l2-11",
+          "io-l2-12"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "offices-3",
+        "title_bn": "পাঠ ৩: ছুটিতে দেশে যাওয়া ও ফাইনাল এক্সিট",
+        "title_en": "Lesson 3: Exit re-entry and final exit",
+        "category_id": "offices",
+        "item_ids": [
+          "io-l3-01",
+          "io-l3-02",
+          "io-l3-03",
+          "io-l3-04",
+          "io-l3-05",
+          "io-l3-06",
+          "io-l3-07",
+          "io-l3-08",
+          "io-l3-09",
+          "io-l3-10",
+          "io-l3-11"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "offices-4",
+        "title_bn": "পাঠ ৪: জাওয়াযাত অফিসে",
+        "title_en": "Lesson 4: At the Jawazat office",
+        "category_id": "offices",
+        "item_ids": [
+          "io-l4-01",
+          "io-l4-02",
+          "io-l4-03",
+          "io-l4-04",
+          "io-l4-05",
+          "io-l4-06",
+          "io-l4-07",
+          "io-l4-08",
+          "io-l4-09",
+          "io-l4-10",
+          "io-l4-11",
+          "io-l4-12",
+          "io-l4-13"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "offices-5",
+        "title_bn": "পাঠ ৫: কফিল, চুক্তি ও শ্রম অফিস",
+        "title_en": "Lesson 5: Sponsor, contract and labour office",
+        "category_id": "offices",
+        "item_ids": [
+          "io-l5-01",
+          "io-l5-02",
+          "io-l5-03",
+          "io-l5-04",
+          "io-l5-05",
+          "io-l5-06",
+          "io-l5-07",
+          "io-l5-08",
+          "io-l5-09",
+          "io-l5-10",
+          "io-l5-11",
+          "io-l5-12"
+        ],
+        "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "offices-6",
+        "title_bn": "পাঠ ৬: ইকামা হারানো, পুলিশ ও দূতাবাস",
+        "title_en": "Lesson 6: Lost iqama, police and the embassy",
+        "category_id": "offices",
+        "item_ids": [
+          "io-l6-01",
+          "io-l6-02",
+          "io-l6-03",
+          "io-l6-04",
+          "io-l6-05",
+          "io-l6-06",
+          "io-l6-07",
+          "io-l6-08",
+          "io-l6-09",
+          "io-l6-10",
+          "io-l6-11"
+        ],
+        "order": 60,
+        "is_free": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "name": "Getting around the city",
+  "categories": [
+    {
+      "id": "city",
+      "name_en": "Getting around the city",
+      "name_bn": "শহরে চলাফেরা",
+      "order": 310
+    }
+  ],
+  "items": [
+    {
+      "id": "gc-l1-01",
+      "type": "word",
+      "arabic": "باص",
+      "bangla": "বাস",
+      "english": "Bus",
+      "bn_transliteration": "বাস",
+      "en_transliteration": "bāṣ",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l1-02",
+      "type": "word",
+      "arabic": "محطة",
+      "bangla": "স্টেশন / স্টপ",
+      "english": "Station, stop",
+      "bn_transliteration": "মাহাত্তা",
+      "en_transliteration": "maḥaṭṭa",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l1-03",
+      "type": "phrase",
+      "arabic": "مترو الرياض",
+      "bangla": "রিয়াদ মেট্রো",
+      "english": "The Riyadh Metro",
+      "bn_transliteration": "মেত্রো আর-রিয়াদ",
+      "en_transliteration": "mitru r-riyāḍ",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "রিয়াদ মেট্রোর ৬টা লাইন, প্রতিটা একটা রঙের নামে: নীল, লাল, সবুজ...",
+      "note_en": "The Riyadh Metro has six lines, each named by a colour: blue, red, green..."
+    },
+    {
+      "id": "gc-l1-04",
+      "type": "phrase",
+      "arabic": "الخط الأزرق",
+      "bangla": "নীল লাইন",
+      "english": "The blue line",
+      "bn_transliteration": "আল-খাত্ত আল-আযরাগ",
+      "en_transliteration": "al-khaṭṭ al-azrag",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l1-05",
+      "type": "phrase",
+      "arabic": "وين محطة المترو؟",
+      "bangla": "মেট্রো স্টেশন কোথায়?",
+      "english": "Where's the metro station?",
+      "bn_transliteration": "ওয়েন মাহাত্তাত আল-মেত্রো?",
+      "en_transliteration": "wēn maḥaṭṭat al-mitru?",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l1-06",
+      "type": "phrase",
+      "arabic": "هذا الباص يروح البطحاء؟",
+      "bangla": "এই বাস কি বাথায় যায়?",
+      "english": "Does this bus go to Batha?",
+      "bn_transliteration": "হাযা আল-বাস ইরূহ আল-বাতহা?",
+      "en_transliteration": "hādha l-bāṣ yrūḥ al-baṭḥa?",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "বাথা রিয়াদের বড় বাজার এলাকা, অনেক বাংলাদেশি এখানে কেনাকাটা করে।",
+      "note_en": "Batha is Riyadh's big market area, where many Bangladeshis shop."
+    },
+    {
+      "id": "gc-l1-07",
+      "type": "phrase",
+      "arabic": "بطاقة درب",
+      "bangla": "দারব কার্ড (বাস-মেট্রোর কার্ড)",
+      "english": "Darb card (bus and metro card)",
+      "bn_transliteration": "বিতাগাত দারব",
+      "en_transliteration": "biṭāgat darb",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l1-08",
+      "type": "phrase",
+      "arabic": "أشحن البطاقة",
+      "bangla": "কার্ড রিচার্জ করব",
+      "english": "I'll top up the card",
+      "bn_transliteration": "আশহান আল-বিতাগা",
+      "en_transliteration": "ashḥan al-biṭāga",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l1-09",
+      "type": "phrase",
+      "arabic": "بنزل المحطة الجاية",
+      "bangla": "পরের স্টেশনে নামব",
+      "english": "I'm getting off at the next stop",
+      "bn_transliteration": "বানযিল আল-মাহাত্তা আল-জায়া",
+      "en_transliteration": "banzil al-maḥaṭṭa al-jāya",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l1-10",
+      "type": "word",
+      "arabic": "قسم العوائل",
+      "bangla": "ফ্যামিলি সেকশন",
+      "english": "Family section",
+      "bn_transliteration": "গিসম আল-আওয়াইল",
+      "en_transliteration": "gism al-ʿawāʾil",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "অনেক রেস্টুরেন্টে পরিবারের জন্য আলাদা জায়গা থাকে।",
+      "note_en": "Many restaurants have a separate area for families."
+    },
+    {
+      "id": "gc-l2-01",
+      "type": "phrase",
+      "arabic": "طلبت أوبر",
+      "bangla": "উবার ডেকেছি",
+      "english": "I ordered an Uber",
+      "bn_transliteration": "তালাবত উবার",
+      "en_transliteration": "ṭalabt ūbar",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l2-02",
+      "type": "word",
+      "arabic": "الكابتن",
+      "bangla": "ড্রাইভার (অ্যাপের)",
+      "english": "The driver (in ride apps)",
+      "bn_transliteration": "আল-কাবতিন",
+      "en_transliteration": "al-kābtin",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "উবার-কারিম অ্যাপে ড্রাইভারকে 'কাবতিন' বলে।",
+      "note_en": "Ride apps call the driver kābtin (captain)."
+    },
+    {
+      "id": "gc-l2-03",
+      "type": "phrase",
+      "arabic": "أنا واقف عند الباب",
+      "bangla": "আমি দরজার সামনে দাঁড়িয়ে আছি",
+      "english": "I'm standing at the door",
+      "bn_transliteration": "আনা ওয়াগিফ ইনদ আল-বাব",
+      "en_transliteration": "ana wāgif ʿind al-bāb",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l2-04",
+      "type": "phrase",
+      "arabic": "اللوكيشن صح؟",
+      "bangla": "লোকেশন ঠিক আছে?",
+      "english": "Is the location right?",
+      "bn_transliteration": "আল-লোকেশন সাহ?",
+      "en_transliteration": "al-lōkēshin ṣaḥḥ?",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l2-05",
+      "type": "phrase",
+      "arabic": "شغل الخريطة",
+      "bangla": "ম্যাপ চালু করুন",
+      "english": "Turn on the map",
+      "bn_transliteration": "শাগগিল আল-খারীতা",
+      "en_transliteration": "shaghghil al-kharīṭa",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l2-06",
+      "type": "phrase",
+      "arabic": "على اليمين بعد الإشارة",
+      "bangla": "সিগন্যালের পরে ডানে",
+      "english": "On the right after the traffic light",
+      "bn_transliteration": "আলাল-ইয়ামীন বা'দ আল-ইশারা",
+      "en_transliteration": "ʿala l-yamīn baʿd al-ishāra",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l2-07",
+      "type": "phrase",
+      "arabic": "الرحلة بكم؟",
+      "bangla": "যাত্রার ভাড়া কত?",
+      "english": "How much is the ride?",
+      "bn_transliteration": "আর-রিহলা বিকাম?",
+      "en_transliteration": "ar-riḥla bikam?",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l2-08",
+      "type": "phrase",
+      "arabic": "ألغيت الرحلة",
+      "bangla": "ট্রিপ বাতিল করেছি",
+      "english": "I cancelled the trip",
+      "bn_transliteration": "আলগেইত আর-রিহলা",
+      "en_transliteration": "alghēt ar-riḥla",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l2-09",
+      "type": "phrase",
+      "arabic": "الكابتن ما وصل",
+      "bangla": "ড্রাইভার এখনো আসেনি",
+      "english": "The driver hasn't arrived",
+      "bn_transliteration": "আল-কাবতিন মা ওয়াসাল",
+      "en_transliteration": "al-kābtin mā waṣal",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-01",
+      "type": "phrase",
+      "arabic": "كيف أروح البطحاء؟",
+      "bangla": "বাথায় কীভাবে যাব?",
+      "english": "How do I get to Batha?",
+      "bn_transliteration": "কেইফ আরূহ আল-বাতহা?",
+      "en_transliteration": "kēf arūḥ al-baṭḥa?",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-02",
+      "type": "phrase",
+      "arabic": "بعيد ولا قريب؟",
+      "bangla": "দূরে না কাছে?",
+      "english": "Far or near?",
+      "bn_transliteration": "বাঈদ ওয়াল্লা গারীব?",
+      "en_transliteration": "baʿīd walla garīb?",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-03",
+      "type": "phrase",
+      "arabic": "امش على طول",
+      "bangla": "সোজা হাঁটুন",
+      "english": "Walk straight on",
+      "bn_transliteration": "ইমশি আলা তূল",
+      "en_transliteration": "imshi ʿala ṭūl",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-04",
+      "type": "phrase",
+      "arabic": "لف يمين عند الإشارة",
+      "bangla": "সিগন্যালে ডানে ঘুরুন",
+      "english": "Turn right at the light",
+      "bn_transliteration": "লিফ ইয়ামীন ইনদ আল-ইশারা",
+      "en_transliteration": "liff yamīn ʿind al-ishāra",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-05",
+      "type": "phrase",
+      "arabic": "الشارع الثاني",
+      "bangla": "দ্বিতীয় রাস্তা",
+      "english": "The second street",
+      "bn_transliteration": "আশ-শারি আস-সানি",
+      "en_transliteration": "ash-shāriʿ ath-thāni",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-06",
+      "type": "phrase",
+      "arabic": "جنب المسجد",
+      "bangla": "মসজিদের পাশে",
+      "english": "Next to the mosque",
+      "bn_transliteration": "জাম্ব আল-মাসজিদ",
+      "en_transliteration": "janb al-masjid",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "ঠিকানা বোঝাতে সৌদিরা মসজিদ বা দোকানের নাম বলে।",
+      "note_en": "Saudis give directions by nearby mosques and shops."
+    },
+    {
+      "id": "gc-l3-07",
+      "type": "word",
+      "arabic": "مقابل",
+      "bangla": "উল্টো দিকে / সামনাসামনি",
+      "english": "Opposite",
+      "bn_transliteration": "মুগাবিল",
+      "en_transliteration": "mugābil",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-08",
+      "type": "phrase",
+      "arabic": "تقدر توريني في الخريطة؟",
+      "bangla": "ম্যাপে দেখাতে পারবেন?",
+      "english": "Can you show me on the map?",
+      "bn_transliteration": "তিগদার তুওয়াররীনি ফিল-খারীতা?",
+      "en_transliteration": "tigdar twarrīni fil-kharīṭa?",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-09",
+      "type": "phrase",
+      "arabic": "ضعت",
+      "bangla": "আমি পথ হারিয়ে ফেলেছি",
+      "english": "I'm lost",
+      "bn_transliteration": "দিইত",
+      "en_transliteration": "ḍiʿt",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l4-01",
+      "type": "word",
+      "arabic": "الدوار",
+      "bangla": "গোলচত্বর",
+      "english": "The roundabout",
+      "bn_transliteration": "আদ-দাওয়ার",
+      "en_transliteration": "ad-dawwār",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l4-02",
+      "type": "word",
+      "arabic": "كبري",
+      "bangla": "ফ্লাইওভার / ব্রিজ",
+      "english": "Flyover, bridge",
+      "bn_transliteration": "কুবরি",
+      "en_transliteration": "kubri",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l4-03",
+      "type": "word",
+      "arabic": "الحي",
+      "bangla": "এলাকা / মহল্লা",
+      "english": "The district, neighbourhood",
+      "bn_transliteration": "আল-হাই",
+      "en_transliteration": "al-ḥayy",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "রিয়াদ ও জেদ্দার ঠিকানা 'হাই' দিয়ে বলে, যেমন হাই আল-মালাজ।",
+      "note_en": "Addresses go by district, like ḥayy al-malaz."
+    },
+    {
+      "id": "gc-l4-04",
+      "type": "word",
+      "arabic": "البلدية",
+      "bangla": "পৌরসভা",
+      "english": "The municipality",
+      "bn_transliteration": "আল-বালাদিইয়া",
+      "en_transliteration": "al-baladiyya",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l4-05",
+      "type": "word",
+      "arabic": "الحديقة",
+      "bangla": "পার্ক",
+      "english": "The park",
+      "bn_transliteration": "আল-হাদীগা",
+      "en_transliteration": "al-ḥadīga",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l4-06",
+      "type": "word",
+      "arabic": "الكورنيش",
+      "bangla": "কর্নিশ (সমুদ্রের পাড়)",
+      "english": "The corniche (seafront)",
+      "bn_transliteration": "আল-কোরনীশ",
+      "en_transliteration": "al-kōrnīsh",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "জেদ্দা ও দাম্মামে মানুষ সন্ধ্যায় কর্নিশে হাঁটতে যায়।",
+      "note_en": "In Jeddah and Dammam people walk on the corniche in the evening."
+    },
+    {
+      "id": "gc-l4-07",
+      "type": "phrase",
+      "arabic": "الطريق الدائري",
+      "bangla": "রিং রোড",
+      "english": "The ring road",
+      "bn_transliteration": "আত-তারীগ আদ-দাইরি",
+      "en_transliteration": "aṭ-ṭarīg ad-dāʾiri",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l4-08",
+      "type": "phrase",
+      "arabic": "طريق الملك فهد",
+      "bangla": "কিং ফাহাদ রোড",
+      "english": "King Fahd Road",
+      "bn_transliteration": "তারীগ আল-মালিক ফাহাদ",
+      "en_transliteration": "ṭarīg al-malik fahad",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l4-09",
+      "type": "word",
+      "arabic": "المنطقة الصناعية",
+      "bangla": "ইন্ডাস্ট্রিয়াল এরিয়া (সানাইয়া)",
+      "english": "The industrial area",
+      "bn_transliteration": "আল-মানতিগা আস-সিনাইয়া",
+      "en_transliteration": "al-manṭiga aṣ-ṣināʿiyya",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "গাড়ির ওয়ার্কশপ আর কারখানার এলাকা। লোকে সংক্ষেপে 'সানাইয়া' বলে।",
+      "note_en": "The area of garages and workshops. People just say ṣanāʿiyya."
+    },
+    {
+      "id": "gc-l5-01",
+      "type": "phrase",
+      "arabic": "الشارع زحمة",
+      "bangla": "রাস্তায় জ্যাম",
+      "english": "The street is jammed",
+      "bn_transliteration": "আশ-শারি যাহমা",
+      "en_transliteration": "ash-shāriʿ zaḥma",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l5-02",
+      "type": "phrase",
+      "arabic": "وقت الذروة",
+      "bangla": "ভিড়ের সময়",
+      "english": "Rush hour",
+      "bn_transliteration": "ওয়াগত আয-যারওয়া",
+      "en_transliteration": "wagt adh-dharwa",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l5-03",
+      "type": "phrase",
+      "arabic": "نص ساعة بالسيارة",
+      "bangla": "গাড়িতে আধা ঘণ্টা",
+      "english": "Half an hour by car",
+      "bn_transliteration": "নুস সাআ বিস-সাইয়ারা",
+      "en_transliteration": "nuṣṣ sāʿa bis-sayyāra",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l5-04",
+      "type": "word",
+      "arabic": "مشي",
+      "bangla": "হেঁটে",
+      "english": "On foot",
+      "bn_transliteration": "মাশি",
+      "en_transliteration": "mashi",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l5-05",
+      "type": "phrase",
+      "arabic": "الطريق مسكر",
+      "bangla": "রাস্তা বন্ধ",
+      "english": "The road is closed",
+      "bn_transliteration": "আত-তারীগ মুসাক্কার",
+      "en_transliteration": "aṭ-ṭarīg musakkar",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l5-06",
+      "type": "word",
+      "arabic": "تحويلة",
+      "bangla": "ঘুরপথ (ডাইভারশন)",
+      "english": "Diversion",
+      "bn_transliteration": "তাহউইলা",
+      "en_transliteration": "taḥwīla",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l5-07",
+      "type": "phrase",
+      "arabic": "انتبه للسيارات",
+      "bangla": "গাড়ির দিকে খেয়াল রাখুন",
+      "english": "Watch out for cars",
+      "bn_transliteration": "ইনতাবিহ লিস-সাইয়ারাত",
+      "en_transliteration": "intabih lis-sayyārāt",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "সৌদিতে গাড়ি খুব জোরে চলে। রাস্তা পার হওয়ার সময় সাবধান।",
+      "note_en": "Cars drive very fast in Saudi. Be careful when crossing."
+    },
+    {
+      "id": "gc-l5-08",
+      "type": "phrase",
+      "arabic": "ممر المشاة",
+      "bangla": "জেব্রা ক্রসিং",
+      "english": "Pedestrian crossing",
+      "bn_transliteration": "মামার্র আল-মুশাত",
+      "en_transliteration": "mamarr al-mushāh",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l5-09",
+      "type": "phrase",
+      "arabic": "تأخرت بسبب الزحمة",
+      "bangla": "জ্যামের কারণে দেরি হয়েছে",
+      "english": "I'm late because of the traffic",
+      "bn_transliteration": "তাআখখারত বিসাবাব আয-যাহমা",
+      "en_transliteration": "taʾakhkhart bisabab az-zaḥma",
+      "category_ids": [
+        "city"
+      ]
+    }
+  ],
+  "course": {
+    "id": "getting-around",
+    "title_bn": "শহরে চলাফেরা",
+    "title_en": "Getting around the city",
+    "description_bn": "বাস ও রিয়াদ মেট্রো, উবার-কারিম, পথ জিজ্ঞেস করা, শহরের জায়গা আর রাস্তার জ্যাম।",
+    "description_en": "Buses and the Riyadh Metro, Uber and Careem, asking the way, places in the city, and traffic.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "city-1",
+        "title_bn": "পাঠ ১: বাস ও মেট্রো",
+        "title_en": "Lesson 1: Bus and metro",
+        "category_id": "city",
+        "item_ids": [
+          "gc-l1-01",
+          "gc-l1-02",
+          "gc-l1-03",
+          "gc-l1-04",
+          "gc-l1-05",
+          "gc-l1-06",
+          "gc-l1-07",
+          "gc-l1-08",
+          "gc-l1-09",
+          "gc-l1-10"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "city-2",
+        "title_bn": "পাঠ ২: উবার ও কারিম",
+        "title_en": "Lesson 2: Uber and Careem",
+        "category_id": "city",
+        "item_ids": [
+          "gc-l2-01",
+          "gc-l2-02",
+          "gc-l2-03",
+          "gc-l2-04",
+          "gc-l2-05",
+          "gc-l2-06",
+          "gc-l2-07",
+          "gc-l2-08",
+          "gc-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "city-3",
+        "title_bn": "পাঠ ৩: পথ জিজ্ঞেস করা",
+        "title_en": "Lesson 3: Asking the way",
+        "category_id": "city",
+        "item_ids": [
+          "gc-l3-01",
+          "gc-l3-02",
+          "gc-l3-03",
+          "gc-l3-04",
+          "gc-l3-05",
+          "gc-l3-06",
+          "gc-l3-07",
+          "gc-l3-08",
+          "gc-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "city-4",
+        "title_bn": "পাঠ ৪: শহরের জায়গা",
+        "title_en": "Lesson 4: Places in the city",
+        "category_id": "city",
+        "item_ids": [
+          "gc-l4-01",
+          "gc-l4-02",
+          "gc-l4-03",
+          "gc-l4-04",
+          "gc-l4-05",
+          "gc-l4-06",
+          "gc-l4-07",
+          "gc-l4-08",
+          "gc-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "city-5",
+        "title_bn": "পাঠ ৫: জ্যাম ও সময়",
+        "title_en": "Lesson 5: Traffic and time",
+        "category_id": "city",
+        "item_ids": [
+          "gc-l5-01",
+          "gc-l5-02",
+          "gc-l5-03",
+          "gc-l5-04",
+          "gc-l5-05",
+          "gc-l5-06",
+          "gc-l5-07",
+          "gc-l5-08",
+          "gc-l5-09"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

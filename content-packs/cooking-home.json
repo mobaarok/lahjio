@@ -1,0 +1,657 @@
+{
+  "name": "Cooking and food at home",
+  "categories": [
+    {
+      "id": "cooking",
+      "name_en": "Cooking at home",
+      "name_bn": "বাসায় রান্না",
+      "order": 340
+    }
+  ],
+  "items": [
+    {
+      "id": "ck-l1-01",
+      "type": "word",
+      "arabic": "بصل",
+      "bangla": "পেঁয়াজ",
+      "english": "Onions",
+      "bn_transliteration": "বাসাল",
+      "en_transliteration": "baṣal",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-02",
+      "type": "word",
+      "arabic": "ثوم",
+      "bangla": "রসুন",
+      "english": "Garlic",
+      "bn_transliteration": "সূম",
+      "en_transliteration": "thūm",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-03",
+      "type": "word",
+      "arabic": "طماطم",
+      "bangla": "টমেটো",
+      "english": "Tomato",
+      "bn_transliteration": "তামাতিম",
+      "en_transliteration": "ṭamāṭim",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-04",
+      "type": "word",
+      "arabic": "بطاطس",
+      "bangla": "আলু",
+      "english": "Potatoes",
+      "bn_transliteration": "বাতাতিস",
+      "en_transliteration": "baṭāṭis",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-05",
+      "type": "word",
+      "arabic": "خيار",
+      "bangla": "শসা",
+      "english": "Cucumber",
+      "bn_transliteration": "খিয়ার",
+      "en_transliteration": "khiyār",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-06",
+      "type": "phrase",
+      "arabic": "فلفل أخضر",
+      "bangla": "কাঁচা মরিচ",
+      "english": "Green chilli",
+      "bn_transliteration": "ফিলফিল আখদার",
+      "en_transliteration": "filfil akhḍar",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-07",
+      "type": "word",
+      "arabic": "ليمون",
+      "bangla": "লেবু",
+      "english": "Lemon",
+      "bn_transliteration": "লেমূন",
+      "en_transliteration": "lēmūn",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-08",
+      "type": "word",
+      "arabic": "باذنجان",
+      "bangla": "বেগুন",
+      "english": "Aubergine (eggplant)",
+      "bn_transliteration": "বাযিনজান",
+      "en_transliteration": "bādhinjān",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-09",
+      "type": "word",
+      "arabic": "كزبرة",
+      "bangla": "ধনেপাতা",
+      "english": "Coriander",
+      "bn_transliteration": "কুযবারা",
+      "en_transliteration": "kuzbara",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l1-10",
+      "type": "word",
+      "arabic": "موز",
+      "bangla": "কলা",
+      "english": "Banana",
+      "bn_transliteration": "মোয",
+      "en_transliteration": "mōz",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-01",
+      "type": "word",
+      "arabic": "لحم",
+      "bangla": "মাংস",
+      "english": "Meat",
+      "bn_transliteration": "লাহাম",
+      "en_transliteration": "laḥam",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-02",
+      "type": "word",
+      "arabic": "دجاج",
+      "bangla": "মুরগি",
+      "english": "Chicken",
+      "bn_transliteration": "দাজাজ",
+      "en_transliteration": "dajāj",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-03",
+      "type": "word",
+      "arabic": "سمك",
+      "bangla": "মাছ",
+      "english": "Fish",
+      "bn_transliteration": "সামাক",
+      "en_transliteration": "samak",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-04",
+      "type": "phrase",
+      "arabic": "لحم غنم",
+      "bangla": "খাসির মাংস",
+      "english": "Lamb, mutton",
+      "bn_transliteration": "লাহাম গানাম",
+      "en_transliteration": "laḥam ghanam",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-05",
+      "type": "phrase",
+      "arabic": "لحم بقر",
+      "bangla": "গরুর মাংস",
+      "english": "Beef",
+      "bn_transliteration": "লাহাম বাগার",
+      "en_transliteration": "laḥam bagar",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-06",
+      "type": "word",
+      "arabic": "رز",
+      "bangla": "চাল / ভাত",
+      "english": "Rice",
+      "bn_transliteration": "রুয",
+      "en_transliteration": "ruzz",
+      "category_ids": [
+        "cooking"
+      ],
+      "note_bn": "আরবিতে চাল আর ভাত দুটোই 'রুয'।",
+      "note_en": "In Arabic, ruzz means both raw rice and cooked rice."
+    },
+    {
+      "id": "ck-l2-07",
+      "type": "word",
+      "arabic": "عدس",
+      "bangla": "ডাল",
+      "english": "Lentils",
+      "bn_transliteration": "আদাস",
+      "en_transliteration": "ʿadas",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-08",
+      "type": "word",
+      "arabic": "بيض",
+      "bangla": "ডিম",
+      "english": "Eggs",
+      "bn_transliteration": "বেইদ",
+      "en_transliteration": "bēḍ",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-09",
+      "type": "word",
+      "arabic": "زيت",
+      "bangla": "তেল",
+      "english": "Oil",
+      "bn_transliteration": "যেইত",
+      "en_transliteration": "zēt",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l2-10",
+      "type": "phrase",
+      "arabic": "مجمد ولا طازج؟",
+      "bangla": "ফ্রোজেন না তাজা?",
+      "english": "Frozen or fresh?",
+      "bn_transliteration": "মুজাম্মাদ ওয়াল্লা তাযিজ?",
+      "en_transliteration": "mujammad walla ṭāzij?",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l3-01",
+      "type": "word",
+      "arabic": "ملح",
+      "bangla": "লবণ",
+      "english": "Salt",
+      "bn_transliteration": "মিলহ",
+      "en_transliteration": "milḥ",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l3-02",
+      "type": "word",
+      "arabic": "بهارات",
+      "bangla": "মসলা",
+      "english": "Spices",
+      "bn_transliteration": "বাহারাত",
+      "en_transliteration": "bahārāt",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l3-03",
+      "type": "word",
+      "arabic": "كركم",
+      "bangla": "হলুদ",
+      "english": "Turmeric",
+      "bn_transliteration": "কুরকুম",
+      "en_transliteration": "kurkum",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l3-04",
+      "type": "word",
+      "arabic": "كمون",
+      "bangla": "জিরা",
+      "english": "Cumin",
+      "bn_transliteration": "কাম্মূন",
+      "en_transliteration": "kammūn",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l3-05",
+      "type": "word",
+      "arabic": "هيل",
+      "bangla": "এলাচ",
+      "english": "Cardamom",
+      "bn_transliteration": "হেইল",
+      "en_transliteration": "hēl",
+      "category_ids": [
+        "cooking"
+      ],
+      "note_bn": "আরবি কফি (গাহওয়া) এলাচ দিয়ে বানায়।",
+      "note_en": "Arabic coffee (gahwa) is made with cardamom."
+    },
+    {
+      "id": "ck-l3-06",
+      "type": "word",
+      "arabic": "مالح",
+      "bangla": "বেশি লবণ",
+      "english": "Too salty",
+      "bn_transliteration": "মালিহ",
+      "en_transliteration": "māliḥ",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l3-07",
+      "type": "phrase",
+      "arabic": "ناقص ملح",
+      "bangla": "লবণ কম হয়েছে",
+      "english": "It needs salt",
+      "bn_transliteration": "নাগিস মিলহ",
+      "en_transliteration": "nāgiṣ milḥ",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l3-08",
+      "type": "phrase",
+      "arabic": "طبخك لذيذ",
+      "bangla": "আপনার রান্না খুব মজার",
+      "english": "Your cooking is delicious",
+      "bn_transliteration": "তাবখাক লাযীয",
+      "en_transliteration": "ṭabkhak ladhīdh",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l4-01",
+      "type": "phrase",
+      "arabic": "مين بيطبخ اليوم؟",
+      "bangla": "আজ কে রান্না করবে?",
+      "english": "Who's cooking today?",
+      "bn_transliteration": "মীন বিইতবুখ আল-ইয়োম?",
+      "en_transliteration": "mīn biyṭbukh al-yōm?",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l4-02",
+      "type": "phrase",
+      "arabic": "قطع البصل",
+      "bangla": "পেঁয়াজ কাটো",
+      "english": "Chop the onions",
+      "bn_transliteration": "গাত্তি আল-বাসাল",
+      "en_transliteration": "gaṭṭiʿ al-baṣal",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l4-03",
+      "type": "phrase",
+      "arabic": "اغسل الرز",
+      "bangla": "চাল ধোও",
+      "english": "Wash the rice",
+      "bn_transliteration": "ইগসিল আর-রুয",
+      "en_transliteration": "ighsil ar-ruzz",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l4-04",
+      "type": "word",
+      "arabic": "القدر",
+      "bangla": "হাঁড়ি",
+      "english": "The pot",
+      "bn_transliteration": "আল-গিদর",
+      "en_transliteration": "al-gidr",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l4-05",
+      "type": "word",
+      "arabic": "المقلاة",
+      "bangla": "কড়াই / ফ্রাইপ্যান",
+      "english": "The frying pan",
+      "bn_transliteration": "আল-মিগলা",
+      "en_transliteration": "al-miglā",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l4-06",
+      "type": "phrase",
+      "arabic": "شب الغاز",
+      "bangla": "চুলা জ্বালাও",
+      "english": "Light the stove",
+      "bn_transliteration": "শিব্ব আল-গায",
+      "en_transliteration": "shibb al-ghāz",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l4-07",
+      "type": "phrase",
+      "arabic": "طف الغاز",
+      "bangla": "চুলা বন্ধ করো",
+      "english": "Turn off the stove",
+      "bn_transliteration": "তাফফ আল-গায",
+      "en_transliteration": "ṭaff al-ghāz",
+      "category_ids": [
+        "cooking"
+      ],
+      "note_bn": "বাইরে যাওয়ার আগে গ্যাস বন্ধ হয়েছে কিনা দেখুন।",
+      "note_en": "Check the gas is off before you go out."
+    },
+    {
+      "id": "ck-l4-08",
+      "type": "phrase",
+      "arabic": "على نار هادية",
+      "bangla": "অল্প আঁচে",
+      "english": "On a low heat",
+      "bn_transliteration": "আলা নার হাদিয়া",
+      "en_transliteration": "ʿala nār hādya",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l4-09",
+      "type": "phrase",
+      "arabic": "استوى؟",
+      "bangla": "রান্না হয়ে গেছে?",
+      "english": "Is it cooked?",
+      "bn_transliteration": "ইসতাওয়া?",
+      "en_transliteration": "istawa?",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l5-01",
+      "type": "phrase",
+      "arabic": "تفضل كل معنا",
+      "bangla": "আসুন, আমাদের সাথে খান",
+      "english": "Come and eat with us",
+      "bn_transliteration": "তাফাদদাল কুল মাআনা",
+      "en_transliteration": "tafaḍḍal kul maʿāna",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l5-02",
+      "type": "phrase",
+      "arabic": "كل شوي بعد",
+      "bangla": "আরেকটু খান",
+      "english": "Eat a little more",
+      "bn_transliteration": "কুল শুওয়াই বা'দ",
+      "en_transliteration": "kul shway baʿd",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l5-03",
+      "type": "phrase",
+      "arabic": "شبعت",
+      "bangla": "পেট ভরে গেছে",
+      "english": "I'm full",
+      "bn_transliteration": "শিবি'ত",
+      "en_transliteration": "shibiʿt",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l5-04",
+      "type": "phrase",
+      "arabic": "الأكل خلص",
+      "bangla": "খাবার শেষ",
+      "english": "The food's finished",
+      "bn_transliteration": "আল-আকল খালাস",
+      "en_transliteration": "al-akl khalaṣ",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l5-05",
+      "type": "phrase",
+      "arabic": "نتقاسم المصروف",
+      "bangla": "খরচ ভাগ করে নিই",
+      "english": "Let's share the costs",
+      "bn_transliteration": "নিতগাসাম আল-মাসরূফ",
+      "en_transliteration": "nitgāsam al-maṣrūf",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l5-06",
+      "type": "phrase",
+      "arabic": "دورك تطبخ",
+      "bangla": "তোমার রান্নার পালা",
+      "english": "It's your turn to cook",
+      "bn_transliteration": "দোরাক তিতবুখ",
+      "en_transliteration": "dōrak tiṭbukh",
+      "category_ids": [
+        "cooking"
+      ]
+    },
+    {
+      "id": "ck-l5-07",
+      "type": "phrase",
+      "arabic": "دورك تغسل الصحون",
+      "bangla": "তোমার বাসন ধোয়ার পালা",
+      "english": "It's your turn to wash the dishes",
+      "bn_transliteration": "দোরাক তিগসিল আস-সুহূন",
+      "en_transliteration": "dōrak tighsil aṣ-ṣuḥūn",
+      "category_ids": [
+        "cooking"
+      ]
+    }
+  ],
+  "course": {
+    "id": "cooking-home",
+    "title_bn": "বাসায় রান্না",
+    "title_en": "Cooking and food at home",
+    "description_bn": "সবজি ও ফল, মাংস-মাছ-চাল, মসলা ও স্বাদ, রান্নার কথা আর রুমমেটদের সাথে খাবার ভাগ।",
+    "description_en": "Vegetables and fruit, meat, fish and rice, spices and taste, cooking words, and sharing food with roommates.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "cooking-1",
+        "title_bn": "পাঠ ১: সবজি ও ফল",
+        "title_en": "Lesson 1: Vegetables and fruit",
+        "category_id": "cooking",
+        "item_ids": [
+          "ck-l1-01",
+          "ck-l1-02",
+          "ck-l1-03",
+          "ck-l1-04",
+          "ck-l1-05",
+          "ck-l1-06",
+          "ck-l1-07",
+          "ck-l1-08",
+          "ck-l1-09",
+          "ck-l1-10"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "cooking-2",
+        "title_bn": "পাঠ ২: মাংস, মাছ ও চাল",
+        "title_en": "Lesson 2: Meat, fish and rice",
+        "category_id": "cooking",
+        "item_ids": [
+          "ck-l2-01",
+          "ck-l2-02",
+          "ck-l2-03",
+          "ck-l2-04",
+          "ck-l2-05",
+          "ck-l2-06",
+          "ck-l2-07",
+          "ck-l2-08",
+          "ck-l2-09",
+          "ck-l2-10"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "cooking-3",
+        "title_bn": "পাঠ ৩: মসলা ও স্বাদ",
+        "title_en": "Lesson 3: Spices and taste",
+        "category_id": "cooking",
+        "item_ids": [
+          "ck-l3-01",
+          "ck-l3-02",
+          "ck-l3-03",
+          "ck-l3-04",
+          "ck-l3-05",
+          "ck-l3-06",
+          "ck-l3-07",
+          "ck-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "cooking-4",
+        "title_bn": "পাঠ ৪: রান্নার কথা",
+        "title_en": "Lesson 4: Cooking words",
+        "category_id": "cooking",
+        "item_ids": [
+          "ck-l4-01",
+          "ck-l4-02",
+          "ck-l4-03",
+          "ck-l4-04",
+          "ck-l4-05",
+          "ck-l4-06",
+          "ck-l4-07",
+          "ck-l4-08",
+          "ck-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "cooking-5",
+        "title_bn": "পাঠ ৫: রুমমেটদের সাথে খাবার",
+        "title_en": "Lesson 5: Sharing food with roommates",
+        "category_id": "cooking",
+        "item_ids": [
+          "ck-l5-01",
+          "ck-l5-02",
+          "ck-l5-03",
+          "ck-l5-04",
+          "ck-l5-05",
+          "ck-l5-06",
+          "ck-l5-07"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

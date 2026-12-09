@@ -1,0 +1,608 @@
+{
+  "name": "Barber, laundry and tailor",
+  "categories": [
+    {
+      "id": "services",
+      "name_en": "Barber, laundry and repairs",
+      "name_bn": "নাপিত, লন্ড্রি ও মেরামত",
+      "order": 320
+    }
+  ],
+  "items": [
+    {
+      "id": "bl-l1-01",
+      "type": "word",
+      "arabic": "الحلاق",
+      "bangla": "নাপিত",
+      "english": "The barber",
+      "bn_transliteration": "আল-হাল্লাগ",
+      "en_transliteration": "al-ḥallāg",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-02",
+      "type": "phrase",
+      "arabic": "أبغى أحلق",
+      "bangla": "চুল কাটাতে চাই",
+      "english": "I want a haircut",
+      "bn_transliteration": "আবগা আহলিগ",
+      "en_transliteration": "abgha aḥlig",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-03",
+      "type": "phrase",
+      "arabic": "قصير من الجنب",
+      "bangla": "পাশে ছোট করে",
+      "english": "Short on the sides",
+      "bn_transliteration": "গাসীর মিন আল-জাম্ব",
+      "en_transliteration": "gaṣīr min al-jamb",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-04",
+      "type": "phrase",
+      "arabic": "خفف من فوق",
+      "bangla": "ওপরে একটু কম করুন",
+      "english": "Take a little off the top",
+      "bn_transliteration": "খাফফিফ মিন ফোগ",
+      "en_transliteration": "khaffif min fōg",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-05",
+      "type": "phrase",
+      "arabic": "رقم اثنين",
+      "bangla": "দুই নম্বর (মেশিনের)",
+      "english": "Number two (clipper)",
+      "bn_transliteration": "রাগম ইসনেইন",
+      "en_transliteration": "ragm ithnēn",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-06",
+      "type": "word",
+      "arabic": "لحية",
+      "bangla": "দাড়ি",
+      "english": "Beard",
+      "bn_transliteration": "লিহইয়া",
+      "en_transliteration": "liḥya",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-07",
+      "type": "phrase",
+      "arabic": "رتب اللحية",
+      "bangla": "দাড়ি ঠিক করে দিন",
+      "english": "Tidy up the beard",
+      "bn_transliteration": "রাত্তিব আল-লিহইয়া",
+      "en_transliteration": "rattib al-liḥya",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-08",
+      "type": "phrase",
+      "arabic": "لا تقصر اللحية",
+      "bangla": "দাড়ি ছোট করবেন না",
+      "english": "Don't shorten the beard",
+      "bn_transliteration": "লা তিগাসসির আল-লিহইয়া",
+      "en_transliteration": "lā tgaṣṣir al-liḥya",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-09",
+      "type": "word",
+      "arabic": "شنب",
+      "bangla": "গোঁফ",
+      "english": "Moustache",
+      "bn_transliteration": "শানাব",
+      "en_transliteration": "shanab",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l1-10",
+      "type": "phrase",
+      "arabic": "موس جديد",
+      "bangla": "নতুন ব্লেড",
+      "english": "A new blade",
+      "bn_transliteration": "মূস জাদীদ",
+      "en_transliteration": "mūs jadīd",
+      "category_ids": [
+        "services"
+      ],
+      "note_bn": "পরিষ্কারের জন্য সবসময় নতুন ব্লেড চাইতে পারেন।",
+      "note_en": "You can always ask for a new blade, for hygiene."
+    },
+    {
+      "id": "bl-l1-11",
+      "type": "phrase",
+      "arabic": "كم الحلاقة؟",
+      "bangla": "চুল কাটার দাম কত?",
+      "english": "How much is a haircut?",
+      "bn_transliteration": "কাম আল-হিলাগা?",
+      "en_transliteration": "kam al-ḥilāga?",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-01",
+      "type": "word",
+      "arabic": "المغسلة",
+      "bangla": "লন্ড্রি",
+      "english": "The laundry",
+      "bn_transliteration": "আল-মাগসালা",
+      "en_transliteration": "al-maghsala",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-02",
+      "type": "phrase",
+      "arabic": "غسيل وكوي",
+      "bangla": "ধোয়া ও ইস্ত্রি",
+      "english": "Washing and ironing",
+      "bn_transliteration": "গাসীল ও কাউই",
+      "en_transliteration": "ghasīl w-kawi",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-03",
+      "type": "phrase",
+      "arabic": "كوي بس",
+      "bangla": "শুধু ইস্ত্রি",
+      "english": "Ironing only",
+      "bn_transliteration": "কাউই বাস",
+      "en_transliteration": "kawi bas",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-04",
+      "type": "phrase",
+      "arabic": "عندي خمس قطع",
+      "bangla": "আমার পাঁচটা কাপড়",
+      "english": "I have five pieces",
+      "bn_transliteration": "ইনদি খামস গিতা",
+      "en_transliteration": "ʿindi khams giṭaʿ",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-05",
+      "type": "phrase",
+      "arabic": "كم القطعة؟",
+      "bangla": "প্রতি পিস কত?",
+      "english": "How much per piece?",
+      "bn_transliteration": "কাম আল-গিতআ?",
+      "en_transliteration": "kam al-giṭʿa?",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-06",
+      "type": "phrase",
+      "arabic": "أبغاها مستعجل",
+      "bangla": "আমার তাড়াতাড়ি লাগবে",
+      "english": "I need it express",
+      "bn_transliteration": "আবগাহা মুসতা'জিল",
+      "en_transliteration": "abghāha mustaʿjil",
+      "category_ids": [
+        "services"
+      ],
+      "note_bn": "'মুসতা'জিল' সার্ভিসে দাম একটু বেশি।",
+      "note_en": "Express (mustaʿjil) service costs a little more."
+    },
+    {
+      "id": "bl-l2-07",
+      "type": "phrase",
+      "arabic": "متى تجهز؟",
+      "bangla": "কখন তৈরি হবে?",
+      "english": "When will it be ready?",
+      "bn_transliteration": "মাতা তিজহায?",
+      "en_transliteration": "mata tijhaz?",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-08",
+      "type": "phrase",
+      "arabic": "بكرة العصر",
+      "bangla": "কাল আসরের সময়",
+      "english": "Tomorrow afternoon",
+      "bn_transliteration": "বুকরা আল-আসর",
+      "en_transliteration": "bukra l-ʿaṣr",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-09",
+      "type": "phrase",
+      "arabic": "فيه بقعة هنا",
+      "bangla": "এখানে একটা দাগ আছে",
+      "english": "There's a stain here",
+      "bn_transliteration": "ফি বুগআ হিনা",
+      "en_transliteration": "fīh bugʿa hina",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l2-10",
+      "type": "phrase",
+      "arabic": "لا تحط نشا",
+      "bangla": "মাড় দেবেন না",
+      "english": "No starch",
+      "bn_transliteration": "লা তিহুত্ত নাশা",
+      "en_transliteration": "lā tḥuṭṭ nasha",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-01",
+      "type": "word",
+      "arabic": "الخياط",
+      "bangla": "দর্জি",
+      "english": "The tailor",
+      "bn_transliteration": "আল-খাইয়াত",
+      "en_transliteration": "al-khayyāṭ",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-02",
+      "type": "phrase",
+      "arabic": "أبغى أفصل ثوب",
+      "bangla": "একটা থোব বানাতে চাই",
+      "english": "I want a thobe made",
+      "bn_transliteration": "আবগা আফাসসিল সোব",
+      "en_transliteration": "abgha afaṣṣil thōb",
+      "category_ids": [
+        "services"
+      ],
+      "note_bn": "'ফাসসাল' মানে মাপ দিয়ে বানানো।",
+      "note_en": "faṣṣal means to have clothes made to measure."
+    },
+    {
+      "id": "bl-l3-03",
+      "type": "phrase",
+      "arabic": "خذ المقاس",
+      "bangla": "মাপ নিন",
+      "english": "Take the measurements",
+      "bn_transliteration": "খুদ আল-মাগাস",
+      "en_transliteration": "khudh al-magās",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-04",
+      "type": "phrase",
+      "arabic": "طويل شوي",
+      "bangla": "একটু লম্বা",
+      "english": "A bit long",
+      "bn_transliteration": "তাউইল শুওয়াই",
+      "en_transliteration": "ṭawīl shway",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-05",
+      "type": "phrase",
+      "arabic": "قصره",
+      "bangla": "ছোট করুন",
+      "english": "Shorten it",
+      "bn_transliteration": "গাসসিরাহ",
+      "en_transliteration": "gaṣṣirah",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-06",
+      "type": "phrase",
+      "arabic": "وسعه",
+      "bangla": "ঢিলা করুন",
+      "english": "Let it out (make it wider)",
+      "bn_transliteration": "ওয়াসসিআহ",
+      "en_transliteration": "wassiʿah",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-07",
+      "type": "phrase",
+      "arabic": "ضيقه",
+      "bangla": "টাইট করুন",
+      "english": "Take it in (make it tighter)",
+      "bn_transliteration": "দাইয়িগাহ",
+      "en_transliteration": "ḍayyigah",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-08",
+      "type": "phrase",
+      "arabic": "الزرار طاح",
+      "bangla": "বোতাম পড়ে গেছে",
+      "english": "A button fell off",
+      "bn_transliteration": "আয-যিরার তাহ",
+      "en_transliteration": "az-zirār ṭāḥ",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-09",
+      "type": "phrase",
+      "arabic": "انشق",
+      "bangla": "ছিঁড়ে গেছে",
+      "english": "It's torn",
+      "bn_transliteration": "ইনশাগ্গ",
+      "en_transliteration": "inshagg",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-10",
+      "type": "word",
+      "arabic": "سحاب",
+      "bangla": "চেইন (জিপার)",
+      "english": "Zip",
+      "bn_transliteration": "সাহহাব",
+      "en_transliteration": "saḥḥāb",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l3-11",
+      "type": "word",
+      "arabic": "القماش",
+      "bangla": "কাপড় (থান)",
+      "english": "The fabric",
+      "bn_transliteration": "আল-গুমাশ",
+      "en_transliteration": "al-gumāsh",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-01",
+      "type": "phrase",
+      "arabic": "محل صيانة جوالات",
+      "bangla": "মোবাইল সার্ভিসিংয়ের দোকান",
+      "english": "Phone repair shop",
+      "bn_transliteration": "মাহাল্ল সিয়ানাত জাওয়ালাত",
+      "en_transliteration": "maḥall ṣiyānat jawwālāt",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-02",
+      "type": "phrase",
+      "arabic": "الشاشة انكسرت",
+      "bangla": "স্ক্রিন ভেঙে গেছে",
+      "english": "The screen is broken",
+      "bn_transliteration": "আশ-শাশা ইনকাসারাত",
+      "en_transliteration": "ash-shāsha inkasarat",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-03",
+      "type": "phrase",
+      "arabic": "البطارية تخلص بسرعة",
+      "bangla": "ব্যাটারি তাড়াতাড়ি শেষ হয়",
+      "english": "The battery runs out fast",
+      "bn_transliteration": "আল-বাত্তারিয়া তিখলাস বিসুরআ",
+      "en_transliteration": "al-baṭṭāriyya tikhlaṣ bsurʿa",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-04",
+      "type": "phrase",
+      "arabic": "ما يشحن",
+      "bangla": "চার্জ হয় না",
+      "english": "It doesn't charge",
+      "bn_transliteration": "মা ইশহান",
+      "en_transliteration": "mā yashḥan",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-05",
+      "type": "phrase",
+      "arabic": "لزقة شاشة",
+      "bangla": "স্ক্রিন প্রটেক্টর",
+      "english": "Screen protector",
+      "bn_transliteration": "লাযগাত শাশা",
+      "en_transliteration": "lazgat shāsha",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-06",
+      "type": "word",
+      "arabic": "كفر",
+      "bangla": "মোবাইলের কভার",
+      "english": "Phone case",
+      "bn_transliteration": "কাফার",
+      "en_transliteration": "kafar",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-07",
+      "type": "phrase",
+      "arabic": "تصلحه اليوم؟",
+      "bangla": "আজ ঠিক করতে পারবেন?",
+      "english": "Can you fix it today?",
+      "bn_transliteration": "তিসাল্লিহাহ আল-ইয়োম?",
+      "en_transliteration": "tṣallḥah al-yōm?",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-08",
+      "type": "phrase",
+      "arabic": "كم التصليح؟",
+      "bangla": "ঠিক করতে কত লাগবে?",
+      "english": "How much is the repair?",
+      "bn_transliteration": "কাম আত-তাসলীহ?",
+      "en_transliteration": "kam at-taṣlīḥ?",
+      "category_ids": [
+        "services"
+      ]
+    },
+    {
+      "id": "bl-l4-09",
+      "type": "phrase",
+      "arabic": "لا تمسح الصور",
+      "bangla": "ছবিগুলো মুছবেন না",
+      "english": "Don't delete the photos",
+      "bn_transliteration": "লা তিমসাহ আস-সুওয়ার",
+      "en_transliteration": "lā timsaḥ aṣ-ṣuwar",
+      "category_ids": [
+        "services"
+      ]
+    }
+  ],
+  "course": {
+    "id": "barber-laundry",
+    "title_bn": "নাপিত, লন্ড্রি ও দর্জি",
+    "title_en": "Barber, laundry and tailor",
+    "description_bn": "চুল-দাড়ি কাটা, কাপড় ধোয়া ও ইস্ত্রি, দর্জির কাছে মাপ ও সেলাই, আর মোবাইল মেরামত।",
+    "description_en": "Haircuts and beards, washing and ironing, measurements and repairs at the tailor, and phone repair.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "services-1",
+        "title_bn": "পাঠ ১: নাপিতের দোকানে",
+        "title_en": "Lesson 1: At the barber",
+        "category_id": "services",
+        "item_ids": [
+          "bl-l1-01",
+          "bl-l1-02",
+          "bl-l1-03",
+          "bl-l1-04",
+          "bl-l1-05",
+          "bl-l1-06",
+          "bl-l1-07",
+          "bl-l1-08",
+          "bl-l1-09",
+          "bl-l1-10",
+          "bl-l1-11"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "services-2",
+        "title_bn": "পাঠ ২: লন্ড্রিতে",
+        "title_en": "Lesson 2: At the laundry",
+        "category_id": "services",
+        "item_ids": [
+          "bl-l2-01",
+          "bl-l2-02",
+          "bl-l2-03",
+          "bl-l2-04",
+          "bl-l2-05",
+          "bl-l2-06",
+          "bl-l2-07",
+          "bl-l2-08",
+          "bl-l2-09",
+          "bl-l2-10"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "services-3",
+        "title_bn": "পাঠ ৩: দর্জির কাছে",
+        "title_en": "Lesson 3: At the tailor",
+        "category_id": "services",
+        "item_ids": [
+          "bl-l3-01",
+          "bl-l3-02",
+          "bl-l3-03",
+          "bl-l3-04",
+          "bl-l3-05",
+          "bl-l3-06",
+          "bl-l3-07",
+          "bl-l3-08",
+          "bl-l3-09",
+          "bl-l3-10",
+          "bl-l3-11"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "services-4",
+        "title_bn": "পাঠ ৪: মোবাইল মেরামত",
+        "title_en": "Lesson 4: Phone repair",
+        "category_id": "services",
+        "item_ids": [
+          "bl-l4-01",
+          "bl-l4-02",
+          "bl-l4-03",
+          "bl-l4-04",
+          "bl-l4-05",
+          "bl-l4-06",
+          "bl-l4-07",
+          "bl-l4-08",
+          "bl-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

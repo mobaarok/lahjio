@@ -1,0 +1,665 @@
+{
+  "name": "Police, lost items and problems",
+  "categories": [
+    {
+      "id": "police",
+      "name_en": "Police and lost things",
+      "name_bn": "পুলিশ ও হারানো জিনিস",
+      "order": 360
+    }
+  ],
+  "items": [
+    {
+      "id": "pl-l1-01",
+      "type": "phrase",
+      "arabic": "ضاع جوالي",
+      "bangla": "আমার মোবাইল হারিয়ে গেছে",
+      "english": "I've lost my phone",
+      "bn_transliteration": "দা জাওয়ালি",
+      "en_transliteration": "ḍāʿ jawwāli",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l1-02",
+      "type": "phrase",
+      "arabic": "ضاعت محفظتي",
+      "bangla": "আমার মানিব্যাগ হারিয়ে গেছে",
+      "english": "I've lost my wallet",
+      "bn_transliteration": "দাআত মাহফাযতি",
+      "en_transliteration": "ḍāʿat maḥfaẓti",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l1-03",
+      "type": "phrase",
+      "arabic": "ضاعت المفاتيح",
+      "bangla": "চাবি হারিয়ে গেছে",
+      "english": "The keys are lost",
+      "bn_transliteration": "দাআত আল-মাফাতীহ",
+      "en_transliteration": "ḍāʿat al-mafātīḥ",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l1-04",
+      "type": "phrase",
+      "arabic": "نسيت شنطتي في التاكسي",
+      "bangla": "ট্যাক্সিতে ব্যাগ ভুলে রেখে এসেছি",
+      "english": "I left my bag in the taxi",
+      "bn_transliteration": "নিসীত শানতাতি ফিত-তাকসি",
+      "en_transliteration": "nisīt shanṭati fit-taksi",
+      "category_ids": [
+        "police"
+      ],
+      "note_bn": "উবার-কারিমে নিলে অ্যাপ থেকে ড্রাইভারকে ফোন করতে পারেন।",
+      "note_en": "If it was an Uber or Careem, you can call the driver from the app."
+    },
+    {
+      "id": "pl-l1-05",
+      "type": "phrase",
+      "arabic": "لقيت هذا",
+      "bangla": "এটা পেয়েছি",
+      "english": "I found this",
+      "bn_transliteration": "লিগীত হাযা",
+      "en_transliteration": "ligīt hādha",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l1-06",
+      "type": "word",
+      "arabic": "المفقودات",
+      "bangla": "হারানো জিনিসের অফিস",
+      "english": "Lost property",
+      "bn_transliteration": "আল-মাফগূদাত",
+      "en_transliteration": "al-mafgūdāt",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l1-07",
+      "type": "phrase",
+      "arabic": "أحد شاف جوال أسود؟",
+      "bangla": "কেউ একটা কালো মোবাইল দেখেছেন?",
+      "english": "Has anyone seen a black phone?",
+      "bn_transliteration": "আহাদ শাফ জাওয়াল আসওয়াদ?",
+      "en_transliteration": "aḥad shāf jawwāl aswad?",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l1-08",
+      "type": "phrase",
+      "arabic": "وقف الشريحة",
+      "bangla": "সিম বন্ধ করুন",
+      "english": "Block the SIM",
+      "bn_transliteration": "ওয়াগগিফ আশ-শারীহা",
+      "en_transliteration": "waggif ash-sharīḥa",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l1-09",
+      "type": "phrase",
+      "arabic": "وقف البطاقة",
+      "bangla": "কার্ড বন্ধ করুন",
+      "english": "Block the card",
+      "bn_transliteration": "ওয়াগগিফ আল-বিতাগা",
+      "en_transliteration": "waggif al-biṭāga",
+      "category_ids": [
+        "police"
+      ],
+      "note_bn": "মানিব্যাগ হারালে আগে ব্যাংকে ফোন করে কার্ড বন্ধ করুন।",
+      "note_en": "If you lose your wallet, call the bank and block the card first."
+    },
+    {
+      "id": "pl-l2-01",
+      "type": "word",
+      "arabic": "حرامي",
+      "bangla": "চোর",
+      "english": "Thief",
+      "bn_transliteration": "হারামি",
+      "en_transliteration": "ḥarāmi",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l2-02",
+      "type": "phrase",
+      "arabic": "سرقوني",
+      "bangla": "আমার জিনিস চুরি হয়েছে",
+      "english": "I've been robbed",
+      "bn_transliteration": "সারাগূনি",
+      "en_transliteration": "saragūni",
+      "category_ids": [
+        "police"
+      ],
+      "note_bn": "পুলিশের নম্বর ৯৯৯, কিছু অঞ্চলে ৯১১।",
+      "note_en": "The police number is 999, or 911 in some regions."
+    },
+    {
+      "id": "pl-l2-03",
+      "type": "phrase",
+      "arabic": "انسرق جوالي",
+      "bangla": "আমার মোবাইল চুরি হয়েছে",
+      "english": "My phone was stolen",
+      "bn_transliteration": "ইনসারাগ জাওয়ালি",
+      "en_transliteration": "insarag jawwāli",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l2-04",
+      "type": "phrase",
+      "arabic": "كسروا الباب",
+      "bangla": "ওরা দরজা ভেঙেছে",
+      "english": "They broke the door",
+      "bn_transliteration": "কাসারু আল-বাব",
+      "en_transliteration": "kasaru l-bāb",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l2-05",
+      "type": "phrase",
+      "arabic": "متى صار؟",
+      "bangla": "কখন ঘটেছে?",
+      "english": "When did it happen?",
+      "bn_transliteration": "মাতা সার?",
+      "en_transliteration": "mata ṣār?",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l2-06",
+      "type": "phrase",
+      "arabic": "وين صار؟",
+      "bangla": "কোথায় ঘটেছে?",
+      "english": "Where did it happen?",
+      "bn_transliteration": "ওয়েন সার?",
+      "en_transliteration": "wēn ṣār?",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l2-07",
+      "type": "phrase",
+      "arabic": "شكله كيف؟",
+      "bangla": "দেখতে কেমন ছিল?",
+      "english": "What did he look like?",
+      "bn_transliteration": "শাকলাহ কেইফ?",
+      "en_transliteration": "shaklah kēf?",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l2-08",
+      "type": "phrase",
+      "arabic": "مركز الشرطة",
+      "bangla": "থানা",
+      "english": "Police station",
+      "bn_transliteration": "মারকায আশ-শুরতা",
+      "en_transliteration": "markaz ash-shurṭa",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l2-09",
+      "type": "phrase",
+      "arabic": "كلنا أمن",
+      "bangla": "কুল্লুনা আমন (পুলিশে রিপোর্টের অ্যাপ)",
+      "english": "Kollona Amn (police reporting app)",
+      "bn_transliteration": "কুল্লুনা আমন",
+      "en_transliteration": "kullunā amn",
+      "category_ids": [
+        "police"
+      ],
+      "note_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের অ্যাপ: চুরি বা অপরাধের রিপোর্ট করা যায়।",
+      "note_en": "The Interior Ministry's app for reporting theft and crime."
+    },
+    {
+      "id": "pl-l3-01",
+      "type": "phrase",
+      "arabic": "نقطة تفتيش",
+      "bangla": "চেকপোস্ট",
+      "english": "Checkpoint",
+      "bn_transliteration": "নুগতাত তাফতীশ",
+      "en_transliteration": "nugṭat taftīsh",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l3-02",
+      "type": "phrase",
+      "arabic": "الهوية لو سمحت",
+      "bangla": "আইডি দিন, প্লিজ",
+      "english": "Your ID, please",
+      "bn_transliteration": "আল-হাউইয়া লাউ সামাহত",
+      "en_transliteration": "al-hawiyya law samaḥt",
+      "category_ids": [
+        "police"
+      ],
+      "note_bn": "শান্ত থাকুন, ধীরে উত্তর দিন, ইকামা দেখান।",
+      "note_en": "Stay calm, answer slowly and show your iqama."
+    },
+    {
+      "id": "pl-l3-03",
+      "type": "phrase",
+      "arabic": "من وين جاي؟",
+      "bangla": "কোথা থেকে আসছেন?",
+      "english": "Where are you coming from?",
+      "bn_transliteration": "মিন ওয়েন জাই?",
+      "en_transliteration": "min wēn jāy?",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l3-04",
+      "type": "phrase",
+      "arabic": "رايح الشغل",
+      "bangla": "কাজে যাচ্ছি",
+      "english": "I'm going to work",
+      "bn_transliteration": "রাইহ আশ-শুগুল",
+      "en_transliteration": "rāyiḥ ash-shughul",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l3-05",
+      "type": "phrase",
+      "arabic": "راجع البيت",
+      "bangla": "বাসায় ফিরছি",
+      "english": "I'm going home",
+      "bn_transliteration": "রাজি আল-বেইত",
+      "en_transliteration": "rājiʿ al-bēt",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l3-06",
+      "type": "phrase",
+      "arabic": "افتح شنطتك",
+      "bangla": "আপনার ব্যাগ খুলুন",
+      "english": "Open your bag",
+      "bn_transliteration": "ইফতাহ শানতাতাক",
+      "en_transliteration": "iftaḥ shanṭatak",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l3-07",
+      "type": "phrase",
+      "arabic": "انزل من السيارة",
+      "bangla": "গাড়ি থেকে নামুন",
+      "english": "Get out of the car",
+      "bn_transliteration": "ইনযিল মিন আস-সাইয়ারা",
+      "en_transliteration": "inzil min as-sayyāra",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l3-08",
+      "type": "phrase",
+      "arabic": "كل شي نظامي",
+      "bangla": "সব বৈধ (কাগজ ঠিক আছে)",
+      "english": "Everything's legal",
+      "bn_transliteration": "কুল্ল শাই নিযামি",
+      "en_transliteration": "kill shay niẓāmi",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l3-09",
+      "type": "phrase",
+      "arabic": "تفضل، روح",
+      "bangla": "ঠিক আছে, যান",
+      "english": "OK, you can go",
+      "bn_transliteration": "তাফাদদাল, রূহ",
+      "en_transliteration": "tafaḍḍal, rūḥ",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l4-01",
+      "type": "phrase",
+      "arabic": "ما قصدت",
+      "bangla": "ইচ্ছা করে করিনি",
+      "english": "I didn't mean to",
+      "bn_transliteration": "মা গাসাদত",
+      "en_transliteration": "mā gaṣadt",
+      "category_ids": [
+        "police"
+      ],
+      "note_bn": "কিছু ভাঙলে লুকাবেন না — সাথে সাথে বলুন: 'আসিফ, মা গাসাদত'।",
+      "note_en": "If something breaks, don't hide it; say āsif, mā gaṣadt straight away."
+    },
+    {
+      "id": "pl-l4-02",
+      "type": "phrase",
+      "arabic": "سامحني",
+      "bangla": "মাফ করবেন",
+      "english": "Forgive me",
+      "bn_transliteration": "সামিহনি",
+      "en_transliteration": "sāmiḥni",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l4-03",
+      "type": "phrase",
+      "arabic": "ما سويت شي",
+      "bangla": "আমি কিছু করিনি",
+      "english": "I didn't do anything",
+      "bn_transliteration": "মা সাওয়েইত শাই",
+      "en_transliteration": "mā sawwēt shay",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l4-04",
+      "type": "phrase",
+      "arabic": "أحتاج مساعدة",
+      "bangla": "আমার সাহায্য দরকার",
+      "english": "I need help",
+      "bn_transliteration": "আহতাজ মুসাআদা",
+      "en_transliteration": "aḥtāj musāʿada",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l4-05",
+      "type": "phrase",
+      "arabic": "أبغى أكلم سفارتي",
+      "bangla": "আমার দূতাবাসে কথা বলতে চাই",
+      "english": "I want to speak to my embassy",
+      "bn_transliteration": "আবগা আকাল্লিম সাফারাতি",
+      "en_transliteration": "abgha akallim safārti",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l4-06",
+      "type": "word",
+      "arabic": "هوشة",
+      "bangla": "ঝগড়া / মারামারি",
+      "english": "A fight, quarrel",
+      "bn_transliteration": "হোশা",
+      "en_transliteration": "hōsha",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l4-07",
+      "type": "word",
+      "arabic": "اهدأ",
+      "bangla": "শান্ত হোন",
+      "english": "Calm down",
+      "bn_transliteration": "ইহদা",
+      "en_transliteration": "ihdaʾ",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l4-08",
+      "type": "phrase",
+      "arabic": "خلاص، صار خير",
+      "bangla": "ঠিক আছে, কোনো ক্ষতি হয়নি",
+      "english": "It's fine, no harm done",
+      "bn_transliteration": "খালাস, সার খেইর",
+      "en_transliteration": "khalāṣ, ṣār khēr",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l5-01",
+      "type": "word",
+      "arabic": "نصاب",
+      "bangla": "প্রতারক",
+      "english": "Scammer, con man",
+      "bn_transliteration": "নাসসাব",
+      "en_transliteration": "naṣṣāb",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l5-02",
+      "type": "word",
+      "arabic": "احتيال",
+      "bangla": "প্রতারণা",
+      "english": "Fraud",
+      "bn_transliteration": "ইহতিয়াল",
+      "en_transliteration": "iḥtiyāl",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l5-03",
+      "type": "phrase",
+      "arabic": "لا تعطي أحد الرمز",
+      "bangla": "কাউকে কোড দেবেন না",
+      "english": "Don't give anyone the code",
+      "bn_transliteration": "লা তা'তি আহাদ আর-রামায",
+      "en_transliteration": "lā tiʿṭi aḥad ar-ramz",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l5-04",
+      "type": "phrase",
+      "arabic": "البنك ما يتصل يطلب الرمز",
+      "bangla": "ব্যাংক কখনো ফোন করে কোড চায় না",
+      "english": "The bank never calls to ask for the code",
+      "bn_transliteration": "আল-বাঙ্ক মা ইত্তাসিল ইতলুব আর-রামায",
+      "en_transliteration": "al-bank mā yittaṣil yiṭlub ar-ramz",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l5-05",
+      "type": "phrase",
+      "arabic": "رسالة مزيفة",
+      "bangla": "ভুয়া মেসেজ",
+      "english": "Fake message",
+      "bn_transliteration": "রিসালা মুযাইয়াফা",
+      "en_transliteration": "risāla muzayyafa",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l5-06",
+      "type": "word",
+      "arabic": "رابط",
+      "bangla": "লিংক",
+      "english": "Link",
+      "bn_transliteration": "রাবিত",
+      "en_transliteration": "rābiṭ",
+      "category_ids": [
+        "police"
+      ],
+      "note_bn": "অচেনা মেসেজের লিংকে চাপ দেবেন না, যদিও লেখা থাকে 'আবশির' বা 'ব্যাংক'।",
+      "note_en": "Don't tap links in unknown messages, even if they say Absher or bank."
+    },
+    {
+      "id": "pl-l5-07",
+      "type": "phrase",
+      "arabic": "انسحبت فلوس من حسابي",
+      "bangla": "আমার অ্যাকাউন্ট থেকে টাকা কেটে গেছে",
+      "english": "Money was taken from my account",
+      "bn_transliteration": "ইনসাহাবাত ফুলূস মিন হিসাবি",
+      "en_transliteration": "insaḥabat flūs min ḥisābi",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l5-08",
+      "type": "phrase",
+      "arabic": "اتصل على البنك فورا",
+      "bangla": "সঙ্গে সঙ্গে ব্যাংকে ফোন করুন",
+      "english": "Call the bank at once",
+      "bn_transliteration": "ইত্তাসিল আলাল-বাঙ্ক ফাওরান",
+      "en_transliteration": "ittaṣil ʿala l-bank fawran",
+      "category_ids": [
+        "police"
+      ]
+    },
+    {
+      "id": "pl-l5-09",
+      "type": "phrase",
+      "arabic": "وظيفة وهمية",
+      "bangla": "ভুয়া চাকরি",
+      "english": "Fake job offer",
+      "bn_transliteration": "ওয়াযীফা ওয়াহমিইয়া",
+      "en_transliteration": "waẓīfa wahmiyya",
+      "category_ids": [
+        "police"
+      ]
+    }
+  ],
+  "course": {
+    "id": "police-lost",
+    "title_bn": "পুলিশ, হারানো জিনিস ও সমস্যা",
+    "title_en": "Police, lost items and problems",
+    "description_bn": "কিছু হারালে বা চুরি হলে কী বলবেন, চেকপোস্টে পুলিশের প্রশ্ন, মাফ চাওয়া ও সাহায্য চাওয়া, আর প্রতারণা থেকে সাবধান।",
+    "description_en": "What to say when something is lost or stolen, police questions at checkpoints, saying sorry and asking for help, and avoiding scams.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "police-1",
+        "title_bn": "পাঠ ১: জিনিস হারালে",
+        "title_en": "Lesson 1: Losing things",
+        "category_id": "police",
+        "item_ids": [
+          "pl-l1-01",
+          "pl-l1-02",
+          "pl-l1-03",
+          "pl-l1-04",
+          "pl-l1-05",
+          "pl-l1-06",
+          "pl-l1-07",
+          "pl-l1-08",
+          "pl-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "police-2",
+        "title_bn": "পাঠ ২: চুরি ও রিপোর্ট",
+        "title_en": "Lesson 2: Theft and reporting it",
+        "category_id": "police",
+        "item_ids": [
+          "pl-l2-01",
+          "pl-l2-02",
+          "pl-l2-03",
+          "pl-l2-04",
+          "pl-l2-05",
+          "pl-l2-06",
+          "pl-l2-07",
+          "pl-l2-08",
+          "pl-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "police-3",
+        "title_bn": "পাঠ ৩: চেকপোস্টে",
+        "title_en": "Lesson 3: At a checkpoint",
+        "category_id": "police",
+        "item_ids": [
+          "pl-l3-01",
+          "pl-l3-02",
+          "pl-l3-03",
+          "pl-l3-04",
+          "pl-l3-05",
+          "pl-l3-06",
+          "pl-l3-07",
+          "pl-l3-08",
+          "pl-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "police-4",
+        "title_bn": "পাঠ ৪: মাফ চাওয়া ও সাহায্য চাওয়া",
+        "title_en": "Lesson 4: Saying sorry and asking for help",
+        "category_id": "police",
+        "item_ids": [
+          "pl-l4-01",
+          "pl-l4-02",
+          "pl-l4-03",
+          "pl-l4-04",
+          "pl-l4-05",
+          "pl-l4-06",
+          "pl-l4-07",
+          "pl-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "police-5",
+        "title_bn": "পাঠ ৫: প্রতারণা থেকে সাবধান",
+        "title_en": "Lesson 5: Watch out for scams",
+        "category_id": "police",
+        "item_ids": [
+          "pl-l5-01",
+          "pl-l5-02",
+          "pl-l5-03",
+          "pl-l5-04",
+          "pl-l5-05",
+          "pl-l5-06",
+          "pl-l5-07",
+          "pl-l5-08",
+          "pl-l5-09"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}
