@@ -1,0 +1,72 @@
+# Making audio with the ElevenLabs connector
+
+A short recipe for Claude, so an audio session needs no exploring of the project.
+**Read only this file and CLAUDE.md. Don't read the app code, the content packs or `scripts/make-audio.mjs`;
+everything needed is below.**
+
+## Status (update at the end of every session)
+
+- Last updated 2026-12-10. **1,173 items still have no audio.**
+- Done: Numbers, Sentence patterns, Hospital, Housing, Ramadan, Phone calls, Family and small talk
+  (all pushed, deployed and linked on 2026-12-10).
+- **Next course: `iqama-offices` (prefix `io`)**, then the order in `scripts/audio-takes/next.mjs`.
+- Credits: Starter plan, 40,000 a month; about 31,300 left on 2026-12-10. Check with `account_get_usage`.
+- ElevenLabs flow for the takes: `qg4AHkUCP3nB01YeLwmr` (reuse it, pass it as `flow_id`).
+
+## Fixed settings
+
+- Tool: `creative_generate_speech`, `model_id: eleven_v4`, `generations_count: 1`, `flow_id` as above.
+- Male voice `KfYUTAF49N2CPU3iKuMi` (Abdulrahman) → file `<id>-m.mp3`.
+- Female voice `v7UCHHCrHj1KBa4E41gb` (Heba Mansuri) → file `<id>-f.mp3`.
+- One male and one female take per item. Never call a generation twice to retry (it charges twice).
+- Takes are about 1 credit per Arabic character, so one item costs about 10 to 40 credits.
+
+## Steps for one course
+
+All commands run from the project folder. `<course>` is the content-pack name, e.g. `iqama-offices`.
+
+1. **Copies first (free):** `node scripts/audio-takes/next.mjs 2000 --copy` copies files for items whose Arabic
+   and transliteration match an item that has audio, then prints what still needs making.
+2. **List the course:** `node scripts/audio-takes/next.mjs 2000 | grep '^io-'` (use the course prefix).
+   Each line is `id<TAB>arabic<TAB>transliteration`.
+3. **Write the prompts:** `tools/audio-takes/<course>/prompts.tsv`, one line `id<TAB>text to speak`.
+   Use the Arabic, but add vowel marks where TTS may misread it (the app text stays unchanged):
+   - `أنت` → `إنْتَ`; doubled letters get shadda (`تحب` → `تْحِبّ`, `حار` → `حارّ`, `الجو` → `الجوّ`);
+   - verbs in Gulf form: `اتصل` → `اِتَّصِل`, `يدرس` → `يِدْرِس`, `خلص` → `خِلِص`, `صوّرها` with shadda;
+   - kinship with long u: `أبوي` → `أبُوي`, `أخوي` → `أخُوي`;
+   - short single words that could be read two ways (عقد → `العَقْد`, عزاب → `عُزّاب`).
+   Make an empty `sessions.txt` in the same folder.
+4. **Make the takes:** 5 items per message = 10 `creative_generate_speech` calls in parallel.
+   After each message, append the 10 `session_id`s to `sessions.txt` (one Bash `printf`).
+5. **Download every 20 sessions:** call `creative_get_flow_run_status` with **exactly 20** session ids.
+   With 20 the result is too big and is saved to a file (fewer would print it inline and waste tokens).
+   Then: `node scripts/audio-takes/grab2.mjs tools/audio-takes/<course> "<saved file path>"`.
+   It prints `have N/M`. If a take was still being made, add its session id to the next batch of 20
+   (pad any short last batch with older, already downloaded ids; they are skipped).
+6. **Join and check:**
+   `npm run audio -- --join tools/audio-takes/<course>` then
+   `node scripts/audio-takes/check.mjs $(cut -f1 tools/audio-takes/<course>/prompts.tsv)` → must say `problems 0`.
+7. **Copies again:** `node scripts/audio-takes/next.mjs 2000 --copy` (new files may have twins elsewhere).
+8. **Commit:** `git add public/audio && git commit -m "Audio for the <Course> course"`.
+
+## Going live (only when the owner says so)
+
+1. `git push origin version2`, then `git branch -f main version2 && git push origin main`.
+2. `npm run deploy`. Wait until `https://lahjio.com/audio/<a new id>.mp3` returns 200 (a background curl loop;
+   GitHub Pages takes about a minute).
+3. In the browser pane (the owner is signed in), open `https://lahjio.com/#/admin`, reload,
+   click the button labelled "Links public/audio/<item id>.mp3 to items that have no audio yet"
+   (**Link audio files**), wait about a minute, then read the status line: "Checked N items without audio. Linked M."
+
+## Saving tokens
+
+- Don't explore the code or open content-pack JSON; `next.mjs` gives every id and text needed.
+- Keep status messages to the user short; report per course, not per batch.
+- Each item costs two generate calls whatever you do; the big saving is in step 5 (always 20 ids)
+  and in not reading files.
+
+## Known script gap (only matters for `npm run audio` with an API key)
+
+`scripts/make-audio.mjs` groups items by Arabic text, so same-Arabic, different-meaning items get no audio there:
+`ev-l2-08` أصلي (aṣalli) needs `أُصَلِّي`, `pt-l2-09` اتصل علي (ittaṣal) needs `اتَّصَلَ عَلَيَّ`,
+`at-l2-02` الصالة can copy `jn-l3-02`. With the connector recipe above, just give these their vowelled prompt.
