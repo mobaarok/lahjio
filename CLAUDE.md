@@ -28,7 +28,7 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 - **Testing setup:** local Firebase emulators with seed data and test accounts
 - **Backup and restore scripts** (`npm run backup`, `npm run restore`) for moving a whole Firebase project
 
-**Firebase project:** `lahjio` (Firestore in `nam5`), since 2026-11-09. Everything was moved from the old project `lahjio-beta` (its settings are kept in `.env.lahjio-beta`, and the old project still exists): all 979 documents and the 4 login accounts with the same user ids, so progress and admin access carried over. The one email/password account came over without its password and needs "Forgot password" once. The backup used for the move is in `backups/lahjio-beta-2026-11-09/` (not in git).
+**Firebase project:** `lahjio` (Firestore in `nam5`), since 2026-11-09. Everything was moved from the old project `lahjio-beta` (the owner deleted it in the Firebase Console on 2026-12-09; Google can restore it until about 2027-01-08, after that the local backup below is the only copy): all 979 documents and the 4 login accounts with the same user ids, so progress and admin access carried over. The one email/password account came over without its password and needs "Forgot password" once. The backup used for the move is in `backups/lahjio-beta-2026-11-09/` (not in git).
 
 **Real Firestore content** (replaced on 2026-11-04: all old courses, items and categories were deleted with Start fresh):
 
@@ -55,7 +55,6 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 
 - The one email/password learner must use "Forgot password" once
 - The old project's second admin is not an admin in `lahjio`; add their uid to `admins` if needed
-- Delete the old Firebase project `lahjio-beta` only after a few weeks of the new one working
 - Login on https://lahjio.com works and the Google sign-in branding is verified (owner confirmed 2026-11-14)
 - The Android app must use `https://lahjio.com/` in front of audio paths; `lahjio.app` no longer serves the site
 
@@ -142,7 +141,7 @@ New content is written as a JSON file in `content-packs/` (categories, items, an
 - `public/bn/blog/` and `public/en/blog/`: the blog articles, plain HTML, each in Bangla (`/bn/blog/<slug>/`) and English (`/en/blog/<slug>/`); `public/blog/` holds their shared `style.css` and `play.js`, and `/blog/` redirects to the Bangla blog. Until 2026-12-06 the blog was at `/learn/` and `/learn/en/`; `public/learn/` now only holds redirect pages for those old links (don't delete them, they're shared and indexed). The article list and topics are in `scripts/blog-articles.mjs`, which builds both index pages, the topic bar (blog pages have no app menu) and the sitemap. Phrase lists and sample conversations come from content-pack item ids (`python scripts/blog-phrases.py`), so every phrase has audio. The writing plan is `BLOG-ARTICLES-PLAN.md`. After a change: `npm run pages`.
 - `public/bn/learn/` and `public/en/learn/`: the Learn section. `/<lang>/learn/` lists the guides (from `scripts/learn-guides.mjs`), and `/<lang>/learn/how-to-learn-arabic/` is the Learning guide, built from the app's `guide.*` text by `scripts/make-guide-page.mjs`. The in-app guide page and its survey were removed on 2026-12-06: `/#/guide` now sends visitors to the static guide (`src/pages/GuideRedirect.jsx`), and `public/guide/` only holds redirects from the old `/guide/` addresses. The app's navbar has a "Learn" link to `/<lang>/learn/`; static page addresses are in `src/lib/staticPages.js`. Blog and Learn pages share one header (`scripts/static-layout.mjs`): "lahjio. | Blog" or "lahjio. | Learn", then the section's own menu, no app menu.
 - `scripts/`: emulators (`emulators.mjs`, `seed-emulators.mjs`, `seed-data.json`, `seed-learners.mjs`, `emulators.env`), `check-i18n.mjs`, `backup-firebase.mjs`, `restore-firebase.mjs`, and `content-packs/` (the Python scripts that build the course JSON files)
-- `firebase-code-note.js` (project root) is an old note with the `lahjio-beta` web config; the app reads its config from `.env`
+- The app reads its Firebase config from `.env`
 
 ## Firestore data
 
