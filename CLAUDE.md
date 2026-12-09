@@ -8,9 +8,11 @@ English, with Hindi and Urdu interfaces that show English lesson content for now
 Live site: https://lahjio.com (custom domain on GitHub Pages since 2026-11-14, before that lahjio.app; `public/CNAME` keeps it on every deploy, so never delete or change that file without the owner).
 Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-09; GitHub redirects the old name). The local folder is still called `lahjio-beta`.
 
-## Project status (last updated 2026-11-09)
+## Project status (last updated 2026-12-10)
 
-**Built and live** (`version1` = `main` as of 2026-11-09: 13 courses, the new Firebase project `lahjio`; the domain moved to lahjio.com on 2026-11-14):
+**At a glance (2026-12-10):** live at https://lahjio.com from `main` = `version2` (Bold redesign), Firebase project `lahjio`. 53 published courses, 221 lessons, 2,357 items. 1,184 items have audio files and 1,173 still need audio (being made course by course, see `AUDIO.md`). Not yet reviewed by a native speaker; no payments yet; Android app in a separate project.
+
+**Built and live:**
 
 - **Landing page:** premium design with a phone mockup, real-life phrases with audio, a try-it question, an FAQ and live content numbers
 - **Logged-in dashboard:** streak, XP, daily goal, next lesson and word of the day
@@ -39,8 +41,8 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 
 **Known gaps:**
 
-- Native speakers haven't reviewed the 773 items yet
-- Audio files exist for every item (2026-11-12): real recordings for Survival day 1 (`s7-d1-01` to `s7-d1-19`), ElevenLabs voices for the rest. Native speakers haven't checked the ElevenLabs pronunciation yet, and single letters in Read Arabic may be said by name instead of sound
+- Native speakers haven't reviewed the 2,357 items yet
+- Audio: real recordings for Survival day 1 (`s7-d1-01` to `s7-d1-19`), ElevenLabs voices for the rest. Native speakers haven't checked the ElevenLabs pronunciation yet, and single letters in Read Arabic may be said by name instead of sound
 - **Missing audio (2026-12-10): 1,173 published items have no audio file**; the app falls back to the phone's Arabic voice for them. Claude makes the audio with the ElevenLabs connector (no API key), one course at a time. **For an audio session, read only `AUDIO.md`** (recipe, status, next course, credits); don't explore the code. Helpers: `scripts/audio-takes/` (`next.mjs`, `grab2.mjs`, `check.mjs`); takes go in `tools/audio-takes/<course>/` (git-ignored).
 - Audio is entered as a path or link in the admin form. There is no upload yet (Phase 2).
 - No payments (every course is free)
@@ -63,7 +65,7 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 
 Agreed roadmap, in order. Ask the owner which step to start; they decide each session.
 
-1. **Native-speaker review:** a Saudi speaker (ideally one from Riyadh and one from Jeddah) checks the Arabic, transliterations and notes of all 773 items, starting with Survival and the slang in Understanding Saudis. Fix mistakes in `scripts/content-packs/` (to keep the local copy right) and in Admin > Items.
+1. **Native-speaker review:** a Saudi speaker (ideally one from Riyadh and one from Jeddah) checks the Arabic, transliterations and notes of all 2,357 items, starting with Survival and the slang in Understanding Saudis. Fix mistakes in `scripts/content-packs/` (to keep the local copy right) and in Admin > Items.
 2. **Phase 2, audio upload:** upload recordings from the admin item form. First check if Firebase Storage needs the paid (Blaze) plan; if the owner won't add a card, compare a free host like Cloudinary.
 3. **Lessons:** add short dialogues and sentence practice to lessons (the `dialogue` field is planned on lessons).
 4. **Phase 5, real-user test:** give the app to 10 to 20 Bangladeshi expats in Riyadh for 2 to 4 weeks. Read feedback in Admin > Feedback and usage in Admin > Analytics.
