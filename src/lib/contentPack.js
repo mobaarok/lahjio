@@ -14,6 +14,11 @@ const BATCH_SIZE = 400;
 // Arabic without vowel marks and question marks, for the duplicate check
 const arabicKey = (text) => normalizeArabic(text).replace(/[؟?]/g, "").trim();
 
+// The same word = the same Arabic AND the same Bangla meaning. The same Arabic
+// with a different meaning (الصالة = living room, or airport terminal) is a
+// separate item with its own id, pronunciation and audio.
+const wordKey = (item) => `${arabicKey(item.arabic ?? "")}|${(item.bangla ?? "").trim()}`;
+
 // Throws a readable error if the file isn't a content pack
 export function checkPack(pack) {
   if (!Array.isArray(pack?.categories) || !Array.isArray(pack?.items) || !pack?.course?.id) {
@@ -38,10 +43,10 @@ export async function planImport(pack) {
 
   const categoryIds = new Set(categories.map((c) => c.id));
   const itemIds = new Set(items.map((i) => i.id));
-  // Archived items don't count, so a new pack can bring back the same Arabic
+  // Archived items don't count, so a new pack can bring back the same word
   // with fresh wording and notes after an old course was archived
-  const idByArabic = new Map(
-    items.filter((i) => i.status !== "archived").map((i) => [arabicKey(i.arabic), i.id])
+  const idByWord = new Map(
+    items.filter((i) => i.status !== "archived").map((i) => [wordKey(i), i.id])
   );
   const lessonIds = new Set(lessons.map((l) => l.id));
 
@@ -51,7 +56,8 @@ export async function planImport(pack) {
   const useId = {};
 
   for (const item of pack.items) {
-    const existingId = itemIds.has(item.id) ? item.id : idByArabic.get(arabicKey(item.arabic));
+    // Reuse an item with the same id, or the same Arabic and meaning
+    const existingId = itemIds.has(item.id) ? item.id : idByWord.get(wordKey(item));
     if (existingId) {
       skippedItems.push({ item, existingId });
       useId[item.id] = existingId;

@@ -81,6 +81,17 @@ export default function AdminItemEdit() {
 
   const update = (field, value) => setForm((current) => ({ ...current, [field]: value }));
 
+  // Other items with the same Arabic. The same Arabic with a different meaning
+  // is allowed (its own item); the same Arabic with the same Bangla is a duplicate.
+  const sameArabic = form.arabic.trim()
+    ? allItems.filter(
+        (i) =>
+          i.id !== itemId &&
+          i.status !== "archived" &&
+          normalizeArabic(i.arabic) === normalizeArabic(form.arabic)
+      )
+    : [];
+
   function toggleCategory(id) {
     update(
       "category_ids",
@@ -97,13 +108,10 @@ export default function AdminItemEdit() {
     }
     if (form.category_ids.length === 0) return "Pick at least one category.";
 
-    const duplicate = allItems.find(
-      (i) =>
-        i.id !== itemId &&
-        i.status !== "archived" &&
-        normalizeArabic(i.arabic) === normalizeArabic(form.arabic)
-    );
-    if (duplicate) return `This Arabic already exists: "${duplicate.bangla}" (id ${duplicate.id}).`;
+    const duplicate = sameArabic.find((i) => i.bangla.trim() === form.bangla.trim());
+    if (duplicate) {
+      return `This word already exists with the same meaning (id ${duplicate.id}). Change the Bangla meaning, or use that item.`;
+    }
     return "";
   }
 
@@ -184,6 +192,23 @@ export default function AdminItemEdit() {
               <AudioButton item={{ arabic: form.arabic, audio: form.audio || null }} />
             </div>
           </Field>
+          {/* A warning only: the same Arabic with another meaning is saved as its own item */}
+          {sameArabic.length > 0 && (
+            <div className="mt-2">
+              <Alert tone="info">
+                This Arabic also exists as:{" "}
+                {sameArabic.map((i, n) => (
+                  <span key={i.id}>
+                    {n > 0 && ", "}
+                    <Link to={`/admin/items/${i.id}`} className="underline">
+                      "{i.bangla}" ({i.id})
+                    </Link>
+                  </span>
+                ))}
+                . Saving with a different Bangla meaning makes a separate item.
+              </Alert>
+            </div>
+          )}
         </div>
 
         {textField("bangla", "Bangla meaning *", { required: true })}
