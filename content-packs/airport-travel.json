@@ -1,0 +1,633 @@
+{
+  "name": "Airport and travel home",
+  "categories": [
+    {
+      "id": "travel",
+      "name_en": "Airport and travel",
+      "name_bn": "এয়ারপোর্ট ও সফর",
+      "order": 380
+    }
+  ],
+  "items": [
+    {
+      "id": "at-l1-01",
+      "type": "phrase",
+      "arabic": "حجز طيران",
+      "bangla": "বিমানের টিকিট বুকিং",
+      "english": "Flight booking",
+      "bn_transliteration": "হাজয তাইয়ারান",
+      "en_transliteration": "ḥajz ṭayarān",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l1-02",
+      "type": "phrase",
+      "arabic": "كم سعر التذكرة؟",
+      "bangla": "টিকিটের দাম কত?",
+      "english": "How much is the ticket?",
+      "bn_transliteration": "কাম সি'র আত-তাযকারা?",
+      "en_transliteration": "kam siʿr at-tadhkara?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l1-03",
+      "type": "phrase",
+      "arabic": "ذهاب وعودة",
+      "bangla": "যাওয়া-আসা (রিটার্ন টিকিট)",
+      "english": "Return ticket",
+      "bn_transliteration": "যাহাব ওয়া আওদা",
+      "en_transliteration": "dhahāb w-ʿawda",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l1-04",
+      "type": "phrase",
+      "arabic": "ذهاب بس",
+      "bangla": "শুধু যাওয়া (ওয়ান ওয়ে)",
+      "english": "One way",
+      "bn_transliteration": "যাহাব বাস",
+      "en_transliteration": "dhahāb bass",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l1-05",
+      "type": "phrase",
+      "arabic": "رحلة مباشرة",
+      "bangla": "সরাসরি ফ্লাইট",
+      "english": "Direct flight",
+      "bn_transliteration": "রিহলা মুবাশিরা",
+      "en_transliteration": "riḥla mubāshira",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l1-06",
+      "type": "word",
+      "arabic": "ترانزيت",
+      "bangla": "ট্রানজিট",
+      "english": "Transit, layover",
+      "bn_transliteration": "তারানযীত",
+      "en_transliteration": "tranzīt",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l1-07",
+      "type": "phrase",
+      "arabic": "الرحلة متى؟",
+      "bangla": "ফ্লাইট কখন?",
+      "english": "When is the flight?",
+      "bn_transliteration": "আর-রিহলা মাতা?",
+      "en_transliteration": "ar-riḥla mata?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l1-08",
+      "type": "phrase",
+      "arabic": "أبغى أغير الموعد",
+      "bangla": "তারিখ বদলাতে চাই",
+      "english": "I want to change the date",
+      "bn_transliteration": "আবগা আগাইয়ির আল-মাওইদ",
+      "en_transliteration": "abgha aghayyir al-mawʿid",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l1-09",
+      "type": "phrase",
+      "arabic": "المكتب السياحي",
+      "bangla": "ট্রাভেল এজেন্সি",
+      "english": "Travel agency",
+      "bn_transliteration": "আল-মাকতাব আস-সিয়াহি",
+      "en_transliteration": "al-maktab as-siyāḥi",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l2-01",
+      "type": "phrase",
+      "arabic": "كاونتر الخطوط",
+      "bangla": "এয়ারলাইনের কাউন্টার",
+      "english": "The airline counter",
+      "bn_transliteration": "কাউনতার আল-খুতূত",
+      "en_transliteration": "kāwntar al-khuṭūṭ",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l2-02",
+      "type": "word",
+      "arabic": "الصالة",
+      "bangla": "টার্মিনাল (এয়ারপোর্টের হল)",
+      "english": "The terminal (airport hall)",
+      "bn_transliteration": "আস-সালা",
+      "en_transliteration": "aṣ-ṣāla",
+      "category_ids": [
+        "travel"
+      ],
+      "note_bn": "রিয়াদ-জেদ্দায় কয়েকটা টার্মিনাল আছে। টিকিটে নম্বর দেখে যান। বাসায় 'সালা' মানে বসার ঘর।",
+      "note_en": "Riyadh and Jeddah airports have several terminals; check the number on your ticket. At home, ṣāla means the living room."
+    },
+    {
+      "id": "at-l2-03",
+      "type": "phrase",
+      "arabic": "وزن الشنطة",
+      "bangla": "ব্যাগের ওজন",
+      "english": "The bag's weight",
+      "bn_transliteration": "ওয়াযন আশ-শানতা",
+      "en_transliteration": "wazn ash-shanṭa",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l2-04",
+      "type": "phrase",
+      "arabic": "كم كيلو مسموح؟",
+      "bangla": "কত কেজি নেওয়া যাবে?",
+      "english": "How many kilos are allowed?",
+      "bn_transliteration": "কাম কীলো মাসমূহ?",
+      "en_transliteration": "kam kīlu masmūḥ?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l2-05",
+      "type": "phrase",
+      "arabic": "الوزن زايد",
+      "bangla": "ওজন বেশি হয়েছে",
+      "english": "It's overweight",
+      "bn_transliteration": "আল-ওয়াযন যায়িদ",
+      "en_transliteration": "al-wazn zāyid",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l2-06",
+      "type": "phrase",
+      "arabic": "ادفع الزيادة",
+      "bangla": "বাড়তি ওজনের টাকা দিন",
+      "english": "Pay for the extra weight",
+      "bn_transliteration": "ইদফা আয-যিয়াদা",
+      "en_transliteration": "idfaʿ az-ziyāda",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l2-07",
+      "type": "phrase",
+      "arabic": "شنطة يد",
+      "bangla": "হাতের ব্যাগ",
+      "english": "Hand luggage",
+      "bn_transliteration": "শানতাত ইয়াদ",
+      "en_transliteration": "shanṭat yad",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l2-08",
+      "type": "phrase",
+      "arabic": "بطاقة صعود الطائرة",
+      "bangla": "বোর্ডিং পাস",
+      "english": "Boarding pass",
+      "bn_transliteration": "বিতাগাত সুঊদ আত-তাইরা",
+      "en_transliteration": "biṭāgat ṣuʿūd aṭ-ṭāʾira",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l2-09",
+      "type": "phrase",
+      "arabic": "ممنوع في الشنطة",
+      "bangla": "বড় ব্যাগে নিষেধ",
+      "english": "Not allowed in the checked bag",
+      "bn_transliteration": "মামনূ ফিশ-শানতা",
+      "en_transliteration": "mamnūʿ fish-shanṭa",
+      "category_ids": [
+        "travel"
+      ],
+      "note_bn": "পাওয়ার ব্যাংক বড় ব্যাগে দেওয়া যায় না, হাতের ব্যাগে রাখুন।",
+      "note_en": "Power banks can't go in checked bags; keep them in your hand luggage."
+    },
+    {
+      "id": "at-l3-01",
+      "type": "word",
+      "arabic": "التفتيش",
+      "bangla": "নিরাপত্তা চেক",
+      "english": "The security check",
+      "bn_transliteration": "আত-তাফতীশ",
+      "en_transliteration": "at-taftīsh",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l3-02",
+      "type": "phrase",
+      "arabic": "طلع الجوال والحزام",
+      "bangla": "মোবাইল আর বেল্ট বের করুন",
+      "english": "Take out your phone and belt",
+      "bn_transliteration": "তাল্লি আল-জাওয়াল ওয়াল-হিযাম",
+      "en_transliteration": "ṭalliʿ al-jawwāl wal-ḥizām",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l3-03",
+      "type": "phrase",
+      "arabic": "كاونتر الجوازات",
+      "bangla": "ইমিগ্রেশন কাউন্টার",
+      "english": "Passport control",
+      "bn_transliteration": "কাউনতার আল-জাওয়াযাত",
+      "en_transliteration": "kāwntar al-jawāzāt",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l3-04",
+      "type": "phrase",
+      "arabic": "حط إصبعك هنا",
+      "bangla": "এখানে আঙুল রাখুন",
+      "english": "Put your finger here",
+      "bn_transliteration": "হুত্ত ইসবাআক হিনা",
+      "en_transliteration": "ḥuṭṭ iṣbaʿak hina",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l3-05",
+      "type": "phrase",
+      "arabic": "شيل النظارة",
+      "bangla": "চশমা খুলুন",
+      "english": "Take off your glasses",
+      "bn_transliteration": "শীল আন-নাদ্দারা",
+      "en_transliteration": "shīl an-naẓẓāra",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l3-06",
+      "type": "phrase",
+      "arabic": "ارفع راسك",
+      "bangla": "মাথা তুলুন",
+      "english": "Look up (raise your head)",
+      "bn_transliteration": "ইরফা রাসাক",
+      "en_transliteration": "irfaʿ rāsak",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l3-07",
+      "type": "phrase",
+      "arabic": "خروج وعودة ولا نهائي؟",
+      "bangla": "এক্সিট রি-এন্ট্রি না ফাইনাল এক্সিট?",
+      "english": "Re-entry or final exit?",
+      "bn_transliteration": "খুরূজ ওয়া আওদা ওয়াল্লা নিহাঈ?",
+      "en_transliteration": "khurūj w-ʿawda walla nihāʾi?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l3-08",
+      "type": "phrase",
+      "arabic": "البوابة رقم كم؟",
+      "bangla": "গেট নম্বর কত?",
+      "english": "What's the gate number?",
+      "bn_transliteration": "আল-বাওয়াবা রাগম কাম?",
+      "en_transliteration": "al-bawwāba ragm kam?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l4-01",
+      "type": "phrase",
+      "arabic": "الرحلة تأخرت",
+      "bangla": "ফ্লাইট দেরি হয়েছে",
+      "english": "The flight is delayed",
+      "bn_transliteration": "আর-রিহলা তাআখখারাত",
+      "en_transliteration": "ar-riḥla taʾakhkharat",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l4-02",
+      "type": "phrase",
+      "arabic": "الرحلة انلغت",
+      "bangla": "ফ্লাইট বাতিল হয়েছে",
+      "english": "The flight is cancelled",
+      "bn_transliteration": "আর-রিহলা ইনলাগাত",
+      "en_transliteration": "ar-riḥla inlaghat",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l4-03",
+      "type": "phrase",
+      "arabic": "فاتتني الرحلة",
+      "bangla": "ফ্লাইট মিস করেছি",
+      "english": "I missed my flight",
+      "bn_transliteration": "ফাতাতনি আর-রিহলা",
+      "en_transliteration": "fātatni r-riḥla",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l4-04",
+      "type": "phrase",
+      "arabic": "الرحلة الجاية متى؟",
+      "bangla": "পরের ফ্লাইট কখন?",
+      "english": "When is the next flight?",
+      "bn_transliteration": "আর-রিহলা আল-জায়া মাতা?",
+      "en_transliteration": "ar-riḥla al-jāya mata?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l4-05",
+      "type": "phrase",
+      "arabic": "شنطتي ما وصلت",
+      "bangla": "আমার ব্যাগ আসেনি",
+      "english": "My bag didn't arrive",
+      "bn_transliteration": "শানতাতি মা ওয়াসালাত",
+      "en_transliteration": "shanṭati mā waṣalat",
+      "category_ids": [
+        "travel"
+      ],
+      "note_bn": "এয়ারপোর্ট ছাড়ার আগেই কাউন্টারে রিপোর্ট করুন, আর রিপোর্টের নম্বর রাখুন।",
+      "note_en": "Report it at the counter before you leave the airport, and keep the report number."
+    },
+    {
+      "id": "at-l4-06",
+      "type": "phrase",
+      "arabic": "الشنطة انكسرت",
+      "bangla": "ব্যাগ ভেঙে গেছে",
+      "english": "The bag is broken",
+      "bn_transliteration": "আশ-শানতা ইনকাসারাত",
+      "en_transliteration": "ash-shanṭa inkasarat",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l4-07",
+      "type": "phrase",
+      "arabic": "وين أقدم شكوى؟",
+      "bangla": "কোথায় অভিযোগ করব?",
+      "english": "Where do I make a complaint?",
+      "bn_transliteration": "ওয়েন আগাদ্দিম শাকওয়া?",
+      "en_transliteration": "wēn agaddim shakwa?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l4-08",
+      "type": "phrase",
+      "arabic": "فيه فندق؟",
+      "bangla": "হোটেল দেবে?",
+      "english": "Is there a hotel for us?",
+      "bn_transliteration": "ফি ফুনদুগ?",
+      "en_transliteration": "fīh fundug?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l5-01",
+      "type": "word",
+      "arabic": "المضيف",
+      "bangla": "কেবিন ক্রু",
+      "english": "Flight attendant",
+      "bn_transliteration": "আল-মুদীফ",
+      "en_transliteration": "al-muḍīf",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l5-02",
+      "type": "phrase",
+      "arabic": "الكرسي رقم كم؟",
+      "bangla": "সিট নম্বর কত?",
+      "english": "What's the seat number?",
+      "bn_transliteration": "আল-কুরসি রাগম কাম?",
+      "en_transliteration": "al-kursi ragm kam?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l5-03",
+      "type": "phrase",
+      "arabic": "اربط الحزام",
+      "bangla": "সিটবেল্ট বাঁধুন",
+      "english": "Fasten your seatbelt",
+      "bn_transliteration": "ইরবুত আল-হিযাম",
+      "en_transliteration": "irbuṭ al-ḥizām",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l5-04",
+      "type": "phrase",
+      "arabic": "دجاج ولا لحم؟",
+      "bangla": "মুরগি না মাংস?",
+      "english": "Chicken or meat?",
+      "bn_transliteration": "দাজাজ ওয়াল্লা লাহাম?",
+      "en_transliteration": "dajāj walla laḥam?",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l5-05",
+      "type": "phrase",
+      "arabic": "وصلنا الحمد لله",
+      "bangla": "পৌঁছে গেছি, আলহামদুলিল্লাহ",
+      "english": "We've arrived, thank God",
+      "bn_transliteration": "ওয়াসালনা আল-হামদুলিল্লাহ",
+      "en_transliteration": "waṣalna l-ḥamdu lillāh",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l5-06",
+      "type": "phrase",
+      "arabic": "الحمد لله على السلامة",
+      "bangla": "নিরাপদে ফিরেছেন, আলহামদুলিল্লাহ",
+      "english": "Thank God you're back safely",
+      "bn_transliteration": "আলহামদুলিল্লাহ আলাস-সালামা",
+      "en_transliteration": "al-ḥamdu lillāh ʿala s-salāma",
+      "category_ids": [
+        "travel"
+      ],
+      "note_bn": "কেউ সফর বা অসুখ থেকে ফিরলে বলে। উত্তর: 'আল্লাহ ইসাল্লিমাক'।",
+      "note_en": "Said when someone is back from a trip or an illness. The reply is allāh ysallmak."
+    },
+    {
+      "id": "at-l5-07",
+      "type": "phrase",
+      "arabic": "رجعت من الإجازة",
+      "bangla": "ছুটি থেকে ফিরেছি",
+      "english": "I'm back from leave",
+      "bn_transliteration": "রিজি'ত মিন আল-ইজাযা",
+      "en_transliteration": "rijiʿt min al-ijāza",
+      "category_ids": [
+        "travel"
+      ]
+    },
+    {
+      "id": "at-l5-08",
+      "type": "phrase",
+      "arabic": "جبت لك هدية",
+      "bangla": "তোমার জন্য উপহার এনেছি",
+      "english": "I brought you a gift",
+      "bn_transliteration": "জিবত লাক হাদিইয়া",
+      "en_transliteration": "jibt lak hadiyya",
+      "category_ids": [
+        "travel"
+      ]
+    }
+  ],
+  "course": {
+    "id": "airport-travel",
+    "title_bn": "এয়ারপোর্ট ও দেশে যাওয়া",
+    "title_en": "Airport and travel home",
+    "description_bn": "টিকিট কাটা, চেক-ইন ও ব্যাগের ওজন, নিরাপত্তা ও ইমিগ্রেশন, ফ্লাইট দেরি বা ব্যাগ হারানো, আর বিমানে ও ফিরে আসা।",
+    "description_en": "Booking a ticket, check-in and bag weight, security and passport control, delays and lost bags, and on the plane and coming back.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "travel-1",
+        "title_bn": "পাঠ ১: টিকিট কাটা",
+        "title_en": "Lesson 1: Booking a ticket",
+        "category_id": "travel",
+        "item_ids": [
+          "at-l1-01",
+          "at-l1-02",
+          "at-l1-03",
+          "at-l1-04",
+          "at-l1-05",
+          "at-l1-06",
+          "at-l1-07",
+          "at-l1-08",
+          "at-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "travel-2",
+        "title_bn": "পাঠ ২: চেক-ইন ও ব্যাগ",
+        "title_en": "Lesson 2: Check-in and luggage",
+        "category_id": "travel",
+        "item_ids": [
+          "at-l2-01",
+          "at-l2-02",
+          "at-l2-03",
+          "at-l2-04",
+          "at-l2-05",
+          "at-l2-06",
+          "at-l2-07",
+          "at-l2-08",
+          "at-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "travel-3",
+        "title_bn": "পাঠ ৩: নিরাপত্তা ও ইমিগ্রেশন",
+        "title_en": "Lesson 3: Security and passport control",
+        "category_id": "travel",
+        "item_ids": [
+          "at-l3-01",
+          "at-l3-02",
+          "at-l3-03",
+          "at-l3-04",
+          "at-l3-05",
+          "at-l3-06",
+          "at-l3-07",
+          "at-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "travel-4",
+        "title_bn": "পাঠ ৪: দেরি ও সমস্যা",
+        "title_en": "Lesson 4: Delays and problems",
+        "category_id": "travel",
+        "item_ids": [
+          "at-l4-01",
+          "at-l4-02",
+          "at-l4-03",
+          "at-l4-04",
+          "at-l4-05",
+          "at-l4-06",
+          "at-l4-07",
+          "at-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "travel-5",
+        "title_bn": "পাঠ ৫: বিমানে ও ফিরে আসা",
+        "title_en": "Lesson 5: On the plane and coming back",
+        "category_id": "travel",
+        "item_ids": [
+          "at-l5-01",
+          "at-l5-02",
+          "at-l5-03",
+          "at-l5-04",
+          "at-l5-05",
+          "at-l5-06",
+          "at-l5-07",
+          "at-l5-08"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

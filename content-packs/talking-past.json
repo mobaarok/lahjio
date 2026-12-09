@@ -1,0 +1,669 @@
+{
+  "name": "Talking about the past",
+  "categories": [
+    {
+      "id": "past",
+      "name_en": "Talking about the past",
+      "name_bn": "অতীতের কথা",
+      "order": 252
+    }
+  ],
+  "items": [
+    {
+      "id": "pt-l1-01",
+      "type": "word",
+      "arabic": "رحت",
+      "bangla": "আমি গিয়েছিলাম",
+      "english": "I went",
+      "bn_transliteration": "রুহত",
+      "en_transliteration": "ruḥt",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "অতীতে 'আমি'-র শেষে -ত: রুহত, জীত, আকালত।",
+      "note_en": "In the past, \"I\" ends in -t: ruḥt, jīt, akalt."
+    },
+    {
+      "id": "pt-l1-02",
+      "type": "word",
+      "arabic": "جيت",
+      "bangla": "আমি এসেছিলাম",
+      "english": "I came",
+      "bn_transliteration": "জীত",
+      "en_transliteration": "jīt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l1-03",
+      "type": "word",
+      "arabic": "أكلت",
+      "bangla": "আমি খেয়েছি",
+      "english": "I ate",
+      "bn_transliteration": "আকালত",
+      "en_transliteration": "akalt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l1-04",
+      "type": "word",
+      "arabic": "شربت",
+      "bangla": "আমি পান করেছি",
+      "english": "I drank",
+      "bn_transliteration": "শিরিবত",
+      "en_transliteration": "shiribt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l1-05",
+      "type": "word",
+      "arabic": "نمت",
+      "bangla": "আমি ঘুমিয়েছিলাম",
+      "english": "I slept",
+      "bn_transliteration": "নিমত",
+      "en_transliteration": "nimt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l1-06",
+      "type": "word",
+      "arabic": "شفت",
+      "bangla": "আমি দেখেছি",
+      "english": "I saw",
+      "bn_transliteration": "শিফত",
+      "en_transliteration": "shift",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l1-07",
+      "type": "word",
+      "arabic": "سويت",
+      "bangla": "আমি করেছি",
+      "english": "I did",
+      "bn_transliteration": "সাওয়েইত",
+      "en_transliteration": "sawwēt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l1-08",
+      "type": "word",
+      "arabic": "قلت",
+      "bangla": "আমি বলেছি",
+      "english": "I said",
+      "bn_transliteration": "গিলত",
+      "en_transliteration": "gilt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l1-09",
+      "type": "phrase",
+      "arabic": "خلصت الشغل",
+      "bangla": "কাজ শেষ করেছি",
+      "english": "I finished the work",
+      "bn_transliteration": "খালাসত আশ-শুগুল",
+      "en_transliteration": "khalaṣt ash-shughul",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l2-01",
+      "type": "phrase",
+      "arabic": "وين رحت أمس؟",
+      "bangla": "কাল কোথায় গিয়েছিলে?",
+      "english": "Where did you go yesterday?",
+      "bn_transliteration": "ওয়েন রুহত আমস?",
+      "en_transliteration": "wēn ruḥt ams?",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "'তুমি'-র অতীত লেখায় 'আমি'-র মতোই (রুহত); প্রশ্নের সুরে বোঝা যায়।",
+      "note_en": "\"You went\" is written like \"I went\" (ruḥt); the question tells you which."
+    },
+    {
+      "id": "pt-l2-02",
+      "type": "phrase",
+      "arabic": "أكلت شي؟",
+      "bangla": "কিছু খেয়েছ?",
+      "english": "Have you eaten anything?",
+      "bn_transliteration": "আকালত শাই?",
+      "en_transliteration": "akalt shay?",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l2-03",
+      "type": "word",
+      "arabic": "راح",
+      "bangla": "সে গেছে",
+      "english": "He went",
+      "bn_transliteration": "রাহ",
+      "en_transliteration": "rāḥ",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l2-04",
+      "type": "word",
+      "arabic": "راحت",
+      "bangla": "সে (মেয়ে) গেছে",
+      "english": "She went",
+      "bn_transliteration": "রাহাত",
+      "en_transliteration": "rāḥat",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "মেয়ের জন্য শেষে -আত: রাহাত, গালাত।",
+      "note_en": "For \"she\", add -at: rāḥat, gālat."
+    },
+    {
+      "id": "pt-l2-05",
+      "type": "word",
+      "arabic": "جا",
+      "bangla": "সে এসেছে",
+      "english": "He came",
+      "bn_transliteration": "জা",
+      "en_transliteration": "ja",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l2-06",
+      "type": "word",
+      "arabic": "قال",
+      "bangla": "সে বলেছে",
+      "english": "He said",
+      "bn_transliteration": "গাল",
+      "en_transliteration": "gāl",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l2-07",
+      "type": "word",
+      "arabic": "قالت",
+      "bangla": "সে (মেয়ে) বলেছে",
+      "english": "She said",
+      "bn_transliteration": "গালাত",
+      "en_transliteration": "gālat",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l2-08",
+      "type": "phrase",
+      "arabic": "قال لي المدير",
+      "bangla": "ম্যানেজার আমাকে বলেছেন",
+      "english": "The manager told me",
+      "bn_transliteration": "গাল লি আল-মুদীর",
+      "en_transliteration": "gāl li l-mudīr",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l2-09",
+      "type": "phrase",
+      "arabic": "اتصل علي",
+      "bangla": "সে আমাকে ফোন করেছিল",
+      "english": "He called me",
+      "bn_transliteration": "ইত্তাসাল আলাইয়া",
+      "en_transliteration": "ittaṣal ʿalayy",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "একই বানানে 'ইত্তাসিল আলাইয়া' মানে 'আমাকে ফোন করো'। অতীতে 'ইত্তাসাল'।",
+      "note_en": "The same spelling read ittaṣil ʿalayy means \"call me!\". The past is ittaṣal."
+    },
+    {
+      "id": "pt-l2-10",
+      "type": "phrase",
+      "arabic": "ما جا",
+      "bangla": "সে আসেনি",
+      "english": "He didn't come",
+      "bn_transliteration": "মা জা",
+      "en_transliteration": "mā ja",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l3-01",
+      "type": "word",
+      "arabic": "رحنا",
+      "bangla": "আমরা গিয়েছিলাম",
+      "english": "We went",
+      "bn_transliteration": "রুহনা",
+      "en_transliteration": "ruḥna",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "'আমরা'-র শেষে -না: রুহনা, আকালনা।",
+      "note_en": "\"We\" ends in -na: ruḥna, akalna."
+    },
+    {
+      "id": "pt-l3-02",
+      "type": "word",
+      "arabic": "أكلنا",
+      "bangla": "আমরা খেয়েছি",
+      "english": "We ate",
+      "bn_transliteration": "আকালনা",
+      "en_transliteration": "akalna",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l3-03",
+      "type": "word",
+      "arabic": "اشتغلنا",
+      "bangla": "আমরা কাজ করেছি",
+      "english": "We worked",
+      "bn_transliteration": "ইশতাগালনা",
+      "en_transliteration": "ishtaghalna",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l3-04",
+      "type": "word",
+      "arabic": "راحوا",
+      "bangla": "তারা গেছে",
+      "english": "They went",
+      "bn_transliteration": "রাহু",
+      "en_transliteration": "rāḥu",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "'তারা'-র শেষে -উ: রাহু, গালু।",
+      "note_en": "\"They\" ends in -u: rāḥu, gālu."
+    },
+    {
+      "id": "pt-l3-05",
+      "type": "word",
+      "arabic": "جوا",
+      "bangla": "তারা এসেছে",
+      "english": "They came",
+      "bn_transliteration": "জাউ",
+      "en_transliteration": "jaw",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l3-06",
+      "type": "word",
+      "arabic": "قالوا",
+      "bangla": "তারা বলেছে",
+      "english": "They said",
+      "bn_transliteration": "গালু",
+      "en_transliteration": "gālu",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l3-07",
+      "type": "word",
+      "arabic": "وصلوا",
+      "bangla": "তারা পৌঁছেছে",
+      "english": "They arrived",
+      "bn_transliteration": "ওয়াসালু",
+      "en_transliteration": "waṣalu",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l3-08",
+      "type": "phrase",
+      "arabic": "اشتغلنا ثمان ساعات",
+      "bangla": "আমরা আট ঘণ্টা কাজ করেছি",
+      "english": "We worked eight hours",
+      "bn_transliteration": "ইশতাগালনা সামান সাআত",
+      "en_transliteration": "ishtaghalna thamān sāʿāt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l4-01",
+      "type": "phrase",
+      "arabic": "قبل شوي",
+      "bangla": "একটু আগে",
+      "english": "A little while ago",
+      "bn_transliteration": "গাবল শুওয়াই",
+      "en_transliteration": "gabl shway",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l4-02",
+      "type": "phrase",
+      "arabic": "قبل يومين",
+      "bangla": "দুই দিন আগে",
+      "english": "Two days ago",
+      "bn_transliteration": "গাবল ইয়োমেইন",
+      "en_transliteration": "gabl yōmēn",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l4-03",
+      "type": "phrase",
+      "arabic": "الأسبوع اللي فات",
+      "bangla": "গত সপ্তাহ",
+      "english": "Last week",
+      "bn_transliteration": "আল-উসবূ ইল্লি ফাত",
+      "en_transliteration": "al-usbūʿ illi fāt",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "'আল-জাই' = আগামী, 'ইল্লি ফাত' = যেটা গেছে। মাস ও বছরেও একই।",
+      "note_en": "al-jāy = next, illi fāt = the one that passed. Same for months and years."
+    },
+    {
+      "id": "pt-l4-04",
+      "type": "phrase",
+      "arabic": "السنة اللي فاتت",
+      "bangla": "গত বছর",
+      "english": "Last year",
+      "bn_transliteration": "আস-সানা ইল্লি ফাতাত",
+      "en_transliteration": "as-sana illi fātat",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l4-05",
+      "type": "phrase",
+      "arabic": "من زمان",
+      "bangla": "অনেক আগে / অনেক দিন ধরে",
+      "english": "A long time ago, for ages",
+      "bn_transliteration": "মিন যামান",
+      "en_transliteration": "min zamān",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l4-06",
+      "type": "phrase",
+      "arabic": "أول مرة",
+      "bangla": "প্রথমবার",
+      "english": "The first time",
+      "bn_transliteration": "আওয়াল মাররা",
+      "en_transliteration": "awwal marra",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l4-07",
+      "type": "word",
+      "arabic": "كنت",
+      "bangla": "আমি ছিলাম",
+      "english": "I was",
+      "bn_transliteration": "কুনত",
+      "en_transliteration": "kunt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l4-08",
+      "type": "word",
+      "arabic": "كان",
+      "bangla": "সে ছিল / ছিল",
+      "english": "He was, it was",
+      "bn_transliteration": "কান",
+      "en_transliteration": "kān",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l4-09",
+      "type": "phrase",
+      "arabic": "لما كنت في بنغلاديش",
+      "bangla": "যখন বাংলাদেশে ছিলাম",
+      "english": "When I was in Bangladesh",
+      "bn_transliteration": "লাম্মা কুনত ফি বাংলাদেশ",
+      "en_transliteration": "lamma kunt fi banglādēsh",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l5-01",
+      "type": "phrase",
+      "arabic": "ما رحت",
+      "bangla": "আমি যাইনি",
+      "english": "I didn't go",
+      "bn_transliteration": "মা রুহত",
+      "en_transliteration": "mā ruḥt",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "অতীতে 'না' বলতে সামনে 'মা' বসান।",
+      "note_en": "To say \"didn't\", put mā in front."
+    },
+    {
+      "id": "pt-l5-02",
+      "type": "phrase",
+      "arabic": "ما أكلت",
+      "bangla": "আমি খাইনি",
+      "english": "I didn't eat",
+      "bn_transliteration": "মা আকালত",
+      "en_transliteration": "mā akalt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l5-03",
+      "type": "phrase",
+      "arabic": "ما شفته",
+      "bangla": "আমি ওটা দেখিনি",
+      "english": "I didn't see it",
+      "bn_transliteration": "মা শিফতাহ",
+      "en_transliteration": "mā shiftah",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l5-04",
+      "type": "phrase",
+      "arabic": "ما قلت شي",
+      "bangla": "আমি কিছু বলিনি",
+      "english": "I didn't say anything",
+      "bn_transliteration": "মা গিলত শাই",
+      "en_transliteration": "mā gilt shay",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l5-05",
+      "type": "phrase",
+      "arabic": "متى وصلت؟",
+      "bangla": "কখন পৌঁছেছ?",
+      "english": "When did you arrive?",
+      "bn_transliteration": "মাতা ওয়াসালত?",
+      "en_transliteration": "mata waṣalt?",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l5-06",
+      "type": "phrase",
+      "arabic": "مين قال لك؟",
+      "bangla": "কে বলেছে তোমাকে?",
+      "english": "Who told you?",
+      "bn_transliteration": "মীন গাল লাক?",
+      "en_transliteration": "mīn gāl lak?",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l5-07",
+      "type": "phrase",
+      "arabic": "خلصت ولا لا؟",
+      "bangla": "শেষ করেছ কি না?",
+      "english": "Have you finished or not?",
+      "bn_transliteration": "খালাসত ওয়াল্লা লা?",
+      "en_transliteration": "khalaṣt walla lā?",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l5-08",
+      "type": "phrase",
+      "arabic": "توني جيت",
+      "bangla": "এইমাত্র এসেছি",
+      "english": "I've just arrived",
+      "bn_transliteration": "তাওয়নি জীত",
+      "en_transliteration": "tawwni jīt",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "'তাওয়নি' মানে 'এইমাত্র আমি': তাওয়নি আকালত = এইমাত্র খেলাম।",
+      "note_en": "tawwni means \"I've just\": tawwni akalt = I've just eaten."
+    }
+  ],
+  "course": {
+    "id": "talking-past",
+    "title_bn": "অতীতের কথা",
+    "title_en": "Talking about the past",
+    "description_bn": "কী করেছি, কোথায় গিয়েছিলাম, কে কী বলেছে — আমি, তুমি, সে, আমরা, তারা — আর গতকাল, গত সপ্তাহে, অনেক আগে।",
+    "description_en": "What I did, where I went, who said what: for I, you, he, she, we and they, with yesterday, last week and long ago.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "past-1",
+        "title_bn": "পাঠ ১: আমি করেছি",
+        "title_en": "Lesson 1: I did",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l1-01",
+          "pt-l1-02",
+          "pt-l1-03",
+          "pt-l1-04",
+          "pt-l1-05",
+          "pt-l1-06",
+          "pt-l1-07",
+          "pt-l1-08",
+          "pt-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "past-2",
+        "title_bn": "পাঠ ২: তুমি, সে করেছে",
+        "title_en": "Lesson 2: You did, he did, she did",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l2-01",
+          "pt-l2-02",
+          "pt-l2-03",
+          "pt-l2-04",
+          "pt-l2-05",
+          "pt-l2-06",
+          "pt-l2-07",
+          "pt-l2-08",
+          "pt-l2-09",
+          "pt-l2-10"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "past-3",
+        "title_bn": "পাঠ ৩: আমরা ও তারা করেছে",
+        "title_en": "Lesson 3: We did, they did",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l3-01",
+          "pt-l3-02",
+          "pt-l3-03",
+          "pt-l3-04",
+          "pt-l3-05",
+          "pt-l3-06",
+          "pt-l3-07",
+          "pt-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "past-4",
+        "title_bn": "পাঠ ৪: অতীতের সময়",
+        "title_en": "Lesson 4: Past time words",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l4-01",
+          "pt-l4-02",
+          "pt-l4-03",
+          "pt-l4-04",
+          "pt-l4-05",
+          "pt-l4-06",
+          "pt-l4-07",
+          "pt-l4-08",
+          "pt-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "past-5",
+        "title_bn": "পাঠ ৫: করিনি ও প্রশ্ন",
+        "title_en": "Lesson 5: Didn't, and questions",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l5-01",
+          "pt-l5-02",
+          "pt-l5-03",
+          "pt-l5-04",
+          "pt-l5-05",
+          "pt-l5-06",
+          "pt-l5-07",
+          "pt-l5-08"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,589 @@
+{
+  "name": "Life events",
+  "categories": [
+    {
+      "id": "occasions",
+      "name_en": "Life events",
+      "name_bn": "সুখ-দুঃখের অনুষ্ঠান",
+      "order": 390
+    }
+  ],
+  "items": [
+    {
+      "id": "le-l1-01",
+      "type": "word",
+      "arabic": "عرس",
+      "bangla": "বিয়ের অনুষ্ঠান",
+      "english": "Wedding",
+      "bn_transliteration": "আরস",
+      "en_transliteration": "ʿirs",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l1-02",
+      "type": "word",
+      "arabic": "خطوبة",
+      "bangla": "বাগদান",
+      "english": "Engagement",
+      "bn_transliteration": "খুতূবা",
+      "en_transliteration": "khuṭūba",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l1-03",
+      "type": "phrase",
+      "arabic": "تزوجت",
+      "bangla": "আমি বিয়ে করেছি",
+      "english": "I got married",
+      "bn_transliteration": "তাযাওয়াজত",
+      "en_transliteration": "tzawwajt",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l1-04",
+      "type": "phrase",
+      "arabic": "ألف مبروك",
+      "bangla": "অনেক অভিনন্দন",
+      "english": "Many congratulations",
+      "bn_transliteration": "আলফ মাবরূক",
+      "en_transliteration": "alf mabrūk",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l1-05",
+      "type": "phrase",
+      "arabic": "الله يبارك فيك",
+      "bangla": "আল্লাহ আপনাকেও বরকত দিন (উত্তর)",
+      "english": "God bless you too (the reply)",
+      "bn_transliteration": "আল্লাহ ইবারিক ফীক",
+      "en_transliteration": "allāh ybārik fīk",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l1-06",
+      "type": "phrase",
+      "arabic": "بالرفاه والبنين",
+      "bangla": "সুখী সংসার ও সন্তান কামনা",
+      "english": "Wishing you happiness and children",
+      "bn_transliteration": "বির-রিফা ওয়াল-বানীন",
+      "en_transliteration": "bir-rifāʾ wal-banīn",
+      "category_ids": [
+        "occasions"
+      ],
+      "note_bn": "বিয়েতে প্রচলিত শুভেচ্ছা।",
+      "note_en": "The traditional wedding wish."
+    },
+    {
+      "id": "le-l1-07",
+      "type": "phrase",
+      "arabic": "الله يتمم على خير",
+      "bangla": "আল্লাহ ভালোভাবে সম্পন্ন করুন",
+      "english": "May God bring it to a happy end",
+      "bn_transliteration": "আল্লাহ ইতাম্মিম আলা খেইর",
+      "en_transliteration": "allāh ytammim ʿala khēr",
+      "category_ids": [
+        "occasions"
+      ],
+      "note_bn": "বাগদান বা বিয়ের খবর শুনলে বলা হয়।",
+      "note_en": "Said when you hear about an engagement or a coming wedding."
+    },
+    {
+      "id": "le-l1-08",
+      "type": "word",
+      "arabic": "عزيمة",
+      "bangla": "দাওয়াত",
+      "english": "An invitation (to a meal)",
+      "bn_transliteration": "আযীমা",
+      "en_transliteration": "ʿazīma",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l1-09",
+      "type": "word",
+      "arabic": "معزوم",
+      "bangla": "দাওয়াত পাওয়া",
+      "english": "Invited",
+      "bn_transliteration": "মা'যূম",
+      "en_transliteration": "maʿzūm",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l2-01",
+      "type": "phrase",
+      "arabic": "جاني ولد",
+      "bangla": "আমার ছেলে হয়েছে",
+      "english": "I've had a baby boy",
+      "bn_transliteration": "জানি ওয়ালাদ",
+      "en_transliteration": "jāni walad",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l2-02",
+      "type": "phrase",
+      "arabic": "جاتني بنت",
+      "bangla": "আমার মেয়ে হয়েছে",
+      "english": "I've had a baby girl",
+      "bn_transliteration": "জাতনি বিনত",
+      "en_transliteration": "jātni bint",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l2-03",
+      "type": "phrase",
+      "arabic": "يتربى في عزك",
+      "bangla": "আপনার ছায়ায় বড় হোক",
+      "english": "May he grow up in your care",
+      "bn_transliteration": "ইতরাব্বা ফি ইযযাক",
+      "en_transliteration": "yitrabba fi ʿizzak",
+      "category_ids": [
+        "occasions"
+      ],
+      "note_bn": "নতুন বাচ্চার জন্য সৌদিদের প্রচলিত শুভেচ্ছা।",
+      "note_en": "The usual Saudi wish for a new baby."
+    },
+    {
+      "id": "le-l2-04",
+      "type": "phrase",
+      "arabic": "الله يجعله من الصالحين",
+      "bangla": "আল্লাহ তাকে নেককার বানান",
+      "english": "May God make him righteous",
+      "bn_transliteration": "আল্লাহ ইজআলাহ মিনাস-সালিহীন",
+      "en_transliteration": "allāh yijʿalah min aṣ-ṣāliḥīn",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l2-05",
+      "type": "phrase",
+      "arabic": "إيش سميته؟",
+      "bangla": "কী নাম রেখেছেন?",
+      "english": "What did you name him?",
+      "bn_transliteration": "এশ সাম্মেইতাহ?",
+      "en_transliteration": "ēsh sammētah?",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l2-06",
+      "type": "phrase",
+      "arabic": "ما شاء الله تبارك الله",
+      "bangla": "মাশাআল্লাহ তাবারাকাল্লাহ",
+      "english": "God has willed it, blessed be God",
+      "bn_transliteration": "মাশাআল্লাহ তাবারাকাল্লাহ",
+      "en_transliteration": "māshāʾallāh tabārak allāh",
+      "category_ids": [
+        "occasions"
+      ],
+      "note_bn": "বাচ্চার প্রশংসা করলে আগে এটা বলুন, যাতে নজর না লাগে।",
+      "note_en": "Say it whenever you praise a baby, against the evil eye."
+    },
+    {
+      "id": "le-l2-07",
+      "type": "word",
+      "arabic": "عقيقة",
+      "bangla": "আকিকা",
+      "english": "Aqiqah (feast for a newborn)",
+      "bn_transliteration": "আগীগা",
+      "en_transliteration": "ʿagīga",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l3-01",
+      "type": "phrase",
+      "arabic": "ما تشوف شر",
+      "bangla": "কোনো খারাপ না দেখো (সুস্থতা কামনা)",
+      "english": "May you see no harm",
+      "bn_transliteration": "মা তিশূফ শার্র",
+      "en_transliteration": "mā tshūf sharr",
+      "category_ids": [
+        "occasions"
+      ],
+      "note_bn": "অসুস্থ মানুষকে বলা হয়।",
+      "note_en": "Said to someone who's ill."
+    },
+    {
+      "id": "le-l3-02",
+      "type": "phrase",
+      "arabic": "الله يشفيك",
+      "bangla": "আল্লাহ আপনাকে সুস্থ করুন",
+      "english": "May God heal you",
+      "bn_transliteration": "আল্লাহ ইশফীক",
+      "en_transliteration": "allāh yishfīk",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l3-03",
+      "type": "phrase",
+      "arabic": "طهور إن شاء الله",
+      "bangla": "ইনশাআল্লাহ এ অসুখ গুনাহ মাফের কারণ হোক",
+      "english": "May it purify you, God willing",
+      "bn_transliteration": "তাহূর ইনশাআল্লাহ",
+      "en_transliteration": "ṭahūr inshāʾallāh",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l3-04",
+      "type": "phrase",
+      "arabic": "أزورك في المستشفى",
+      "bangla": "হাসপাতালে দেখতে আসব",
+      "english": "I'll visit you in hospital",
+      "bn_transliteration": "আযূরাক ফিল-মুসতাশফা",
+      "en_transliteration": "azūrak fil-mustashfa",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l3-05",
+      "type": "phrase",
+      "arabic": "إيش تحتاج؟",
+      "bangla": "কী লাগবে?",
+      "english": "What do you need?",
+      "bn_transliteration": "এশ তিহতাজ?",
+      "en_transliteration": "ēsh tiḥtāj?",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l3-06",
+      "type": "phrase",
+      "arabic": "لا تشيل هم",
+      "bangla": "চিন্তা কোরো না",
+      "english": "Don't worry",
+      "bn_transliteration": "লা তিশীল হাম্ম",
+      "en_transliteration": "lā tshīl hamm",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l4-01",
+      "type": "phrase",
+      "arabic": "عظم الله أجرك",
+      "bangla": "আল্লাহ আপনার প্রতিদান বাড়িয়ে দিন (সমবেদনা)",
+      "english": "May God increase your reward",
+      "bn_transliteration": "আযযাম আল্লাহ আজরাক",
+      "en_transliteration": "ʿaẓẓam allāh ajrak",
+      "category_ids": [
+        "occasions"
+      ],
+      "note_bn": "সৌদিতে শোক জানানোর প্রচলিত কথা। উত্তর: 'শাকার আল্লাহ সা'ইয়াক'।",
+      "note_en": "The usual Saudi condolence. Reply: shakar allāh saʿyak."
+    },
+    {
+      "id": "le-l4-02",
+      "type": "phrase",
+      "arabic": "شكر الله سعيك",
+      "bangla": "আল্লাহ আপনার চেষ্টা কবুল করুন (উত্তর)",
+      "english": "May God thank your effort (the reply)",
+      "bn_transliteration": "শাকার আল্লাহ সা'ইয়াক",
+      "en_transliteration": "shakar allāh saʿyak",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l4-03",
+      "type": "phrase",
+      "arabic": "أحسن الله عزاكم",
+      "bangla": "আল্লাহ আপনাদের সান্ত্বনা দিন",
+      "english": "May God give you comfort",
+      "bn_transliteration": "আহসান আল্লাহ আযাকুম",
+      "en_transliteration": "aḥsan allāh ʿazākum",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l4-04",
+      "type": "phrase",
+      "arabic": "إنا لله وإنا إليه راجعون",
+      "bangla": "ইন্না লিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন",
+      "english": "We belong to God and to Him we return",
+      "bn_transliteration": "ইন্না লিল্লাহি ওয়া ইন্না ইলাইহি রাজিঊন",
+      "en_transliteration": "innā lillāhi wa innā ilayhi rājiʿūn",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l4-05",
+      "type": "phrase",
+      "arabic": "الله يرحمه",
+      "bangla": "আল্লাহ তাকে রহম করুন",
+      "english": "May God have mercy on him",
+      "bn_transliteration": "আল্লাহ ইরহামাহ",
+      "en_transliteration": "allāh yarḥamah",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l4-06",
+      "type": "phrase",
+      "arabic": "الله يرحمها",
+      "bangla": "আল্লাহ তাকে (মহিলা) রহম করুন",
+      "english": "May God have mercy on her",
+      "bn_transliteration": "আল্লাহ ইরহামহা",
+      "en_transliteration": "allāh yarḥamha",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l4-07",
+      "type": "phrase",
+      "arabic": "توفى أبوي",
+      "bangla": "আমার বাবা মারা গেছেন",
+      "english": "My father has passed away",
+      "bn_transliteration": "তুওয়াফফা আবূই",
+      "en_transliteration": "tuwaffa abūy",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l4-08",
+      "type": "word",
+      "arabic": "العزا",
+      "bangla": "শোকের বৈঠক (আযা)",
+      "english": "The condolence gathering",
+      "bn_transliteration": "আল-আযা",
+      "en_transliteration": "al-ʿaza",
+      "category_ids": [
+        "occasions"
+      ],
+      "note_bn": "সাধারণত তিন দিন পরিবারের বাসায় হয়। অল্প সময় বসে চলে আসুন।",
+      "note_en": "Usually three days at the family's home. Visit briefly."
+    },
+    {
+      "id": "le-l4-09",
+      "type": "phrase",
+      "arabic": "الصلاة عليه بعد العصر",
+      "bangla": "আসরের পর জানাযা",
+      "english": "The funeral prayer is after Asr",
+      "bn_transliteration": "আস-সালা আলেইহ বা'দ আল-আসর",
+      "en_transliteration": "aṣ-ṣalāh ʿalēh baʿd al-ʿaṣr",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l5-01",
+      "type": "word",
+      "arabic": "بشرني",
+      "bangla": "সুখবর দাও (কী খবর?)",
+      "english": "Give me good news (what's new?)",
+      "bn_transliteration": "বাশশিরনি",
+      "en_transliteration": "bashshirni",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l5-02",
+      "type": "phrase",
+      "arabic": "عندي خبر حلو",
+      "bangla": "একটা ভালো খবর আছে",
+      "english": "I have good news",
+      "bn_transliteration": "ইনদি খাবার হিলু",
+      "en_transliteration": "ʿindi khabar ḥilw",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l5-03",
+      "type": "phrase",
+      "arabic": "لقيت شغل جديد",
+      "bangla": "নতুন কাজ পেয়েছি",
+      "english": "I've found a new job",
+      "bn_transliteration": "লিগীত শুগল জাদীদ",
+      "en_transliteration": "ligīt shughl jadīd",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l5-04",
+      "type": "phrase",
+      "arabic": "عقبال عندك",
+      "bangla": "তোমারও হোক",
+      "english": "May it happen to you too",
+      "bn_transliteration": "উগবাল ইনদাক",
+      "en_transliteration": "ʿugbāl ʿindak",
+      "category_ids": [
+        "occasions"
+      ],
+      "note_bn": "সুখবরে কেউ অভিনন্দন জানালে বা কারো জন্য একই সুখ কামনায় বলা হয়।",
+      "note_en": "Said back when someone congratulates you, or to wish them the same luck."
+    },
+    {
+      "id": "le-l5-05",
+      "type": "phrase",
+      "arabic": "الله يرزقك",
+      "bangla": "আল্লাহ তোমাকে রিযিক দিন",
+      "english": "May God provide for you",
+      "bn_transliteration": "আল্লাহ ইরযুগাক",
+      "en_transliteration": "allāh yirzugak",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l5-06",
+      "type": "word",
+      "arabic": "تستاهل",
+      "bangla": "তুমি এর যোগ্য",
+      "english": "You deserve it",
+      "bn_transliteration": "তিসতাহিল",
+      "en_transliteration": "tistāhil",
+      "category_ids": [
+        "occasions"
+      ]
+    },
+    {
+      "id": "le-l5-07",
+      "type": "word",
+      "arabic": "نجحت",
+      "bangla": "পাশ করেছি / সফল হয়েছি",
+      "english": "I passed, I succeeded",
+      "bn_transliteration": "নাজাহত",
+      "en_transliteration": "najaḥt",
+      "category_ids": [
+        "occasions"
+      ]
+    }
+  ],
+  "course": {
+    "id": "life-events",
+    "title_bn": "সুখ-দুঃখের কথা",
+    "title_en": "Life events",
+    "description_bn": "বিয়ে ও নতুন বাচ্চার শুভেচ্ছা, অসুস্থকে দেখতে যাওয়া, মৃত্যুতে সমবেদনা, আর সুখবরে কী বলতে হয় — সৌদিরা যেভাবে বলে।",
+    "description_en": "Wishes for weddings and new babies, visiting the sick, condolences when someone dies, and what to say about good news, the way Saudis say it.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "occasions-1",
+        "title_bn": "পাঠ ১: বিয়ে",
+        "title_en": "Lesson 1: Weddings",
+        "category_id": "occasions",
+        "item_ids": [
+          "le-l1-01",
+          "le-l1-02",
+          "le-l1-03",
+          "le-l1-04",
+          "le-l1-05",
+          "le-l1-06",
+          "le-l1-07",
+          "le-l1-08",
+          "le-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "occasions-2",
+        "title_bn": "পাঠ ২: নতুন বাচ্চা",
+        "title_en": "Lesson 2: A new baby",
+        "category_id": "occasions",
+        "item_ids": [
+          "le-l2-01",
+          "le-l2-02",
+          "le-l2-03",
+          "le-l2-04",
+          "le-l2-05",
+          "le-l2-06",
+          "le-l2-07"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "occasions-3",
+        "title_bn": "পাঠ ৩: অসুস্থকে দেখতে যাওয়া",
+        "title_en": "Lesson 3: Visiting someone who's ill",
+        "category_id": "occasions",
+        "item_ids": [
+          "le-l3-01",
+          "le-l3-02",
+          "le-l3-03",
+          "le-l3-04",
+          "le-l3-05",
+          "le-l3-06"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "occasions-4",
+        "title_bn": "পাঠ ৪: মৃত্যু ও সমবেদনা",
+        "title_en": "Lesson 4: Death and condolences",
+        "category_id": "occasions",
+        "item_ids": [
+          "le-l4-01",
+          "le-l4-02",
+          "le-l4-03",
+          "le-l4-04",
+          "le-l4-05",
+          "le-l4-06",
+          "le-l4-07",
+          "le-l4-08",
+          "le-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "occasions-5",
+        "title_bn": "পাঠ ৫: সুখবর ও শুভকামনা",
+        "title_en": "Lesson 5: Good news and wishes",
+        "category_id": "occasions",
+        "item_ids": [
+          "le-l5-01",
+          "le-l5-02",
+          "le-l5-03",
+          "le-l5-04",
+          "le-l5-05",
+          "le-l5-06",
+          "le-l5-07"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

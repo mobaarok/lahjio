@@ -1,0 +1,657 @@
+{
+  "name": "Describing people and things",
+  "categories": [
+    {
+      "id": "describe",
+      "name_en": "Describing people and things",
+      "name_bn": "মানুষ ও জিনিসের বর্ণনা",
+      "order": 258
+    }
+  ],
+  "items": [
+    {
+      "id": "ds-l1-01",
+      "type": "word",
+      "arabic": "كبير",
+      "bangla": "বড়",
+      "english": "Big",
+      "bn_transliteration": "কাবীর",
+      "en_transliteration": "kabīr",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l1-02",
+      "type": "word",
+      "arabic": "صغير",
+      "bangla": "ছোট",
+      "english": "Small",
+      "bn_transliteration": "সাগীর",
+      "en_transliteration": "ṣaghīr",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l1-03",
+      "type": "word",
+      "arabic": "طويل",
+      "bangla": "লম্বা",
+      "english": "Long, tall",
+      "bn_transliteration": "তাউইল",
+      "en_transliteration": "ṭawīl",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l1-04",
+      "type": "word",
+      "arabic": "قصير",
+      "bangla": "খাটো / ছোট",
+      "english": "Short",
+      "bn_transliteration": "গাসীর",
+      "en_transliteration": "gaṣīr",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l1-05",
+      "type": "word",
+      "arabic": "عريض",
+      "bangla": "চওড়া",
+      "english": "Wide",
+      "bn_transliteration": "আরীদ",
+      "en_transliteration": "ʿarīḍ",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l1-06",
+      "type": "word",
+      "arabic": "ثقيل",
+      "bangla": "ভারী",
+      "english": "Heavy",
+      "bn_transliteration": "সাগীল",
+      "en_transliteration": "thagīl",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l1-07",
+      "type": "word",
+      "arabic": "خفيف",
+      "bangla": "হালকা",
+      "english": "Light (weight)",
+      "bn_transliteration": "খাফীফ",
+      "en_transliteration": "khafīf",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l1-08",
+      "type": "word",
+      "arabic": "مدور",
+      "bangla": "গোল",
+      "english": "Round",
+      "bn_transliteration": "মুদাওয়ার",
+      "en_transliteration": "mudawwar",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l1-09",
+      "type": "word",
+      "arabic": "مربع",
+      "bangla": "চারকোনা",
+      "english": "Square",
+      "bn_transliteration": "মুরাব্বা",
+      "en_transliteration": "murabbaʿ",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l2-01",
+      "type": "word",
+      "arabic": "أخضر",
+      "bangla": "সবুজ",
+      "english": "Green",
+      "bn_transliteration": "আখদার",
+      "en_transliteration": "akhḍar",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l2-02",
+      "type": "word",
+      "arabic": "أصفر",
+      "bangla": "হলুদ",
+      "english": "Yellow",
+      "bn_transliteration": "আসফার",
+      "en_transliteration": "aṣfar",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l2-03",
+      "type": "word",
+      "arabic": "بني",
+      "bangla": "বাদামি",
+      "english": "Brown",
+      "bn_transliteration": "বুন্নি",
+      "en_transliteration": "bunni",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l2-04",
+      "type": "word",
+      "arabic": "رمادي",
+      "bangla": "ধূসর",
+      "english": "Grey",
+      "bn_transliteration": "রামাদি",
+      "en_transliteration": "ramādi",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l2-05",
+      "type": "word",
+      "arabic": "فاتح",
+      "bangla": "হালকা (রঙ)",
+      "english": "Light (colour)",
+      "bn_transliteration": "ফাতিহ",
+      "en_transliteration": "fātiḥ",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l2-06",
+      "type": "word",
+      "arabic": "غامق",
+      "bangla": "গাঢ় (রঙ)",
+      "english": "Dark (colour)",
+      "bn_transliteration": "গামিগ",
+      "en_transliteration": "ghāmig",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l2-07",
+      "type": "word",
+      "arabic": "قديم",
+      "bangla": "পুরনো",
+      "english": "Old (thing)",
+      "bn_transliteration": "গাদীম",
+      "en_transliteration": "gadīm",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l2-08",
+      "type": "word",
+      "arabic": "وسخ",
+      "bangla": "নোংরা",
+      "english": "Dirty",
+      "bn_transliteration": "ওয়াসিখ",
+      "en_transliteration": "wasikh",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-01",
+      "type": "word",
+      "arabic": "شاب",
+      "bangla": "যুবক",
+      "english": "Young man",
+      "bn_transliteration": "শাব্ব",
+      "en_transliteration": "shābb",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-02",
+      "type": "word",
+      "arabic": "شايب",
+      "bangla": "বয়স্ক (পাকা চুল)",
+      "english": "Old man (grey-haired)",
+      "bn_transliteration": "শাইব",
+      "en_transliteration": "shāyib",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-03",
+      "type": "word",
+      "arabic": "نحيف",
+      "bangla": "রোগা",
+      "english": "Thin (person)",
+      "bn_transliteration": "নাহীফ",
+      "en_transliteration": "naḥīf",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-04",
+      "type": "phrase",
+      "arabic": "طويل ومليان",
+      "bangla": "লম্বা ও মোটাসোটা",
+      "english": "Tall and well-built",
+      "bn_transliteration": "তাউইল ও মালইয়ান",
+      "en_transliteration": "ṭawīl w-malyān",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-05",
+      "type": "phrase",
+      "arabic": "عنده لحية",
+      "bangla": "তার দাড়ি আছে",
+      "english": "He has a beard",
+      "bn_transliteration": "ইনদাহ লিহইয়া",
+      "en_transliteration": "ʿindah liḥya",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-06",
+      "type": "phrase",
+      "arabic": "لابس ثوب أبيض",
+      "bangla": "সাদা থোব পরা",
+      "english": "Wearing a white thobe",
+      "bn_transliteration": "লাবিস সোব আবইয়াদ",
+      "en_transliteration": "lābis thōb abyaḍ",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-07",
+      "type": "phrase",
+      "arabic": "لابس نظارة",
+      "bangla": "চশমা পরা",
+      "english": "Wearing glasses",
+      "bn_transliteration": "লাবিস নাদ্দারা",
+      "en_transliteration": "lābis naẓẓāra",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-08",
+      "type": "word",
+      "arabic": "عصبي",
+      "bangla": "রাগী",
+      "english": "Short-tempered",
+      "bn_transliteration": "আসাবি",
+      "en_transliteration": "ʿaṣabi",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-09",
+      "type": "word",
+      "arabic": "هادي",
+      "bangla": "শান্ত",
+      "english": "Calm, quiet",
+      "bn_transliteration": "হাদি",
+      "en_transliteration": "hādi",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l3-10",
+      "type": "word",
+      "arabic": "كريم",
+      "bangla": "উদার",
+      "english": "Generous",
+      "bn_transliteration": "কারীম",
+      "en_transliteration": "karīm",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l4-01",
+      "type": "word",
+      "arabic": "أرخص",
+      "bangla": "আরও সস্তা",
+      "english": "Cheaper",
+      "bn_transliteration": "আরখাস",
+      "en_transliteration": "arkhaṣ",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l4-02",
+      "type": "word",
+      "arabic": "أغلى",
+      "bangla": "আরও দামি",
+      "english": "More expensive",
+      "bn_transliteration": "আগলা",
+      "en_transliteration": "aghla",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l4-03",
+      "type": "word",
+      "arabic": "أحسن",
+      "bangla": "আরও ভালো",
+      "english": "Better",
+      "bn_transliteration": "আহসান",
+      "en_transliteration": "aḥsan",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l4-04",
+      "type": "word",
+      "arabic": "أسرع",
+      "bangla": "আরও দ্রুত",
+      "english": "Faster",
+      "bn_transliteration": "আসরা",
+      "en_transliteration": "asraʿ",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l4-05",
+      "type": "phrase",
+      "arabic": "هذا أرخص من ذاك",
+      "bangla": "এটা ওটার চেয়ে সস্তা",
+      "english": "This is cheaper than that one",
+      "bn_transliteration": "হাযা আরখাস মিন যাক",
+      "en_transliteration": "hādha arkhaṣ min dhāk",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "তুলনা: শব্দ + 'মিন' (চেয়ে)। আরখাস মিন = চেয়ে সস্তা।",
+      "note_en": "To compare: the word + min (than). arkhaṣ min = cheaper than."
+    },
+    {
+      "id": "ds-l4-06",
+      "type": "phrase",
+      "arabic": "الرياض أكبر من جدة",
+      "bangla": "রিয়াদ জেদ্দার চেয়ে বড়",
+      "english": "Riyadh is bigger than Jeddah",
+      "bn_transliteration": "আর-রিয়াদ আকবার মিন জিদ্দা",
+      "en_transliteration": "ar-riyāḍ akbar min jidda",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l4-07",
+      "type": "word",
+      "arabic": "الأحسن",
+      "bangla": "সবচেয়ে ভালো",
+      "english": "The best",
+      "bn_transliteration": "আল-আহসান",
+      "en_transliteration": "al-aḥsan",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l4-08",
+      "type": "word",
+      "arabic": "مثل",
+      "bangla": "মতো",
+      "english": "Like, the same as",
+      "bn_transliteration": "মিসল",
+      "en_transliteration": "mithl",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l4-09",
+      "type": "phrase",
+      "arabic": "نفس اللون",
+      "bangla": "একই রঙ",
+      "english": "The same colour",
+      "bn_transliteration": "নাফস আল-লোন",
+      "en_transliteration": "nafs al-lōn",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l5-01",
+      "type": "word",
+      "arabic": "اللي",
+      "bangla": "যেটা / যে",
+      "english": "The one that, which",
+      "bn_transliteration": "ইল্লি",
+      "en_transliteration": "illi",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "'ইল্লি' দিয়ে বর্ণনা জোড়া হয়: আর-রাজ্জাল ইল্লি লাবিস আহমার।",
+      "note_en": "illi joins a description: ar-rajjāl illi lābis aḥmar."
+    },
+    {
+      "id": "ds-l5-02",
+      "type": "phrase",
+      "arabic": "اللي هناك",
+      "bangla": "ওখানে যেটা",
+      "english": "The one over there",
+      "bn_transliteration": "ইল্লি হিনাক",
+      "en_transliteration": "illi hnāk",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l5-03",
+      "type": "phrase",
+      "arabic": "اللي جنبه",
+      "bangla": "পাশেরটা",
+      "english": "The one next to it",
+      "bn_transliteration": "ইল্লি জাম্বাহ",
+      "en_transliteration": "illi jambah",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l5-04",
+      "type": "phrase",
+      "arabic": "اللي فوق",
+      "bangla": "ওপরেরটা",
+      "english": "The one on top",
+      "bn_transliteration": "ইল্লি ফোগ",
+      "en_transliteration": "illi fōg",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l5-05",
+      "type": "phrase",
+      "arabic": "الكبير ولا الصغير؟",
+      "bangla": "বড়টা না ছোটটা?",
+      "english": "The big one or the small one?",
+      "bn_transliteration": "আল-কাবীর ওয়াল্লা আস-সাগীর?",
+      "en_transliteration": "al-kabīr walla ṣ-ṣaghīr?",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l5-06",
+      "type": "phrase",
+      "arabic": "الرجال اللي لابس أحمر",
+      "bangla": "লাল পরা লোকটা",
+      "english": "The man wearing red",
+      "bn_transliteration": "আর-রাজ্জাল ইল্লি লাবিস আহমার",
+      "en_transliteration": "ar-rajjāl illi lābis aḥmar",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l5-07",
+      "type": "phrase",
+      "arabic": "الشنطة السودا",
+      "bangla": "কালো ব্যাগটা",
+      "english": "The black bag",
+      "bn_transliteration": "আশ-শানতা আস-সোদা",
+      "en_transliteration": "ash-shanṭa s-sōda",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "মেয়েলি শব্দের সাথে রঙ বদলায়: আসওয়াদ → সোদা, আবইয়াদ → বেদা।",
+      "note_en": "Colours change with feminine words: aswad → sōda, abyaḍ → bēḍa."
+    },
+    {
+      "id": "ds-l5-08",
+      "type": "phrase",
+      "arabic": "مو هذا، الثاني",
+      "bangla": "এটা না, অন্যটা",
+      "english": "Not this one, the other one",
+      "bn_transliteration": "মূ হাযা, আস-সানি",
+      "en_transliteration": "mū hādha, ath-thāni",
+      "category_ids": [
+        "describe"
+      ]
+    }
+  ],
+  "course": {
+    "id": "describing",
+    "title_bn": "মানুষ ও জিনিসের বর্ণনা",
+    "title_en": "Describing people and things",
+    "description_bn": "বড়-ছোট, রঙ, নতুন-পুরনো, মানুষ দেখতে কেমন, তুলনা ('এটা ওটার চেয়ে সস্তা') আর ঠিক কোনটা চাইছেন তা বোঝানো।",
+    "description_en": "Big and small, colours, new and old, what people look like, comparing (\"cheaper than\"), and pointing out exactly which one you mean.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "describe-1",
+        "title_bn": "পাঠ ১: আকার",
+        "title_en": "Lesson 1: Size and shape",
+        "category_id": "describe",
+        "item_ids": [
+          "ds-l1-01",
+          "ds-l1-02",
+          "ds-l1-03",
+          "ds-l1-04",
+          "ds-l1-05",
+          "ds-l1-06",
+          "ds-l1-07",
+          "ds-l1-08",
+          "ds-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "describe-2",
+        "title_bn": "পাঠ ২: রঙ ও অবস্থা",
+        "title_en": "Lesson 2: Colours and condition",
+        "category_id": "describe",
+        "item_ids": [
+          "ds-l2-01",
+          "ds-l2-02",
+          "ds-l2-03",
+          "ds-l2-04",
+          "ds-l2-05",
+          "ds-l2-06",
+          "ds-l2-07",
+          "ds-l2-08"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "describe-3",
+        "title_bn": "পাঠ ৩: মানুষের বর্ণনা",
+        "title_en": "Lesson 3: Describing people",
+        "category_id": "describe",
+        "item_ids": [
+          "ds-l3-01",
+          "ds-l3-02",
+          "ds-l3-03",
+          "ds-l3-04",
+          "ds-l3-05",
+          "ds-l3-06",
+          "ds-l3-07",
+          "ds-l3-08",
+          "ds-l3-09",
+          "ds-l3-10"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "describe-4",
+        "title_bn": "পাঠ ৪: তুলনা",
+        "title_en": "Lesson 4: Comparing",
+        "category_id": "describe",
+        "item_ids": [
+          "ds-l4-01",
+          "ds-l4-02",
+          "ds-l4-03",
+          "ds-l4-04",
+          "ds-l4-05",
+          "ds-l4-06",
+          "ds-l4-07",
+          "ds-l4-08",
+          "ds-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "describe-5",
+        "title_bn": "পাঠ ৫: ঠিক কোনটা",
+        "title_en": "Lesson 5: The one you mean",
+        "category_id": "describe",
+        "item_ids": [
+          "ds-l5-01",
+          "ds-l5-02",
+          "ds-l5-03",
+          "ds-l5-04",
+          "ds-l5-05",
+          "ds-l5-06",
+          "ds-l5-07",
+          "ds-l5-08"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

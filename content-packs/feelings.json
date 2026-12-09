@@ -1,0 +1,551 @@
+{
+  "name": "Feelings",
+  "categories": [
+    {
+      "id": "feelings",
+      "name_en": "Feelings",
+      "name_bn": "অনুভূতি",
+      "order": 257
+    }
+  ],
+  "items": [
+    {
+      "id": "fe-l1-01",
+      "type": "word",
+      "arabic": "مبسوط",
+      "bangla": "খুশি",
+      "english": "Happy",
+      "bn_transliteration": "মাবসূত",
+      "en_transliteration": "mabsūṭ",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l1-02",
+      "type": "word",
+      "arabic": "زعلان",
+      "bangla": "রাগ / মন খারাপ",
+      "english": "Upset",
+      "bn_transliteration": "যালান",
+      "en_transliteration": "zaʿlān",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l1-03",
+      "type": "word",
+      "arabic": "طفشان",
+      "bangla": "বোর হচ্ছি",
+      "english": "Bored",
+      "bn_transliteration": "তাফশান",
+      "en_transliteration": "ṭafshān",
+      "category_ids": [
+        "feelings"
+      ],
+      "note_bn": "সৌদি তরুণদের খুব প্রিয় শব্দ।",
+      "note_en": "A favourite word of young Saudis."
+    },
+    {
+      "id": "fe-l1-04",
+      "type": "word",
+      "arabic": "قلقان",
+      "bangla": "দুশ্চিন্তায় আছি",
+      "english": "Worried",
+      "bn_transliteration": "গালগান",
+      "en_transliteration": "galgān",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l1-05",
+      "type": "word",
+      "arabic": "خايف",
+      "bangla": "ভয় পাচ্ছি",
+      "english": "Scared",
+      "bn_transliteration": "খাইফ",
+      "en_transliteration": "khāyif",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l1-06",
+      "type": "word",
+      "arabic": "معصب",
+      "bangla": "রেগে আছি",
+      "english": "Angry",
+      "bn_transliteration": "মুআসসিব",
+      "en_transliteration": "mʿaṣṣib",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l1-07",
+      "type": "word",
+      "arabic": "محبط",
+      "bangla": "হতাশ",
+      "english": "Disappointed, down",
+      "bn_transliteration": "মুহবাত",
+      "en_transliteration": "muḥbaṭ",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l1-08",
+      "type": "word",
+      "arabic": "فرحان",
+      "bangla": "আনন্দিত",
+      "english": "Glad, delighted",
+      "bn_transliteration": "ফারহান",
+      "en_transliteration": "farḥān",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l1-09",
+      "type": "phrase",
+      "arabic": "مشتاق لأهلي",
+      "bangla": "পরিবারের কথা মনে পড়ছে",
+      "english": "I miss my family",
+      "bn_transliteration": "মুশতাগ লি-আহলি",
+      "en_transliteration": "mushtāg li-ahli",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l2-01",
+      "type": "phrase",
+      "arabic": "انت بخير؟",
+      "bangla": "তুমি ঠিক আছ?",
+      "english": "Are you OK?",
+      "bn_transliteration": "ইনতা বিখেইর?",
+      "en_transliteration": "inta bkhēr?",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l2-02",
+      "type": "phrase",
+      "arabic": "ليش زعلان؟",
+      "bangla": "মন খারাপ কেন?",
+      "english": "Why are you upset?",
+      "bn_transliteration": "লেশ যা'লান?",
+      "en_transliteration": "lēsh zaʿlān?",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l2-03",
+      "type": "phrase",
+      "arabic": "شكلك تعبان",
+      "bangla": "তোমাকে ক্লান্ত দেখাচ্ছে",
+      "english": "You look tired",
+      "bn_transliteration": "শাকলাক তাআবান",
+      "en_transliteration": "shaklak taʿbān",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l2-04",
+      "type": "phrase",
+      "arabic": "صاير شي؟",
+      "bangla": "কিছু হয়েছে?",
+      "english": "Has something happened?",
+      "bn_transliteration": "সায়ির শাই?",
+      "en_transliteration": "ṣāyir shay?",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l2-05",
+      "type": "phrase",
+      "arabic": "تبغى تتكلم؟",
+      "bangla": "কথা বলতে চাও?",
+      "english": "Do you want to talk?",
+      "bn_transliteration": "তাবগা তিতকাল্লাম?",
+      "en_transliteration": "tabgha titkallam?",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l2-06",
+      "type": "phrase",
+      "arabic": "مزاجي مو زين",
+      "bangla": "আমার মেজাজ ভালো না",
+      "english": "I'm not in a good mood",
+      "bn_transliteration": "মাযাজি মূ যেইন",
+      "en_transliteration": "mazāji mū zēn",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l2-07",
+      "type": "phrase",
+      "arabic": "نفسيتي تعبانة",
+      "bangla": "মন ভালো নেই",
+      "english": "I'm feeling down",
+      "bn_transliteration": "নাফসিইয়াতি তা'বানা",
+      "en_transliteration": "nafsiyyati taʿbāna",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l2-08",
+      "type": "phrase",
+      "arabic": "ما نمت زين",
+      "bangla": "ভালো ঘুম হয়নি",
+      "english": "I didn't sleep well",
+      "bn_transliteration": "মা নিমত যেইন",
+      "en_transliteration": "mā nimt zēn",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l3-01",
+      "type": "phrase",
+      "arabic": "الغربة صعبة",
+      "bangla": "প্রবাস জীবন কঠিন",
+      "english": "Life abroad is hard",
+      "bn_transliteration": "আল-গুরবা সা'বা",
+      "en_transliteration": "al-ghurba ṣaʿba",
+      "category_ids": [
+        "feelings"
+      ],
+      "note_bn": "'গুরবা' মানে ঘর থেকে দূরে থাকা, প্রবাস।",
+      "note_en": "ghurba means being far from home."
+    },
+    {
+      "id": "fe-l3-02",
+      "type": "phrase",
+      "arabic": "اشتقت لأمي",
+      "bangla": "মায়ের কথা খুব মনে পড়ছে",
+      "english": "I miss my mother",
+      "bn_transliteration": "ইশতাগত লি-উম্মি",
+      "en_transliteration": "ishtagt li-ummi",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l3-03",
+      "type": "phrase",
+      "arabic": "عيالي وحشوني",
+      "bangla": "বাচ্চাদের কথা খুব মনে পড়ছে",
+      "english": "I miss my kids",
+      "bn_transliteration": "ইয়ালি ওয়াহহাশূনি",
+      "en_transliteration": "ʿiyāli waḥḥashūni",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l3-04",
+      "type": "phrase",
+      "arabic": "كلمتهم فيديو",
+      "bangla": "তাদের সাথে ভিডিও কলে কথা বলেছি",
+      "english": "I video-called them",
+      "bn_transliteration": "কাল্লামতাহুম ফিদিও",
+      "en_transliteration": "kallamthum vīdyo",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l3-05",
+      "type": "phrase",
+      "arabic": "باقي لي سنة",
+      "bangla": "আর এক বছর বাকি",
+      "english": "I have one year left",
+      "bn_transliteration": "বাগি লি সানা",
+      "en_transliteration": "bāgi li sana",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l3-06",
+      "type": "phrase",
+      "arabic": "أعد الأيام",
+      "bangla": "দিন গুনছি",
+      "english": "I'm counting the days",
+      "bn_transliteration": "আ'ইদ্দ আল-আইয়াম",
+      "en_transliteration": "aʿidd al-ayyām",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l3-07",
+      "type": "phrase",
+      "arabic": "إن شاء الله تشوفهم قريب",
+      "bangla": "ইনশাআল্লাহ শিগগিরই দেখা হবে",
+      "english": "God willing, you'll see them soon",
+      "bn_transliteration": "ইনশাআল্লাহ তিশূফহুম গারীব",
+      "en_transliteration": "inshāʾallāh tshūfhum garīb",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l4-01",
+      "type": "phrase",
+      "arabic": "كلنا معك",
+      "bangla": "আমরা সবাই তোমার সাথে আছি",
+      "english": "We're all with you",
+      "bn_transliteration": "কুল্লানা মাআক",
+      "en_transliteration": "killana maʿak",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l4-02",
+      "type": "word",
+      "arabic": "اصبر",
+      "bangla": "ধৈর্য ধরো",
+      "english": "Be patient",
+      "bn_transliteration": "ইসবির",
+      "en_transliteration": "iṣbir",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l4-03",
+      "type": "phrase",
+      "arabic": "بتعدي",
+      "bangla": "এটাও কেটে যাবে",
+      "english": "It'll pass",
+      "bn_transliteration": "বিত'আদ্দি",
+      "en_transliteration": "bitʿaddi",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l4-04",
+      "type": "phrase",
+      "arabic": "الله يفرجها",
+      "bangla": "আল্লাহ সহজ করে দিন",
+      "english": "May God ease it",
+      "bn_transliteration": "আল্লাহ ইফাররিজহা",
+      "en_transliteration": "allāh yfarrijha",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l4-05",
+      "type": "phrase",
+      "arabic": "أنا هنا إذا احتجت شي",
+      "bangla": "কিছু লাগলে আমি আছি",
+      "english": "I'm here if you need anything",
+      "bn_transliteration": "আনা হিনা ইযা ইহতাজত শাই",
+      "en_transliteration": "ana hina idha iḥtajt shay",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l4-06",
+      "type": "phrase",
+      "arabic": "خلنا نطلع نغير جو",
+      "bangla": "চলো বাইরে গিয়ে মনটা হালকা করি",
+      "english": "Let's go out for a change of scene",
+      "bn_transliteration": "খাল্লনা নিতলা নিগাইয়ির জাও",
+      "en_transliteration": "khallna niṭlaʿ nghayyir jaww",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l4-07",
+      "type": "phrase",
+      "arabic": "الصبر زين",
+      "bangla": "ধৈর্য ভালো জিনিস",
+      "english": "Patience is good",
+      "bn_transliteration": "আস-সাবর যেইন",
+      "en_transliteration": "aṣ-ṣabr zēn",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l5-01",
+      "type": "phrase",
+      "arabic": "مبسوط مرة",
+      "bangla": "খুব খুশি",
+      "english": "Very happy",
+      "bn_transliteration": "মাবসূত মাররা",
+      "en_transliteration": "mabsūṭ marra",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l5-02",
+      "type": "phrase",
+      "arabic": "فرحتني",
+      "bangla": "তুমি আমাকে খুশি করলে",
+      "english": "You made me happy",
+      "bn_transliteration": "ফাররাহতানি",
+      "en_transliteration": "farraḥtani",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l5-03",
+      "type": "phrase",
+      "arabic": "مشكور على وقفتك",
+      "bangla": "পাশে থাকার জন্য ধন্যবাদ",
+      "english": "Thanks for standing by me",
+      "bn_transliteration": "মাশকূর আলা ওয়াগফাতাক",
+      "en_transliteration": "mashkūr ʿala wagftak",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l5-04",
+      "type": "phrase",
+      "arabic": "ما أنسى لك هذا",
+      "bangla": "এটা কখনো ভুলব না",
+      "english": "I won't forget this",
+      "bn_transliteration": "মা আনসা লাক হাযা",
+      "en_transliteration": "mā ansa lak hādha",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l5-05",
+      "type": "phrase",
+      "arabic": "الحمد لله على كل حال",
+      "bangla": "সব অবস্থায় আলহামদুলিল্লাহ",
+      "english": "Thank God in every situation",
+      "bn_transliteration": "আল-হামদুলিল্লাহ আলা কুল্ল হাল",
+      "en_transliteration": "al-ḥamdu lillāh ʿala kill ḥāl",
+      "category_ids": [
+        "feelings"
+      ]
+    }
+  ],
+  "course": {
+    "id": "feelings",
+    "title_bn": "অনুভূতি ও সান্ত্বনা",
+    "title_en": "Feelings",
+    "description_bn": "খুশি, ক্লান্ত, মন খারাপ, দেশের জন্য মন কেমন করা — নিজের অনুভূতি বলা, অন্যকে জিজ্ঞেস করা আর বন্ধুকে সান্ত্বনা দেওয়া।",
+    "description_en": "Happy, tired, upset, homesick: saying how you feel, asking others, and comforting a friend.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "feelings-1",
+        "title_bn": "পাঠ ১: আমার কেমন লাগছে",
+        "title_en": "Lesson 1: How I feel",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l1-01",
+          "fe-l1-02",
+          "fe-l1-03",
+          "fe-l1-04",
+          "fe-l1-05",
+          "fe-l1-06",
+          "fe-l1-07",
+          "fe-l1-08",
+          "fe-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "feelings-2",
+        "title_bn": "পাঠ ২: অন্যকে জিজ্ঞেস করা",
+        "title_en": "Lesson 2: Asking how someone feels",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l2-01",
+          "fe-l2-02",
+          "fe-l2-03",
+          "fe-l2-04",
+          "fe-l2-05",
+          "fe-l2-06",
+          "fe-l2-07",
+          "fe-l2-08"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "feelings-3",
+        "title_bn": "পাঠ ৩: দেশের জন্য মন কেমন",
+        "title_en": "Lesson 3: Missing home",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l3-01",
+          "fe-l3-02",
+          "fe-l3-03",
+          "fe-l3-04",
+          "fe-l3-05",
+          "fe-l3-06",
+          "fe-l3-07"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "feelings-4",
+        "title_bn": "পাঠ ৪: বন্ধুকে সান্ত্বনা দেওয়া",
+        "title_en": "Lesson 4: Comforting a friend",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l4-01",
+          "fe-l4-02",
+          "fe-l4-03",
+          "fe-l4-04",
+          "fe-l4-05",
+          "fe-l4-06",
+          "fe-l4-07"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "feelings-5",
+        "title_bn": "পাঠ ৫: খুশি ও কৃতজ্ঞতা",
+        "title_en": "Lesson 5: Happy and thankful",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l5-01",
+          "fe-l5-02",
+          "fe-l5-03",
+          "fe-l5-04",
+          "fe-l5-05"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "name": "Hospitality and the majlis",
+  "categories": [
+    {
+      "id": "hospitality",
+      "name_en": "Hospitality and the majlis",
+      "name_bn": "মেহমানদারি ও মজলিস",
+      "order": 391
+    }
+  ],
+  "items": [
+    {
+      "id": "hp-l1-01",
+      "type": "phrase",
+      "arabic": "عزمتك على العشا",
+      "bangla": "তোমাকে রাতের খাবারে দাওয়াত দিলাম",
+      "english": "I'm inviting you to dinner",
+      "bn_transliteration": "আযামতাক আলাল-আশা",
+      "en_transliteration": "ʿazamtak ʿala l-ʿasha",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l1-02",
+      "type": "phrase",
+      "arabic": "تعال تقهوى عندنا",
+      "bangla": "আমাদের এখানে কফি খেতে এসো",
+      "english": "Come and have coffee with us",
+      "bn_transliteration": "তাআল তিগাহওয়া ইনদানা",
+      "en_transliteration": "taʿāl tgahwa ʿindana",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l1-03",
+      "type": "phrase",
+      "arabic": "إن شاء الله أجي",
+      "bangla": "ইনশাআল্লাহ আসব",
+      "english": "God willing, I'll come",
+      "bn_transliteration": "ইনশাআল্লাহ আজি",
+      "en_transliteration": "inshāʾallāh aji",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l1-04",
+      "type": "phrase",
+      "arabic": "ما أقدر أرد عزيمتك",
+      "bangla": "তোমার দাওয়াত ফেরাতে পারি না",
+      "english": "I can't refuse your invitation",
+      "bn_transliteration": "মা আগদার আরুদ্দ আযীমতাক",
+      "en_transliteration": "mā agdar arudd ʿazīmtak",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l1-05",
+      "type": "phrase",
+      "arabic": "مرة ثانية إن شاء الله",
+      "bangla": "আরেকদিন ইনশাআল্লাহ",
+      "english": "Another time, God willing",
+      "bn_transliteration": "মাররা সানিয়া ইনশাআল্লাহ",
+      "en_transliteration": "marra thānya inshāʾallāh",
+      "category_ids": [
+        "hospitality"
+      ],
+      "note_bn": "দাওয়াত ভদ্রভাবে না করার উপায়।",
+      "note_en": "A polite way to say no to an invitation."
+    },
+    {
+      "id": "hp-l1-06",
+      "type": "phrase",
+      "arabic": "أرسل لي اللوكيشن",
+      "bangla": "আমাকে লোকেশন পাঠান",
+      "english": "Send me the location",
+      "bn_transliteration": "আরসিল লি আল-লোকেশন",
+      "en_transliteration": "arsil li l-lokēshen",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l1-07",
+      "type": "word",
+      "arabic": "المجلس",
+      "bangla": "অতিথিদের বসার ঘর",
+      "english": "The guest room (majlis)",
+      "bn_transliteration": "আল-মাজলিস",
+      "en_transliteration": "al-majlis",
+      "category_ids": [
+        "hospitality"
+      ],
+      "note_bn": "সৌদি বাসায় অতিথিদের জন্য আলাদা ঘর। পুরুষ ও নারীর মাজলিস আলাদা হতে পারে।",
+      "note_en": "Saudi homes have a separate guest room; men's and women's may be separate."
+    },
+    {
+      "id": "hp-l2-01",
+      "type": "word",
+      "arabic": "نورت",
+      "bangla": "আপনি আসায় ঘর আলোকিত (স্বাগতম)",
+      "english": "You've lit up the place (welcome)",
+      "bn_transliteration": "নাউওয়ারত",
+      "en_transliteration": "nawwart",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l2-02",
+      "type": "phrase",
+      "arabic": "منور بأهله",
+      "bangla": "আপনাদের জন্যই আলো (উত্তর)",
+      "english": "It's lit by its people (the reply)",
+      "bn_transliteration": "মিনাওয়ার বি-আহলাহ",
+      "en_transliteration": "mnawwar bahlah",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l2-03",
+      "type": "phrase",
+      "arabic": "اخلع الجزمة",
+      "bangla": "জুতা খুলে রাখুন",
+      "english": "Take your shoes off",
+      "bn_transliteration": "ইখলা আল-জাযমা",
+      "en_transliteration": "ikhlaʿ al-jazma",
+      "category_ids": [
+        "hospitality"
+      ],
+      "note_bn": "মজলিসের দরজায় জুতা খুলে ঢুকুন।",
+      "note_en": "Take your shoes off at the majlis door."
+    },
+    {
+      "id": "hp-l2-04",
+      "type": "phrase",
+      "arabic": "اجلس جنبي",
+      "bangla": "আমার পাশে বসো",
+      "english": "Sit next to me",
+      "bn_transliteration": "ইজলিস জাম্বি",
+      "en_transliteration": "ijlis jambi",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l2-05",
+      "type": "phrase",
+      "arabic": "ابدأ بالكبير",
+      "bangla": "বড়দের দিয়ে শুরু করো",
+      "english": "Start with the eldest",
+      "bn_transliteration": "ইবদা বিল-কাবীর",
+      "en_transliteration": "ibdaʾ bil-kabīr",
+      "category_ids": [
+        "hospitality"
+      ],
+      "note_bn": "সালাম আর পরিবেশন সবচেয়ে বয়স্ক জনকে দিয়ে শুরু।",
+      "note_en": "Greet and serve the eldest first."
+    },
+    {
+      "id": "hp-l2-06",
+      "type": "phrase",
+      "arabic": "لا تمد رجلك",
+      "bangla": "পা ছড়িয়ে বসো না",
+      "english": "Don't stretch your legs out",
+      "bn_transliteration": "লা তিমিদ্দ রিজলাক",
+      "en_transliteration": "lā timidd rijlak",
+      "category_ids": [
+        "hospitality"
+      ],
+      "note_bn": "কারো দিকে পায়ের তালু করে বসা অভদ্রতা।",
+      "note_en": "Pointing the soles of your feet at people is rude."
+    },
+    {
+      "id": "hp-l3-01",
+      "type": "word",
+      "arabic": "فنجال",
+      "bangla": "ছোট কফির কাপ",
+      "english": "A small coffee cup",
+      "bn_transliteration": "ফিনজাল",
+      "en_transliteration": "finjāl",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l3-02",
+      "type": "word",
+      "arabic": "تقهوى",
+      "bangla": "কফি নিন",
+      "english": "Have some coffee",
+      "bn_transliteration": "তিগাহওয়া",
+      "en_transliteration": "tgahwa",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l3-03",
+      "type": "phrase",
+      "arabic": "خذ باليمين",
+      "bangla": "ডান হাতে নাও",
+      "english": "Take it with your right hand",
+      "bn_transliteration": "খুদ বিল-ইয়ামীন",
+      "en_transliteration": "khudh bil-yamīn",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l3-04",
+      "type": "phrase",
+      "arabic": "كفاية، الله يخليك",
+      "bangla": "যথেষ্ট, ধন্যবাদ",
+      "english": "That's enough, thank you",
+      "bn_transliteration": "কিফায়া, আল্লাহ ইখাল্লীক",
+      "en_transliteration": "kifāya, allāh ykhallīk",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l3-05",
+      "type": "phrase",
+      "arabic": "هز الفنجال",
+      "bangla": "কাপ নাড়ানো (আর লাগবে না)",
+      "english": "Shake the cup (no more, thanks)",
+      "bn_transliteration": "হায্য আল-ফিনজাল",
+      "en_transliteration": "hazz al-finjāl",
+      "category_ids": [
+        "hospitality"
+      ],
+      "note_bn": "আর না চাইলে কাপটা হালকা করে ডানে-বাঁয়ে নাড়ান।",
+      "note_en": "When you don't want more, gently shake the cup from side to side."
+    },
+    {
+      "id": "hp-l3-06",
+      "type": "phrase",
+      "arabic": "تمر سكري",
+      "bangla": "সুক্কারি খেজুর",
+      "english": "Sukkari dates",
+      "bn_transliteration": "তামর সুক্কারি",
+      "en_transliteration": "tamr sukkari",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l3-07",
+      "type": "phrase",
+      "arabic": "القهوة زينة",
+      "bangla": "কফিটা দারুণ",
+      "english": "The coffee is great",
+      "bn_transliteration": "আল-গাহওয়া যেইনা",
+      "en_transliteration": "al-gahwa zēna",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l4-01",
+      "type": "phrase",
+      "arabic": "كل باليمين",
+      "bangla": "ডান হাতে খাও",
+      "english": "Eat with your right hand",
+      "bn_transliteration": "কুল বিল-ইয়ামীন",
+      "en_transliteration": "kul bil-yamīn",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l4-02",
+      "type": "phrase",
+      "arabic": "الصحن الكبير",
+      "bangla": "বড় থালা",
+      "english": "The big shared plate",
+      "bn_transliteration": "আস-সাহন আল-কাবীর",
+      "en_transliteration": "aṣ-ṣaḥn al-kabīr",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l4-03",
+      "type": "phrase",
+      "arabic": "كل من قدامك",
+      "bangla": "নিজের সামনে থেকে খাও",
+      "english": "Eat from in front of you",
+      "bn_transliteration": "কুল মিন গিদ্দামাক",
+      "en_transliteration": "kul min giddāmak",
+      "category_ids": [
+        "hospitality"
+      ],
+      "note_bn": "বড় থালায় শুধু নিজের দিক থেকে খান।",
+      "note_en": "From a shared plate, eat only from your side."
+    },
+    {
+      "id": "hp-l4-04",
+      "type": "phrase",
+      "arabic": "صحة وعافية",
+      "bangla": "স্বাস্থ্য ও সুস্থতা (খাবারে শুভকামনা)",
+      "english": "Good health (to someone eating)",
+      "bn_transliteration": "সাহহা ও আফিয়া",
+      "en_transliteration": "ṣaḥḥa w-ʿāfya",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l4-05",
+      "type": "phrase",
+      "arabic": "شبعت الحمد لله",
+      "bangla": "আলহামদুলিল্লাহ, পেট ভরেছে",
+      "english": "I'm full, thank God",
+      "bn_transliteration": "শিবি'ত আল-হামদুলিল্লাহ",
+      "en_transliteration": "shibiʿt al-ḥamdu lillāh",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l4-06",
+      "type": "phrase",
+      "arabic": "الله يكثر خيرك",
+      "bangla": "আল্লাহ আপনার বরকত বাড়ান",
+      "english": "May God increase your bounty",
+      "bn_transliteration": "আল্লাহ ইকাসসির খেইরাক",
+      "en_transliteration": "allāh ykaththir khērak",
+      "category_ids": [
+        "hospitality"
+      ],
+      "note_bn": "খাওয়ার পর মেজবানকে বলুন।",
+      "note_en": "Say it to the host after the meal."
+    },
+    {
+      "id": "hp-l4-07",
+      "type": "phrase",
+      "arabic": "الله يديم النعمة",
+      "bangla": "আল্লাহ এই নিয়ামত স্থায়ী করুন",
+      "english": "May God keep this blessing",
+      "bn_transliteration": "আল্লাহ ইদীম আন-নি'মা",
+      "en_transliteration": "allāh ydīm an-niʿma",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l5-01",
+      "type": "phrase",
+      "arabic": "بيتكم حلو",
+      "bangla": "আপনাদের বাসাটা সুন্দর",
+      "english": "Your home is lovely",
+      "bn_transliteration": "বেইতকুম হিলু",
+      "en_transliteration": "bētkum ḥilw",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l5-02",
+      "type": "word",
+      "arabic": "تعبناك",
+      "bangla": "আপনাকে কষ্ট দিলাম",
+      "english": "Sorry for all the trouble",
+      "bn_transliteration": "তাআববানাক",
+      "en_transliteration": "taʿʿabnāk",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l5-03",
+      "type": "phrase",
+      "arabic": "ما فيه تعب",
+      "bangla": "কোনো কষ্ট না",
+      "english": "No trouble at all",
+      "bn_transliteration": "মা ফি তাআব",
+      "en_transliteration": "mā fīh taʿab",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l5-04",
+      "type": "word",
+      "arabic": "أستأذن",
+      "bangla": "এবার উঠি (অনুমতি চাই)",
+      "english": "I'll take my leave",
+      "bn_transliteration": "আসতা'যিন",
+      "en_transliteration": "astaʾdhin",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l5-05",
+      "type": "phrase",
+      "arabic": "الله يحفظك",
+      "bangla": "আল্লাহ আপনাকে হেফাজত করুন",
+      "english": "God protect you",
+      "bn_transliteration": "আল্লাহ ইয়াহফাযাক",
+      "en_transliteration": "allāh yaḥfaẓak",
+      "category_ids": [
+        "hospitality"
+      ]
+    },
+    {
+      "id": "hp-l5-06",
+      "type": "phrase",
+      "arabic": "في أمان الله",
+      "bangla": "আল্লাহর হেফাজতে থাকুন (বিদায়)",
+      "english": "Goodbye (go in God's care)",
+      "bn_transliteration": "ফি আমানিল্লাহ",
+      "en_transliteration": "fī amān illāh",
+      "category_ids": [
+        "hospitality"
+      ]
+    }
+  ],
+  "course": {
+    "id": "hospitality-majlis",
+    "title_bn": "মেহমানদারি ও মজলিস",
+    "title_en": "Hospitality and the majlis",
+    "description_bn": "সৌদির বাসায় দাওয়াত: মজলিসে ঢোকা, আরবি কফি ও খেজুর, একসাথে খাওয়া, প্রশংসা করা আর ভদ্রভাবে বিদায় নেওয়া।",
+    "description_en": "Invited to a Saudi home: entering the majlis, Arabic coffee and dates, eating together, compliments, and leaving politely.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "hospitality-1",
+        "title_bn": "পাঠ ১: দাওয়াত",
+        "title_en": "Lesson 1: Being invited",
+        "category_id": "hospitality",
+        "item_ids": [
+          "hp-l1-01",
+          "hp-l1-02",
+          "hp-l1-03",
+          "hp-l1-04",
+          "hp-l1-05",
+          "hp-l1-06",
+          "hp-l1-07"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "hospitality-2",
+        "title_bn": "পাঠ ২: মজলিসে ঢোকা",
+        "title_en": "Lesson 2: Arriving at the majlis",
+        "category_id": "hospitality",
+        "item_ids": [
+          "hp-l2-01",
+          "hp-l2-02",
+          "hp-l2-03",
+          "hp-l2-04",
+          "hp-l2-05",
+          "hp-l2-06"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "hospitality-3",
+        "title_bn": "পাঠ ৩: কফি ও খেজুর",
+        "title_en": "Lesson 3: Coffee and dates",
+        "category_id": "hospitality",
+        "item_ids": [
+          "hp-l3-01",
+          "hp-l3-02",
+          "hp-l3-03",
+          "hp-l3-04",
+          "hp-l3-05",
+          "hp-l3-06",
+          "hp-l3-07"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "hospitality-4",
+        "title_bn": "পাঠ ৪: একসাথে খাওয়া",
+        "title_en": "Lesson 4: Eating together",
+        "category_id": "hospitality",
+        "item_ids": [
+          "hp-l4-01",
+          "hp-l4-02",
+          "hp-l4-03",
+          "hp-l4-04",
+          "hp-l4-05",
+          "hp-l4-06",
+          "hp-l4-07"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "hospitality-5",
+        "title_bn": "পাঠ ৫: প্রশংসা ও বিদায়",
+        "title_en": "Lesson 5: Compliments and leaving",
+        "category_id": "hospitality",
+        "item_ids": [
+          "hp-l5-01",
+          "hp-l5-02",
+          "hp-l5-03",
+          "hp-l5-04",
+          "hp-l5-05",
+          "hp-l5-06"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

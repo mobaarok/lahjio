@@ -1,0 +1,624 @@
+{
+  "name": "Umrah and Hajj",
+  "categories": [
+    {
+      "id": "umrah",
+      "name_en": "Umrah and Hajj",
+      "name_bn": "উমরা ও হজ",
+      "order": 394
+    }
+  ],
+  "items": [
+    {
+      "id": "um-l1-01",
+      "type": "word",
+      "arabic": "عمرة",
+      "bangla": "উমরা",
+      "english": "Umrah",
+      "bn_transliteration": "উমরা",
+      "en_transliteration": "ʿumra",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l1-02",
+      "type": "word",
+      "arabic": "الحج",
+      "bangla": "হজ",
+      "english": "Hajj",
+      "bn_transliteration": "আল-হাজ্জ",
+      "en_transliteration": "al-ḥajj",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l1-03",
+      "type": "word",
+      "arabic": "تصريح",
+      "bangla": "অনুমতিপত্র (পারমিট)",
+      "english": "Permit",
+      "bn_transliteration": "তাসরীহ",
+      "en_transliteration": "taṣrīḥ",
+      "category_ids": [
+        "umrah"
+      ],
+      "note_bn": "উমরার জন্য নুসুক অ্যাপে পারমিট বুক করতে হয়।",
+      "note_en": "Umrah needs a permit booked in the Nusuk app."
+    },
+    {
+      "id": "um-l1-04",
+      "type": "phrase",
+      "arabic": "تطبيق نسك",
+      "bangla": "নুসুক অ্যাপ",
+      "english": "The Nusuk app",
+      "bn_transliteration": "তাতবীগ নুসুক",
+      "en_transliteration": "taṭbīg nusuk",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l1-05",
+      "type": "word",
+      "arabic": "الإحرام",
+      "bangla": "ইহরাম",
+      "english": "Ihram",
+      "bn_transliteration": "আল-ইহরাম",
+      "en_transliteration": "al-iḥrām",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l1-06",
+      "type": "word",
+      "arabic": "الميقات",
+      "bangla": "মীকাত",
+      "english": "The miqat",
+      "bn_transliteration": "আল-মীগাত",
+      "en_transliteration": "al-mīgāt",
+      "category_ids": [
+        "umrah"
+      ],
+      "note_bn": "যেখান থেকে ইহরাম বাঁধতে হয়। রিয়াদ থেকে গেলে সাধারণত 'কারন আল-মানাযিল' (আস-সাইল)।",
+      "note_en": "Where you must enter ihram. Coming from Riyadh, it's usually Qarn al-Manazil (as-Sayl)."
+    },
+    {
+      "id": "um-l1-07",
+      "type": "phrase",
+      "arabic": "نويت العمرة",
+      "bangla": "উমরার নিয়ত করলাম",
+      "english": "I've made my intention for Umrah",
+      "bn_transliteration": "নাওয়েইত আল-উমরা",
+      "en_transliteration": "nawēt al-ʿumra",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l1-08",
+      "type": "phrase",
+      "arabic": "لبيك اللهم عمرة",
+      "bangla": "লাব্বাইক আল্লাহুম্মা উমরা",
+      "english": "Here I am, O God, for Umrah",
+      "bn_transliteration": "লাব্বাইক আল্লাহুম্মা উমরা",
+      "en_transliteration": "labbayk allāhumma ʿumra",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l1-09",
+      "type": "phrase",
+      "arabic": "باص العمرة",
+      "bangla": "উমরার বাস",
+      "english": "The Umrah bus",
+      "bn_transliteration": "বাস আল-উমরা",
+      "en_transliteration": "bāṣ al-ʿumra",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-01",
+      "type": "word",
+      "arabic": "الحرم",
+      "bangla": "হারাম শরীফ",
+      "english": "The Haram",
+      "bn_transliteration": "আল-হারাম",
+      "en_transliteration": "al-ḥaram",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-02",
+      "type": "word",
+      "arabic": "الكعبة",
+      "bangla": "কাবা",
+      "english": "The Kaaba",
+      "bn_transliteration": "আল-কা'বা",
+      "en_transliteration": "al-kaʿba",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-03",
+      "type": "word",
+      "arabic": "الطواف",
+      "bangla": "তাওয়াফ",
+      "english": "Tawaf",
+      "bn_transliteration": "আত-তাওয়াফ",
+      "en_transliteration": "aṭ-ṭawāf",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-04",
+      "type": "word",
+      "arabic": "السعي",
+      "bangla": "সাঈ",
+      "english": "Sa'i",
+      "bn_transliteration": "আস-সা'ই",
+      "en_transliteration": "as-saʿy",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-05",
+      "type": "phrase",
+      "arabic": "الصفا والمروة",
+      "bangla": "সাফা ও মারওয়া",
+      "english": "Safa and Marwa",
+      "bn_transliteration": "আস-সাফা ওয়াল-মারওয়া",
+      "en_transliteration": "aṣ-ṣafa wal-marwa",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-06",
+      "type": "word",
+      "arabic": "زمزم",
+      "bangla": "জমজম",
+      "english": "Zamzam",
+      "bn_transliteration": "যামযাম",
+      "en_transliteration": "zamzam",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-07",
+      "type": "phrase",
+      "arabic": "الحلق ولا التقصير؟",
+      "bangla": "মাথা মুণ্ডন না চুল ছোট?",
+      "english": "Shave or trim?",
+      "bn_transliteration": "আল-হালগ ওয়াল্লা আত-তাগসীর?",
+      "en_transliteration": "al-ḥalg walla t-tagṣīr?",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-08",
+      "type": "phrase",
+      "arabic": "باب الملك فهد",
+      "bangla": "বাদশাহ ফাহাদ গেট",
+      "english": "King Fahd Gate",
+      "bn_transliteration": "বাব আল-মালিক ফাহাদ",
+      "en_transliteration": "bāb al-malik fahad",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l2-09",
+      "type": "phrase",
+      "arabic": "الدور الأرضي",
+      "bangla": "নিচতলা",
+      "english": "The ground floor",
+      "bn_transliteration": "আদ-দোর আল-আরদি",
+      "en_transliteration": "ad-dōr al-arḍi",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l3-01",
+      "type": "phrase",
+      "arabic": "زحمة مرة",
+      "bangla": "খুব ভিড়",
+      "english": "Very crowded",
+      "bn_transliteration": "যাহমা মাররা",
+      "en_transliteration": "zaḥma marra",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l3-02",
+      "type": "phrase",
+      "arabic": "لا تدف",
+      "bangla": "ধাক্কা দিও না",
+      "english": "Don't push",
+      "bn_transliteration": "লা তিদিফফ",
+      "en_transliteration": "lā tdiff",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l3-03",
+      "type": "phrase",
+      "arabic": "ضعت عن جماعتي",
+      "bangla": "দল থেকে হারিয়ে গেছি",
+      "english": "I've lost my group",
+      "bn_transliteration": "দিইত আন জামাআতি",
+      "en_transliteration": "ḍiʿt ʿan jamāʿti",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l3-04",
+      "type": "phrase",
+      "arabic": "وين نلتقي؟",
+      "bangla": "কোথায় দেখা করব?",
+      "english": "Where shall we meet?",
+      "bn_transliteration": "ওয়েন নিলতাগি?",
+      "en_transliteration": "wēn niltagi?",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l3-05",
+      "type": "phrase",
+      "arabic": "نتلاقى عند باب الملك عبدالعزيز",
+      "bangla": "বাদশাহ আব্দুল আজিজ গেটে দেখা হবে",
+      "english": "Let's meet at King Abdulaziz Gate",
+      "bn_transliteration": "নিতলাগা ইনদ বাব আল-মালিক আব্দুলআযীয",
+      "en_transliteration": "nitlāga ʿind bāb al-malik ʿabdulʿazīz",
+      "category_ids": [
+        "umrah"
+      ],
+      "note_bn": "ভিড়ে হারিয়ে গেলে কোথায় দেখা হবে, আগেই একটা গেট ঠিক করে নিন।",
+      "note_en": "Agree on a meeting gate before you go in, in case you get separated."
+    },
+    {
+      "id": "um-l3-06",
+      "type": "phrase",
+      "arabic": "اسأل العسكري",
+      "bangla": "নিরাপত্তাকর্মীকে জিজ্ঞেস করুন",
+      "english": "Ask the guard",
+      "bn_transliteration": "ইসআল আল-আসকারি",
+      "en_transliteration": "isʾal al-ʿaskari",
+      "category_ids": [
+        "umrah"
+      ],
+      "note_bn": "পুলিশ বা নিরাপত্তাকর্মীকে সৌদিরা 'আসকারি' বলে।",
+      "note_en": "Saudis call police and guards ʿaskari."
+    },
+    {
+      "id": "um-l3-07",
+      "type": "phrase",
+      "arabic": "كرسي متحرك",
+      "bangla": "হুইলচেয়ার",
+      "english": "Wheelchair",
+      "bn_transliteration": "কুরসি মুতাহাররিক",
+      "en_transliteration": "kursi mutaḥarrik",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l4-01",
+      "type": "word",
+      "arabic": "منى",
+      "bangla": "মিনা",
+      "english": "Mina",
+      "bn_transliteration": "মিনা",
+      "en_transliteration": "mina",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l4-02",
+      "type": "word",
+      "arabic": "عرفة",
+      "bangla": "আরাফাহ",
+      "english": "Arafat",
+      "bn_transliteration": "আরাফা",
+      "en_transliteration": "ʿarafa",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l4-03",
+      "type": "word",
+      "arabic": "مزدلفة",
+      "bangla": "মুযদালিফা",
+      "english": "Muzdalifah",
+      "bn_transliteration": "মুযদালিফা",
+      "en_transliteration": "muzdalifa",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l4-04",
+      "type": "phrase",
+      "arabic": "رمي الجمرات",
+      "bangla": "কংকর নিক্ষেপ",
+      "english": "Stoning the pillars",
+      "bn_transliteration": "রামই আল-জামারাত",
+      "en_transliteration": "ramy al-jamarāt",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l4-05",
+      "type": "word",
+      "arabic": "الخيمة",
+      "bangla": "তাঁবু",
+      "english": "The tent",
+      "bn_transliteration": "আল-খেইমা",
+      "en_transliteration": "al-khēma",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l4-06",
+      "type": "phrase",
+      "arabic": "رقم المخيم",
+      "bangla": "তাঁবুর ক্যাম্প নম্বর",
+      "english": "Camp number",
+      "bn_transliteration": "রাগম আল-মুখাইয়াম",
+      "en_transliteration": "ragm al-mukhayyam",
+      "category_ids": [
+        "umrah"
+      ],
+      "note_bn": "ক্যাম্প নম্বর কার্ডে লিখে সবসময় সাথে রাখুন।",
+      "note_en": "Keep your camp number written on a card with you at all times."
+    },
+    {
+      "id": "um-l4-07",
+      "type": "phrase",
+      "arabic": "يوم النحر",
+      "bangla": "কুরবানির দিন",
+      "english": "The day of sacrifice",
+      "bn_transliteration": "ইয়োম আন-নাহর",
+      "en_transliteration": "yōm an-naḥr",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l4-08",
+      "type": "word",
+      "arabic": "الهدي",
+      "bangla": "কুরবানির পশু (হাদি)",
+      "english": "The sacrificial animal",
+      "bn_transliteration": "আল-হাদি",
+      "en_transliteration": "al-hady",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l5-01",
+      "type": "word",
+      "arabic": "المدينة",
+      "bangla": "মদিনা",
+      "english": "Madinah",
+      "bn_transliteration": "আল-মাদীনা",
+      "en_transliteration": "al-madīna",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l5-02",
+      "type": "phrase",
+      "arabic": "المسجد النبوي",
+      "bangla": "মসজিদে নববি",
+      "english": "The Prophet's Mosque",
+      "bn_transliteration": "আল-মাসজিদ আন-নাবাউই",
+      "en_transliteration": "al-masjid an-nabawi",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l5-03",
+      "type": "word",
+      "arabic": "الروضة",
+      "bangla": "রওজা",
+      "english": "The Rawdah",
+      "bn_transliteration": "আর-রাওদা",
+      "en_transliteration": "ar-rawḍa",
+      "category_ids": [
+        "umrah"
+      ],
+      "note_bn": "রওজায় যেতে নুসুক অ্যাপে আগে বুকিং লাগে।",
+      "note_en": "Visiting the Rawdah needs a booking in the Nusuk app."
+    },
+    {
+      "id": "um-l5-04",
+      "type": "phrase",
+      "arabic": "السلام عليك يا رسول الله",
+      "bangla": "আসসালামু আলাইকা ইয়া রাসূলাল্লাহ",
+      "english": "Peace be upon you, O Messenger of God",
+      "bn_transliteration": "আসসালামু আলাইকা ইয়া রাসূলাল্লাহ",
+      "en_transliteration": "as-salāmu ʿalayka yā rasūl allāh",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l5-05",
+      "type": "phrase",
+      "arabic": "مسجد قباء",
+      "bangla": "কুবা মসজিদ",
+      "english": "Quba Mosque",
+      "bn_transliteration": "মাসজিদ কুবা",
+      "en_transliteration": "masjid qubāʾ",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l5-06",
+      "type": "word",
+      "arabic": "البقيع",
+      "bangla": "জান্নাতুল বাকি",
+      "english": "Al-Baqi (cemetery)",
+      "bn_transliteration": "আল-বাগী",
+      "en_transliteration": "al-bagīʿ",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l5-07",
+      "type": "phrase",
+      "arabic": "عمرة مقبولة",
+      "bangla": "উমরা কবুল হোক",
+      "english": "May your Umrah be accepted",
+      "bn_transliteration": "উমরা মাগবূলা",
+      "en_transliteration": "ʿumra magbūla",
+      "category_ids": [
+        "umrah"
+      ]
+    },
+    {
+      "id": "um-l5-08",
+      "type": "phrase",
+      "arabic": "حج مبرور",
+      "bangla": "হজ কবুল হোক",
+      "english": "May your Hajj be accepted",
+      "bn_transliteration": "হাজ্জ মাবরূর",
+      "en_transliteration": "ḥajj mabrūr",
+      "category_ids": [
+        "umrah"
+      ]
+    }
+  ],
+  "course": {
+    "id": "umrah-hajj",
+    "title_bn": "উমরা ও হজ",
+    "title_en": "Umrah and Hajj",
+    "description_bn": "প্রস্তুতি ও নুসুক অ্যাপ, হারামে তাওয়াফ ও সাঈ, ভিড়ে হারিয়ে গেলে, হজের দিনগুলো আর মদিনায়।",
+    "description_en": "Getting ready and the Nusuk app, tawaf and sa'i at the Haram, getting lost in the crowds, the days of Hajj, and Madinah.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "umrah-1",
+        "title_bn": "পাঠ ১: প্রস্তুতি",
+        "title_en": "Lesson 1: Getting ready",
+        "category_id": "umrah",
+        "item_ids": [
+          "um-l1-01",
+          "um-l1-02",
+          "um-l1-03",
+          "um-l1-04",
+          "um-l1-05",
+          "um-l1-06",
+          "um-l1-07",
+          "um-l1-08",
+          "um-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "umrah-2",
+        "title_bn": "পাঠ ২: হারাম শরীফে",
+        "title_en": "Lesson 2: At the Haram",
+        "category_id": "umrah",
+        "item_ids": [
+          "um-l2-01",
+          "um-l2-02",
+          "um-l2-03",
+          "um-l2-04",
+          "um-l2-05",
+          "um-l2-06",
+          "um-l2-07",
+          "um-l2-08",
+          "um-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "umrah-3",
+        "title_bn": "পাঠ ৩: ভিড় ও হারিয়ে যাওয়া",
+        "title_en": "Lesson 3: Crowds and getting lost",
+        "category_id": "umrah",
+        "item_ids": [
+          "um-l3-01",
+          "um-l3-02",
+          "um-l3-03",
+          "um-l3-04",
+          "um-l3-05",
+          "um-l3-06",
+          "um-l3-07"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "umrah-4",
+        "title_bn": "পাঠ ৪: হজের দিনগুলো",
+        "title_en": "Lesson 4: The days of Hajj",
+        "category_id": "umrah",
+        "item_ids": [
+          "um-l4-01",
+          "um-l4-02",
+          "um-l4-03",
+          "um-l4-04",
+          "um-l4-05",
+          "um-l4-06",
+          "um-l4-07",
+          "um-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "umrah-5",
+        "title_bn": "পাঠ ৫: মদিনায়",
+        "title_en": "Lesson 5: In Madinah",
+        "category_id": "umrah",
+        "item_ids": [
+          "um-l5-01",
+          "um-l5-02",
+          "um-l5-03",
+          "um-l5-04",
+          "um-l5-05",
+          "um-l5-06",
+          "um-l5-07",
+          "um-l5-08"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

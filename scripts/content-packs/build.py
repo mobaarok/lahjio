@@ -57,6 +57,23 @@ CATEGORIES = {c[0]: c for c in [
     ("supermarket", "Supermarket", "সুপারমার্কেট", 232),
     ("petrol", "Petrol station and car wash", "পেট্রোল পাম্প ও কার ওয়াশ", 233),
     ("hotel", "Hotel", "হোটেল", 234),
+    ("verbs", "Everyday verbs", "দৈনন্দিন ক্রিয়া", 251),
+    ("past", "Talking about the past", "অতীতের কথা", 252),
+    ("future", "Plans and the future", "পরিকল্পনা ও ভবিষ্যৎ", 253),
+    ("story", "Telling a story", "গল্প বলা", 254),
+    ("address", "Talking to a man, a woman or a group", "ছেলে, মেয়ে ও দলের সাথে কথা", 255),
+    ("pidgin", "Broken Arabic, fixed", "ভাঙা আরবি ঠিক করা", 256),
+    ("travel", "Airport and travel", "এয়ারপোর্ট ও সফর", 380),
+    ("occasions", "Life events", "সুখ-দুঃখের অনুষ্ঠান", 390),
+    ("feelings", "Feelings", "অনুভূতি", 257),
+    ("describe", "Describing people and things", "মানুষ ও জিনিসের বর্ণনা", 258),
+    ("hospitality", "Hospitality and the majlis", "মেহমানদারি ও মজলিস", 391),
+    ("respect", "Respect and taboo", "সম্মান ও নিষেধ", 392),
+    ("career", "Finding or changing a job", "চাকরি খোঁজা ও বদলানো", 393),
+    ("umrah", "Umrah and Hajj", "উমরা ও হজ", 394),
+    ("ac", "AC technician", "এসি টেকনিশিয়ান", 235),
+    ("carpentry", "Carpenter", "কাঠমিস্ত্রি", 236),
+    ("painting", "Painter", "রংমিস্ত্রি", 237),
 ]}
 
 

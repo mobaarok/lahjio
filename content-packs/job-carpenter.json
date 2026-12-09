@@ -1,0 +1,461 @@
+{
+  "name": "Job pack: Carpenter",
+  "categories": [
+    {
+      "id": "carpentry",
+      "name_en": "Carpenter",
+      "name_bn": "কাঠমিস্ত্রি",
+      "order": 236
+    }
+  ],
+  "items": [
+    {
+      "id": "jcp-l1-01",
+      "type": "word",
+      "arabic": "خشب",
+      "bangla": "কাঠ",
+      "english": "Wood",
+      "bn_transliteration": "খাশাব",
+      "en_transliteration": "khashab",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l1-02",
+      "type": "phrase",
+      "arabic": "لوح خشب",
+      "bangla": "কাঠের তক্তা",
+      "english": "A wooden board",
+      "bn_transliteration": "লোহ খাশাব",
+      "en_transliteration": "lōḥ khashab",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l1-03",
+      "type": "word",
+      "arabic": "أبلكاش",
+      "bangla": "প্লাইউড",
+      "english": "Plywood",
+      "bn_transliteration": "আবলাকাশ",
+      "en_transliteration": "ablakāsh",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l1-04",
+      "type": "word",
+      "arabic": "غراء",
+      "bangla": "আঠা",
+      "english": "Glue",
+      "bn_transliteration": "গিরা",
+      "en_transliteration": "ghirāʾ",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l1-05",
+      "type": "word",
+      "arabic": "مفصلات",
+      "bangla": "কব্জা",
+      "english": "Hinges",
+      "bn_transliteration": "মাফসালাত",
+      "en_transliteration": "mafṣalāt",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l1-06",
+      "type": "word",
+      "arabic": "مقبض",
+      "bangla": "হাতল",
+      "english": "Handle",
+      "bn_transliteration": "মিগবাদ",
+      "en_transliteration": "migbaḍ",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l1-07",
+      "type": "phrase",
+      "arabic": "ورق صنفرة",
+      "bangla": "শিরিষ কাগজ",
+      "english": "Sandpaper",
+      "bn_transliteration": "ওয়ারাগ সানফারা",
+      "en_transliteration": "warag ṣanfara",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l1-08",
+      "type": "word",
+      "arabic": "ورنيش",
+      "bangla": "বার্নিশ",
+      "english": "Varnish",
+      "bn_transliteration": "ওয়ারনীশ",
+      "en_transliteration": "warnīsh",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l2-01",
+      "type": "word",
+      "arabic": "متر",
+      "bangla": "মাপার ফিতা",
+      "english": "Tape measure, metre",
+      "bn_transliteration": "মিতির",
+      "en_transliteration": "mitir",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l2-02",
+      "type": "word",
+      "arabic": "مسطرة",
+      "bangla": "স্কেল (রুলার)",
+      "english": "Ruler",
+      "bn_transliteration": "মাসতারা",
+      "en_transliteration": "masṭara",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l2-03",
+      "type": "phrase",
+      "arabic": "قلم رصاص",
+      "bangla": "পেন্সিল",
+      "english": "Pencil",
+      "bn_transliteration": "গালাম রাসাস",
+      "en_transliteration": "galam raṣāṣ",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l2-04",
+      "type": "word",
+      "arabic": "فارة",
+      "bangla": "রান্দা",
+      "english": "Plane (tool)",
+      "bn_transliteration": "ফারা",
+      "en_transliteration": "fāra",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l2-05",
+      "type": "word",
+      "arabic": "صاروخ",
+      "bangla": "কাটার মেশিন (গ্রাইন্ডার)",
+      "english": "Cutting machine (grinder)",
+      "bn_transliteration": "সারূখ",
+      "en_transliteration": "ṣārūkh",
+      "category_ids": [
+        "carpentry"
+      ],
+      "note_bn": "কাটার মেশিনকে মিস্ত্রিরা মজা করে 'সারূখ' (রকেট) বলে।",
+      "note_en": "Workers call the cutting machine ṣārūkh (rocket)."
+    },
+    {
+      "id": "jcp-l2-06",
+      "type": "word",
+      "arabic": "زاوية",
+      "bangla": "কোণ মাপার স্কেল",
+      "english": "Set square",
+      "bn_transliteration": "যাউইয়া",
+      "en_transliteration": "zāwya",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l3-01",
+      "type": "phrase",
+      "arabic": "الباب يحك",
+      "bangla": "দরজা ঘষা খাচ্ছে",
+      "english": "The door is rubbing",
+      "bn_transliteration": "আল-বাব ইহিক্ক",
+      "en_transliteration": "al-bāb yḥikk",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l3-02",
+      "type": "phrase",
+      "arabic": "الباب ما يتسكر",
+      "bangla": "দরজা বন্ধ হয় না",
+      "english": "The door won't close",
+      "bn_transliteration": "আল-বাব মা ইতসাক্কার",
+      "en_transliteration": "al-bāb mā yitsakkar",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l3-03",
+      "type": "phrase",
+      "arabic": "القفل خربان",
+      "bangla": "তালা নষ্ট",
+      "english": "The lock is broken",
+      "bn_transliteration": "আল-গিফল খারবান",
+      "en_transliteration": "al-gifl kharbān",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l3-04",
+      "type": "phrase",
+      "arabic": "أركب دولاب",
+      "bangla": "আলমারি লাগাব",
+      "english": "I'll fit a wardrobe",
+      "bn_transliteration": "আরাক্কিব দূলাব",
+      "en_transliteration": "arakkib dūlāb",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l3-05",
+      "type": "word",
+      "arabic": "رفوف",
+      "bangla": "তাক (কয়েকটা)",
+      "english": "Shelves",
+      "bn_transliteration": "রুফূফ",
+      "en_transliteration": "rufūf",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l3-06",
+      "type": "phrase",
+      "arabic": "كبت مطبخ",
+      "bangla": "রান্নাঘরের কেবিনেট",
+      "english": "Kitchen cabinets",
+      "bn_transliteration": "কাবাত মাতবাখ",
+      "en_transliteration": "kabat maṭbakh",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l3-07",
+      "type": "word",
+      "arabic": "تفصيل",
+      "bangla": "মাপমতো বানানো",
+      "english": "Made to measure",
+      "bn_transliteration": "তাফসীল",
+      "en_transliteration": "tafṣīl",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l3-08",
+      "type": "phrase",
+      "arabic": "أصلح الكرسي",
+      "bangla": "চেয়ারটা ঠিক করব",
+      "english": "I'll fix the chair",
+      "bn_transliteration": "আসাল্লিহ আল-কুরসি",
+      "en_transliteration": "aṣalliḥ al-kursi",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l4-01",
+      "type": "phrase",
+      "arabic": "آخذ المقاسات",
+      "bangla": "মাপ নিচ্ছি",
+      "english": "I'm taking the measurements",
+      "bn_transliteration": "আখুদ আল-মাগাসাত",
+      "en_transliteration": "ākhudh al-magāsāt",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l4-02",
+      "type": "phrase",
+      "arabic": "إيش اللون اللي تبغاه؟",
+      "bangla": "কোন রঙ চান?",
+      "english": "What colour do you want?",
+      "bn_transliteration": "এশ আল-লোন ইল্লি তাবগাহ?",
+      "en_transliteration": "ēsh al-lōn illi tabghāh?",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l4-03",
+      "type": "phrase",
+      "arabic": "خشب طبيعي ولا صناعي؟",
+      "bangla": "আসল কাঠ না বোর্ড?",
+      "english": "Natural wood or engineered board?",
+      "bn_transliteration": "খাশাব তাবীঈ ওয়াল্লা সিনাঈ?",
+      "en_transliteration": "khashab ṭabīʿi walla ṣināʿi?",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l4-04",
+      "type": "phrase",
+      "arabic": "يحتاج أسبوع",
+      "bangla": "এক সপ্তাহ লাগবে",
+      "english": "It needs a week",
+      "bn_transliteration": "ইহতাজ উসবূ",
+      "en_transliteration": "yiḥtāj usbūʿ",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l4-05",
+      "type": "phrase",
+      "arabic": "نص المبلغ مقدم",
+      "bangla": "অর্ধেক টাকা আগে",
+      "english": "Half the amount up front",
+      "bn_transliteration": "নুস আল-মাবলাগ মুগাদ্দাম",
+      "en_transliteration": "nuṣṣ al-mablagh mugaddam",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l4-06",
+      "type": "phrase",
+      "arabic": "فيه غبار شوي",
+      "bangla": "একটু ধুলা হবে",
+      "english": "There'll be a bit of dust",
+      "bn_transliteration": "ফি গুবার শুওয়াই",
+      "en_transliteration": "fīh ghubār shway",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l4-07",
+      "type": "phrase",
+      "arabic": "نظفت كل شي",
+      "bangla": "সব পরিষ্কার করেছি",
+      "english": "I've cleaned everything up",
+      "bn_transliteration": "নাযযাফত কুল্ল শাই",
+      "en_transliteration": "naẓẓaft kill shay",
+      "category_ids": [
+        "carpentry"
+      ]
+    },
+    {
+      "id": "jcp-l4-08",
+      "type": "phrase",
+      "arabic": "عجبك الشغل؟",
+      "bangla": "কাজ পছন্দ হয়েছে?",
+      "english": "Do you like the work?",
+      "bn_transliteration": "আজাবাক আশ-শুগল?",
+      "en_transliteration": "ʿajabak ash-shughl?",
+      "category_ids": [
+        "carpentry"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-carpenter",
+    "title_bn": "চাকরির প্যাক: কাঠমিস্ত্রি",
+    "title_en": "Job pack: Carpenter",
+    "description_bn": "কাঠমিস্ত্রির জন্য: কাঠ ও মালামাল, যন্ত্রপাতি, দরজা-আলমারি-কেবিনেটের কাজ, আর কাস্টমারের সাথে কথা।",
+    "description_en": "For carpenters: wood and materials, tools, doors, wardrobes and cabinets, and talking to the customer.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "carpentry-1",
+        "title_bn": "পাঠ ১: কাঠ ও মালামাল",
+        "title_en": "Lesson 1: Wood and materials",
+        "category_id": "carpentry",
+        "item_ids": [
+          "jcp-l1-01",
+          "jcp-l1-02",
+          "jcp-l1-03",
+          "jcp-l1-04",
+          "jcp-l1-05",
+          "jcp-l1-06",
+          "jcp-l1-07",
+          "jcp-l1-08"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "carpentry-2",
+        "title_bn": "পাঠ ২: যন্ত্রপাতি",
+        "title_en": "Lesson 2: Tools",
+        "category_id": "carpentry",
+        "item_ids": [
+          "jcp-l2-01",
+          "jcp-l2-02",
+          "jcp-l2-03",
+          "jcp-l2-04",
+          "jcp-l2-05",
+          "jcp-l2-06"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "carpentry-3",
+        "title_bn": "পাঠ ৩: কাজ",
+        "title_en": "Lesson 3: The jobs",
+        "category_id": "carpentry",
+        "item_ids": [
+          "jcp-l3-01",
+          "jcp-l3-02",
+          "jcp-l3-03",
+          "jcp-l3-04",
+          "jcp-l3-05",
+          "jcp-l3-06",
+          "jcp-l3-07",
+          "jcp-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "carpentry-4",
+        "title_bn": "পাঠ ৪: কাস্টমারের সাথে",
+        "title_en": "Lesson 4: With the customer",
+        "category_id": "carpentry",
+        "item_ids": [
+          "jcp-l4-01",
+          "jcp-l4-02",
+          "jcp-l4-03",
+          "jcp-l4-04",
+          "jcp-l4-05",
+          "jcp-l4-06",
+          "jcp-l4-07",
+          "jcp-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

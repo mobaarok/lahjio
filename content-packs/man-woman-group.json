@@ -1,0 +1,585 @@
+{
+  "name": "Talking to a man, a woman or a group",
+  "categories": [
+    {
+      "id": "address",
+      "name_en": "Talking to a man, a woman or a group",
+      "name_bn": "ছেলে, মেয়ে ও দলের সাথে কথা",
+      "order": 255
+    }
+  ],
+  "items": [
+    {
+      "id": "mw-l1-01",
+      "type": "word",
+      "arabic": "انت",
+      "bangla": "তুমি (ছেলেকে)",
+      "english": "You (to a man)",
+      "bn_transliteration": "ইনতা",
+      "en_transliteration": "inta",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l1-02",
+      "type": "word",
+      "arabic": "انتي",
+      "bangla": "তুমি (মেয়েকে)",
+      "english": "You (to a woman)",
+      "bn_transliteration": "ইনতি",
+      "en_transliteration": "inti",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l1-03",
+      "type": "word",
+      "arabic": "انتو",
+      "bangla": "তোমরা",
+      "english": "You (to a group)",
+      "bn_transliteration": "ইনতু",
+      "en_transliteration": "intu",
+      "category_ids": [
+        "address"
+      ],
+      "note_bn": "সৌদিতে ছেলে বা মেয়ে, যেকোনো দলকে 'ইনতু' বলে।",
+      "note_en": "In Saudi, intu is used for any group, men or women."
+    },
+    {
+      "id": "mw-l1-04",
+      "type": "word",
+      "arabic": "هو",
+      "bangla": "সে (ছেলে)",
+      "english": "He",
+      "bn_transliteration": "হু",
+      "en_transliteration": "hu",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l1-05",
+      "type": "word",
+      "arabic": "هي",
+      "bangla": "সে (মেয়ে)",
+      "english": "She",
+      "bn_transliteration": "হি",
+      "en_transliteration": "hi",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l1-06",
+      "type": "word",
+      "arabic": "هم",
+      "bangla": "তারা",
+      "english": "They",
+      "bn_transliteration": "হুম",
+      "en_transliteration": "hum",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l1-07",
+      "type": "phrase",
+      "arabic": "انتي من وين؟",
+      "bangla": "তুমি কোথা থেকে? (মেয়েকে)",
+      "english": "Where are you from? (to a woman)",
+      "bn_transliteration": "ইনতি মিন ওয়েন?",
+      "en_transliteration": "inti min wēn?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l1-08",
+      "type": "phrase",
+      "arabic": "انتو من وين؟",
+      "bangla": "তোমরা কোথা থেকে?",
+      "english": "Where are you from? (to a group)",
+      "bn_transliteration": "ইনতু মিন ওয়েন?",
+      "en_transliteration": "intu min wēn?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l2-01",
+      "type": "phrase",
+      "arabic": "إيش تبغى؟",
+      "bangla": "কী চাও? (ছেলেকে)",
+      "english": "What do you want? (to a man)",
+      "bn_transliteration": "এশ তাবগা?",
+      "en_transliteration": "ēsh tabgha?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l2-02",
+      "type": "phrase",
+      "arabic": "إيش تبغين؟",
+      "bangla": "কী চাও? (মেয়েকে)",
+      "english": "What do you want? (to a woman)",
+      "bn_transliteration": "এশ তাবগীন?",
+      "en_transliteration": "ēsh tabghīn?",
+      "category_ids": [
+        "address"
+      ],
+      "note_bn": "মেয়েকে বললে শেষে -ীন: তাবগা → তাবগীন।",
+      "note_en": "To a woman, add -īn: tabgha → tabghīn."
+    },
+    {
+      "id": "mw-l2-03",
+      "type": "phrase",
+      "arabic": "إيش تبغون؟",
+      "bangla": "কী চাও? (দলকে)",
+      "english": "What do you want? (to a group)",
+      "bn_transliteration": "এশ তাবগূন?",
+      "en_transliteration": "ēsh tabghūn?",
+      "category_ids": [
+        "address"
+      ],
+      "note_bn": "দলকে বললে শেষে -ূন: তাবগা → তাবগূন।",
+      "note_en": "To a group, add -ūn: tabgha → tabghūn."
+    },
+    {
+      "id": "mw-l2-04",
+      "type": "phrase",
+      "arabic": "وين تروحين؟",
+      "bangla": "কোথায় যাচ্ছ? (মেয়েকে)",
+      "english": "Where are you going? (to a woman)",
+      "bn_transliteration": "ওয়েন তিরূহীন?",
+      "en_transliteration": "wēn trūḥīn?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l2-05",
+      "type": "phrase",
+      "arabic": "وين تروحون؟",
+      "bangla": "কোথায় যাচ্ছ? (দলকে)",
+      "english": "Where are you going? (to a group)",
+      "bn_transliteration": "ওয়েন তিরূহূন?",
+      "en_transliteration": "wēn trūḥūn?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l2-06",
+      "type": "phrase",
+      "arabic": "تفهمين عربي؟",
+      "bangla": "আরবি বোঝো? (মেয়েকে)",
+      "english": "Do you understand Arabic? (to a woman)",
+      "bn_transliteration": "তিফহামীন আরাবি?",
+      "en_transliteration": "tifhamīn ʿarabi?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l2-07",
+      "type": "phrase",
+      "arabic": "تفهمون عربي؟",
+      "bangla": "তোমরা আরবি বোঝো?",
+      "english": "Do you understand Arabic? (to a group)",
+      "bn_transliteration": "তিফহামূন আরাবি?",
+      "en_transliteration": "tifhamūn ʿarabi?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l2-08",
+      "type": "phrase",
+      "arabic": "تقدرين تساعديني؟",
+      "bangla": "সাহায্য করতে পারবেন? (মেয়েকে)",
+      "english": "Can you help me? (to a woman)",
+      "bn_transliteration": "তিগদারীন তিসাইদীনি?",
+      "en_transliteration": "tigdarīn tsāʿdīni?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l3-01",
+      "type": "word",
+      "arabic": "تعالي",
+      "bangla": "এসো (মেয়েকে)",
+      "english": "Come (to a woman)",
+      "bn_transliteration": "তাআলি",
+      "en_transliteration": "taʿāli",
+      "category_ids": [
+        "address"
+      ],
+      "note_bn": "মেয়েকে নির্দেশ দিলে শেষে -ি: তাআল → তাআলি।",
+      "note_en": "To a woman, an instruction ends in -i: taʿāl → taʿāli."
+    },
+    {
+      "id": "mw-l3-02",
+      "type": "word",
+      "arabic": "تعالوا",
+      "bangla": "এসো (দলকে)",
+      "english": "Come (to a group)",
+      "bn_transliteration": "তাআলু",
+      "en_transliteration": "taʿālu",
+      "category_ids": [
+        "address"
+      ],
+      "note_bn": "দলকে নির্দেশ দিলে শেষে -উ: তাআল → তাআলু।",
+      "note_en": "To a group, it ends in -u: taʿāl → taʿālu."
+    },
+    {
+      "id": "mw-l3-03",
+      "type": "word",
+      "arabic": "اجلس",
+      "bangla": "বসো (ছেলেকে)",
+      "english": "Sit down (to a man)",
+      "bn_transliteration": "ইজলিস",
+      "en_transliteration": "ijlis",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l3-04",
+      "type": "word",
+      "arabic": "اجلسي",
+      "bangla": "বসো (মেয়েকে)",
+      "english": "Sit down (to a woman)",
+      "bn_transliteration": "ইজলিসি",
+      "en_transliteration": "ijlisi",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l3-05",
+      "type": "word",
+      "arabic": "اجلسوا",
+      "bangla": "বসো (দলকে)",
+      "english": "Sit down (to a group)",
+      "bn_transliteration": "ইজলিসু",
+      "en_transliteration": "ijlisu",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l3-06",
+      "type": "word",
+      "arabic": "انتظري",
+      "bangla": "অপেক্ষা করো (মেয়েকে)",
+      "english": "Wait (to a woman)",
+      "bn_transliteration": "ইনতাযিরি",
+      "en_transliteration": "intaẓiri",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l3-07",
+      "type": "word",
+      "arabic": "انتظروا",
+      "bangla": "অপেক্ষা করো (দলকে)",
+      "english": "Wait (to a group)",
+      "bn_transliteration": "ইনতাযিরু",
+      "en_transliteration": "intaẓiru",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l3-08",
+      "type": "phrase",
+      "arabic": "لا تنسين",
+      "bangla": "ভুলো না (মেয়েকে)",
+      "english": "Don't forget (to a woman)",
+      "bn_transliteration": "লা তিনসীন",
+      "en_transliteration": "lā tinsīn",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l3-09",
+      "type": "phrase",
+      "arabic": "لا تنسون",
+      "bangla": "ভুলো না (দলকে)",
+      "english": "Don't forget (to a group)",
+      "bn_transliteration": "লা তিনসূন",
+      "en_transliteration": "lā tinsūn",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l4-01",
+      "type": "word",
+      "arabic": "مشكورة",
+      "bangla": "ধন্যবাদ (মেয়েকে)",
+      "english": "Thank you (to a woman)",
+      "bn_transliteration": "মাশকূরা",
+      "en_transliteration": "mashkūra",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l4-02",
+      "type": "word",
+      "arabic": "مشكورين",
+      "bangla": "ধন্যবাদ (দলকে)",
+      "english": "Thank you (to a group)",
+      "bn_transliteration": "মাশকূরীন",
+      "en_transliteration": "mashkūrīn",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l4-03",
+      "type": "word",
+      "arabic": "تفضلي",
+      "bangla": "নিন / আসুন (মেয়েকে)",
+      "english": "Please, go ahead (to a woman)",
+      "bn_transliteration": "তাফাদদালি",
+      "en_transliteration": "tafaḍḍali",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l4-04",
+      "type": "word",
+      "arabic": "تفضلوا",
+      "bangla": "নিন / আসুন (দলকে)",
+      "english": "Please, go ahead (to a group)",
+      "bn_transliteration": "তাফাদদালু",
+      "en_transliteration": "tafaḍḍalu",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l4-05",
+      "type": "phrase",
+      "arabic": "لو سمحتي",
+      "bangla": "প্লিজ (মেয়েকে)",
+      "english": "Please, excuse me (to a woman)",
+      "bn_transliteration": "লাউ সামাহতি",
+      "en_transliteration": "law samaḥti",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l4-06",
+      "type": "phrase",
+      "arabic": "الله يعطيكم العافية",
+      "bangla": "আল্লাহ তোমাদের শক্তি দিন",
+      "english": "God give you strength (to a group)",
+      "bn_transliteration": "আল্লাহ ই'তীকুম আল-আফিয়া",
+      "en_transliteration": "allāh yʿṭīkum al-ʿāfya",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l4-07",
+      "type": "phrase",
+      "arabic": "مع السلامة يا جماعة",
+      "bangla": "সবাইকে বিদায়",
+      "english": "Goodbye, everyone",
+      "bn_transliteration": "মাআ আস-সালামা ইয়া জামাআ",
+      "en_transliteration": "maʿa s-salāma yā jamāʿa",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l5-01",
+      "type": "phrase",
+      "arabic": "يا أستاذ",
+      "bangla": "স্যার (ভদ্র ডাক)",
+      "english": "Sir (polite, to a man)",
+      "bn_transliteration": "ইয়া উসতায",
+      "en_transliteration": "yā ustādh",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l5-02",
+      "type": "phrase",
+      "arabic": "يا أختي",
+      "bangla": "বোন (মেয়েকে ভদ্র ডাক)",
+      "english": "Sister (polite, to a woman)",
+      "bn_transliteration": "ইয়া উখতি",
+      "en_transliteration": "yā ukhti",
+      "category_ids": [
+        "address"
+      ],
+      "note_bn": "অচেনা মেয়েকে (নার্স, ক্যাশিয়ার) 'ইয়া উখতি' বলুন। 'হাবীবতি' কখনো বলবেন না।",
+      "note_en": "Use it for women you don't know, like a nurse or cashier. Never say ḥabībti."
+    },
+    {
+      "id": "mw-l5-03",
+      "type": "phrase",
+      "arabic": "يا شباب",
+      "bangla": "ভাইয়েরা (দলকে)",
+      "english": "Guys (to a group of men)",
+      "bn_transliteration": "ইয়া শাবাব",
+      "en_transliteration": "yā shabāb",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l5-04",
+      "type": "phrase",
+      "arabic": "يا جماعة",
+      "bangla": "সবাই (দলকে ডাকা)",
+      "english": "Everyone (to a group)",
+      "bn_transliteration": "ইয়া জামাআ",
+      "en_transliteration": "yā jamāʿa",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l5-05",
+      "type": "phrase",
+      "arabic": "يا عم",
+      "bangla": "চাচা (বয়স্ক পুরুষকে)",
+      "english": "Uncle (to an older man)",
+      "bn_transliteration": "ইয়া আম্ম",
+      "en_transliteration": "yā ʿamm",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l5-06",
+      "type": "phrase",
+      "arabic": "يا خالة",
+      "bangla": "খালা (বয়স্ক মহিলাকে)",
+      "english": "Auntie (to an older woman)",
+      "bn_transliteration": "ইয়া খালা",
+      "en_transliteration": "yā khāla",
+      "category_ids": [
+        "address"
+      ]
+    }
+  ],
+  "course": {
+    "id": "man-woman-group",
+    "title_bn": "ছেলে, মেয়ে ও দলের সাথে কথা",
+    "title_en": "Talking to a man, a woman or a group",
+    "description_bn": "আরবিতে ছেলে, মেয়ে আর দলকে আলাদাভাবে বলতে হয়: ইনতা / ইনতি / ইনতু, প্রশ্ন, নির্দেশ আর ভদ্রভাবে ডাকা।",
+    "description_en": "Arabic speaks differently to a man, a woman and a group: inta / inti / intu, questions, instructions, and polite ways to address people.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "address-1",
+        "title_bn": "পাঠ ১: তুমি, সে, তারা",
+        "title_en": "Lesson 1: You, he, she, they",
+        "category_id": "address",
+        "item_ids": [
+          "mw-l1-01",
+          "mw-l1-02",
+          "mw-l1-03",
+          "mw-l1-04",
+          "mw-l1-05",
+          "mw-l1-06",
+          "mw-l1-07",
+          "mw-l1-08"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "address-2",
+        "title_bn": "পাঠ ২: প্রশ্ন",
+        "title_en": "Lesson 2: Questions",
+        "category_id": "address",
+        "item_ids": [
+          "mw-l2-01",
+          "mw-l2-02",
+          "mw-l2-03",
+          "mw-l2-04",
+          "mw-l2-05",
+          "mw-l2-06",
+          "mw-l2-07",
+          "mw-l2-08"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "address-3",
+        "title_bn": "পাঠ ৩: নির্দেশ",
+        "title_en": "Lesson 3: Instructions",
+        "category_id": "address",
+        "item_ids": [
+          "mw-l3-01",
+          "mw-l3-02",
+          "mw-l3-03",
+          "mw-l3-04",
+          "mw-l3-05",
+          "mw-l3-06",
+          "mw-l3-07",
+          "mw-l3-08",
+          "mw-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "address-4",
+        "title_bn": "পাঠ ৪: ধন্যবাদ ও ভদ্র কথা",
+        "title_en": "Lesson 4: Thanks and polite words",
+        "category_id": "address",
+        "item_ids": [
+          "mw-l4-01",
+          "mw-l4-02",
+          "mw-l4-03",
+          "mw-l4-04",
+          "mw-l4-05",
+          "mw-l4-06",
+          "mw-l4-07"
+        ],
+        "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "address-5",
+        "title_bn": "পাঠ ৫: ভদ্রভাবে ডাকা",
+        "title_en": "Lesson 5: Calling people politely",
+        "category_id": "address",
+        "item_ids": [
+          "mw-l5-01",
+          "mw-l5-02",
+          "mw-l5-03",
+          "mw-l5-04",
+          "mw-l5-05",
+          "mw-l5-06"
+        ],
+        "order": 50,
+        "is_free": true
+      }
+    ]
+  }
+}

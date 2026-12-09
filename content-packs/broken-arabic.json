@@ -1,0 +1,459 @@
+{
+  "name": "Broken Arabic, fixed",
+  "categories": [
+    {
+      "id": "pidgin",
+      "name_en": "Broken Arabic, fixed",
+      "name_bn": "ভাঙা আরবি ঠিক করা",
+      "order": 256
+    }
+  ],
+  "items": [
+    {
+      "id": "bg-l1-01",
+      "type": "phrase",
+      "arabic": "تعرف؟",
+      "bangla": "তুমি জানো?",
+      "english": "Do you know?",
+      "bn_transliteration": "তা'রিফ?",
+      "en_transliteration": "taʿrif?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা ফি মা'লূম?' সৌদিরা বলে: তা'রিফ?",
+      "note_en": "Broken Arabic: \"inta fī maʿlūm?\" Saudis say taʿrif?"
+    },
+    {
+      "id": "bg-l1-02",
+      "type": "phrase",
+      "arabic": "فاهم عليك",
+      "bangla": "তোমার কথা বুঝেছি",
+      "english": "I understand you",
+      "bn_transliteration": "ফাহিম আলেইক",
+      "en_transliteration": "fāhim ʿalēk",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ফি ফাহাম'।",
+      "note_en": "Broken Arabic: \"ana fī fahm\"."
+    },
+    {
+      "id": "bg-l1-03",
+      "type": "phrase",
+      "arabic": "ما فهمت عليك",
+      "bangla": "তোমার কথা বুঝিনি",
+      "english": "I didn't understand you",
+      "bn_transliteration": "মা ফিহিমত আলেইক",
+      "en_transliteration": "mā fhimt ʿalēk",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা মা ফি ফাহাম'।",
+      "note_en": "Broken Arabic: \"ana mā fī fahm\"."
+    },
+    {
+      "id": "bg-l1-04",
+      "type": "phrase",
+      "arabic": "عندك فلوس؟",
+      "bangla": "তোমার কাছে টাকা আছে?",
+      "english": "Do you have money?",
+      "bn_transliteration": "ইনদাক ফুলূস?",
+      "en_transliteration": "ʿindak flūs?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা ফি ফুলূস?' 'থাকা' বোঝাতে 'ইনদ' লাগে, 'ফি' মানে 'আছে কোথাও'।",
+      "note_en": "Broken Arabic: \"inta fī flūs?\" To have is ʿind; fī means \"there is\"."
+    },
+    {
+      "id": "bg-l1-05",
+      "type": "phrase",
+      "arabic": "ما عندي سيارة",
+      "bangla": "আমার গাড়ি নেই",
+      "english": "I don't have a car",
+      "bn_transliteration": "মা ইনদি সাইয়ারা",
+      "en_transliteration": "mā ʿindi sayyāra",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা মা ফি সাইয়ারা'।",
+      "note_en": "Broken Arabic: \"ana mā fī sayyāra\"."
+    },
+    {
+      "id": "bg-l1-06",
+      "type": "phrase",
+      "arabic": "فيه مشكلة في السيارة",
+      "bangla": "গাড়িতে একটা সমস্যা আছে",
+      "english": "There's a problem with the car",
+      "bn_transliteration": "ফি মুশকিলা ফিস-সাইয়ারা",
+      "en_transliteration": "fīh mushkila fis-sayyāra",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "এখানে 'ফি' ঠিক, কারণ মানে 'আছে'। ভাঙা আরবি: 'সাইয়ারা ফি মুশকিল'।",
+      "note_en": "Here fīh is right: it means \"there is\". Broken Arabic: \"sayyāra fī mushkil\"."
+    },
+    {
+      "id": "bg-l1-07",
+      "type": "phrase",
+      "arabic": "أنا متزوج",
+      "bangla": "আমি বিবাহিত",
+      "english": "I'm married",
+      "bn_transliteration": "আনা মিতযাওয়িজ",
+      "en_transliteration": "ana mitzawwij",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ফি যাওজা'।",
+      "note_en": "Broken Arabic: \"ana fī zawja\"."
+    },
+    {
+      "id": "bg-l2-01",
+      "type": "phrase",
+      "arabic": "أنا رايح",
+      "bangla": "আমি যাচ্ছি",
+      "english": "I'm going",
+      "bn_transliteration": "আনা রাইহ",
+      "en_transliteration": "ana rāyiḥ",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা রূহ'। ক্রিয়া মানুষের সাথে বদলায়।",
+      "note_en": "Broken Arabic: \"ana rūḥ\". The verb changes with the person."
+    },
+    {
+      "id": "bg-l2-02",
+      "type": "phrase",
+      "arabic": "متى تجي؟",
+      "bangla": "কখন আসবে?",
+      "english": "When are you coming?",
+      "bn_transliteration": "মাতা তিজি?",
+      "en_transliteration": "mata tiji?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা ইজি মাতা?'",
+      "note_en": "Broken Arabic: \"inta yiji mata?\""
+    },
+    {
+      "id": "bg-l2-03",
+      "type": "phrase",
+      "arabic": "هو يشتغل هنا",
+      "bangla": "সে এখানে কাজ করে",
+      "english": "He works here",
+      "bn_transliteration": "হু ইশতাগিল হিনা",
+      "en_transliteration": "hu yishtaghil hina",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'হু ফি শুগুল হিনা'।",
+      "note_en": "Broken Arabic: \"hu fī shughul hina\"."
+    },
+    {
+      "id": "bg-l2-04",
+      "type": "phrase",
+      "arabic": "أنا أشتغل سواق",
+      "bangla": "আমি ড্রাইভারের কাজ করি",
+      "english": "I work as a driver",
+      "bn_transliteration": "আনা আশতাগিল সাওয়াগ",
+      "en_transliteration": "ana ashtaghil sawwāg",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ফি সাওয়াগ'।",
+      "note_en": "Broken Arabic: \"ana fī sawwāg\"."
+    },
+    {
+      "id": "bg-l2-05",
+      "type": "phrase",
+      "arabic": "نظفت الغرفة",
+      "bangla": "রুম পরিষ্কার করেছি",
+      "english": "I cleaned the room",
+      "bn_transliteration": "নাযযাফত আল-গুরফা",
+      "en_transliteration": "naẓẓaft al-ghurfa",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা সাউই নাযীফ গুরফা'। সব কাজে 'সাউই' লাগে না।",
+      "note_en": "Broken Arabic: \"ana sawwi naẓīf ghurfa\". Not every verb needs sawwi."
+    },
+    {
+      "id": "bg-l2-06",
+      "type": "phrase",
+      "arabic": "صلحت السيارة",
+      "bangla": "গাড়ি ঠিক করেছি",
+      "english": "I fixed the car",
+      "bn_transliteration": "সাল্লাহত আস-সাইয়ারা",
+      "en_transliteration": "ṣallaḥt as-sayyāra",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা সাউই যেইন সাইয়ারা'।",
+      "note_en": "Broken Arabic: \"ana sawwi zēn sayyāra\"."
+    },
+    {
+      "id": "bg-l2-07",
+      "type": "phrase",
+      "arabic": "بكرة أجي",
+      "bangla": "কাল আসব",
+      "english": "I'll come tomorrow",
+      "bn_transliteration": "বুকরা আজি",
+      "en_transliteration": "bukra aji",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'বুকরা আনা ইজি'।",
+      "note_en": "Broken Arabic: \"bukra ana yiji\"."
+    },
+    {
+      "id": "bg-l2-08",
+      "type": "phrase",
+      "arabic": "أبغى أرتاح شوي",
+      "bangla": "একটু বিশ্রাম নিতে চাই",
+      "english": "I want to rest a bit",
+      "bn_transliteration": "আবগা আরতাহ শুওয়াই",
+      "en_transliteration": "abgha artāḥ shway",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ফি রাহা'।",
+      "note_en": "Broken Arabic: \"ana fī rāḥa\"."
+    },
+    {
+      "id": "bg-l3-01",
+      "type": "phrase",
+      "arabic": "نفس الشي",
+      "bangla": "একই জিনিস",
+      "english": "The same thing",
+      "bn_transliteration": "নাফস আশ-শাই",
+      "en_transliteration": "nafs ash-shay",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'সেইম সেইম'।",
+      "note_en": "Broken Arabic: \"same same\"."
+    },
+    {
+      "id": "bg-l3-02",
+      "type": "word",
+      "arabic": "كله",
+      "bangla": "সব / পুরোটা",
+      "english": "All of it",
+      "bn_transliteration": "কুল্লাহ",
+      "en_transliteration": "killah",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'কুল্লু কুল্লু'।",
+      "note_en": "Broken Arabic: \"kullu kullu\"."
+    },
+    {
+      "id": "bg-l3-03",
+      "type": "phrase",
+      "arabic": "خلاص، يكفي",
+      "bangla": "ব্যস, যথেষ্ট",
+      "english": "That's enough",
+      "bn_transliteration": "খালাস, ইকাফফি",
+      "en_transliteration": "khalāṣ, ykaffi",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'খালাস খালাস খালাস'।",
+      "note_en": "Broken Arabic: \"khalāṣ khalāṣ khalāṣ\"."
+    },
+    {
+      "id": "bg-l3-04",
+      "type": "phrase",
+      "arabic": "كم سنة صار لك هنا؟",
+      "bangla": "এখানে কত বছর হলো?",
+      "english": "How many years have you been here?",
+      "bn_transliteration": "কাম সানা সার লাক হিনা?",
+      "en_transliteration": "kam sana ṣār lak hina?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা কাম সানা হিনা?'",
+      "note_en": "Broken Arabic: \"inta kam sana hina?\""
+    },
+    {
+      "id": "bg-l3-05",
+      "type": "phrase",
+      "arabic": "صار لي سنتين هنا",
+      "bangla": "এখানে দুই বছর হলো",
+      "english": "I've been here for two years",
+      "bn_transliteration": "সার লি সানাতেইন হিনা",
+      "en_transliteration": "ṣār li sanatēn hina",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ইসনেইন সানা হিনা'।",
+      "note_en": "Broken Arabic: \"ana ithnēn sana hina\"."
+    },
+    {
+      "id": "bg-l3-06",
+      "type": "phrase",
+      "arabic": "هذا مو زين",
+      "bangla": "এটা ভালো না",
+      "english": "This isn't good",
+      "bn_transliteration": "হাযা মূ যেইন",
+      "en_transliteration": "hādha mū zēn",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'হাযা মাফি যেইন'। 'না' বলতে 'মূ', 'মাফি' না।",
+      "note_en": "Broken Arabic: \"hādha māfi zēn\". Use mū for \"not\", not māfi."
+    },
+    {
+      "id": "bg-l4-01",
+      "type": "phrase",
+      "arabic": "تكلم بشويش لو سمحت",
+      "bangla": "একটু আস্তে বলুন, প্লিজ",
+      "english": "Speak slowly, please",
+      "bn_transliteration": "তাকাল্লাম বিশুওয়েশ লাউ সামাহত",
+      "en_transliteration": "takallam bishwēsh law samaḥt",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা কালাম শুওয়াই শুওয়াই'।",
+      "note_en": "Broken Arabic: \"inta kalām shway shway\"."
+    },
+    {
+      "id": "bg-l4-02",
+      "type": "phrase",
+      "arabic": "آسف، عربيي ضعيف",
+      "bangla": "দুঃখিত, আমার আরবি দুর্বল",
+      "english": "Sorry, my Arabic is weak",
+      "bn_transliteration": "আসিফ, আরাবিইয়ি দাঈফ",
+      "en_transliteration": "āsif, ʿarabiyyi ḍaʿīf",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা আরাবি মাফি যেইন'।",
+      "note_en": "Broken Arabic: \"ana ʿarabi māfi zēn\"."
+    },
+    {
+      "id": "bg-l4-03",
+      "type": "phrase",
+      "arabic": "أتعلم عربي",
+      "bangla": "আরবি শিখছি",
+      "english": "I'm learning Arabic",
+      "bn_transliteration": "আতাআল্লাম আরাবি",
+      "en_transliteration": "ataʿallam ʿarabi",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "সৌদিরা এটা শুনলে খুশি হয়, আর আস্তে বলে।",
+      "note_en": "Saudis are pleased to hear this, and slow down for you."
+    },
+    {
+      "id": "bg-l4-04",
+      "type": "phrase",
+      "arabic": "ممكن تعيد مرة ثانية؟",
+      "bangla": "আরেকবার বলবেন?",
+      "english": "Could you say it again?",
+      "bn_transliteration": "মুমকিন তি'ঈদ মাররা সানিয়া?",
+      "en_transliteration": "mumkin tʿīd marra thānya?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা কালাম মাররা সানি'।",
+      "note_en": "Broken Arabic: \"inta kalām marra thāni\"."
+    },
+    {
+      "id": "bg-l4-05",
+      "type": "phrase",
+      "arabic": "ممكن أسألك سؤال؟",
+      "bangla": "একটা প্রশ্ন করতে পারি?",
+      "english": "May I ask you a question?",
+      "bn_transliteration": "মুমকিন আসআলাক সুআল?",
+      "en_transliteration": "mumkin asʾalak suʾāl?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ফি সুআল'।",
+      "note_en": "Broken Arabic: \"ana fī suʾāl\"."
+    }
+  ],
+  "course": {
+    "id": "broken-arabic",
+    "title_bn": "ভাঙা আরবি ঠিক করুন",
+    "title_en": "Broken Arabic, fixed",
+    "description_bn": "অনেক প্রবাসী 'ইনতা ফি মা'লূম?'-এর মতো ভাঙা আরবি বলে। প্রতিটা বাক্যের নোটে ভাঙা রূপটা আছে, আর কার্ডে সৌদিরা যেভাবে বলে সেই সঠিক রূপ।",
+    "description_en": "Many expats speak broken Gulf Arabic, like \"inta fī maʿlūm?\". Each card shows the proper Saudi way, and its note shows the broken version it replaces.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "pidgin-1",
+        "title_bn": "পাঠ ১: 'ফি' আর 'মা'লূম' ছাড়া",
+        "title_en": "Lesson 1: Without \"fī\" and \"maʿlūm\"",
+        "category_id": "pidgin",
+        "item_ids": [
+          "bg-l1-01",
+          "bg-l1-02",
+          "bg-l1-03",
+          "bg-l1-04",
+          "bg-l1-05",
+          "bg-l1-06",
+          "bg-l1-07"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "pidgin-2",
+        "title_bn": "পাঠ ২: ক্রিয়া ঠিকভাবে",
+        "title_en": "Lesson 2: Using verbs properly",
+        "category_id": "pidgin",
+        "item_ids": [
+          "bg-l2-01",
+          "bg-l2-02",
+          "bg-l2-03",
+          "bg-l2-04",
+          "bg-l2-05",
+          "bg-l2-06",
+          "bg-l2-07",
+          "bg-l2-08"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "pidgin-3",
+        "title_bn": "পাঠ ৩: ভাঙা শব্দের বদলে",
+        "title_en": "Lesson 3: Instead of broken words",
+        "category_id": "pidgin",
+        "item_ids": [
+          "bg-l3-01",
+          "bg-l3-02",
+          "bg-l3-03",
+          "bg-l3-04",
+          "bg-l3-05",
+          "bg-l3-06"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "pidgin-4",
+        "title_bn": "পাঠ ৪: সম্মান দিয়ে কথা",
+        "title_en": "Lesson 4: Speaking with respect",
+        "category_id": "pidgin",
+        "item_ids": [
+          "bg-l4-01",
+          "bg-l4-02",
+          "bg-l4-03",
+          "bg-l4-04",
+          "bg-l4-05"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

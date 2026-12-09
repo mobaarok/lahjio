@@ -1,0 +1,410 @@
+{
+  "name": "Respect and taboo",
+  "categories": [
+    {
+      "id": "respect",
+      "name_en": "Respect and taboo",
+      "name_bn": "সম্মান ও নিষেধ",
+      "order": 392
+    }
+  ],
+  "items": [
+    {
+      "id": "rs-l1-01",
+      "type": "phrase",
+      "arabic": "لو تكرمت",
+      "bangla": "দয়া করে (খুব ভদ্র)",
+      "english": "If you'd be so kind",
+      "bn_transliteration": "লাউ তিকাররামত",
+      "en_transliteration": "law tkarramt",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l1-02",
+      "type": "phrase",
+      "arabic": "إذا ما عليك أمر",
+      "bangla": "যদি আপনার অসুবিধা না হয়",
+      "english": "If it's no trouble for you",
+      "bn_transliteration": "ইযা মা আলেইক আমর",
+      "en_transliteration": "idha mā ʿalēk amr",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l1-03",
+      "type": "phrase",
+      "arabic": "يا أبو محمد",
+      "bangla": "আবু মুহাম্মদ (সম্মানে ডাকা)",
+      "english": "Abu Muhammad (respectful)",
+      "bn_transliteration": "ইয়া আবূ মুহাম্মাদ",
+      "en_transliteration": "yā abu muḥammad",
+      "category_ids": [
+        "respect"
+      ],
+      "note_bn": "সৌদিরা বড় ছেলের নামে ডাকলে খুশি হয়: 'ইয়া আবূ ...'।",
+      "note_en": "Saudis like being called by their eldest son's name: yā abu ..."
+    },
+    {
+      "id": "rs-l1-04",
+      "type": "phrase",
+      "arabic": "تامر أمر",
+      "bangla": "আপনার কথা মাথা পেতে নিলাম",
+      "english": "At your command",
+      "bn_transliteration": "তামুর আমর",
+      "en_transliteration": "tāmur amr",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l1-05",
+      "type": "phrase",
+      "arabic": "الله يجزاك خير",
+      "bangla": "আল্লাহ আপনাকে উত্তম প্রতিদান দিন",
+      "english": "God reward you",
+      "bn_transliteration": "আল্লাহ ইয়াজযাক খেইর",
+      "en_transliteration": "allāh yajzāk khēr",
+      "category_ids": [
+        "respect"
+      ],
+      "note_bn": "বড় উপকারের জন্য ধন্যবাদ।",
+      "note_en": "Thanks for a real favour."
+    },
+    {
+      "id": "rs-l2-01",
+      "type": "phrase",
+      "arabic": "خلنا نغير الموضوع",
+      "bangla": "চলো অন্য কথা বলি",
+      "english": "Let's change the subject",
+      "bn_transliteration": "খাল্লনা নিগাইয়ির আল-মাওদূ",
+      "en_transliteration": "khallna nghayyir al-mawḍūʿ",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l2-02",
+      "type": "phrase",
+      "arabic": "ما أتكلم في السياسة",
+      "bangla": "আমি রাজনীতি নিয়ে কথা বলি না",
+      "english": "I don't talk about politics",
+      "bn_transliteration": "মা আতকাল্লাম ফিস-সিয়াসা",
+      "en_transliteration": "mā atkallam fis-siyāsa",
+      "category_ids": [
+        "respect"
+      ],
+      "note_bn": "রাজনীতি, রাজপরিবার আর ধর্ম নিয়ে তর্ক এড়িয়ে চলুন।",
+      "note_en": "Avoid politics, the royal family and arguments about religion."
+    },
+    {
+      "id": "rs-l2-03",
+      "type": "phrase",
+      "arabic": "هذا شي خاص",
+      "bangla": "এটা ব্যক্তিগত ব্যাপার",
+      "english": "That's private",
+      "bn_transliteration": "হাযা শাই খাস",
+      "en_transliteration": "hādha shay khāṣ",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l2-04",
+      "type": "phrase",
+      "arabic": "لا تسأل عن حريمه",
+      "bangla": "তার পরিবারের মেয়েদের কথা জিজ্ঞেস কোরো না",
+      "english": "Don't ask about the women in his family",
+      "bn_transliteration": "লা তিস'আল আন হারীমাহ",
+      "en_transliteration": "lā tisʾal ʿan ḥarīmah",
+      "category_ids": [
+        "respect"
+      ],
+      "note_bn": "সৌদি পুরুষকে তার স্ত্রী বা বোনের কথা জিজ্ঞেস করবেন না। বড়জোর 'কেইফ আল-আহল?' বলুন।",
+      "note_en": "Don't ask a Saudi man about his wife or sisters. At most say kēf al-ahl? (how's the family?)."
+    },
+    {
+      "id": "rs-l2-05",
+      "type": "phrase",
+      "arabic": "لا تصور الناس",
+      "bangla": "মানুষের ছবি তুলো না",
+      "english": "Don't photograph people",
+      "bn_transliteration": "লা তিসাউইর আন-নাস",
+      "en_transliteration": "lā tṣawwir an-nās",
+      "category_ids": [
+        "respect"
+      ],
+      "note_bn": "অনুমতি ছাড়া কারো (বিশেষ করে মেয়েদের) ছবি তোলা অপরাধ হতে পারে।",
+      "note_en": "Photographing people without permission, especially women, can be a crime."
+    },
+    {
+      "id": "rs-l3-01",
+      "type": "phrase",
+      "arabic": "وطي صوتك",
+      "bangla": "আস্তে কথা বলো",
+      "english": "Lower your voice",
+      "bn_transliteration": "ওয়াত্তি সোতাক",
+      "en_transliteration": "waṭṭi ṣōtak",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l3-02",
+      "type": "phrase",
+      "arabic": "احترم الطابور",
+      "bangla": "লাইন মেনে চলো",
+      "english": "Respect the queue",
+      "bn_transliteration": "ইহতারিম আত-তাবূর",
+      "en_transliteration": "iḥtarim aṭ-ṭābūr",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l3-03",
+      "type": "phrase",
+      "arabic": "لا تطالع الحريم",
+      "bangla": "মেয়েদের দিকে তাকিয়ে থেকো না",
+      "english": "Don't stare at women",
+      "bn_transliteration": "লা তিতালি আল-হারীম",
+      "en_transliteration": "lā tṭāliʿ al-ḥarīm",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l3-04",
+      "type": "phrase",
+      "arabic": "البس محتشم",
+      "bangla": "ভদ্র পোশাক পরো",
+      "english": "Dress modestly",
+      "bn_transliteration": "ইলবাস মুহতাশিম",
+      "en_transliteration": "ilbas muḥtashim",
+      "category_ids": [
+        "respect"
+      ],
+      "note_bn": "বাইরে হাফপ্যান্ট বা স্যান্ডো গেঞ্জি পরবেন না।",
+      "note_en": "Don't wear shorts or a vest in public."
+    },
+    {
+      "id": "rs-l3-05",
+      "type": "phrase",
+      "arabic": "لا تاكل في الشارع في رمضان",
+      "bangla": "রমজানে রাস্তায় খেও না",
+      "english": "Don't eat in public in Ramadan",
+      "bn_transliteration": "লা তাকুল ফিশ-শারি ফি রামাদান",
+      "en_transliteration": "lā tākul fish-shāriʿ fi ramaḍān",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l3-06",
+      "type": "phrase",
+      "arabic": "لا تدخن هنا",
+      "bangla": "এখানে ধূমপান কোরো না",
+      "english": "Don't smoke here",
+      "bn_transliteration": "লা তিদাখখিন হিনা",
+      "en_transliteration": "lā tdakhkhin hina",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l3-07",
+      "type": "phrase",
+      "arabic": "مكان العوائل",
+      "bangla": "পরিবারের জায়গা",
+      "english": "The family area",
+      "bn_transliteration": "মাকান আল-আওয়াইল",
+      "en_transliteration": "makān al-ʿawāyil",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l4-01",
+      "type": "phrase",
+      "arabic": "مع احترامي",
+      "bangla": "সম্মান রেখেই বলছি",
+      "english": "With respect",
+      "bn_transliteration": "মাআ ইহতিরামি",
+      "en_transliteration": "maʿa iḥtirāmi",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l4-02",
+      "type": "phrase",
+      "arabic": "يمكن فيه سوء فهم",
+      "bangla": "হয়তো ভুল বোঝাবুঝি হয়েছে",
+      "english": "Maybe there's a misunderstanding",
+      "bn_transliteration": "ইমকিন ফি সূ' ফাহম",
+      "en_transliteration": "yimkin fīh sūʾ fahm",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l4-03",
+      "type": "phrase",
+      "arabic": "أنا آسف، الغلط مني",
+      "bangla": "দুঃখিত, ভুলটা আমার",
+      "english": "I'm sorry, it's my fault",
+      "bn_transliteration": "আনা আসিফ, আল-গালাত মিন্নি",
+      "en_transliteration": "ana āsif, al-ghalaṭ minni",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l4-04",
+      "type": "phrase",
+      "arabic": "حقك علي",
+      "bangla": "তোমার কষ্টের জন্য আমি দায়ী, মাফ করো",
+      "english": "You're right, I owe you an apology",
+      "bn_transliteration": "হাগ্গাক আলাইয়া",
+      "en_transliteration": "ḥaggak ʿalayy",
+      "category_ids": [
+        "respect"
+      ],
+      "note_bn": "সৌদিদের খুব আন্তরিকভাবে মাফ চাওয়ার কথা।",
+      "note_en": "A very warm Saudi way to apologise."
+    },
+    {
+      "id": "rs-l4-05",
+      "type": "phrase",
+      "arabic": "ما يصير كذا",
+      "bangla": "এমন হওয়া ঠিক না",
+      "english": "That's not right",
+      "bn_transliteration": "মা ইসীর কিযা",
+      "en_transliteration": "mā yṣīr kidha",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l4-06",
+      "type": "phrase",
+      "arabic": "الله يهديك",
+      "bangla": "আল্লাহ তোমাকে হেদায়েত দিন (শান্ত হও)",
+      "english": "God guide you (calm down)",
+      "bn_transliteration": "আল্লাহ ইহদীক",
+      "en_transliteration": "allāh yihdīk",
+      "category_ids": [
+        "respect"
+      ]
+    },
+    {
+      "id": "rs-l4-07",
+      "type": "phrase",
+      "arabic": "صل على النبي",
+      "bangla": "নবীর উপর দরুদ পড়ো (শান্ত হও)",
+      "english": "Pray for the Prophet (calm down)",
+      "bn_transliteration": "সাল্লি আলান-নাবি",
+      "en_transliteration": "ṣalli ʿala n-nabi",
+      "category_ids": [
+        "respect"
+      ],
+      "note_bn": "ঝগড়া থামাতে বলা হয়। উত্তর: 'আলেইহিস সালাতু ওয়াস সালাম'।",
+      "note_en": "Said to calm an argument. The reply: ʿalayh aṣ-ṣalāh w-as-salām."
+    },
+    {
+      "id": "rs-l4-08",
+      "type": "phrase",
+      "arabic": "خلاص، سامحتك",
+      "bangla": "ঠিক আছে, মাফ করে দিলাম",
+      "english": "OK, I forgive you",
+      "bn_transliteration": "খালাস, সামাহতাক",
+      "en_transliteration": "khalāṣ, sāmaḥtak",
+      "category_ids": [
+        "respect"
+      ]
+    }
+  ],
+  "course": {
+    "id": "respect-taboo",
+    "title_bn": "সম্মান ও নিষেধ",
+    "title_en": "Respect and taboo",
+    "description_bn": "খুব ভদ্র শব্দ, কোন বিষয়ে কথা না বলাই ভালো, রাস্তায় ও অফিসে আচরণ, আর ভদ্রভাবে দ্বিমত ও মাফ চাওয়া।",
+    "description_en": "Very polite words, topics to avoid, behaviour in public, and disagreeing and apologising politely.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "respect-1",
+        "title_bn": "পাঠ ১: খুব ভদ্র শব্দ",
+        "title_en": "Lesson 1: Very polite words",
+        "category_id": "respect",
+        "item_ids": [
+          "rs-l1-01",
+          "rs-l1-02",
+          "rs-l1-03",
+          "rs-l1-04",
+          "rs-l1-05"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "respect-2",
+        "title_bn": "পাঠ ২: যে বিষয় এড়িয়ে চলবেন",
+        "title_en": "Lesson 2: Topics to avoid",
+        "category_id": "respect",
+        "item_ids": [
+          "rs-l2-01",
+          "rs-l2-02",
+          "rs-l2-03",
+          "rs-l2-04",
+          "rs-l2-05"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "respect-3",
+        "title_bn": "পাঠ ৩: রাস্তায় ও বাইরে আচরণ",
+        "title_en": "Lesson 3: Behaviour in public",
+        "category_id": "respect",
+        "item_ids": [
+          "rs-l3-01",
+          "rs-l3-02",
+          "rs-l3-03",
+          "rs-l3-04",
+          "rs-l3-05",
+          "rs-l3-06",
+          "rs-l3-07"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "respect-4",
+        "title_bn": "পাঠ ৪: ভদ্রভাবে দ্বিমত ও মাফ চাওয়া",
+        "title_en": "Lesson 4: Disagreeing and apologising",
+        "category_id": "respect",
+        "item_ids": [
+          "rs-l4-01",
+          "rs-l4-02",
+          "rs-l4-03",
+          "rs-l4-04",
+          "rs-l4-05",
+          "rs-l4-06",
+          "rs-l4-07",
+          "rs-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

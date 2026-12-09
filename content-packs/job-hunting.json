@@ -1,0 +1,536 @@
+{
+  "name": "Finding or changing a job",
+  "categories": [
+    {
+      "id": "career",
+      "name_en": "Finding or changing a job",
+      "name_bn": "চাকরি খোঁজা ও বদলানো",
+      "order": 393
+    }
+  ],
+  "items": [
+    {
+      "id": "jb-l1-01",
+      "type": "phrase",
+      "arabic": "أدور شغل",
+      "bangla": "কাজ খুঁজছি",
+      "english": "I'm looking for work",
+      "bn_transliteration": "আদাওয়ির শুগল",
+      "en_transliteration": "adawwir shughl",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l1-02",
+      "type": "phrase",
+      "arabic": "فيه وظايف؟",
+      "bangla": "চাকরি খালি আছে?",
+      "english": "Are there any jobs?",
+      "bn_transliteration": "ফি ওয়াযায়িফ?",
+      "en_transliteration": "fīh waẓāyif?",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l1-03",
+      "type": "phrase",
+      "arabic": "إعلان وظيفة",
+      "bangla": "চাকরির বিজ্ঞাপন",
+      "english": "Job advert",
+      "bn_transliteration": "ই'লান ওয়াযীফা",
+      "en_transliteration": "iʿlān waẓīfa",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l1-04",
+      "type": "phrase",
+      "arabic": "السيرة الذاتية",
+      "bangla": "সিভি (বায়োডাটা)",
+      "english": "CV",
+      "bn_transliteration": "আস-সীরা আয-যাতিইয়া",
+      "en_transliteration": "as-sīra adh-dhātiyya",
+      "category_ids": [
+        "career"
+      ],
+      "note_bn": "মুখে অনেকে শুধু 'সি ভি' বলে।",
+      "note_en": "In speech many people just say \"CV\"."
+    },
+    {
+      "id": "jb-l1-05",
+      "type": "phrase",
+      "arabic": "عندي خبرة",
+      "bangla": "আমার অভিজ্ঞতা আছে",
+      "english": "I have experience",
+      "bn_transliteration": "ইনদি খিবরা",
+      "en_transliteration": "ʿindi khibra",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l1-06",
+      "type": "phrase",
+      "arabic": "خبرة خمس سنين",
+      "bangla": "পাঁচ বছরের অভিজ্ঞতা",
+      "english": "Five years' experience",
+      "bn_transliteration": "খিবরা খামস সিনীন",
+      "en_transliteration": "khibra khams sinīn",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l1-07",
+      "type": "phrase",
+      "arabic": "أي شغل",
+      "bangla": "যেকোনো কাজ",
+      "english": "Any work",
+      "bn_transliteration": "আই শুগল",
+      "en_transliteration": "ay shughl",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l1-08",
+      "type": "phrase",
+      "arabic": "ممكن توصي علي؟",
+      "bangla": "আমার জন্য সুপারিশ করবেন?",
+      "english": "Could you recommend me?",
+      "bn_transliteration": "মুমকিন তিওয়াসসি আলাইয়া?",
+      "en_transliteration": "mumkin twaṣṣi ʿalayy?",
+      "category_ids": [
+        "career"
+      ],
+      "note_bn": "সৌদিতে বেশিরভাগ কাজ পাওয়া যায় চেনাজানা মানুষের মাধ্যমে।",
+      "note_en": "In Saudi, most jobs are found through people you know."
+    },
+    {
+      "id": "jb-l2-01",
+      "type": "word",
+      "arabic": "مقابلة",
+      "bangla": "ইন্টারভিউ",
+      "english": "Interview",
+      "bn_transliteration": "মুগাবালা",
+      "en_transliteration": "mugābala",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l2-02",
+      "type": "phrase",
+      "arabic": "عرفنا بنفسك",
+      "bangla": "নিজের পরিচয় দিন",
+      "english": "Tell us about yourself",
+      "bn_transliteration": "আররিফনা বিনাফসাক",
+      "en_transliteration": "ʿarrifna binafsak",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l2-03",
+      "type": "phrase",
+      "arabic": "إيش كنت تشتغل؟",
+      "bangla": "আগে কী কাজ করতেন?",
+      "english": "What did you do before?",
+      "bn_transliteration": "এশ কুনত তিশতাগিল?",
+      "en_transliteration": "ēsh kunt tishtaghil?",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l2-04",
+      "type": "phrase",
+      "arabic": "اشتغلت سواق ثلاث سنين",
+      "bangla": "তিন বছর ড্রাইভারের কাজ করেছি",
+      "english": "I worked as a driver for three years",
+      "bn_transliteration": "ইশতাগালত সাওয়াগ সালাস সিনীন",
+      "en_transliteration": "ishtaghalt sawwāg thalāth sinīn",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l2-05",
+      "type": "phrase",
+      "arabic": "ليش تركت الشغل؟",
+      "bangla": "আগের কাজ কেন ছাড়লেন?",
+      "english": "Why did you leave your job?",
+      "bn_transliteration": "লেশ তারাকত আশ-শুগল?",
+      "en_transliteration": "lēsh tarakt ash-shughl?",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l2-06",
+      "type": "phrase",
+      "arabic": "أبغى أتطور",
+      "bangla": "আমি উন্নতি করতে চাই",
+      "english": "I want to improve myself",
+      "bn_transliteration": "আবগা আতাতাওয়ার",
+      "en_transliteration": "abgha atṭawwar",
+      "category_ids": [
+        "career"
+      ],
+      "note_bn": "আগের মালিকের নিন্দা না করে এমন উত্তর দিন।",
+      "note_en": "Answer like this instead of criticising your old boss."
+    },
+    {
+      "id": "jb-l2-07",
+      "type": "phrase",
+      "arabic": "أتعلم بسرعة",
+      "bangla": "আমি তাড়াতাড়ি শিখি",
+      "english": "I learn fast",
+      "bn_transliteration": "আতাআল্লাম বিসুরআ",
+      "en_transliteration": "ataʿallam bsurʿa",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l2-08",
+      "type": "phrase",
+      "arabic": "متى تقدر تبدأ؟",
+      "bangla": "কবে থেকে শুরু করতে পারবেন?",
+      "english": "When can you start?",
+      "bn_transliteration": "মাতা তিগদার তিবদা?",
+      "en_transliteration": "mata tigdar tibdaʾ?",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l2-09",
+      "type": "phrase",
+      "arabic": "أقدر أبدأ على طول",
+      "bangla": "এখনই শুরু করতে পারি",
+      "english": "I can start straight away",
+      "bn_transliteration": "আগদার আবদা আলা তূল",
+      "en_transliteration": "agdar abdaʾ ʿala ṭūl",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-01",
+      "type": "phrase",
+      "arabic": "الراتب الأساسي",
+      "bangla": "মূল বেতন",
+      "english": "Basic salary",
+      "bn_transliteration": "আর-রাতিব আল-আসাসি",
+      "en_transliteration": "ar-rātib al-asāsi",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-02",
+      "type": "phrase",
+      "arabic": "بدل سكن",
+      "bangla": "বাসা ভাতা",
+      "english": "Housing allowance",
+      "bn_transliteration": "বাদাল সাকান",
+      "en_transliteration": "badal sakan",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-03",
+      "type": "phrase",
+      "arabic": "بدل مواصلات",
+      "bangla": "যাতায়াত ভাতা",
+      "english": "Transport allowance",
+      "bn_transliteration": "বাদাল মুওয়াসালাত",
+      "en_transliteration": "badal muwāṣalāt",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-04",
+      "type": "phrase",
+      "arabic": "السكن على الشركة؟",
+      "bangla": "থাকার খরচ কোম্পানির?",
+      "english": "Is housing paid by the company?",
+      "bn_transliteration": "আস-সাকান আলাশ-শারিকা?",
+      "en_transliteration": "as-sakan ʿala sh-sharika?",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-05",
+      "type": "phrase",
+      "arabic": "كم ساعة الدوام؟",
+      "bangla": "ডিউটি কত ঘণ্টা?",
+      "english": "How many hours is the shift?",
+      "bn_transliteration": "কাম সাআ আদ-দাওয়াম?",
+      "en_transliteration": "kam sāʿa d-dawām?",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-06",
+      "type": "word",
+      "arabic": "أوفر تايم",
+      "bangla": "ওভারটাইম",
+      "english": "Overtime",
+      "bn_transliteration": "ওভার তাইম",
+      "en_transliteration": "ōvar tāym",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-07",
+      "type": "phrase",
+      "arabic": "تذكرة سنوية",
+      "bangla": "বছরে একটা টিকিট",
+      "english": "A yearly ticket home",
+      "bn_transliteration": "তাযকারা সানাউইয়া",
+      "en_transliteration": "tadhkara sanawiyya",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-08",
+      "type": "phrase",
+      "arabic": "التأمين الطبي",
+      "bangla": "মেডিকেল ইনস্যুরেন্স",
+      "english": "Medical insurance",
+      "bn_transliteration": "আত-তা'মীন আত-তিব্বি",
+      "en_transliteration": "at-taʾmīn aṭ-ṭibbi",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l3-09",
+      "type": "phrase",
+      "arabic": "الراتب قليل شوي",
+      "bangla": "বেতনটা একটু কম",
+      "english": "The salary's a bit low",
+      "bn_transliteration": "আর-রাতিব গালীল শুওয়াই",
+      "en_transliteration": "ar-rātib galīl shway",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l4-01",
+      "type": "phrase",
+      "arabic": "أبغى أغير شغلي",
+      "bangla": "কাজ বদলাতে চাই",
+      "english": "I want to change my job",
+      "bn_transliteration": "আবগা আগাইয়ির শুগলি",
+      "en_transliteration": "abgha aghayyir shughli",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l4-02",
+      "type": "word",
+      "arabic": "استقالة",
+      "bangla": "পদত্যাগ (রিজাইন)",
+      "english": "Resignation",
+      "bn_transliteration": "ইসতিগালা",
+      "en_transliteration": "istigāla",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l4-03",
+      "type": "phrase",
+      "arabic": "أبغى أقدم استقالتي",
+      "bangla": "আমি রিজাইন দিতে চাই",
+      "english": "I want to hand in my resignation",
+      "bn_transliteration": "আবগা আগাদ্দিম ইসতিগালাতি",
+      "en_transliteration": "abgha agaddim istigālati",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l4-04",
+      "type": "phrase",
+      "arabic": "فترة الإشعار",
+      "bangla": "নোটিশ পিরিয়ড",
+      "english": "Notice period",
+      "bn_transliteration": "ফাতরাত আল-ইশআর",
+      "en_transliteration": "fatrat al-ishʿār",
+      "category_ids": [
+        "career"
+      ],
+      "note_bn": "সাধারণত ৩০-৬০ দিন। চুক্তিপত্রে দেখে নিন।",
+      "note_en": "Usually 30 to 60 days. Check your contract."
+    },
+    {
+      "id": "jb-l4-05",
+      "type": "phrase",
+      "arabic": "العقد يخلص متى؟",
+      "bangla": "চুক্তি কবে শেষ?",
+      "english": "When does the contract end?",
+      "bn_transliteration": "আল-আগদ ইখলাস মাতা?",
+      "en_transliteration": "al-ʿagd yikhlaṣ mata?",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l4-06",
+      "type": "phrase",
+      "arabic": "أبغى شهادة خبرة",
+      "bangla": "অভিজ্ঞতার সনদ চাই",
+      "english": "I want an experience certificate",
+      "bn_transliteration": "আবগা শাহাদাত খিবরা",
+      "en_transliteration": "abgha shahādat khibra",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l4-07",
+      "type": "word",
+      "arabic": "مخالصة",
+      "bangla": "চূড়ান্ত হিসাব নিষ্পত্তি",
+      "english": "Final settlement (clearance)",
+      "bn_transliteration": "মুখালাসা",
+      "en_transliteration": "mukhālaṣa",
+      "category_ids": [
+        "career"
+      ],
+      "note_bn": "সব পাওনা হাতে পাওয়ার আগে 'মুখালাসা'-তে সই করবেন না।",
+      "note_en": "Don't sign the final settlement until all your dues are paid."
+    },
+    {
+      "id": "jb-l4-08",
+      "type": "phrase",
+      "arabic": "صاحب الشغل الجديد",
+      "bangla": "নতুন মালিক",
+      "english": "The new employer",
+      "bn_transliteration": "সাহিব আশ-শুগল আল-জাদীদ",
+      "en_transliteration": "ṣāḥib ash-shughl al-jadīd",
+      "category_ids": [
+        "career"
+      ]
+    },
+    {
+      "id": "jb-l4-09",
+      "type": "phrase",
+      "arabic": "على منصة قوى",
+      "bangla": "কিওয়া প্ল্যাটফর্মে",
+      "english": "On the Qiwa platform",
+      "bn_transliteration": "আলা মানাসসাত কিওয়া",
+      "en_transliteration": "ʿala manaṣṣat qiwa",
+      "category_ids": [
+        "career"
+      ],
+      "note_bn": "কাজ বদল ও চুক্তির কাজ এই সরকারি প্ল্যাটফর্মে হয়।",
+      "note_en": "Job changes and contracts go through this government platform."
+    }
+  ],
+  "course": {
+    "id": "job-hunting",
+    "title_bn": "চাকরি খোঁজা ও বদলানো",
+    "title_en": "Finding or changing a job",
+    "description_bn": "কাজ খোঁজা ও সিভি, ইন্টারভিউয়ের প্রশ্ন-উত্তর, বেতন-ভাতা নিয়ে কথা, আর রিজাইন, নোটিশ ও চূড়ান্ত পাওনা।",
+    "description_en": "Looking for work and your CV, interview questions and answers, talking about salary and benefits, and resigning, notice and final settlement.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "career-1",
+        "title_bn": "পাঠ ১: কাজ খোঁজা",
+        "title_en": "Lesson 1: Looking for work",
+        "category_id": "career",
+        "item_ids": [
+          "jb-l1-01",
+          "jb-l1-02",
+          "jb-l1-03",
+          "jb-l1-04",
+          "jb-l1-05",
+          "jb-l1-06",
+          "jb-l1-07",
+          "jb-l1-08"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "career-2",
+        "title_bn": "পাঠ ২: ইন্টারভিউ",
+        "title_en": "Lesson 2: The interview",
+        "category_id": "career",
+        "item_ids": [
+          "jb-l2-01",
+          "jb-l2-02",
+          "jb-l2-03",
+          "jb-l2-04",
+          "jb-l2-05",
+          "jb-l2-06",
+          "jb-l2-07",
+          "jb-l2-08",
+          "jb-l2-09"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "career-3",
+        "title_bn": "পাঠ ৩: বেতন ও সুবিধা",
+        "title_en": "Lesson 3: Salary and benefits",
+        "category_id": "career",
+        "item_ids": [
+          "jb-l3-01",
+          "jb-l3-02",
+          "jb-l3-03",
+          "jb-l3-04",
+          "jb-l3-05",
+          "jb-l3-06",
+          "jb-l3-07",
+          "jb-l3-08",
+          "jb-l3-09"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "career-4",
+        "title_bn": "পাঠ ৪: কাজ বদলানো ও ছাড়া",
+        "title_en": "Lesson 4: Changing or leaving a job",
+        "category_id": "career",
+        "item_ids": [
+          "jb-l4-01",
+          "jb-l4-02",
+          "jb-l4-03",
+          "jb-l4-04",
+          "jb-l4-05",
+          "jb-l4-06",
+          "jb-l4-07",
+          "jb-l4-08",
+          "jb-l4-09"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

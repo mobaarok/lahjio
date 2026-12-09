@@ -1,0 +1,463 @@
+{
+  "name": "Job pack: Painter",
+  "categories": [
+    {
+      "id": "painting",
+      "name_en": "Painter",
+      "name_bn": "রংমিস্ত্রি",
+      "order": 237
+    }
+  ],
+  "items": [
+    {
+      "id": "jpt-l1-01",
+      "type": "word",
+      "arabic": "بوية",
+      "bangla": "রং (পেইন্ট)",
+      "english": "Paint",
+      "bn_transliteration": "বোইয়া",
+      "en_transliteration": "bōya",
+      "category_ids": [
+        "painting"
+      ],
+      "note_bn": "সৌদিরা পেইন্টকে 'বোইয়া' বলে।",
+      "note_en": "Saudis call paint bōya."
+    },
+    {
+      "id": "jpt-l1-02",
+      "type": "phrase",
+      "arabic": "سطل بوية",
+      "bangla": "রঙের বালতি",
+      "english": "A bucket of paint",
+      "bn_transliteration": "সাতল বোইয়া",
+      "en_transliteration": "saṭl bōya",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l1-03",
+      "type": "word",
+      "arabic": "أساس",
+      "bangla": "প্রাইমার (নিচের কোট)",
+      "english": "Primer (base coat)",
+      "bn_transliteration": "আসাস",
+      "en_transliteration": "asās",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l1-04",
+      "type": "word",
+      "arabic": "معجون",
+      "bangla": "পুটি",
+      "english": "Filler (putty)",
+      "bn_transliteration": "মা'জূন",
+      "en_transliteration": "maʿjūn",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l1-05",
+      "type": "word",
+      "arabic": "مطفي",
+      "bangla": "ম্যাট",
+      "english": "Matt",
+      "bn_transliteration": "মিতাফফি",
+      "en_transliteration": "miṭaffi",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l1-06",
+      "type": "word",
+      "arabic": "لامع",
+      "bangla": "চকচকে (গ্লস)",
+      "english": "Gloss",
+      "bn_transliteration": "লামি",
+      "en_transliteration": "lāmiʿ",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l1-07",
+      "type": "word",
+      "arabic": "مائي",
+      "bangla": "পানি-ভিত্তিক",
+      "english": "Water-based",
+      "bn_transliteration": "মাঈ",
+      "en_transliteration": "māʾi",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l1-08",
+      "type": "word",
+      "arabic": "زيتي",
+      "bangla": "তেল-ভিত্তিক",
+      "english": "Oil-based",
+      "bn_transliteration": "যেইতি",
+      "en_transliteration": "zēti",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l1-09",
+      "type": "word",
+      "arabic": "تنر",
+      "bangla": "থিনার",
+      "english": "Thinner",
+      "bn_transliteration": "তিনার",
+      "en_transliteration": "tinar",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l2-01",
+      "type": "word",
+      "arabic": "رول",
+      "bangla": "রোলার",
+      "english": "Roller",
+      "bn_transliteration": "রোল",
+      "en_transliteration": "rōl",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l2-02",
+      "type": "word",
+      "arabic": "فرشة",
+      "bangla": "ব্রাশ",
+      "english": "Brush",
+      "bn_transliteration": "ফুরশা",
+      "en_transliteration": "fursha",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l2-03",
+      "type": "phrase",
+      "arabic": "سكينة معجون",
+      "bangla": "পুটি ছুরি",
+      "english": "Putty knife",
+      "bn_transliteration": "সিক্কীনাত মা'জূন",
+      "en_transliteration": "sikkīnat maʿjūn",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l2-04",
+      "type": "phrase",
+      "arabic": "شريط ورق",
+      "bangla": "মাস্কিং টেপ",
+      "english": "Masking tape",
+      "bn_transliteration": "শারীত ওয়ারাগ",
+      "en_transliteration": "sharīṭ warag",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l2-05",
+      "type": "word",
+      "arabic": "نايلون",
+      "bangla": "পলিথিন শিট",
+      "english": "Plastic sheet",
+      "bn_transliteration": "নাইলোন",
+      "en_transliteration": "nāylōn",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l2-06",
+      "type": "phrase",
+      "arabic": "مكينة رش",
+      "bangla": "স্প্রে মেশিন",
+      "english": "Spray machine",
+      "bn_transliteration": "মাকীনাত রাশশ",
+      "en_transliteration": "makīnat rashsh",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l3-01",
+      "type": "phrase",
+      "arabic": "غط الأرض",
+      "bangla": "মেঝে ঢেকে দাও",
+      "english": "Cover the floor",
+      "bn_transliteration": "গাত্ত আল-আরদ",
+      "en_transliteration": "ghaṭṭ al-arḍ",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l3-02",
+      "type": "phrase",
+      "arabic": "أعبي الشقوق",
+      "bangla": "ফাটল ভরাট করব",
+      "english": "I'll fill the cracks",
+      "bn_transliteration": "আআব্বি আশ-শুগূগ",
+      "en_transliteration": "aʿabbi ash-shugūg",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l3-03",
+      "type": "word",
+      "arabic": "وجهين",
+      "bangla": "দুই কোট",
+      "english": "Two coats",
+      "bn_transliteration": "ওয়াজহেইন",
+      "en_transliteration": "wajhēn",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l3-04",
+      "type": "phrase",
+      "arabic": "الوجه الثاني",
+      "bangla": "দ্বিতীয় কোট",
+      "english": "The second coat",
+      "bn_transliteration": "আল-ওয়াজহ আস-সানি",
+      "en_transliteration": "al-wajh ath-thāni",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l3-05",
+      "type": "phrase",
+      "arabic": "لازم ينشف",
+      "bangla": "শুকাতে হবে",
+      "english": "It has to dry",
+      "bn_transliteration": "লাযিম ইনশাফ",
+      "en_transliteration": "lāzim yinshaf",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l3-06",
+      "type": "phrase",
+      "arabic": "الجدار فيه رطوبة",
+      "bangla": "দেয়ালে স্যাঁতসেঁতে ভাব",
+      "english": "The wall is damp",
+      "bn_transliteration": "আল-জিদার ফীহ রুতূবা",
+      "en_transliteration": "al-jidār fīh ruṭūba",
+      "category_ids": [
+        "painting"
+      ],
+      "note_bn": "ভেজা দেয়ালে রং করলে উঠে যায়। আগে শুকাতে দিন।",
+      "note_en": "Paint on a damp wall peels. Let it dry first."
+    },
+    {
+      "id": "jpt-l3-07",
+      "type": "word",
+      "arabic": "السقف",
+      "bangla": "ছাদ (ভেতরের)",
+      "english": "The ceiling",
+      "bn_transliteration": "আস-সাগফ",
+      "en_transliteration": "as-sagf",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l3-08",
+      "type": "phrase",
+      "arabic": "افتح الشبابيك للريحة",
+      "bangla": "গন্ধের জন্য জানালা খোলো",
+      "english": "Open the windows for the smell",
+      "bn_transliteration": "ইফতাহ আশ-শাবাবীক লির-রীহা",
+      "en_transliteration": "iftaḥ ash-shabābīk lir-rīḥa",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l4-01",
+      "type": "phrase",
+      "arabic": "شوف الكتالوج",
+      "bangla": "ক্যাটালগ দেখুন",
+      "english": "Look at the catalogue",
+      "bn_transliteration": "শূফ আল-কাতালোগ",
+      "en_transliteration": "shūf al-katālōg",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l4-02",
+      "type": "phrase",
+      "arabic": "رقم اللون",
+      "bangla": "রঙের নম্বর",
+      "english": "Colour code",
+      "bn_transliteration": "রাগম আল-লোন",
+      "en_transliteration": "ragm al-lōn",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l4-03",
+      "type": "phrase",
+      "arabic": "كم غرفة؟",
+      "bangla": "কয়টা রুম?",
+      "english": "How many rooms?",
+      "bn_transliteration": "কাম গুরফা?",
+      "en_transliteration": "kam ghurfa?",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l4-04",
+      "type": "phrase",
+      "arabic": "كم متر؟",
+      "bangla": "কত মিটার?",
+      "english": "How many metres?",
+      "bn_transliteration": "কাম মিতর?",
+      "en_transliteration": "kam mitr?",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l4-05",
+      "type": "phrase",
+      "arabic": "السعر بالمتر",
+      "bangla": "মিটার হিসেবে দাম",
+      "english": "The price is per metre",
+      "bn_transliteration": "আস-সি'র বিল-মিতর",
+      "en_transliteration": "as-siʿr bil-mitr",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l4-06",
+      "type": "phrase",
+      "arabic": "البوية عليك ولا علي؟",
+      "bangla": "রং আপনি কিনবেন না আমি?",
+      "english": "Will you buy the paint or shall I?",
+      "bn_transliteration": "আল-বোইয়া আলেইক ওয়াল্লা আলাইয়া?",
+      "en_transliteration": "al-bōya ʿalēk walla ʿalayy?",
+      "category_ids": [
+        "painting"
+      ]
+    },
+    {
+      "id": "jpt-l4-07",
+      "type": "phrase",
+      "arabic": "أخلص في ثلاث أيام",
+      "bangla": "তিন দিনে শেষ করব",
+      "english": "I'll finish in three days",
+      "bn_transliteration": "আখাল্লিস ফি সালাস আইয়াম",
+      "en_transliteration": "akhalliṣ fi thalāth ayyām",
+      "category_ids": [
+        "painting"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-painter",
+    "title_bn": "চাকরির প্যাক: রংমিস্ত্রি",
+    "title_en": "Job pack: Painter",
+    "description_bn": "রংমিস্ত্রির জন্য: রং ও মালামাল, যন্ত্রপাতি, রং করার ধাপ, আর রঙ বাছাই ও দাম নিয়ে কাস্টমারের সাথে কথা।",
+    "description_en": "For painters: paint and materials, tools, the steps of the job, and choosing colours and prices with the customer.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "painting-1",
+        "title_bn": "পাঠ ১: রং ও মালামাল",
+        "title_en": "Lesson 1: Paint and materials",
+        "category_id": "painting",
+        "item_ids": [
+          "jpt-l1-01",
+          "jpt-l1-02",
+          "jpt-l1-03",
+          "jpt-l1-04",
+          "jpt-l1-05",
+          "jpt-l1-06",
+          "jpt-l1-07",
+          "jpt-l1-08",
+          "jpt-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "painting-2",
+        "title_bn": "পাঠ ২: যন্ত্রপাতি",
+        "title_en": "Lesson 2: Tools",
+        "category_id": "painting",
+        "item_ids": [
+          "jpt-l2-01",
+          "jpt-l2-02",
+          "jpt-l2-03",
+          "jpt-l2-04",
+          "jpt-l2-05",
+          "jpt-l2-06"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "painting-3",
+        "title_bn": "পাঠ ৩: রং করার ধাপ",
+        "title_en": "Lesson 3: The steps of the job",
+        "category_id": "painting",
+        "item_ids": [
+          "jpt-l3-01",
+          "jpt-l3-02",
+          "jpt-l3-03",
+          "jpt-l3-04",
+          "jpt-l3-05",
+          "jpt-l3-06",
+          "jpt-l3-07",
+          "jpt-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "painting-4",
+        "title_bn": "পাঠ ৪: কাস্টমারের সাথে",
+        "title_en": "Lesson 4: With the customer",
+        "category_id": "painting",
+        "item_ids": [
+          "jpt-l4-01",
+          "jpt-l4-02",
+          "jpt-l4-03",
+          "jpt-l4-04",
+          "jpt-l4-05",
+          "jpt-l4-06",
+          "jpt-l4-07"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

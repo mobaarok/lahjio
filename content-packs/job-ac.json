@@ -1,0 +1,515 @@
+{
+  "name": "Job pack: AC technician",
+  "categories": [
+    {
+      "id": "ac",
+      "name_en": "AC technician",
+      "name_bn": "এসি টেকনিশিয়ান",
+      "order": 235
+    }
+  ],
+  "items": [
+    {
+      "id": "jac-l1-01",
+      "type": "phrase",
+      "arabic": "مكيف سبليت",
+      "bangla": "স্প্লিট এসি",
+      "english": "Split AC",
+      "bn_transliteration": "মুকাইয়িফ সিবলিত",
+      "en_transliteration": "mukayyif split",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-02",
+      "type": "phrase",
+      "arabic": "مكيف شباك",
+      "bangla": "উইন্ডো এসি",
+      "english": "Window AC",
+      "bn_transliteration": "মুকাইয়িফ শুব্বাক",
+      "en_transliteration": "mukayyif shubbāk",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-03",
+      "type": "phrase",
+      "arabic": "مكيف مركزي",
+      "bangla": "সেন্ট্রাল এসি",
+      "english": "Central AC",
+      "bn_transliteration": "মুকাইয়িফ মারকাযি",
+      "en_transliteration": "mukayyif markazi",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-04",
+      "type": "word",
+      "arabic": "الكمبروسر",
+      "bangla": "কম্প্রেসর",
+      "english": "The compressor",
+      "bn_transliteration": "আল-কোমবরেসর",
+      "en_transliteration": "al-kombrēsar",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-05",
+      "type": "phrase",
+      "arabic": "فلتر المكيف",
+      "bangla": "এসির ফিল্টার",
+      "english": "The AC filter",
+      "bn_transliteration": "ফিলতার আল-মুকাইয়িফ",
+      "en_transliteration": "filtar al-mukayyif",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-06",
+      "type": "word",
+      "arabic": "الفريون",
+      "bangla": "ফ্রিয়ন গ্যাস",
+      "english": "Freon (refrigerant gas)",
+      "bn_transliteration": "আল-ফ্রেয়ন",
+      "en_transliteration": "al-frēyōn",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-07",
+      "type": "phrase",
+      "arabic": "الوحدة الخارجية",
+      "bangla": "আউটডোর ইউনিট",
+      "english": "The outdoor unit",
+      "bn_transliteration": "আল-ওয়াহদা আল-খারিজিইয়া",
+      "en_transliteration": "al-waḥda al-khārijiyya",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-08",
+      "type": "word",
+      "arabic": "الريموت",
+      "bangla": "রিমোট",
+      "english": "The remote",
+      "bn_transliteration": "আর-রিমোত",
+      "en_transliteration": "ar-rimōt",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-09",
+      "type": "phrase",
+      "arabic": "ماسورة التصريف",
+      "bangla": "পানি বের হওয়ার পাইপ",
+      "english": "The drain pipe",
+      "bn_transliteration": "মাসূরাত আত-তাসরীফ",
+      "en_transliteration": "māsūrat at-taṣrīf",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l1-10",
+      "type": "phrase",
+      "arabic": "كم طن؟",
+      "bangla": "কত টনের?",
+      "english": "How many tons? (AC size)",
+      "bn_transliteration": "কাম তান্ন?",
+      "en_transliteration": "kam ṭann?",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l2-01",
+      "type": "phrase",
+      "arabic": "المكيف يقطر موية",
+      "bangla": "এসি থেকে পানি পড়ছে",
+      "english": "The AC is dripping water",
+      "bn_transliteration": "আল-মুকাইয়িফ ইগাত্তির মোয়া",
+      "en_transliteration": "al-mukayyif ygaṭṭir moya",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l2-02",
+      "type": "phrase",
+      "arabic": "صوته عالي",
+      "bangla": "আওয়াজ বেশি",
+      "english": "It's noisy",
+      "bn_transliteration": "সোতাহ আলি",
+      "en_transliteration": "ṣōtah ʿāli",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l2-03",
+      "type": "phrase",
+      "arabic": "ريحته مو زينة",
+      "bangla": "গন্ধ ভালো না",
+      "english": "It smells bad",
+      "bn_transliteration": "রীহতাহ মূ যেইনা",
+      "en_transliteration": "rīḥtah mū zēna",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l2-04",
+      "type": "phrase",
+      "arabic": "يطفي لحاله",
+      "bangla": "নিজে নিজে বন্ধ হয়ে যায়",
+      "english": "It turns off by itself",
+      "bn_transliteration": "ইতাফফি লিহালাহ",
+      "en_transliteration": "yṭaffi liḥālah",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l2-05",
+      "type": "phrase",
+      "arabic": "ما يشتغل أبد",
+      "bangla": "একদম চলে না",
+      "english": "It doesn't work at all",
+      "bn_transliteration": "মা ইশতাগিল আবাদ",
+      "en_transliteration": "mā yishtaghil abad",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l2-06",
+      "type": "phrase",
+      "arabic": "الفريون ناقص",
+      "bangla": "ফ্রিয়ন কম",
+      "english": "The freon is low",
+      "bn_transliteration": "আল-ফ্রেয়ন নাগিস",
+      "en_transliteration": "al-frēyōn nāgiṣ",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l2-07",
+      "type": "phrase",
+      "arabic": "الكمبروسر خربان",
+      "bangla": "কম্প্রেসর নষ্ট",
+      "english": "The compressor is broken",
+      "bn_transliteration": "আল-কোমবরেসর খারবান",
+      "en_transliteration": "al-kombrēsar kharbān",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l2-08",
+      "type": "phrase",
+      "arabic": "فيه تسريب",
+      "bangla": "লিক আছে",
+      "english": "There's a leak",
+      "bn_transliteration": "ফি তাসরীব",
+      "en_transliteration": "fīh tasrīb",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l3-01",
+      "type": "phrase",
+      "arabic": "غسيل مكيفات",
+      "bangla": "এসি ওয়াশ (সার্ভিস)",
+      "english": "AC cleaning service",
+      "bn_transliteration": "গাসীল মুকাইয়িফাত",
+      "en_transliteration": "ghasīl mukayyifāt",
+      "category_ids": [
+        "ac"
+      ],
+      "note_bn": "গরম আসার আগে (মার্চ-এপ্রিল) এসি ওয়াশের কাজ সবচেয়ে বেশি।",
+      "note_en": "AC cleaning is busiest before the summer, in March and April."
+    },
+    {
+      "id": "jac-l3-02",
+      "type": "phrase",
+      "arabic": "أغسل المكيف",
+      "bangla": "এসি ওয়াশ করব",
+      "english": "I'll clean the AC",
+      "bn_transliteration": "আগসিল আল-মুকাইয়িফ",
+      "en_transliteration": "aghsil al-mukayyif",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l3-03",
+      "type": "phrase",
+      "arabic": "أعبي فريون",
+      "bangla": "ফ্রিয়ন ভরব",
+      "english": "I'll refill the freon",
+      "bn_transliteration": "আআব্বি ফ্রেয়ন",
+      "en_transliteration": "aʿabbi frēyōn",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l3-04",
+      "type": "phrase",
+      "arabic": "أفك المكيف",
+      "bangla": "এসি খুলে নামাব",
+      "english": "I'll take the AC down",
+      "bn_transliteration": "আফুক্ক আল-মুকাইয়িফ",
+      "en_transliteration": "afukk al-mukayyif",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l3-05",
+      "type": "phrase",
+      "arabic": "أركب المكيف",
+      "bangla": "এসি লাগাব",
+      "english": "I'll install the AC",
+      "bn_transliteration": "আরাক্কিব আল-মুকাইয়িফ",
+      "en_transliteration": "arakkib al-mukayyif",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l3-06",
+      "type": "phrase",
+      "arabic": "غط الكنب",
+      "bangla": "সোফা ঢেকে দিন",
+      "english": "Cover the sofa",
+      "bn_transliteration": "গাত্ত আল-কানাব",
+      "en_transliteration": "ghaṭṭ al-kanab",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l3-07",
+      "type": "phrase",
+      "arabic": "جرب الحين",
+      "bangla": "এখন চালিয়ে দেখুন",
+      "english": "Try it now",
+      "bn_transliteration": "জাররিব আল-হীন",
+      "en_transliteration": "jarrib al-ḥīn",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l3-08",
+      "type": "phrase",
+      "arabic": "برجع أشيك بكرة",
+      "bangla": "কাল আবার চেক করতে আসব",
+      "english": "I'll come back to check tomorrow",
+      "bn_transliteration": "বারজা আশাইয়িক বুকরা",
+      "en_transliteration": "barjaʿ ashayyik bukra",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l4-01",
+      "type": "phrase",
+      "arabic": "كم مكيف عندك؟",
+      "bangla": "আপনার কয়টা এসি?",
+      "english": "How many ACs do you have?",
+      "bn_transliteration": "কাম মুকাইয়িফ ইনদাক?",
+      "en_transliteration": "kam mukayyif ʿindak?",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l4-02",
+      "type": "phrase",
+      "arabic": "كم غسيل المكيف الواحد؟",
+      "bangla": "একটা এসি ওয়াশ কত?",
+      "english": "How much to clean one AC?",
+      "bn_transliteration": "কাম গাসীল আল-মুকাইয়িফ আল-ওয়াহিদ?",
+      "en_transliteration": "kam ghasīl al-mukayyif al-wāḥid?",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l4-03",
+      "type": "phrase",
+      "arabic": "الحرارة على كم؟",
+      "bangla": "কত ডিগ্রিতে রেখেছেন?",
+      "english": "What temperature is it set to?",
+      "bn_transliteration": "আল-হারারা আলা কাম?",
+      "en_transliteration": "al-ḥarāra ʿala kam?",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l4-04",
+      "type": "phrase",
+      "arabic": "خله على أربعة وعشرين",
+      "bangla": "২৪ ডিগ্রিতে রাখুন",
+      "english": "Keep it on 24",
+      "bn_transliteration": "খাল্লিহ আলা আরবাআ ও ইশরীন",
+      "en_transliteration": "khallih ʿala arbaʿa w-ʿishrīn",
+      "category_ids": [
+        "ac"
+      ],
+      "note_bn": "২৪ ডিগ্রিতে রাখলে বিদ্যুৎ বিল কম আসে।",
+      "note_en": "Keeping it at 24 degrees lowers the power bill."
+    },
+    {
+      "id": "jac-l4-05",
+      "type": "phrase",
+      "arabic": "القطعة غالية",
+      "bangla": "পার্টসের দাম বেশি",
+      "english": "The part is expensive",
+      "bn_transliteration": "আল-গিতআ গালিয়া",
+      "en_transliteration": "al-giṭʿa ghālya",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l4-06",
+      "type": "phrase",
+      "arabic": "أنصحك تغيره",
+      "bangla": "বদলে ফেলার পরামর্শ দিচ্ছি",
+      "english": "I'd advise you to replace it",
+      "bn_transliteration": "আনসাহাক তিগাইয়িরাহ",
+      "en_transliteration": "anṣaḥak tghayyirah",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l4-07",
+      "type": "phrase",
+      "arabic": "عليه ضمان ستة شهور",
+      "bangla": "ছয় মাসের ওয়ারেন্টি আছে",
+      "english": "It has a six-month warranty",
+      "bn_transliteration": "আলেইহ দামান সিত্তা শুহূর",
+      "en_transliteration": "ʿalēh ḍamān sitta shuhūr",
+      "category_ids": [
+        "ac"
+      ]
+    },
+    {
+      "id": "jac-l4-08",
+      "type": "phrase",
+      "arabic": "رقمي عندك إذا احتجت",
+      "bangla": "দরকার হলে আমার নম্বর তো আছেই",
+      "english": "You have my number if you need me",
+      "bn_transliteration": "রাগমি ইনদাক ইযা ইহতাজত",
+      "en_transliteration": "ragmi ʿindak idha iḥtajt",
+      "category_ids": [
+        "ac"
+      ]
+    }
+  ],
+  "course": {
+    "id": "job-ac",
+    "title_bn": "চাকরির প্যাক: এসি টেকনিশিয়ান",
+    "title_en": "Job pack: AC technician",
+    "description_bn": "এসি টেকনিশিয়ানের জন্য: এসির ধরন ও যন্ত্রাংশ, কাস্টমারের সমস্যা, সার্ভিস ও লাগানো, আর দাম ও ওয়ারেন্টি।",
+    "description_en": "For AC technicians: AC types and parts, the customer's problem, servicing and installing, and price and warranty.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "ac-1",
+        "title_bn": "পাঠ ১: এসির ধরন ও যন্ত্রাংশ",
+        "title_en": "Lesson 1: AC types and parts",
+        "category_id": "ac",
+        "item_ids": [
+          "jac-l1-01",
+          "jac-l1-02",
+          "jac-l1-03",
+          "jac-l1-04",
+          "jac-l1-05",
+          "jac-l1-06",
+          "jac-l1-07",
+          "jac-l1-08",
+          "jac-l1-09",
+          "jac-l1-10"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "ac-2",
+        "title_bn": "পাঠ ২: এসির সমস্যা",
+        "title_en": "Lesson 2: AC problems",
+        "category_id": "ac",
+        "item_ids": [
+          "jac-l2-01",
+          "jac-l2-02",
+          "jac-l2-03",
+          "jac-l2-04",
+          "jac-l2-05",
+          "jac-l2-06",
+          "jac-l2-07",
+          "jac-l2-08"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "ac-3",
+        "title_bn": "পাঠ ৩: সার্ভিস ও লাগানো",
+        "title_en": "Lesson 3: Servicing and installing",
+        "category_id": "ac",
+        "item_ids": [
+          "jac-l3-01",
+          "jac-l3-02",
+          "jac-l3-03",
+          "jac-l3-04",
+          "jac-l3-05",
+          "jac-l3-06",
+          "jac-l3-07",
+          "jac-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "ac-4",
+        "title_bn": "পাঠ ৪: কাস্টমার ও দাম",
+        "title_en": "Lesson 4: The customer and the price",
+        "category_id": "ac",
+        "item_ids": [
+          "jac-l4-01",
+          "jac-l4-02",
+          "jac-l4-03",
+          "jac-l4-04",
+          "jac-l4-05",
+          "jac-l4-06",
+          "jac-l4-07",
+          "jac-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}

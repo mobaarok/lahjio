@@ -1,0 +1,502 @@
+{
+  "name": "Telling a story",
+  "categories": [
+    {
+      "id": "story",
+      "name_en": "Telling a story",
+      "name_bn": "গল্প বলা",
+      "order": 254
+    }
+  ],
+  "items": [
+    {
+      "id": "ts-l1-01",
+      "type": "word",
+      "arabic": "لأن",
+      "bangla": "কারণ",
+      "english": "Because",
+      "bn_transliteration": "লিআন্ন",
+      "en_transliteration": "liʾann",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l1-02",
+      "type": "word",
+      "arabic": "عشان",
+      "bangla": "কারণ / যাতে",
+      "english": "Because, so that",
+      "bn_transliteration": "আশান",
+      "en_transliteration": "ʿashān",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l1-03",
+      "type": "word",
+      "arabic": "لكن",
+      "bangla": "কিন্তু",
+      "english": "But",
+      "bn_transliteration": "লাকিন",
+      "en_transliteration": "lākin",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l1-04",
+      "type": "word",
+      "arabic": "لما",
+      "bangla": "যখন",
+      "english": "When",
+      "bn_transliteration": "লাম্মা",
+      "en_transliteration": "lamma",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l1-05",
+      "type": "word",
+      "arabic": "فجأة",
+      "bangla": "হঠাৎ",
+      "english": "Suddenly",
+      "bn_transliteration": "ফাজআ",
+      "en_transliteration": "fajʾa",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l1-06",
+      "type": "phrase",
+      "arabic": "أول شي",
+      "bangla": "প্রথমে",
+      "english": "First",
+      "bn_transliteration": "আওয়াল শাই",
+      "en_transliteration": "awwal shay",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l1-07",
+      "type": "phrase",
+      "arabic": "في الأخير",
+      "bangla": "শেষে",
+      "english": "In the end",
+      "bn_transliteration": "ফিল-আখীর",
+      "en_transliteration": "fil-akhīr",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l1-08",
+      "type": "phrase",
+      "arabic": "عشان كذا",
+      "bangla": "এজন্য",
+      "english": "That's why",
+      "bn_transliteration": "আশান কিযা",
+      "en_transliteration": "ʿashān kidha",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l1-09",
+      "type": "phrase",
+      "arabic": "وبعدين؟",
+      "bangla": "তারপর কী হলো?",
+      "english": "And then?",
+      "bn_transliteration": "ওয়া বা'দেইন?",
+      "en_transliteration": "w-baʿdēn?",
+      "category_ids": [
+        "story"
+      ],
+      "note_bn": "কেউ গল্প বললে মাঝে মাঝে এটা বলুন, বোঝাবে আপনি শুনছেন।",
+      "note_en": "Say this now and then when someone tells a story, to show you're listening."
+    },
+    {
+      "id": "ts-l2-01",
+      "type": "phrase",
+      "arabic": "صار شي غريب",
+      "bangla": "একটা অদ্ভুত ঘটনা ঘটেছে",
+      "english": "Something strange happened",
+      "bn_transliteration": "সার শাই গারীব",
+      "en_transliteration": "ṣār shay gharīb",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l2-02",
+      "type": "phrase",
+      "arabic": "كنت أشتغل",
+      "bangla": "আমি কাজ করছিলাম",
+      "english": "I was working",
+      "bn_transliteration": "কুনত আশতাগিল",
+      "en_transliteration": "kunt ashtaghil",
+      "category_ids": [
+        "story"
+      ],
+      "note_bn": "'কুনত' + ক্রিয়া = 'আমি ...করছিলাম'।",
+      "note_en": "kunt + verb = \"I was doing\"."
+    },
+    {
+      "id": "ts-l2-03",
+      "type": "phrase",
+      "arabic": "جا واحد وقال",
+      "bangla": "একজন এসে বলল",
+      "english": "Someone came and said",
+      "bn_transliteration": "জা ওয়াহিদ ও গাল",
+      "en_transliteration": "ja wāḥid w-gāl",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l2-04",
+      "type": "phrase",
+      "arabic": "عصب علي",
+      "bangla": "সে আমার উপর রেগে গেল",
+      "english": "He got angry with me",
+      "bn_transliteration": "আসসাব আলাইয়া",
+      "en_transliteration": "ʿaṣṣab ʿalayy",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l2-05",
+      "type": "phrase",
+      "arabic": "ما كان قصدي",
+      "bangla": "আমার উদ্দেশ্য সেটা ছিল না",
+      "english": "That wasn't my intention",
+      "bn_transliteration": "মা কান গাসদি",
+      "en_transliteration": "mā kān gaṣdi",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l2-06",
+      "type": "phrase",
+      "arabic": "شرحت له",
+      "bangla": "তাকে বুঝিয়ে বললাম",
+      "english": "I explained it to him",
+      "bn_transliteration": "শারাহত লাহ",
+      "en_transliteration": "sharaḥt lah",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l2-07",
+      "type": "phrase",
+      "arabic": "في الأخير فهم",
+      "bangla": "শেষে সে বুঝল",
+      "english": "In the end he understood",
+      "bn_transliteration": "ফিল-আখীর ফিহিম",
+      "en_transliteration": "fil-akhīr fihim",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l2-08",
+      "type": "phrase",
+      "arabic": "الحمد لله خلصت على خير",
+      "bangla": "আলহামদুলিল্লাহ, ভালোভাবে শেষ হলো",
+      "english": "Thank God it ended well",
+      "bn_transliteration": "আল-হামদুলিল্লাহ খালাসাত আলা খেইর",
+      "en_transliteration": "al-ḥamdu lillāh khalṣat ʿala khēr",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l3-01",
+      "type": "phrase",
+      "arabic": "يومك كيف كان؟",
+      "bangla": "তোমার দিন কেমন গেল?",
+      "english": "How was your day?",
+      "bn_transliteration": "ইয়োমাক কেইফ কান?",
+      "en_transliteration": "yōmak kēf kān?",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l3-02",
+      "type": "phrase",
+      "arabic": "اليوم صحيت بدري",
+      "bangla": "আজ ভোরে উঠেছি",
+      "english": "Today I woke up early",
+      "bn_transliteration": "আল-ইয়োম সাহেইত বাদরি",
+      "en_transliteration": "al-yōm ṣaḥēt badri",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l3-03",
+      "type": "phrase",
+      "arabic": "رحت الشغل بالباص",
+      "bangla": "বাসে কাজে গেছি",
+      "english": "I went to work by bus",
+      "bn_transliteration": "রুহত আশ-শুগুল বিল-বাস",
+      "en_transliteration": "ruḥt ash-shughul bil-bāṣ",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l3-04",
+      "type": "phrase",
+      "arabic": "الشغل كان كثير",
+      "bangla": "কাজ অনেক ছিল",
+      "english": "There was a lot of work",
+      "bn_transliteration": "আশ-শুগুল কান কাসীর",
+      "en_transliteration": "ash-shughul kān kathīr",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l3-05",
+      "type": "phrase",
+      "arabic": "تغديت مع الشباب",
+      "bangla": "ছেলেদের সাথে দুপুরে খেয়েছি",
+      "english": "I had lunch with the guys",
+      "bn_transliteration": "তাগাদদেইত মাআ আশ-শাবাব",
+      "en_transliteration": "tghaddēt maʿ ash-shabāb",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l3-06",
+      "type": "phrase",
+      "arabic": "رجعت تعبان",
+      "bangla": "ক্লান্ত হয়ে ফিরেছি",
+      "english": "I came back tired",
+      "bn_transliteration": "রিজি'ত তাআবান",
+      "en_transliteration": "rijiʿt taʿbān",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l3-07",
+      "type": "phrase",
+      "arabic": "كلمت أهلي",
+      "bangla": "পরিবারের সাথে কথা বলেছি",
+      "english": "I talked to my family",
+      "bn_transliteration": "কাল্লামত আহলি",
+      "en_transliteration": "kallamt ahli",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l3-08",
+      "type": "phrase",
+      "arabic": "وبعدين نمت",
+      "bangla": "তারপর ঘুমিয়ে পড়লাম",
+      "english": "And then I slept",
+      "bn_transliteration": "ওয়া বা'দেইন নিমত",
+      "en_transliteration": "w-baʿdēn nimt",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l4-01",
+      "type": "phrase",
+      "arabic": "خلني أشرح لك",
+      "bangla": "তোমাকে বুঝিয়ে বলি",
+      "english": "Let me explain",
+      "bn_transliteration": "খাল্লিনি আশরাহ লাক",
+      "en_transliteration": "khallni ashraḥ lak",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l4-02",
+      "type": "phrase",
+      "arabic": "المشكلة إن",
+      "bangla": "সমস্যা হলো...",
+      "english": "The problem is that...",
+      "bn_transliteration": "আল-মুশকিলা ইন্ন",
+      "en_transliteration": "al-mushkila inn",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l4-03",
+      "type": "phrase",
+      "arabic": "المشكلة إن الراتب تأخر",
+      "bangla": "সমস্যা হলো বেতন দেরিতে এসেছে",
+      "english": "The problem is the salary is late",
+      "bn_transliteration": "আল-মুশকিলা ইন্ন আর-রাতিব তাআখখার",
+      "en_transliteration": "al-mushkila inn ar-rātib taʾakhkhar",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l4-04",
+      "type": "phrase",
+      "arabic": "من يومين",
+      "bangla": "দুই দিন ধরে",
+      "english": "For two days",
+      "bn_transliteration": "মিন ইয়োমেইন",
+      "en_transliteration": "min yōmēn",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l4-05",
+      "type": "phrase",
+      "arabic": "كل مرة",
+      "bangla": "প্রতিবার",
+      "english": "Every time",
+      "bn_transliteration": "কুল্ল মাররা",
+      "en_transliteration": "kill marra",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l4-06",
+      "type": "phrase",
+      "arabic": "مو أول مرة",
+      "bangla": "এটা প্রথমবার না",
+      "english": "It's not the first time",
+      "bn_transliteration": "মূ আওয়াল মাররা",
+      "en_transliteration": "mū awwal marra",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l4-07",
+      "type": "word",
+      "arabic": "باختصار",
+      "bangla": "সংক্ষেপে",
+      "english": "In short",
+      "bn_transliteration": "বিখতিসার",
+      "en_transliteration": "bikhtiṣār",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l4-08",
+      "type": "phrase",
+      "arabic": "تفهم علي؟",
+      "bangla": "আমার কথা বুঝতে পারছ?",
+      "english": "Do you follow me?",
+      "bn_transliteration": "তিফহাম আলাইয়া?",
+      "en_transliteration": "tifham ʿalayy?",
+      "category_ids": [
+        "story"
+      ]
+    }
+  ],
+  "course": {
+    "id": "telling-story",
+    "title_bn": "গল্প বলা ও বুঝিয়ে বলা",
+    "title_en": "Telling a story",
+    "description_bn": "বাক্য জোড়ার শব্দ (তারপর, কারণ, যখন, কিন্তু), কী ঘটেছে বলা, নিজের দিনের গল্প আর একটা সমস্যা বুঝিয়ে বলা।",
+    "description_en": "Linking words (then, because, when, but), saying what happened, telling about your day, and explaining a problem.",
+    "type": "topic",
+    "is_free": true,
+    "level": "beginner",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "lessons": [
+      {
+        "id": "story-1",
+        "title_bn": "পাঠ ১: বাক্য জোড়ার শব্দ",
+        "title_en": "Lesson 1: Linking words",
+        "category_id": "story",
+        "item_ids": [
+          "ts-l1-01",
+          "ts-l1-02",
+          "ts-l1-03",
+          "ts-l1-04",
+          "ts-l1-05",
+          "ts-l1-06",
+          "ts-l1-07",
+          "ts-l1-08",
+          "ts-l1-09"
+        ],
+        "order": 10,
+        "is_free": true
+      },
+      {
+        "id": "story-2",
+        "title_bn": "পাঠ ২: কী ঘটেছিল",
+        "title_en": "Lesson 2: What happened",
+        "category_id": "story",
+        "item_ids": [
+          "ts-l2-01",
+          "ts-l2-02",
+          "ts-l2-03",
+          "ts-l2-04",
+          "ts-l2-05",
+          "ts-l2-06",
+          "ts-l2-07",
+          "ts-l2-08"
+        ],
+        "order": 20,
+        "is_free": true
+      },
+      {
+        "id": "story-3",
+        "title_bn": "পাঠ ৩: আমার দিনটা",
+        "title_en": "Lesson 3: My day",
+        "category_id": "story",
+        "item_ids": [
+          "ts-l3-01",
+          "ts-l3-02",
+          "ts-l3-03",
+          "ts-l3-04",
+          "ts-l3-05",
+          "ts-l3-06",
+          "ts-l3-07",
+          "ts-l3-08"
+        ],
+        "order": 30,
+        "is_free": true
+      },
+      {
+        "id": "story-4",
+        "title_bn": "পাঠ ৪: সমস্যা বুঝিয়ে বলা",
+        "title_en": "Lesson 4: Explaining a problem",
+        "category_id": "story",
+        "item_ids": [
+          "ts-l4-01",
+          "ts-l4-02",
+          "ts-l4-03",
+          "ts-l4-04",
+          "ts-l4-05",
+          "ts-l4-06",
+          "ts-l4-07",
+          "ts-l4-08"
+        ],
+        "order": 40,
+        "is_free": true
+      }
+    ]
+  }
+}
