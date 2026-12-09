@@ -214,6 +214,18 @@ export const ARTICLES = [
 
   // ---------- Language and learning ----------
   {
+    slug: "why-cant-i-understand-riyadh",
+    topic: "language",
+    bn: {
+      title: "রিয়াদের মানুষের কথা কেন বুঝি না? ৬টি কারণ আর সমাধান",
+      desc: "ওশ, আবি, গাহওয়া, মাদরি: নাজদি শব্দ, বদলে যাওয়া উচ্চারণ আর বাঁধা বাক্য, আর কী করলে বুঝবে।",
+    },
+    en: {
+      title: "Why can't I understand people in Riyadh? 6 reasons, and what helps",
+      desc: "wesh, abi, gahwa, madri: Najdi words, changed sounds and fixed phrases, and how to start understanding.",
+    },
+  },
+  {
     slug: "arabic-words-in-bangla",
     topic: "language",
     bn: {

@@ -14,9 +14,15 @@ Every article has **both** a Bangla and an English page:
    title and description). That list builds both index pages, the topic bar and the sitemap.
 3. Run `python scripts/blog-phrases.py`, then `npm run pages`.
 
-Each article follows the same shape: a short real situation, 10 to 20 phrases with
-audio (Arabic, pronunciation, meaning), a short sample conversation, and a button to
+Each article follows the same shape: a short real situation, 10 to 20 phrases
+(Arabic, pronunciation, meaning), a short sample conversation, and a button to
 the matching course in Lahjio.
+
+**No audio in new articles (owner's decision, 2026-12-09).** From
+`why-cant-i-understand-riyadh` on, write the Arabic straight into the page as plain
+tables (`table-wrap` with `word` cells, like `arabic-dialects`), using whatever words
+and phrases the article needs, not only content-pack items. Skip step 3's
+`blog-phrases.py` for these and leave out `play.js`. Older articles keep their audio.
 
 ## Topics (the bar at the top of every blog page)
 
@@ -85,6 +91,7 @@ Note: the original list has no numbers 23 and 24.
 | 47 | How to Learn Speaking Without Reading Arabic Script | speak-without-reading | learn | survival-7-days | done |
 | 48 | 50 Phrases to Learn Before Flying to Saudi Arabia | 50-phrases-before-flying | start | survival-7-days | done |
 | 49 | Your First Day in Riyadh: Airport to Accommodation | first-day-in-riyadh | start | survival-7-days | |
+| 50 | Why Can't I Understand People in Riyadh? | why-cant-i-understand-riyadh | language | understanding-saudis | done (no audio) |
 
 Older articles that stay: `arabic-letters` (start), `arabic-numbers` (start),
 `saudi-polite-phrases` (culture), `arabic-at-the-doctor` (life), `arabic-for-drivers` (jobs),
