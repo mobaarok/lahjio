@@ -1,6 +1,6 @@
 /*
   The top bar and footer on the plain HTML pages (Learn articles, Learning
-  guide; the delete-account page gets the footer only). They copy the app's
+  guide; the delete-account pages get the footer only). They copy the app's
   Navbar and Footer (src/components/): paper top bar with an ink line and the
   "lahjio." logo; dark ink footer with link columns and a lime "Need help?" box.
   The HTML is written into each page by scripts/static-layout.mjs.
