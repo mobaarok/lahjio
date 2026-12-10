@@ -7,6 +7,55 @@ import { ITEM_TYPES, STATUSES, labelOf, statusTone } from "../../lib/constants";
 import { byOrder } from "../../lib/format";
 import { buttonClass, cardClass, inputClass } from "../../lib/styles";
 
+// How many items one page of the list shows
+const PAGE_SIZE = 50;
+
+// The page numbers to show: always the first and last, and the pages around
+// the current one. "…" stands for the pages that are skipped.
+function pageNumbers(page, total) {
+  const pages = [];
+  for (let n = 1; n <= total; n++) {
+    if (n === 1 || n === total || Math.abs(n - page) <= 1) pages.push(n);
+    else if (pages[pages.length - 1] !== "…") pages.push("…");
+  }
+  return pages;
+}
+
+// Previous / page numbers / Next buttons under the item list
+function Pagination({ page, total, onChange }) {
+  if (total <= 1) return null;
+
+  const arrowClass = buttonClass("secondary", "md", "disabled:opacity-40");
+
+  return (
+    <nav aria-label="Pages" className="mt-4 flex flex-wrap items-center justify-center gap-2">
+      <button type="button" onClick={() => onChange(page - 1)} disabled={page === 1} className={arrowClass}>
+        Previous
+      </button>
+      {pageNumbers(page, total).map((n, i) =>
+        n === "…" ? (
+          <span key={`gap-${i}`} className="px-1 text-slate-500">
+            …
+          </span>
+        ) : (
+          <button
+            key={n}
+            type="button"
+            onClick={() => onChange(n)}
+            aria-current={n === page ? "page" : undefined}
+            className={buttonClass(n === page ? "primary" : "secondary", "md", "min-w-11 justify-center")}
+          >
+            {n}
+          </button>
+        )
+      )}
+      <button type="button" onClick={() => onChange(page + 1)} disabled={page === total} className={arrowClass}>
+        Next
+      </button>
+    </nav>
+  );
+}
+
 // Newest first; the first 42 imported items share a date, so sort those by id
 function newestFirst(a, b) {
   const dateA = a.created_at?.toMillis?.() ?? 0;
@@ -23,6 +72,7 @@ export default function AdminItems() {
   const [type, setType] = useState("all");
   const [status, setStatus] = useState("all");
   const [categoryId, setCategoryId] = useState("all");
+  const [page, setPage] = useState(1);
 
   // "Link audio files": linking is true while it runs, audioResult is the message after
   const [linking, setLinking] = useState(false);
@@ -63,6 +113,20 @@ export default function AdminItems() {
     }
   }
 
+  // Every search or filter change starts again at page 1
+  function changeFilter(setter) {
+    return (e) => {
+      setter(e.target.value);
+      setPage(1);
+    };
+  }
+
+  // Go to another page and scroll back up to the filters
+  function goToPage(n) {
+    setPage(n);
+    document.getElementById("item-filters")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
   if (error) return <Alert>{error}</Alert>;
   if (!items) return <Spinner label="Loading items..." />;
 
@@ -75,6 +139,12 @@ export default function AdminItems() {
       [item.arabic, item.bangla, item.english, item.bn_transliteration, item.en_transliteration]
         .some((text) => (text ?? "").toLowerCase().includes(query))
   );
+
+  // Only the rows of the current page are drawn
+  const totalPages = Math.max(1, Math.ceil(visible.length / PAGE_SIZE));
+  const currentPage = Math.min(page, totalPages);
+  const firstIndex = (currentPage - 1) * PAGE_SIZE;
+  const pageItems = visible.slice(firstIndex, firstIndex + PAGE_SIZE);
 
   const categoryName = (id) => categories.find((c) => c.id === id)?.name_en ?? id;
   const countBy = (value) => items.filter((i) => i.status === value).length;
@@ -110,22 +180,22 @@ export default function AdminItems() {
         </div>
       )}
 
-      <div className="mb-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+      <div id="item-filters" className="mb-4 grid scroll-mt-4 gap-2 sm:grid-cols-2 lg:grid-cols-4">
         <input
           type="search"
           value={search}
-          onChange={(e) => setSearch(e.target.value)}
+          onChange={changeFilter(setSearch)}
           placeholder="Search Arabic, Bangla or English"
           aria-label="Search items"
           className={`${inputClass} lg:col-span-1`}
         />
-        <select value={type} onChange={(e) => setType(e.target.value)} className={inputClass} aria-label="Type">
+        <select value={type} onChange={changeFilter(setType)} className={inputClass} aria-label="Type">
           <option value="all">All types</option>
           {ITEM_TYPES.map((t) => (
             <option key={t.value} value={t.value}>{t.label}</option>
           ))}
         </select>
-        <select value={status} onChange={(e) => setStatus(e.target.value)} className={inputClass} aria-label="Status">
+        <select value={status} onChange={changeFilter(setStatus)} className={inputClass} aria-label="Status">
           <option value="all">All statuses</option>
           {STATUSES.map((s) => (
             <option key={s.value} value={s.value}>{s.label}</option>
@@ -133,7 +203,7 @@ export default function AdminItems() {
         </select>
         <select
           value={categoryId}
-          onChange={(e) => setCategoryId(e.target.value)}
+          onChange={changeFilter(setCategoryId)}
           className={inputClass}
           aria-label="Category"
         >
@@ -144,11 +214,17 @@ export default function AdminItems() {
         </select>
       </div>
 
+      {visible.length > 0 && (
+        <p className="mb-2 text-sm text-slate-500">
+          Showing {firstIndex + 1}–{firstIndex + pageItems.length} of {visible.length}
+        </p>
+      )}
+
       {visible.length === 0 ? (
         <EmptyState title="No items match">Try a different search or filter.</EmptyState>
       ) : (
         <ul className={`${cardClass} divide-y divide-slate-100`}>
-          {visible.map((item) => (
+          {pageItems.map((item) => (
             <li key={item.id}>
               <Link
                 to={`/admin/items/${item.id}`}
@@ -176,6 +252,8 @@ export default function AdminItems() {
           ))}
         </ul>
       )}
+
+      <Pagination page={currentPage} total={totalPages} onChange={goToPage} />
     </div>
   );
 }
