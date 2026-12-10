@@ -103,6 +103,7 @@ export default {
   "landing.courses.all": "সব কোর্স দেখো",
   "landing.jobs.title": "তোমার আসল কাজের আরবি।",
   "landing.jobs.text": "{count}টি চাকরির প্যাক, প্রথম দিন থেকেই কাজে লাগে এমন শব্দ নিয়ে।",
+  "landing.jobs.more": "আরও {count}টি",
   "landing.final.quote": "“চলো, শুরু করি।” প্রথম বাক্যটা শিখতে লাগে মাত্র দুই মিনিট।",
   "landing.faq.title": "প্রশ্ন ও উত্তর",
   "landing.faq.freeQ": "Lahjio কি ফ্রি?",

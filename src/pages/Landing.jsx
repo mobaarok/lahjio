@@ -55,6 +55,12 @@ const quizExample = { arabic: "ما فهمت", bn_transliteration: "মা ফ�
 
 const faqs = ["free", "letters", "dialect", "phone", "time"];
 
+// How many courses the "Start anywhere" list shows; "See all courses" opens the rest
+const SHOWN_COURSES = 5;
+
+// How many job chips the job packs band shows; a "N more" chip opens the rest
+const SHOWN_JOBS = 8;
+
 // Small numbered label used on the method cards, e.g. "01 · Real situations"
 function CardLabel({ number, children, className = "" }) {
   const { num } = useLocale();
@@ -79,7 +85,8 @@ export default function Landing() {
   // Real courses and numbers, once the content has loaded
   const courses = content ? coursesForLocale(content.courses, locale) : [];
   const jobPacks = courses.filter((c) => c.id.startsWith("job-"));
-  const mainCourses = courses.filter((c) => !c.id.startsWith("job-"));
+  // The first few non-job courses, in course order (Survival first)
+  const mainCourses = courses.filter((c) => !c.id.startsWith("job-")).slice(0, SHOWN_COURSES);
   const lessonCount = courses.reduce((sum, c) => sum + c.lessons.length, 0);
 
   // -mt-6 and -mb-12 cancel the page frame's padding, so the hero starts at the
@@ -319,7 +326,7 @@ export default function Landing() {
               <p className="mt-4 text-lg text-slate-700">{t("landing.jobs.text", { count: num(jobPacks.length) })}</p>
             </div>
             <ul className="flex flex-wrap gap-3">
-              {jobPacks.map((course, i) => (
+              {jobPacks.slice(0, SHOWN_JOBS).map((course, i) => (
                 <li key={course.id}>
                   <Link
                     to={`/courses/${course.id}`}
@@ -331,6 +338,18 @@ export default function Landing() {
                   </Link>
                 </li>
               ))}
+              {/* The rest of the job packs are on the Courses page, already filtered to jobs */}
+              {jobPacks.length > SHOWN_JOBS && (
+                <li>
+                  <Link
+                    to="/courses?filter=jobs"
+                    className="inline-flex min-h-12 items-center gap-2 rounded-full border-2 border-ink px-5 py-3 font-bold text-ink transition hover:bg-ink hover:text-white"
+                  >
+                    {t("landing.jobs.more", { count: num(jobPacks.length - SHOWN_JOBS) })}
+                    <Icon name="right" className="size-4 rtl:rotate-180" />
+                  </Link>
+                </li>
+              )}
             </ul>
           </div>
         </section>

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { Alert, EmptyState, Spinner } from "../components/ui";
 import { useContent } from "../hooks/useContent";
 import { useLocale } from "../hooks/useLocale";
@@ -37,7 +37,12 @@ export default function Courses() {
   const { content, loading, error } = useContent();
   const { lessonProgress } = useProgress();
   const { t, num, locale, localized } = useLocale();
-  const [filter, setFilter] = useState("all");
+  // A link can open a filter straight away, e.g. /courses?filter=jobs from the home page
+  const [searchParams] = useSearchParams();
+  const [filter, setFilter] = useState(() => {
+    const wanted = searchParams.get("filter");
+    return FILTERS.includes(wanted) ? wanted : "all";
+  });
 
   if (loading) return <Spinner />;
   if (error) return <Alert>{t(error)}</Alert>;

@@ -104,6 +104,7 @@ export default {
   "landing.courses.all": "See all courses",
   "landing.jobs.title": "Arabic for the job you actually do.",
   "landing.jobs.text": "{count} job packs with the words your work needs from day one.",
+  "landing.jobs.more": "{count} مزید",
   "landing.final.quote": "“Come on, let's start.” Your first phrase takes two minutes.",
   "landing.faq.title": "سوالات",
   "landing.faq.freeQ": "کیا Lahjio مفت ہے؟",
