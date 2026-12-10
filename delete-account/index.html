@@ -14,7 +14,7 @@
       name="description"
       content="How to delete your Lahjio account, in Bangla and English: close it in the app or by email, and what data is permanently deleted within 30 days."
     />
-    <meta name="theme-color" content="#059669" />
+    <meta name="theme-color" content="#FBF8F3" />
     <link rel="canonical" href="https://lahjio.com/delete-account/" />
     <!-- Preview card when the link is shared on Facebook or WhatsApp -->
     <meta property="og:type" content="website" />
@@ -26,76 +26,155 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <style>
+      /* The app's Bold design (src/index.css): ink on warm paper, indigo brand,
+         lime and coral accents, thick ink outlines, pill buttons that press down */
       :root {
-        --green: #059669;
-        --green-dark: #047857;
-        --green-soft: #ecfdf5;
-        --red-soft: #fef2f2;
-        --red: #b91c1c;
-        --text: #0f172a;
-        --muted: #475569;
-        --line: #e2e8f0;
-        --bg: #f8fafc;
+        --ink: #111014;
+        --paper: #fbf8f3;
+        --brand: #3a2ef0;
+        --brand-dark: #2e23cc;
+        --lime: #d4f25c;
+        --lime-soft: #eef8c8;
+        --coral: #ff6b4a;
+        --coral-soft: #ffe2da;
+        --text: #26242b;
+        --muted: #514d57;
+        --line: #e7e2da;
+        --display: "Bricolage Grotesque", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
       }
       * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; scroll-padding-top: 80px; }
       body {
         margin: 0;
-        background: var(--bg);
+        background: var(--paper);
         color: var(--text);
-        font-family: "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
-        line-height: 1.6;
+        font-family: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
       }
-      main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
-      header { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
-      header img { width: 36px; height: 36px; }
-      header a { color: var(--text); font-weight: 700; font-size: 1.25rem; text-decoration: none; }
-      .langs { margin-left: auto; display: flex; gap: 6px; }
-      .langs a {
-        font-size: 0.875rem; font-weight: 600; color: var(--green-dark); text-decoration: none;
-        border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 4px 12px;
+      main { max-width: 760px; margin: 0 auto; padding: 24px 16px 56px; }
+
+      /* Each language is one white card with an ink outline */
+      article {
+        background: #fff;
+        border: 2px solid var(--ink);
+        border-radius: 28px;
+        padding: 28px 20px;
+        margin-bottom: 24px;
       }
-      article { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px 20px; margin-bottom: 24px; }
-      h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 6px; }
-      h2 { font-size: 1.1rem; margin: 28px 0 8px; }
-      p { margin: 8px 0; color: var(--muted); }
-      .lead { color: var(--text); }
-      ol, ul { margin: 8px 0; padding-left: 1.4em; color: var(--muted); }
-      li { margin: 4px 0; }
-      strong { color: var(--text); }
-      .steps { background: var(--green-soft); border-radius: 12px; padding: 14px 16px 14px 36px; }
-      .steps li { color: var(--text); }
-      .box { border-radius: 12px; padding: 12px 16px; margin-top: 8px; }
-      .deleted { background: var(--red-soft); }
-      .deleted h3 { color: var(--red); }
-      .kept { background: var(--bg); border: 1px solid var(--line); }
-      h3 { font-size: 1rem; margin: 0 0 4px; }
+      @media (min-width: 640px) { article { padding: 40px; } }
+      .tag {
+        display: inline-block;
+        background: var(--coral-soft);
+        color: var(--ink);
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        padding: 2px 12px;
+        margin-bottom: 12px;
+      }
+      h1, h2 { font-family: var(--display); color: var(--ink); font-weight: 800; }
+      /* Tight letter spacing only in English: Bangla letters need room */
+      [lang="en"] h1, [lang="en"] h2 { letter-spacing: -0.02em; }
+      h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 12px; }
+      @media (min-width: 640px) { h1 { font-size: 2.5rem; } }
+      h2 { font-size: 1.3rem; line-height: 1.3; margin: 36px 0 10px; }
+      h3 { font-size: 1rem; color: var(--ink); margin: 0 0 6px; }
+      p { margin: 10px 0; color: var(--muted); }
+      .lead { font-size: 1.1rem; color: var(--text); }
+      ul { margin: 8px 0; padding-left: 1.3em; }
+      li { margin: 6px 0; color: var(--muted); }
+      strong { color: var(--ink); }
+
+      /* Steps: numbered ink circles on a lime panel */
+      .steps {
+        list-style: none;
+        counter-reset: step;
+        margin: 8px 0;
+        padding: 16px;
+        background: var(--lime-soft);
+        border: 2px solid var(--ink);
+        border-radius: 20px;
+      }
+      .steps li {
+        counter-increment: step;
+        position: relative;
+        padding-left: 44px;
+        min-height: 32px;
+        margin: 10px 0;
+        color: var(--text);
+      }
+      .steps li::before {
+        content: counter(step);
+        position: absolute;
+        left: 0;
+        top: -2px;
+        width: 32px;
+        height: 32px;
+        border-radius: 999px;
+        background: var(--ink);
+        color: var(--lime);
+        font-weight: 700;
+        display: grid;
+        place-items: center;
+      }
+      article[lang="bn"] .steps li::before { content: counter(step, bengali); }
+
+      /* What is deleted (coral) and what is kept (paper) */
+      .box { border: 2px solid var(--ink); border-radius: 20px; padding: 16px 18px; margin-top: 12px; }
+      .deleted { background: var(--coral-soft); }
+      .kept { background: var(--paper); }
+      .box ul { margin-bottom: 0; }
+      .box li { color: var(--text); }
+
+      /* The email button: indigo pill that presses down */
       .mail {
-        display: inline-block; margin-top: 4px; background: var(--green); color: #fff; font-weight: 600;
-        text-decoration: none; border-radius: 10px; padding: 8px 16px; word-break: break-all;
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        margin-top: 4px;
+        background: var(--brand);
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+        border: 2px solid var(--ink);
+        border-radius: 999px;
+        padding: 8px 22px;
+        box-shadow: 0 4px 0 var(--ink);
+        transition: transform 0.1s, box-shadow 0.1s;
+        word-break: break-all;
       }
-      .mail:hover { background: var(--green-dark); }
-      footer { text-align: center; font-size: 0.875rem; color: var(--muted); }
-      footer a { color: var(--green-dark); }
+      .mail:hover { background: var(--brand-dark); }
+      .mail:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .mail { transition: none; }
+      }
     </style>
     <link rel="stylesheet" href="/site-layout.css" />
   </head>
   <body>
+    <!-- Top bar in the app's look (classes from /site-layout.css). This page keeps
+         its own header: scripts/static-layout.mjs only writes the footer here. -->
+    <header class="site-header">
+      <nav class="sh-wrap" aria-label="Lahjio">
+        <a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a>
+        <div class="sh-actions">
+          <a class="sh-lang" href="#bn" lang="bn">বাংলা</a>
+          <a class="sh-lang" href="#en" lang="en">English</a>
+        </div>
+      </nav>
+    </header>
     <main>
-      <header>
-        <img src="../icon.svg" alt="" />
-        <a href="../">Lahjio</a>
-        <nav class="langs" aria-label="Language">
-          <a href="#bn" lang="bn">বাংলা</a>
-          <a href="#en" lang="en">English</a>
-        </nav>
-      </header>
 
       <!-- ===================== Bangla ===================== -->
       <article id="bn" lang="bn">
+        <span class="tag">অ্যাকাউন্ট</span>
         <h1>লাহজিও (Lahjio) অ্যাকাউন্ট মুছে ফেলা</h1>
         <p class="lead">
           লাহজিও হলো সৌদি আরবি শেখার অ্যাপ ও ওয়েবসাইট (lahjio.com)। এই পাতায় লেখা আছে কীভাবে তোমার
@@ -154,6 +233,7 @@
 
       <!-- ===================== English ===================== -->
       <article id="en" lang="en">
+        <span class="tag">Account</span>
         <h1>Delete your Lahjio account</h1>
         <p class="lead">
           Lahjio is an app and website (lahjio.com) for learning Saudi Arabic. This page explains how to
