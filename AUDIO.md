@@ -6,12 +6,13 @@ everything needed is below.**
 
 ## Status (update at the end of every session)
 
-- Last updated 2026-12-10. **1,074 items still have no audio.**
+- Last updated 2026-12-10. **1,033 items still have no audio.**
 - Done: Numbers, Sentence patterns, Hospital, Housing, Ramadan, Phone calls, Family and small talk
-  (all pushed, deployed and linked on 2026-12-10); Iqama, Absher and offices (56 items) and
-  Getting around (43 items), committed 2026-12-10, not yet pushed, deployed or linked.
-- **Next course: `barber-laundry` (prefix `bl`)**, then the order in `scripts/audio-takes/next.mjs`.
-- Credits: Starter plan, 40,000 a month; about 28,300 left on 2026-12-10. Check with `account_get_usage`.
+  (all pushed, deployed and linked on 2026-12-10); Iqama, Absher and offices (56 items),
+  Getting around (43) and Barber, laundry and tailor (41), committed 2026-12-10, not yet pushed,
+  deployed or linked.
+- **Next course: `clothes-mall` (prefix `cm`)**, then the order in `scripts/audio-takes/next.mjs`.
+- Credits: Starter plan, 40,000 a month; about 27,300 left on 2026-12-10. Check with `account_get_usage`.
 - ElevenLabs flow for the takes: `qg4AHkUCP3nB01YeLwmr` (reuse it, pass it as `flow_id`).
 
 ## Fixed settings
