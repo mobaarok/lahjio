@@ -184,7 +184,9 @@ ${section(3, "app", `
 
 const hubWords = {
   bn: {
-    title: "শেখার গাইড",
+    // Not just "শেখার গাইড": that is the title of /bn/learn/how-to-learn-arabic/,
+    // and two pages with one title confuse Google.
+    title: "সৌদি আরবি শেখার গাইড",
     intro: "সৌদি আরবি শেখার গাইড: কোথা থেকে শুরু করবে, কীভাবে মনে রাখবে, আর প্রতিদিন কী করবে।",
     blog: "বাক্য আর কাজের আরবি নিয়ে আরও লেখা পাবে ব্লগে।",
     blogLink: "ব্লগ দেখো →",
