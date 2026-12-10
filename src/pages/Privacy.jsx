@@ -1,14 +1,16 @@
 import { PageHeader } from "../components/ui";
 import { useLocale } from "../hooks/useLocale";
+import { deleteAccountUrl } from "../lib/staticPages";
 import { cardClass } from "../lib/styles";
 
 // Plain-language privacy policy. Review it before a public launch.
-// Keep the "delete" section in step with public/delete-account/index.html,
-// the page linked from the Google Play Store listing.
+// Keep the "delete" section in step with public/bn/delete-account/ and
+// public/en/delete-account/ (Google Play links the old /delete-account/, which
+// sends visitors to one of them).
 const sections = ["collect", "why", "where", "never", "delete", "contact"];
 
 export default function Privacy() {
-  const { t } = useLocale();
+  const { t, contentLocale } = useLocale();
 
   return (
     <div className="mx-auto max-w-2xl">
@@ -20,7 +22,7 @@ export default function Privacy() {
             <p className="mt-1 text-slate-600">{t(`privacy.${key}Text`)}</p>
             {/* A plain link (not a router link): it's a separate static page */}
             {key === "delete" && (
-              <a href="./delete-account/" className="mt-2 inline-block font-medium text-emerald-700 hover:underline">
+              <a href={deleteAccountUrl(contentLocale)} className="mt-2 inline-block font-medium text-emerald-700 hover:underline">
                 {t("privacy.deleteLink")} →
               </a>
             )}

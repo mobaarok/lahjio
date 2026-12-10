@@ -3,7 +3,7 @@ import Icon from "./Icon";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Wordmark from "./Wordmark";
 import { useLocale } from "../hooks/useLocale";
-import { blogUrl, guideUrl } from "../lib/staticPages";
+import { blogUrl, deleteAccountUrl, guideUrl } from "../lib/staticPages";
 
 // Worked out once when the app loads, not while rendering (React purity rule)
 const YEAR = new Date().getFullYear();
@@ -24,13 +24,15 @@ function staticLinks(contentLocale) {
   ];
 }
 
-const aboutLinks = [
-  { to: "/account", key: "footer.feedback" },
-  { to: "/privacy", key: "footer.privacy" },
-  { to: "/terms", key: "footer.terms" },
-  // A separate static page (public/delete-account/), so it uses href, not to
-  { href: "./delete-account/", key: "footer.deleteAccount" },
-];
+function aboutLinks(contentLocale) {
+  return [
+    { to: "/account", key: "footer.feedback" },
+    { to: "/privacy", key: "footer.privacy" },
+    { to: "/terms", key: "footer.terms" },
+    // A separate static page (public/<lang>/delete-account/), so it uses href, not to
+    { href: deleteAccountUrl(contentLocale), key: "footer.deleteAccount" },
+  ];
+}
 
 // How learners can reach us when they have a problem.
 // wa.me links open a WhatsApp chat (number without "+" or spaces).
@@ -190,7 +192,7 @@ export default function Footer() {
             <LanguageSwitcher onDark />
           </div>
           <LinkColumn title={t("footer.learn")} links={[...learnLinks, ...staticLinks(contentLocale)]} />
-          <LinkColumn title="Lahjio" links={aboutLinks} />
+          <LinkColumn title="Lahjio" links={aboutLinks(contentLocale)} />
         </div>
 
         <ContactBox />

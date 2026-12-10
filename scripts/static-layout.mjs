@@ -1,8 +1,8 @@
 // Puts the app's top bar (src/components/Navbar.jsx) and footer
 // (src/components/Footer.jsx) on the plain HTML pages in public/:
 // - header: the blog and Learn pages (the pages that had the
-//   small <header class="top">); the delete-account page keeps its own header
-// - footer: every page, including delete-account
+//   small <header class="top">); the delete-account pages keep their own header
+// - footer: every page, including /bn/ and /en/delete-account/
 // The words come from src/i18n/messages/bn.js and en.js (nav.* and footer.*
 // keys), so they always match the app. The look is in public/site-layout.css.
 //
@@ -71,7 +71,7 @@ function footer(lang) {
     ["/#/account", "footer.feedback"],
     ["/#/privacy", "footer.privacy"],
     ["/#/terms", "footer.terms"],
-    ["/delete-account/", "footer.deleteAccount"],
+    [`/${lang}/delete-account/`, "footer.deleteAccount"],
   ];
   const links = (list) => list.map(([href, key]) => `<li><a href="${href}">${t(key)}</a></li>`).join("");
   const social = SOCIAL.map((s) =>
