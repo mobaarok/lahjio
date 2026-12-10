@@ -6,14 +6,14 @@ everything needed is below.**
 
 ## Status (update at the end of every session)
 
-- Last updated 2026-12-10. **743 items still have no audio.**
+- Last updated 2026-12-10. **707 items still have no audio.**
 - Done: Numbers, Sentence patterns, Hospital, Housing, Ramadan, Phone calls, Family and small talk,
   Iqama, Absher and offices, Getting around, Barber, laundry and tailor, Clothes and the mall,
   Cooking and food at home (all pushed, deployed and linked on 2026-12-10).
 - Done, committed on `main` but **not yet pushed, deployed or linked**: Weather and seasons, Police, lost items and problems,
-  Sending money and post, Office boy and tea boy, Storekeeper and warehouse, Mechanic.
-- **Next course: `job-farm` (prefix `ja`)**, then the order in `scripts/audio-takes/next.mjs`.
-- Credits: Starter plan, 40,000 a month; about 22,250 left on 2026-12-10. Check with `account_get_usage`.
+  Sending money and post, Office boy and tea boy, Storekeeper and warehouse, Mechanic, Farm and shepherd.
+- **Next course: `job-maintenance` (prefix `je`, electrician and plumber)**, then the order in `scripts/audio-takes/next.mjs`.
+- Credits: Starter plan, 40,000 a month; about 21,600 left on 2026-12-10. Check with `account_get_usage`.
 - ElevenLabs flow for the takes: `V2KnDchgVYX63NH8gigy` (reuse it, pass it as `flow_id`). The first flow `qg4AHkUCP3nB01YeLwmr` is full: a flow holds at most 1,000 takes, so make a new one with `creative_create_flow` when a call says "maximum is 1000", and download each batch with the flow its takes are on.
 
 ## Fixed settings
