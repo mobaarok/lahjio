@@ -9,9 +9,9 @@ everything needed is below.**
 - Last updated 2026-12-10. **707 items still have no audio.**
 - Done: Numbers, Sentence patterns, Hospital, Housing, Ramadan, Phone calls, Family and small talk,
   Iqama, Absher and offices, Getting around, Barber, laundry and tailor, Clothes and the mall,
-  Cooking and food at home (all pushed, deployed and linked on 2026-12-10).
-- Done, committed on `main` but **not yet pushed, deployed or linked**: Weather and seasons, Police, lost items and problems,
-  Sending money and post, Office boy and tea boy, Storekeeper and warehouse, Mechanic, Farm and shepherd.
+  Cooking and food at home, Weather and seasons, Police, lost items and problems, Sending money and post,
+  Office boy and tea boy, Storekeeper and warehouse, Mechanic, Farm and shepherd
+  (all pushed and deployed by 2026-12-10; click **Link audio files** in Admin > Items if not done yet).
 - **Next course: `everyday-verbs` (prefix `ev`)**, then the order in `scripts/audio-takes/next.mjs`.
 - **Skip for now (owner, 2026-12-10):** seven job packs were set to Draft in Admin > Courses because they have no audio: `je`, `jk`, `jp`, `jh`, `jac`, `jcp`, `jpt` (electrician and plumber, supermarket, petrol station, hotel, AC technician, carpenter, painter). The owner will make their audio later; `next.mjs` still lists them, so skip those prefixes. Publish each course again once it has audio.
 - Credits: Starter plan, 40,000 a month; about 21,600 left on 2026-12-10. Check with `account_get_usage`.
