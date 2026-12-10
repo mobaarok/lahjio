@@ -13,7 +13,7 @@ everything needed is below.**
 - Done, committed on `main` but **not yet pushed, deployed or linked**: Weather and seasons, Police, lost items and problems.
 - **Next course: `sending-money` (prefix `sm`)**, then the order in `scripts/audio-takes/next.mjs`.
 - Credits: Starter plan, 40,000 a month; about 24,840 left on 2026-12-10. Check with `account_get_usage`.
-- ElevenLabs flow for the takes: `qg4AHkUCP3nB01YeLwmr` (reuse it, pass it as `flow_id`).
+- ElevenLabs flow for the takes: `V2KnDchgVYX63NH8gigy` (reuse it, pass it as `flow_id`). The first flow `qg4AHkUCP3nB01YeLwmr` is full: a flow holds at most 1,000 takes, so make a new one with `creative_create_flow` when a call says "maximum is 1000", and download each batch with the flow its takes are on.
 
 ## Fixed settings
 
