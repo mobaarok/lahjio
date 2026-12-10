@@ -53,14 +53,15 @@ Intermediate and advanced may add new words; each new word becomes an item too.
 Results screen like lessons: score, XP, "Practise again", "Next conversation",
 and buttons to the recommended courses.
 
-### Where it lives in the menu (owner to choose)
-The phone tab bar already has 5 tabs (Home, Courses, Words, Practice, Profile).
-Options:
-- **A (recommended):** add "Conversations" to the desktop navbar, and on phones put
-  it at the top of the **Practice** page next to flashcards (no new tab).
-- **B:** replace "Words" in the phone tab bar with "Conversations" (Words stays
-  reachable from Home and the navbar).
-- **C:** a sixth tab (tight on small phones).
+### Where it lives in the menu (decided 2026-12-10: option B)
+The phone tab bar has 5 tabs (Home, Courses, Words, Practice, Profile).
+**The owner chose B:** "Conversations" replaces "Words" in the phone tab bar, so it
+becomes Home, Courses, Conversations, Practice, Profile. Words stays reachable from
+Home and the desktop navbar (add a clear link to it on the dashboard so it isn't lost).
+The desktop navbar gets a "Conversations" link too.
+
+Options that were not chosen: A, put it on the Practice page with no new tab; C, a
+sixth tab.
 
 Links into the section from other places:
 - At the end of a lesson: "Practise this in a conversation" when a conversation
@@ -173,7 +174,7 @@ salary, the doctor's questions, a landlord who wants more rent) and advanced
 
 ## 9. Questions for the owner
 
-1. **Menu:** option A, B or C (section 3)?
+1. ~~**Menu:** option A, B or C (section 3)?~~ Decided 2026-12-10: **B**.
 2. **Guests:** can visitors without an account try the first 1–2 conversations
    (good for the landing page), or are conversations for signed-up learners only?
 3. **Free or paid (Phase 6):** are conversations part of the paid plan later?
