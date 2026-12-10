@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Icon from "../components/Icon";
 import WordCard from "../components/WordCard";
 import { Alert, EmptyState, Spinner } from "../components/ui";
@@ -6,12 +6,69 @@ import { useAuth } from "../hooks/useAuth";
 import { useContent } from "../hooks/useContent";
 import { useLocale } from "../hooks/useLocale";
 import { useProgress } from "../hooks/useProgress";
+import { hasSavedContent, loadFirstItems } from "../lib/content";
 import { chipClass } from "../lib/styles";
 
 const typeFilters = ["all", "word", "phrase"];
 
 // The word cards take turns through these Bold colours
 const CARD_LOOKS = ["border-2 border-ink bg-white", "bg-lilac", "bg-lime-soft", "bg-coral-soft"];
+
+// How many words one page shows
+const PAGE_SIZE = 15;
+
+// The page numbers to show: always the first and last, and the pages around
+// the current one. "…" stands for the pages that are skipped.
+function pageNumbers(page, total) {
+  const pages = [];
+  for (let n = 1; n <= total; n++) {
+    if (n === 1 || n === total || Math.abs(n - page) <= 1) pages.push(n);
+    else if (pages[pages.length - 1] !== "…") pages.push("…");
+  }
+  return pages;
+}
+
+// Previous / page numbers / Next buttons under the word list
+function Pagination({ page, total, onChange }) {
+  const { t, num } = useLocale();
+  if (total <= 1) return null;
+
+  const arrowClass =
+    "min-h-11 rounded-full border-2 border-ink bg-white px-4 font-bold text-ink hover:bg-slate-100 disabled:opacity-40 disabled:hover:bg-white";
+
+  return (
+    <nav aria-label={t("words.pages")} className="mt-8 flex flex-col items-center gap-3">
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <button onClick={() => onChange(page - 1)} disabled={page === 1} className={arrowClass}>
+          {t("words.prev")}
+        </button>
+        {/* The numbered buttons are hidden on small phones; the text below says where you are */}
+        {pageNumbers(page, total).map((n, i) =>
+          n === "…" ? (
+            <span key={`gap-${i}`} className="hidden px-1 font-bold text-slate-500 sm:inline">
+              …
+            </span>
+          ) : (
+            <button
+              key={n}
+              onClick={() => onChange(n)}
+              aria-current={n === page ? "page" : undefined}
+              className={`hidden min-h-11 min-w-11 rounded-full border-2 border-ink px-3 font-bold sm:inline-block ${
+                n === page ? "bg-ink text-white" : "bg-white text-ink hover:bg-slate-100"
+              }`}
+            >
+              {num(n)}
+            </button>
+          )
+        )}
+        <button onClick={() => onChange(page + 1)} disabled={page === total} className={arrowClass}>
+          {t("words.next")}
+        </button>
+      </div>
+      <p className="text-sm font-semibold text-slate-600">{t("words.page", { page: num(page), total: num(total) })}</p>
+    </nav>
+  );
+}
 
 // The public word and phrase library, with search and filters
 export default function Words() {
@@ -24,14 +81,59 @@ export default function Words() {
   const [type, setType] = useState("all");
   const [categoryId, setCategoryId] = useState("all");
   const [listView, setListView] = useState(false);
+  const [page, setPage] = useState(1);
 
-  if (loading) return <Spinner />;
+  // First visit only (nothing saved on the phone yet): fetch the first page of
+  // words on its own, so cards show at once while all the words download
+  const [firstItems, setFirstItems] = useState(null);
+  useEffect(() => {
+    if (hasSavedContent()) return;
+    let ignore = false;
+    loadFirstItems(PAGE_SIZE)
+      .then((items) => {
+        if (!ignore) setFirstItems(items);
+      })
+      .catch(() => {
+        // Not a problem: the spinner stays until the full list arrives
+      });
+    return () => {
+      ignore = true;
+    };
+  }, []);
+
+  // Every filter change starts again at page 1
+  function changeSearch(value) {
+    setSearch(value);
+    setPage(1);
+  }
+  function changeType(value) {
+    setType(value);
+    setPage(1);
+  }
+  function changeCategory(value) {
+    setCategoryId(value);
+    setPage(1);
+  }
+
+  // Go to another page and scroll back up to the "found" line
+  function goToPage(n) {
+    setPage(n);
+    document.getElementById("words-found")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
   if (error) return <Alert>{t(error)}</Alert>;
+  if (loading && !firstItems) return <Spinner />;
 
-  const categoryName = Object.fromEntries(content.categories.map((c) => [c.id, localized(c, "name")]));
+  // While all the words are still downloading, only the first page is shown,
+  // and search, filters and page buttons wait for the full list
+  const ready = !loading;
+  const categories = ready ? content.categories : [];
+  const allItems = ready ? content.items : firstItems;
+
+  const categoryName = Object.fromEntries(categories.map((c) => [c.id, localized(c, "name")]));
   const query = search.trim().toLowerCase();
 
-  const visible = content.items.filter(
+  const visible = allItems.filter(
     (item) =>
       (type === "all" || item.type === type) &&
       (categoryId === "all" || item.category_ids?.includes(categoryId)) &&
@@ -39,6 +141,12 @@ export default function Words() {
         (text ?? "").toLowerCase().includes(query)
       )
   );
+
+  // Only the cards of the current page are drawn
+  const totalPages = Math.max(1, Math.ceil(visible.length / PAGE_SIZE));
+  const currentPage = Math.min(page, totalPages);
+  const firstIndex = (currentPage - 1) * PAGE_SIZE;
+  const pageItems = visible.slice(firstIndex, firstIndex + PAGE_SIZE);
 
   return (
     <div>
@@ -79,7 +187,8 @@ export default function Words() {
             placeholder={t("words.search")}
             aria-label={t("words.search")}
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => changeSearch(e.target.value)}
+            disabled={!ready}
             className="min-w-0 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-slate-400"
           />
         </label>
@@ -87,11 +196,12 @@ export default function Words() {
           {typeFilters.map((value) => (
             <button
               key={value}
-              onClick={() => setType(value)}
+              onClick={() => changeType(value)}
               aria-pressed={type === value}
+              disabled={!ready}
               className={`min-h-14 rounded-full border-2 border-ink px-5 font-bold text-ink ${
                 type === value ? "bg-lime" : "bg-white hover:bg-slate-100"
-              }`}
+              } disabled:opacity-50`}
             >
               {t(`type.${value}`)}
             </button>
@@ -101,17 +211,19 @@ export default function Words() {
 
       {/* Topic chips. They scroll sideways on small phones instead of wrapping into many rows. */}
       <div className="-mx-4 mt-4 flex gap-2 overflow-x-auto px-4 pb-1">
-        <button onClick={() => setCategoryId("all")} aria-pressed={categoryId === "all"} className={chipClass(categoryId === "all")}>
+        <button onClick={() => changeCategory("all")} aria-pressed={categoryId === "all"} className={chipClass(categoryId === "all")}>
           {t("filter.allTopics")}
         </button>
-        {content.categories.map((c) => (
-          <button key={c.id} onClick={() => setCategoryId(c.id)} aria-pressed={categoryId === c.id} className={chipClass(categoryId === c.id)}>
+        {categories.map((c) => (
+          <button key={c.id} onClick={() => changeCategory(c.id)} aria-pressed={categoryId === c.id} className={chipClass(categoryId === c.id)}>
             {localized(c, "name")}
           </button>
         ))}
       </div>
 
-      <p className="mt-5 text-sm font-semibold text-slate-600">{t("words.found", { count: num(visible.length) })}</p>
+      <p id="words-found" className="mt-5 scroll-mt-24 text-sm font-semibold text-slate-600">
+        {ready ? t("words.found", { count: num(visible.length) }) : t("words.loadingAll")}
+      </p>
 
       {visible.length === 0 ? (
         <div className="mt-4">
@@ -119,9 +231,9 @@ export default function Words() {
         </div>
       ) : (
         <div className={`mt-4 grid gap-4 ${listView ? "" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
-          {visible.map((item, i) => (
+          {pageItems.map((item, i) => (
             <WordCard
-              look={CARD_LOOKS[i % CARD_LOOKS.length]}
+              look={CARD_LOOKS[(firstIndex + i) % CARD_LOOKS.length]}
               key={item.id}
               item={item}
               categoryLabel={categoryName[item.category_ids?.[0]]}
@@ -131,6 +243,8 @@ export default function Words() {
           ))}
         </div>
       )}
+
+      {ready && <Pagination page={currentPage} total={totalPages} onChange={goToPage} />}
     </div>
   );
 }

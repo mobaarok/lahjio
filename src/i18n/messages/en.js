@@ -142,6 +142,11 @@ export default {
   "words.known": "Known",
   "words.noneTitle": "Nothing found",
   "words.noneText": "Try another word or change the filters.",
+  "words.prev": "Previous",
+  "words.next": "Next",
+  "words.page": "Page {page} of {total}",
+  "words.pages": "Pages",
+  "words.loadingAll": "Loading all words…",
 
   // Flashcards and practice
   "flashcard.flip": "Flip the card",

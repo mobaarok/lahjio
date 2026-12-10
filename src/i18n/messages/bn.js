@@ -141,6 +141,11 @@ export default {
   "words.known": "জানি",
   "words.noneTitle": "কিছু পাওয়া যায়নি",
   "words.noneText": "অন্য শব্দ দিয়ে খোঁজো বা ফিল্টার বদলাও।",
+  "words.prev": "আগের",
+  "words.next": "পরের",
+  "words.page": "পৃষ্ঠা {page} / {total}",
+  "words.pages": "পৃষ্ঠাগুলো",
+  "words.loadingAll": "সব শব্দ আনা হচ্ছে…",
 
   // Flashcards and practice
   "flashcard.flip": "কার্ড উল্টাও",

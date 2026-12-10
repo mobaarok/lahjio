@@ -142,6 +142,11 @@ export default {
   "words.known": "आता है",
   "words.noneTitle": "कुछ नहीं मिला",
   "words.noneText": "कोई दूसरा शब्द आज़माएँ या फ़िल्टर बदलें।",
+  "words.prev": "पिछला",
+  "words.next": "अगला",
+  "words.page": "पेज {page} / {total}",
+  "words.pages": "पेज",
+  "words.loadingAll": "सभी शब्द लोड हो रहे हैं…",
 
   // Flashcards and practice
   "flashcard.flip": "कार्ड पलटें",

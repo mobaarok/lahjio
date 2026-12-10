@@ -1,6 +1,6 @@
 // Learner content: published items, categories, courses and lessons.
 // Saved on the device and downloaded again only when meta/content.version changes.
-import { collection, doc, getDoc, getDocs, query, where } from "firebase/firestore";
+import { collection, doc, getDoc, getDocs, limit, query, where } from "firebase/firestore";
 import { db } from "../firebase";
 import { byOrder } from "./format";
 
@@ -78,6 +78,19 @@ export async function loadContent() {
   const content = { version, ...(await fetchPublished()) };
   writeCache(content);
   return content;
+}
+
+// True when the device already has a saved copy of the content
+export function hasSavedContent() {
+  return Boolean(readCache());
+}
+
+// Just the first few published items, for a fast first screen on a first visit
+// while loadContent() downloads everything. Firestore returns them in id order,
+// the same order as the full list, so the first page doesn't jump when it arrives.
+export async function loadFirstItems(count) {
+  const snapshot = await getDocs(query(collection(db, "items"), where("status", "==", "published"), limit(count)));
+  return snapshot.docs.map(toPlain);
 }
 
 export function indexById(list) {

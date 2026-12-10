@@ -142,6 +142,11 @@ export default {
   "words.known": "آتا ہے",
   "words.noneTitle": "کچھ نہیں ملا",
   "words.noneText": "کوئی دوسرا لفظ آزمائیں یا فلٹر بدلیں۔",
+  "words.prev": "پچھلا",
+  "words.next": "اگلا",
+  "words.page": "صفحہ {page} / {total}",
+  "words.pages": "صفحات",
+  "words.loadingAll": "تمام الفاظ لوڈ ہو رہے ہیں…",
 
   // Flashcards and practice
   "flashcard.flip": "کارڈ پلٹیں",
