@@ -28,6 +28,7 @@ const AdminItemEdit = lazy(() => import("./pages/admin/AdminItemEdit"));
 const AdminCategories = lazy(() => import("./pages/admin/AdminCategories"));
 const AdminCourses = lazy(() => import("./pages/admin/AdminCourses"));
 const AdminCourseEdit = lazy(() => import("./pages/admin/AdminCourseEdit"));
+const AdminPath = lazy(() => import("./pages/admin/AdminPath"));
 const AdminLessonEdit = lazy(() => import("./pages/admin/AdminLessonEdit"));
 const AdminFeedback = lazy(() => import("./pages/admin/AdminFeedback"));
 const AdminImport = lazy(() => import("./pages/admin/AdminImport"));
@@ -84,6 +85,7 @@ export default function App() {
           <Route path="courses" element={<AdminCourses />} />
           <Route path="courses/:courseId" element={<AdminCourseEdit />} />
           <Route path="courses/:courseId/lessons/:lessonId" element={<AdminLessonEdit />} />
+          <Route path="path" element={<AdminPath />} />
           <Route path="feedback" element={<AdminFeedback />} />
           <Route path="import" element={<AdminImport />} />
           <Route path="analytics" element={<AdminAnalytics />} />

@@ -8,6 +8,7 @@ const tabs = [
   { to: "/admin", label: "Items", end: true },
   { to: "/admin/categories", label: "Categories" },
   { to: "/admin/courses", label: "Courses" },
+  { to: "/admin/path", label: "Path" },
   { to: "/admin/analytics", label: "Analytics" },
   { to: "/admin/users", label: "Users" },
   { to: "/admin/admins", label: "Admins" },

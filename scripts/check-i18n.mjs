@@ -18,7 +18,6 @@ const dynamicKeys = [
   ...["word", "phrase", "topic", "mixed", "reading"].map((k) => `courseType.${k}`),
   ...["due", "new", "hard", "all"].flatMap((k) => [`practice.mode.${k}`, `practice.mode.${k}Text`]),
   ...["shop", "taxi", "boss", "pharmacy", "bank", "iqama"].map((k) => `landing.method.topics.${k}`),
-  ...["all", "start", "life", "work", "jobs"].map((k) => `courses.filter.${k}`),
   ...["to_pronunciation", "to_meaning"].map((k) => `reply.prompt.${k}`),
   ...["free", "letters", "dialect", "phone", "time"].flatMap((k) => [`landing.faq.${k}Q`, `landing.faq.${k}A`]),
   ...["collect", "why", "where", "never", "delete", "contact"].flatMap((k) => [`privacy.${k}`, `privacy.${k}Text`]),

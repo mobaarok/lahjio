@@ -61,6 +61,22 @@ export function saveCourse(id, data) {
   return save(["courses"], id, data);
 }
 
+// Saves the learning path of the Courses page (meta/path, see lib/path.js).
+// Only the listed fields are kept, so the document stays tidy.
+export async function savePath(steps) {
+  const clean = steps.map((s) => ({
+    id: s.id,
+    title_en: s.title_en.trim(),
+    title_bn: s.title_bn.trim(),
+    about_en: s.about_en.trim(),
+    about_bn: s.about_bn.trim(),
+    level: s.level,
+    course_ids: s.course_ids,
+  }));
+  await setDoc(doc(db, "meta", "path"), { steps: clean, updated_at: serverTimestamp() });
+  await bumpVersion();
+}
+
 export async function saveLesson(courseId, lessonId, data) {
   const id = await save(["courses", courseId, "lessons"], lessonId, data);
   await updateLessonCount(courseId);
@@ -150,15 +166,16 @@ export async function linkAudioFiles(items) {
 // All content in one object (categories, items, courses with their lessons),
 // for a backup file before a reset. Firestore dates become ISO text.
 export async function exportContent() {
-  const [categories, items, courses] = await Promise.all([
+  const [categories, items, courses, path] = await Promise.all([
     listAll("categories"),
     listAll("items"),
     listAll("courses"),
+    getOne("meta", "path"), // the learning path, kept in the backup for reference
   ]);
   for (const course of courses) {
     course.lessons = await listAll("courses", course.id, "lessons");
   }
-  return withPlainDates({ exported_at: new Date().toISOString(), categories, items, courses });
+  return withPlainDates({ exported_at: new Date().toISOString(), categories, items, courses, path });
 }
 
 // Firestore timestamps -> "2026-11-04T10:00:00.000Z", everywhere in an object

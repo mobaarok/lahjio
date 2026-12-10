@@ -17,6 +17,7 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 - **Landing page:** premium design with a phone mockup, real-life phrases with audio, a try-it question, an FAQ and live content numbers
 - **Logged-in dashboard:** streak, XP, daily goal, next lesson and word of the day
 - **Words library:** search, word and phrase filter, topic filter, and card or list view
+- **Courses page as a learning path (2026-12-10):** numbered steps from beginner to intermediate (Start here, Everyday life, Work, Job packs, Speak your own sentences, People and culture), a "You are here" mark on the first unfinished step, and courses on no step under "More courses". Any course can still be opened. The steps live in `meta/path`, edited in **Admin > Path**; until it is saved, the suggested path in `src/lib/path.js` is shown. A new course must be added to a step there.
 - **Courses and lessons:** lessons unlock in order. Each lesson has a learn stage, a quiz and results. Cards show the Bangla/English pronunciation big and the Arabic small (reading courses swap this), play the audio automatically, and show the item's "Good to know" note.
 - **Practice:** flashcards in four modes (due review, new, hard, all) with spaced repetition
 - **Quiz:** 10 questions of three types (read, pick the Arabic, listen), with the pronunciation shown next to the Arabic and audio played automatically. Guests can play too.
@@ -171,6 +172,10 @@ courses/{courseId}           title_bn/en, description_bn/en, type, level,
                              reply_exercises (optional, web only since 2026-12-05:
                              "Build your reply" tiles; shape in src/lib/reply.js)
 meta/content                 version, bumped on every content change
+meta/path                    the learning path on the Courses page (Admin > Path, web only):
+                             steps: [{ id, title_en, title_bn, about_en, about_bn,
+                             level, course_ids }]. Missing = learners see the suggested
+                             path in src/lib/path.js. Course docs are not changed
 admins/{uid}                 exists = admin (the Android app checks the same).
                              owner: true on the owner's doc only (set in the Console);
                              docs made in Admin > Admins also have email, name,

@@ -35,10 +35,11 @@ function published(path) {
 }
 
 async function fetchPublished() {
-  const [items, categories, courses] = await Promise.all([
+  const [items, categories, courses, path] = await Promise.all([
     published(["items"]),
     getDocs(collection(db, "categories")),
     published(["courses"]),
+    getDoc(doc(db, "meta", "path")), // the learning path (lib/path.js)
   ]);
 
   const courseList = courses.docs.map(toPlain).sort(byOrder);
@@ -58,6 +59,8 @@ async function fetchPublished() {
     items: itemList,
     categories: categories.docs.map(toPlain).filter((c) => usedTopics.has(c.id)).sort(byOrder),
     courses: courseList,
+    // null until an admin saves a path in Admin > Path
+    path: path.exists() ? { steps: path.data().steps ?? [] } : null,
   };
 }
 
