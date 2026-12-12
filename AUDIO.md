@@ -6,16 +6,16 @@ everything needed is below.**
 
 ## Status (update at the end of every session)
 
-- Last updated 2026-12-12. **559 items still have no audio.**
+- Last updated 2026-12-12. **521 items still have no audio.**
 - Done: Numbers, Sentence patterns, Hospital, Housing, Ramadan, Phone calls, Family and small talk,
   Iqama, Absher and offices, Getting around, Barber, laundry and tailor, Clothes and the mall,
   Cooking and food at home, Weather and seasons, Police, lost items and problems, Sending money and post,
   Office boy and tea boy, Storekeeper and warehouse, Mechanic, Farm and shepherd
   (all pushed and deployed by 2026-12-10; click **Link audio files** in Admin > Items if not done yet),
-  Everyday verbs, Talking about the past, Plans and the future, Telling a story (2026-12-12; committed, not yet pushed or deployed).
-- **Next course: `man-woman-group` (prefix `mw`)**, then the order in `scripts/audio-takes/next.mjs`.
+  Everyday verbs, Talking about the past, Plans and the future, Telling a story, Talking to a man, a woman or a group (2026-12-12; committed, not yet pushed or deployed).
+- **Next course: `describing` (prefix `ds`)**, then the order in `scripts/audio-takes/next.mjs`.
 - **Skip for now (owner, 2026-12-10):** seven job packs were set to Draft in Admin > Courses because they have no audio: `je`, `jk`, `jp`, `jh`, `jac`, `jcp`, `jpt` (electrician and plumber, supermarket, petrol station, hotel, AC technician, carpenter, painter). The owner will make their audio later; `next.mjs` still lists them, so skip those prefixes. Publish each course again once it has audio.
-- Credits: Starter plan, 40,000 a month; about 20,650 left on 2026-12-12. Check with `account_get_usage`.
+- Credits: Starter plan, 40,000 a month; about 20,250 left on 2026-12-12. Check with `account_get_usage`.
 - ElevenLabs flow for the takes: `V2KnDchgVYX63NH8gigy` (reuse it, pass it as `flow_id`). The first flow `qg4AHkUCP3nB01YeLwmr` is full: a flow holds at most 1,000 takes, so make a new one with `creative_create_flow` when a call says "maximum is 1000", and download each batch with the flow its takes are on.
 
 ## Fixed settings
