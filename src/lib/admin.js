@@ -120,6 +120,32 @@ export async function publishCourse(courseId) {
   return { lessons: lessonsToPublish.length, items: itemsToPublish.length };
 }
 
+// ----- Conversations (Admin > Conversations) -----
+
+// Publishes a conversation and the draft items its lines use, so learners
+// can open every word. Archived items stay archived. Returns how many items.
+export async function publishConversation(conversation) {
+  const items = await listAll("items");
+  const usedIds = new Set((conversation.lines ?? []).flatMap((line) => line.item_ids ?? []));
+  const itemsToPublish = items.filter((i) => usedIds.has(i.id) && i.status === "draft");
+
+  const batch = writeBatch(db);
+  batch.update(doc(db, "conversations", conversation.id), { status: "published", updated_at: serverTimestamp() });
+  for (const item of itemsToPublish) {
+    batch.update(doc(db, "items", item.id), { status: "published", updated_at: serverTimestamp() });
+  }
+  await batch.commit();
+  await bumpVersion();
+  return itemsToPublish.length;
+}
+
+// Back to draft (hidden from learners, and a pack import can replace it again)
+// or archived. Conversations are never deleted: learners' results point to them.
+export async function setConversationStatus(conversationId, status) {
+  await updateDoc(doc(db, "conversations", conversationId), { status, updated_at: serverTimestamp() });
+  await bumpVersion();
+}
+
 // The path an item's audio file has when it's named after the item id
 export function audioPathFor(itemId) {
   return `audio/${itemId}.mp3`;
@@ -163,19 +189,21 @@ export async function linkAudioFiles(items) {
   return { checked: missing.length, linked: found.map((item) => item.id) };
 }
 
-// All content in one object (categories, items, courses with their lessons),
-// for a backup file before a reset. Firestore dates become ISO text.
+// All content in one object (categories, items, courses with their lessons,
+// conversations), for a backup file before a reset. Firestore dates become ISO text.
 export async function exportContent() {
-  const [categories, items, courses, path] = await Promise.all([
+  const [categories, items, courses, path, conversations] = await Promise.all([
     listAll("categories"),
     listAll("items"),
     listAll("courses"),
     getOne("meta", "path"), // the learning path, kept in the backup for reference
+    // Empty if the rules for conversations aren't published yet
+    listAll("conversations").catch(() => []),
   ]);
   for (const course of courses) {
     course.lessons = await listAll("courses", course.id, "lessons");
   }
-  return withPlainDates({ exported_at: new Date().toISOString(), categories, items, courses, path });
+  return withPlainDates({ exported_at: new Date().toISOString(), categories, items, courses, path, conversations });
 }
 
 // Firestore timestamps -> "2026-11-04T10:00:00.000Z", everywhere in an object
@@ -188,19 +216,21 @@ function withPlainDates(value) {
   return value;
 }
 
-// Deletes every course, lesson, item and category. Learners' saved progress
-// is kept; pages ignore progress for items and lessons that no longer exist.
+// Deletes every course, lesson, item, category and conversation. Learners'
+// saved progress is kept; pages ignore progress for content that no longer exists.
 // Download exportContent() first. Returns how many documents were deleted.
 export async function deleteAllContent() {
-  const [categories, items, courses] = await Promise.all([
+  const [categories, items, courses, conversations] = await Promise.all([
     listAll("categories"),
     listAll("items"),
     listAll("courses"),
+    listAll("conversations").catch(() => []), // as in exportContent()
   ]);
 
   const paths = [
     ...categories.map((c) => ["categories", c.id]),
     ...items.map((i) => ["items", i.id]),
+    ...conversations.map((c) => ["conversations", c.id]),
   ];
   for (const course of courses) {
     const lessons = await listAll("courses", course.id, "lessons");

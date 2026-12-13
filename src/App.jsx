@@ -15,6 +15,8 @@ const Courses = lazy(() => import("./pages/Courses"));
 const Course = lazy(() => import("./pages/Course"));
 const Lesson = lazy(() => import("./pages/Lesson"));
 const Practice = lazy(() => import("./pages/Practice"));
+const Conversations = lazy(() => import("./pages/Conversations"));
+const Conversation = lazy(() => import("./pages/Conversation"));
 const Quiz = lazy(() => import("./pages/Quiz"));
 const Progress = lazy(() => import("./pages/Progress"));
 const Account = lazy(() => import("./pages/Account"));
@@ -29,6 +31,7 @@ const AdminCategories = lazy(() => import("./pages/admin/AdminCategories"));
 const AdminCourses = lazy(() => import("./pages/admin/AdminCourses"));
 const AdminCourseEdit = lazy(() => import("./pages/admin/AdminCourseEdit"));
 const AdminPath = lazy(() => import("./pages/admin/AdminPath"));
+const AdminConversations = lazy(() => import("./pages/admin/AdminConversations"));
 const AdminLessonEdit = lazy(() => import("./pages/admin/AdminLessonEdit"));
 const AdminFeedback = lazy(() => import("./pages/admin/AdminFeedback"));
 const AdminImport = lazy(() => import("./pages/admin/AdminImport"));
@@ -40,6 +43,12 @@ const AdminAdmins = lazy(() => import("./pages/admin/AdminAdmins"));
 function LessonPage() {
   const { lessonId } = useParams();
   return <Lesson key={lessonId} />;
+}
+
+// The same for conversations, so "Next conversation" starts fresh
+function ConversationPage() {
+  const { conversationId } = useParams();
+  return <Conversation key={conversationId} />;
 }
 
 const loggedIn = (page) => <ProtectedRoute>{page}</ProtectedRoute>;
@@ -57,6 +66,8 @@ export default function App() {
         <Route path="/courses" element={<Courses />} />
         <Route path="/courses/:courseId" element={<Course />} />
         <Route path="/quiz" element={<Quiz />} />
+        <Route path="/conversations" element={<Conversations />} />
+        <Route path="/conversations/:conversationId" element={<ConversationPage />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/terms" element={<Terms />} />
         <Route path="/guide" element={<GuideRedirect />} />
@@ -86,6 +97,7 @@ export default function App() {
           <Route path="courses/:courseId" element={<AdminCourseEdit />} />
           <Route path="courses/:courseId/lessons/:lessonId" element={<AdminLessonEdit />} />
           <Route path="path" element={<AdminPath />} />
+          <Route path="conversations" element={<AdminConversations />} />
           <Route path="feedback" element={<AdminFeedback />} />
           <Route path="import" element={<AdminImport />} />
           <Route path="analytics" element={<AdminAnalytics />} />

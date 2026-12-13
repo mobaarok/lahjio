@@ -119,6 +119,24 @@ export default function Practice() {
           })}
         </div>
 
+        {/* The Words library: every published word and phrase, with search.
+            On phones this is the way to it (the tab bar has Conversations instead). */}
+        <Link
+          to="/words"
+          className="mt-4 flex items-center gap-4 rounded-3xl border-2 border-ink bg-lime-soft p-5 press-shadow hover:bg-lime"
+        >
+          <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-ink text-lime">
+            <Icon name="list" className="size-6" />
+          </span>
+          <span className="flex-1">
+            <span className="block font-display text-xl font-extrabold text-ink">{t("practice.wordsLibrary")}</span>
+            <span className="block text-sm text-slate-700">
+              {t("practice.wordsLibraryText", { count: num(content.items.length) })}
+            </span>
+          </span>
+          <Icon name="right" className="size-6 text-ink rtl:rotate-180" />
+        </Link>
+
         <p className="mt-8 text-center text-slate-600">
           {t("practice.quizPrompt")}{" "}
           <Link to="/quiz" className="font-bold text-ink underline">

@@ -164,6 +164,11 @@ export default function Dashboard({ user }) {
             <p lang="ar" dir="rtl" className="mt-auto text-right font-arabic text-xl">
               {wordOfDay.arabic}
             </p>
+            {/* The Words library has no tab on phones, so it is linked here too */}
+            <Link to="/words" className="inline-flex min-h-11 items-center gap-1 self-start font-bold text-ink underline">
+              {t("dashboard.allWords")}
+              <Icon name="right" className="size-4 rtl:rotate-180" />
+            </Link>
           </div>
         )}
       </div>

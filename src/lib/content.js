@@ -1,4 +1,6 @@
-// Learner content: published items, categories, courses and lessons.
+// Learner content: published items, categories, courses, lessons and conversations.
+// A copy saved before conversations existed has no "conversations" list, so
+// pages read it as content.conversations ?? [].
 // Saved on the device and downloaded again only when meta/content.version changes.
 import { collection, doc, getDoc, getDocs, limit, query, where } from "firebase/firestore";
 import { db } from "../firebase";
@@ -34,12 +36,25 @@ function published(path) {
   return getDocs(query(collection(db, ...path), where("status", "==", "published")));
 }
 
+// Published conversations (lib/conversations.js). If the security rules for
+// them aren't published yet, Firestore refuses the query: then there are
+// simply no conversations, and the rest of the app still loads.
+async function publishedConversations() {
+  try {
+    const snapshot = await published(["conversations"]);
+    return snapshot.docs.map(toPlain).sort(byOrder);
+  } catch {
+    return [];
+  }
+}
+
 async function fetchPublished() {
-  const [items, categories, courses, path] = await Promise.all([
+  const [items, categories, courses, path, conversations] = await Promise.all([
     published(["items"]),
     getDocs(collection(db, "categories")),
     published(["courses"]),
     getDoc(doc(db, "meta", "path")), // the learning path (lib/path.js)
+    publishedConversations(),
   ]);
 
   const courseList = courses.docs.map(toPlain).sort(byOrder);
@@ -61,6 +76,7 @@ async function fetchPublished() {
     courses: courseList,
     // null until an admin saves a path in Admin > Path
     path: path.exists() ? { steps: path.data().steps ?? [] } : null,
+    conversations,
   };
 }
 

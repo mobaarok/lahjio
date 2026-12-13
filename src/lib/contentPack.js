@@ -9,7 +9,7 @@ import { normalizeArabic } from "./format";
 import { replyFromForm, replyProblem, replyToForm } from "./reply";
 
 // Firestore allows 500 writes per batch; stay well below
-const BATCH_SIZE = 400;
+export const BATCH_SIZE = 400;
 
 // Arabic without vowel marks and question marks, for the duplicate check
 const arabicKey = (text) => normalizeArabic(text).replace(/[؟?]/g, "").trim();
@@ -17,7 +17,8 @@ const arabicKey = (text) => normalizeArabic(text).replace(/[؟?]/g, "").trim();
 // The same word = the same Arabic AND the same Bangla meaning. The same Arabic
 // with a different meaning (الصالة = living room, or airport terminal) is a
 // separate item with its own id, pronunciation and audio.
-const wordKey = (item) => `${arabicKey(item.arabic ?? "")}|${(item.bangla ?? "").trim()}`;
+// Also used by conversation packs (lib/conversationPack.js).
+export const wordKey = (item) => `${arabicKey(item.arabic ?? "")}|${(item.bangla ?? "").trim()}`;
 
 // Throws a readable error if the file isn't a content pack
 export function checkPack(pack) {

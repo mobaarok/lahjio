@@ -76,9 +76,15 @@ for (const { id, ...category } of categories) {
 for (const { id, ...item } of items) {
   await setDoc(doc(db, "items", id), { ...item, created_at: serverTimestamp(), updated_at: serverTimestamp() });
 }
+
+// Two short test conversations that use the seed items (CONVERSATIONS-PLAN.md)
+const conversations = JSON.parse(readFileSync(new URL("./seed-conversations.json", import.meta.url), "utf8"));
+for (const { id, ...conversation } of conversations) {
+  await setDoc(doc(db, "conversations", id), { ...conversation, created_at: serverTimestamp(), updated_at: serverTimestamp() });
+}
 await setDoc(doc(db, "meta", "content"), { version: Date.now(), updated_at: serverTimestamp() });
 
 await signOut(auth);
-console.log(`Seeded ${categories.length} categories and ${items.length} items.`);
+console.log(`Seeded ${categories.length} categories, ${items.length} items and ${conversations.length} conversations.`);
 console.log(`Test accounts: ${accounts.admin.email} (admin) and ${accounts.learner.email}`);
 process.exit(0);

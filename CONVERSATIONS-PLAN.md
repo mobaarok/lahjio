@@ -1,6 +1,53 @@
 # Real conversations: plan
 
-Status: plan for the owner to review (2026-12-09). Nothing is built yet.
+Status: first version built on 2026-12-13, tested only in the local emulators (not deployed).
+
+- **Menu (owner's choice, 2026-12-13):** Conversations replaced Words in the phone
+  tab bar. The Words library opens from a card on the Practice page and a "See all
+  words" link under the word of the day; the desktop navbar has Courses,
+  Conversations, Words, Practice, Progress (Quiz moved out; it is linked from
+  Practice and the dashboard). This replaces options A–C in section 3.
+- **Built:** `/#/conversations` (list by level, "you know X of Y words", done tick),
+  `/#/conversations/:id` (Listen with "Play all", Read with word cards, Your turn
+  with 3 reply choices for every level, results with XP), saving to
+  `users/{uid}/conversation_progress`, the two new blocks in `firestore.rules`, and
+  two test conversations in `scripts/seed-conversations.json` for the emulators.
+  Code: `src/lib/conversations.js`, `src/pages/Conversations.jsx`,
+  `src/pages/Conversation.jsx`, `src/components/ConversationLine.jsx`.
+- **Import and admin (built 2026-12-13):** a conversations file
+  (`content-packs/conversations-*.json`, `"type": "conversations"`, with
+  `conversations` and optional `items` / `categories`) loads in Admin > Import
+  (`src/lib/conversationPack.js`). It checks every conversation (ids, two
+  speakers, each line's speaker, arabic, bn_transliteration, bangla) and refuses
+  the file with a list of problems; it warns about line items and recommended
+  courses that don't exist (missing items are left out of the line). New
+  conversations come in as drafts; a conversation that is still a draft is
+  replaced by the file's version; published and archived ones are never changed.
+  Pack items follow the course pack rule (same id, or same Arabic and Bangla,
+  reuses the existing item). **Admin > Conversations** lists them with status,
+  level, lines, lines without audio and unpublished words, with Publish (also
+  publishes the draft items the lines use), Back to draft and Archive. Start
+  fresh and its backup now include conversations.
+- **First 10 beginner conversations (written 2026-12-13, not yet in `lahjio`):**
+  `content-packs/conversations-beginner-1.json`, built by
+  `node scripts/content-packs/conversations.mjs` (Node, because Python isn't
+  installed on the owner's computer). Ids `cv-coworker`, `cv-say-again`,
+  `cv-baqala`, `cv-uber-batha`, `cv-restaurant`, `cv-pharmacy`, `cv-sim-card`,
+  `cv-send-money`, `cv-mosque-way`, `cv-boss-jobs`: 83 lines, 8–10 each (a bit
+  longer than the 4–6 in section 2, so each has 4–5 replies). Every line is
+  made of existing items from the courses it recommends; the script stops if
+  not. The file carries a copy of those 93 items, because a course import
+  stored a word that already existed under the older id (for example
+  `gc-l3-06` is saved as `dl-l2-10`); the import matches them by id or by
+  Arabic and Bangla, so no new items are made. A few lines add words that are
+  not items: place and person names (Batha, Rahim), "kāsh" from the line
+  before, "sabʿa riyāl", "thalāthīn taka" (an example rate) and "tibi", "fīh",
+  "khallaṣt?" with a note. Tested in the emulators with the six courses
+  imported: all 10 import with no warnings and play through.
+- **Not built yet:** word tiles for intermediate and up (all levels use choices
+  for now), audio per line, a native-speaker check of the 10 conversations, and
+  publishing the rules to `lahjio`. Until the rules are published the app shows
+  no conversations and Admin > Conversations shows an error (nothing else breaks).
 
 ## 1. The idea
 
