@@ -542,6 +542,344 @@
       "category_ids": [
         "describe"
       ]
+    },
+    {
+      "id": "ds-l6-01",
+      "type": "word",
+      "arabic": "واسع",
+      "bangla": "খোলামেলা, বড়",
+      "english": "Spacious, roomy",
+      "bn_transliteration": "ওয়াসি",
+      "en_transliteration": "wāsiʿ",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l6-02",
+      "type": "word",
+      "arabic": "ضيق",
+      "bangla": "সরু, চাপা",
+      "english": "Narrow, cramped",
+      "bn_transliteration": "দাইয়িগ",
+      "en_transliteration": "ḍayyig",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l6-03",
+      "type": "word",
+      "arabic": "نظيف",
+      "bangla": "পরিষ্কার",
+      "english": "Clean",
+      "bn_transliteration": "নাদীফ",
+      "en_transliteration": "naẓīf",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l6-04",
+      "type": "word",
+      "arabic": "زحمة",
+      "bangla": "জ্যাম / ভিড়",
+      "english": "Traffic, crowded",
+      "bn_transliteration": "যাহমা",
+      "en_transliteration": "zaḥma",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "রিয়াদে সকাল ৭-৯টা ও বিকেল ৪-৭টা খুব জ্যাম।",
+      "note_en": "Riyadh traffic is worst around 7 to 9 am and 4 to 7 pm."
+    },
+    {
+      "id": "ds-l6-05",
+      "type": "word",
+      "arabic": "قريب",
+      "bangla": "কাছে",
+      "english": "Near",
+      "bn_transliteration": "গারীব",
+      "en_transliteration": "garīb",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "রিয়াদে 'গারীব', জেদ্দায় বেশি শুনবেন 'কারীব'।",
+      "note_en": "garīb in Riyadh; in Jeddah you'll hear qarīb more."
+    },
+    {
+      "id": "ds-l6-06",
+      "type": "word",
+      "arabic": "بعيد",
+      "bangla": "দূরে",
+      "english": "Far",
+      "bn_transliteration": "বাঈদ",
+      "en_transliteration": "baʿīd",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l6-07",
+      "type": "phrase",
+      "arabic": "الغرفة ضيقة",
+      "bangla": "ঘরটা চাপা",
+      "english": "The room is cramped",
+      "bn_transliteration": "আল-গুরফা দাইয়গা",
+      "en_transliteration": "al-ghurfa ḍayga",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "মেয়েলি শব্দের (গুরফা) সাথে বিশেষণের শেষে -আ: দাইয়গা, কাবীরা।",
+      "note_en": "With a feminine word (ghurfa), the describing word ends in -a: ḍayga, kabīra."
+    },
+    {
+      "id": "ds-l6-08",
+      "type": "phrase",
+      "arabic": "المكان هادي ونظيف",
+      "bangla": "জায়গাটা শান্ত আর পরিষ্কার",
+      "english": "The place is quiet and clean",
+      "bn_transliteration": "আল-মাকান হাদি ওয়া নাযীফ",
+      "en_transliteration": "al-makān hādi w-naẓīf",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l6-09",
+      "type": "phrase",
+      "arabic": "الشارع زحمة دايم",
+      "bangla": "রাস্তায় সবসময় ভিড়",
+      "english": "The street is always busy",
+      "bn_transliteration": "আশ-শারি যাহমা দাইম",
+      "en_transliteration": "ash-shāriʿ zaḥma dāyim",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l7-01",
+      "type": "phrase",
+      "arabic": "غالي مرة",
+      "bangla": "খুব দামি",
+      "english": "Very expensive",
+      "bn_transliteration": "গালি মাররা",
+      "en_transliteration": "ghāli marra",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "'মাররা' মানে 'খুব' — সৌদিতে খুব প্রচলিত।",
+      "note_en": "marra means 'very' — very common in Saudi."
+    },
+    {
+      "id": "ds-l7-02",
+      "type": "phrase",
+      "arabic": "مو مرة",
+      "bangla": "তেমন না",
+      "english": "Not very",
+      "bn_transliteration": "মূ মাররা",
+      "en_transliteration": "mū marra",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l7-03",
+      "type": "phrase",
+      "arabic": "بارد شوي",
+      "bangla": "একটু ঠান্ডা",
+      "english": "A bit cold",
+      "bn_transliteration": "বারিদ শুওয়াই",
+      "en_transliteration": "bārid shway",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l7-04",
+      "type": "phrase",
+      "arabic": "حار زيادة",
+      "bangla": "বেশি গরম / বেশি ঝাল",
+      "english": "Too hot, too spicy",
+      "bn_transliteration": "হার্র যিয়াদা",
+      "en_transliteration": "ḥārr ziyāda",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l7-05",
+      "type": "phrase",
+      "arabic": "كبير مرة",
+      "bangla": "খুব বড়",
+      "english": "Very big",
+      "bn_transliteration": "কাবীর মাররা",
+      "en_transliteration": "kabīr marra",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "'মাররা' বিশেষণের পরে বসে: কাবীর মাররা = খুব বড়।",
+      "note_en": "marra comes after the word: kabīr marra = very big."
+    },
+    {
+      "id": "ds-l7-06",
+      "type": "phrase",
+      "arabic": "كبير شوي علي",
+      "bangla": "আমার জন্য একটু বড়",
+      "english": "A bit big for me",
+      "bn_transliteration": "কাবীর শুওয়াই আলাইয়া",
+      "en_transliteration": "kabīr shway ʿalayy",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l7-07",
+      "type": "phrase",
+      "arabic": "أحسن شي",
+      "bangla": "সবচেয়ে ভালো",
+      "english": "The best thing",
+      "bn_transliteration": "আহসান শাই",
+      "en_transliteration": "aḥsan shay",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l7-08",
+      "type": "phrase",
+      "arabic": "زحمة مرة",
+      "bangla": "খুব ভিড়",
+      "english": "Very crowded",
+      "bn_transliteration": "যাহমা মাররা",
+      "en_transliteration": "zaḥma marra",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l7-09",
+      "type": "phrase",
+      "arabic": "مرة حلو المكان",
+      "bangla": "জায়গাটা খুব সুন্দর",
+      "english": "The place is really nice",
+      "bn_transliteration": "মাররা হিলু আল-মাকান",
+      "en_transliteration": "marra ḥilu l-makān",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l8-01",
+      "type": "phrase",
+      "arabic": "هو إنسان طيب",
+      "bangla": "সে ভালো মানুষ",
+      "english": "He's a good person",
+      "bn_transliteration": "হু ইনসান তাইয়িব",
+      "en_transliteration": "hu insān ṭayyib",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "'তাইয়িব' মানে 'ঠিক আছে'-ও; মানুষের বেলায় 'ভালো মনের'।",
+      "note_en": "ṭayyib also means \"okay\"; about a person it means kind."
+    },
+    {
+      "id": "ds-l8-02",
+      "type": "word",
+      "arabic": "شاطر",
+      "bangla": "দক্ষ, চালাক",
+      "english": "Clever, good at things",
+      "bn_transliteration": "শাতির",
+      "en_transliteration": "shāṭir",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l8-03",
+      "type": "word",
+      "arabic": "كسلان",
+      "bangla": "অলস",
+      "english": "Lazy",
+      "bn_transliteration": "কাসলান",
+      "en_transliteration": "kaslān",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l8-04",
+      "type": "word",
+      "arabic": "ذكي",
+      "bangla": "বুদ্ধিমান",
+      "english": "Smart",
+      "bn_transliteration": "যাকি",
+      "en_transliteration": "dhaki",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l8-05",
+      "type": "word",
+      "arabic": "صادق",
+      "bangla": "সৎ",
+      "english": "Honest",
+      "bn_transliteration": "সাদিগ",
+      "en_transliteration": "ṣādig",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l8-06",
+      "type": "word",
+      "arabic": "كذاب",
+      "bangla": "মিথ্যাবাদী",
+      "english": "Liar",
+      "bn_transliteration": "কাযযাব",
+      "en_transliteration": "kadhdhāb",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l8-07",
+      "type": "word",
+      "arabic": "محترم",
+      "bangla": "ভদ্র, সম্মানিত",
+      "english": "Decent, respectful",
+      "bn_transliteration": "মুহতারাম",
+      "en_transliteration": "muḥtaram",
+      "category_ids": [
+        "describe"
+      ]
+    },
+    {
+      "id": "ds-l8-08",
+      "type": "phrase",
+      "arabic": "دمه خفيف",
+      "bangla": "সে মজার মানুষ",
+      "english": "He's fun to be with",
+      "bn_transliteration": "দাম্মাহ খাফীফ",
+      "en_transliteration": "dammah khafīf",
+      "category_ids": [
+        "describe"
+      ],
+      "note_bn": "আক্ষরিক 'তার রক্ত হালকা'; উল্টো 'দাম্মাহ সাগীল' = বিরক্তিকর।",
+      "note_en": "Literally \"his blood is light\"; the opposite, dammah thagīl, means he's annoying."
+    },
+    {
+      "id": "ds-l8-09",
+      "type": "phrase",
+      "arabic": "ولد حلال",
+      "bangla": "ভালো ছেলে",
+      "english": "A decent guy",
+      "bn_transliteration": "ওয়ালাদ হালাল",
+      "en_transliteration": "walad ḥalāl",
+      "category_ids": [
+        "describe"
+      ]
     }
   ],
   "course": {
@@ -650,6 +988,63 @@
           "ds-l5-08"
         ],
         "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "describe-6",
+        "title_bn": "পাঠ ৬: জায়গার বর্ণনা",
+        "title_en": "Lesson 6: Describing places",
+        "category_id": "describe",
+        "item_ids": [
+          "ds-l6-01",
+          "ds-l6-02",
+          "ds-l6-03",
+          "ds-l6-04",
+          "ds-l6-05",
+          "ds-l6-06",
+          "ds-l6-07",
+          "ds-l6-08",
+          "ds-l6-09"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "describe-7",
+        "title_bn": "পাঠ ৭: খুব, একটু, বেশি",
+        "title_en": "Lesson 7: Very, a bit, too",
+        "category_id": "describe",
+        "item_ids": [
+          "ds-l7-01",
+          "ds-l7-02",
+          "ds-l7-03",
+          "ds-l7-04",
+          "ds-l7-05",
+          "ds-l7-06",
+          "ds-l7-07",
+          "ds-l7-08",
+          "ds-l7-09"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "describe-8",
+        "title_bn": "পাঠ ৮: মানুষের স্বভাব",
+        "title_en": "Lesson 8: What someone is like",
+        "category_id": "describe",
+        "item_ids": [
+          "ds-l8-01",
+          "ds-l8-02",
+          "ds-l8-03",
+          "ds-l8-04",
+          "ds-l8-05",
+          "ds-l8-06",
+          "ds-l8-07",
+          "ds-l8-08",
+          "ds-l8-09"
+        ],
+        "order": 80,
         "is_free": true
       }
     ]

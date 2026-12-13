@@ -408,6 +408,444 @@
       "category_ids": [
         "story"
       ]
+    },
+    {
+      "id": "ts-l5-01",
+      "type": "word",
+      "arabic": "بعدها",
+      "bangla": "তারপর",
+      "english": "After that",
+      "bn_transliteration": "বা'দাহা",
+      "en_transliteration": "baʿdaha",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l5-02",
+      "type": "phrase",
+      "arabic": "قبل ما",
+      "bangla": "... করার আগে",
+      "english": "Before (doing)",
+      "bn_transliteration": "গাবল মা",
+      "en_transliteration": "gabl mā",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l5-03",
+      "type": "phrase",
+      "arabic": "بعد ما",
+      "bangla": "... করার পরে",
+      "english": "After (doing)",
+      "bn_transliteration": "বা'দ মা",
+      "en_transliteration": "baʿd mā",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l5-04",
+      "type": "word",
+      "arabic": "وقتها",
+      "bangla": "তখন",
+      "english": "At that time",
+      "bn_transliteration": "ওয়াগতাহা",
+      "en_transliteration": "wagtaha",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l5-05",
+      "type": "phrase",
+      "arabic": "مع إن",
+      "bangla": "যদিও",
+      "english": "Even though",
+      "bn_transliteration": "মাআ ইন্ন",
+      "en_transliteration": "maʿ inn",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l5-06",
+      "type": "word",
+      "arabic": "حتى",
+      "bangla": "এমনকি",
+      "english": "Even",
+      "bn_transliteration": "হাত্তা",
+      "en_transliteration": "ḥatta",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l5-07",
+      "type": "word",
+      "arabic": "إذا",
+      "bangla": "যদি",
+      "english": "If",
+      "bn_transliteration": "ইযা",
+      "en_transliteration": "idha",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l5-08",
+      "type": "word",
+      "arabic": "يعني",
+      "bangla": "মানে...",
+      "english": "I mean, like...",
+      "bn_transliteration": "ইয়ানি",
+      "en_transliteration": "yaʿni",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l5-09",
+      "type": "phrase",
+      "arabic": "وفي نفس الوقت",
+      "bangla": "আর একই সময়ে",
+      "english": "And at the same time",
+      "bn_transliteration": "ওয়া ফি নাফস আল-ওয়াগত",
+      "en_transliteration": "w-fi nafs al-wagt",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l6-01",
+      "type": "phrase",
+      "arabic": "قال إنه تعبان",
+      "bangla": "সে বলল সে ক্লান্ত",
+      "english": "He said he's tired",
+      "bn_transliteration": "গাল ইন্নাহ তা'বান",
+      "en_transliteration": "gāl innah taʿbān",
+      "category_ids": [
+        "story"
+      ],
+      "note_bn": "'ইন্ন' = যে (কারো কথা জানাতে)।",
+      "note_en": "inn = that, to pass on what someone said."
+    },
+    {
+      "id": "ts-l6-02",
+      "type": "phrase",
+      "arabic": "قالت لي",
+      "bangla": "সে (মেয়ে) আমাকে বলল",
+      "english": "She told me",
+      "bn_transliteration": "গালাত লি",
+      "en_transliteration": "gālat li",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l6-03",
+      "type": "phrase",
+      "arabic": "قلت له",
+      "bangla": "আমি তাকে বললাম",
+      "english": "I told him",
+      "bn_transliteration": "গিলত লাহ",
+      "en_transliteration": "gilt lah",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l6-04",
+      "type": "phrase",
+      "arabic": "سألني",
+      "bangla": "সে আমাকে জিজ্ঞেস করল",
+      "english": "He asked me",
+      "bn_transliteration": "সাআলনি",
+      "en_transliteration": "saʾalni",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l6-05",
+      "type": "phrase",
+      "arabic": "سألته",
+      "bangla": "আমি তাকে জিজ্ঞেস করলাম",
+      "english": "I asked him",
+      "bn_transliteration": "সাআলতাহ",
+      "en_transliteration": "saʾaltah",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l6-06",
+      "type": "phrase",
+      "arabic": "رد علي",
+      "bangla": "সে আমাকে উত্তর দিল",
+      "english": "He answered me",
+      "bn_transliteration": "রাদ্দ আলাইয়া",
+      "en_transliteration": "radd ʿalayy",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l6-07",
+      "type": "phrase",
+      "arabic": "ما رد",
+      "bangla": "ফোন ধরেনি",
+      "english": "He didn't answer",
+      "bn_transliteration": "মা রাদ্দ",
+      "en_transliteration": "mā radd",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l6-08",
+      "type": "phrase",
+      "arabic": "يقول إن الشغل خلص",
+      "bangla": "সে বলছে কাজ শেষ",
+      "english": "He says the work is finished",
+      "bn_transliteration": "ইগূল ইন্ন আশ-শুগুল খালাস",
+      "en_transliteration": "ygūl inn ash-shughul khalaṣ",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l6-09",
+      "type": "phrase",
+      "arabic": "المدير قال لازم نجي بدري",
+      "bangla": "ম্যানেজার বলেছেন তাড়াতাড়ি আসতে হবে",
+      "english": "The manager said we have to come early",
+      "bn_transliteration": "আল-মুদীর গাল লাযিম নিজি বাদরি",
+      "en_transliteration": "al-mudīr gāl lāzim niji badri",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l7-01",
+      "type": "word",
+      "arabic": "صدق؟",
+      "bangla": "সত্যি বলছেন?",
+      "english": "Seriously?",
+      "bn_transliteration": "সিদগ?",
+      "en_transliteration": "ṣidg?",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l7-02",
+      "type": "phrase",
+      "arabic": "لا يكون",
+      "bangla": "অসম্ভব! / হতেই পারে না",
+      "english": "No way!",
+      "bn_transliteration": "লা ইকূন",
+      "en_transliteration": "lā ykūn",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l7-03",
+      "type": "word",
+      "arabic": "مسكين",
+      "bangla": "বেচারা",
+      "english": "Poor thing",
+      "bn_transliteration": "মিসকীন",
+      "en_transliteration": "miskīn",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l7-04",
+      "type": "phrase",
+      "arabic": "زين سويت",
+      "bangla": "ভালো করেছ",
+      "english": "You did well",
+      "bn_transliteration": "যেইন সাওয়েইত",
+      "en_transliteration": "zēn sawwēt",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l7-05",
+      "type": "phrase",
+      "arabic": "وبعدين إيش صار؟",
+      "bangla": "তারপর কী হলো?",
+      "english": "Then what happened?",
+      "bn_transliteration": "ওয়া বা'দেইন এশ সার?",
+      "en_transliteration": "w-baʿdēn ēsh ṣār?",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l7-06",
+      "type": "phrase",
+      "arabic": "الله يستر",
+      "bangla": "আল্লাহ রক্ষা করুন",
+      "english": "God protect us",
+      "bn_transliteration": "আল্লাহ ইয়াস্তুর",
+      "en_transliteration": "allāh yastur",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l7-07",
+      "type": "phrase",
+      "arabic": "يا حليله",
+      "bangla": "আহা, বেচারা ভালো মানুষ",
+      "english": "Aww, bless him",
+      "bn_transliteration": "ইয়া হালীলাহ",
+      "en_transliteration": "yā ḥalīlah",
+      "category_ids": [
+        "story"
+      ],
+      "note_bn": "কারো প্রতি মায়া বা আদর বোঝাতে সৌদিরা বলে।",
+      "note_en": "Saudis say it to show warmth or pity for someone."
+    },
+    {
+      "id": "ts-l7-08",
+      "type": "word",
+      "arabic": "ضحكتني",
+      "bangla": "হাসালে আমাকে",
+      "english": "You made me laugh",
+      "bn_transliteration": "দাহহাকতিনি",
+      "en_transliteration": "ḍaḥḥaktni",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l7-09",
+      "type": "phrase",
+      "arabic": "كمل كمل",
+      "bangla": "বলো বলো, থেমো না",
+      "english": "Go on, go on",
+      "bn_transliteration": "কাম্মিল কাম্মিল",
+      "en_transliteration": "kammil kammil",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l8-01",
+      "type": "phrase",
+      "arabic": "أمس صار لي موقف",
+      "bangla": "কাল আমার সাথে একটা ঘটনা ঘটেছে",
+      "english": "Something happened to me yesterday",
+      "bn_transliteration": "আমস সার লি মাওগিফ",
+      "en_transliteration": "ams ṣār li mawgif",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l8-02",
+      "type": "phrase",
+      "arabic": "كنت راجع من الشغل",
+      "bangla": "আমি কাজ থেকে ফিরছিলাম",
+      "english": "I was coming back from work",
+      "bn_transliteration": "কুনত রাজি মিন আশ-শুগুল",
+      "en_transliteration": "kunt rājiʿ min ash-shughul",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l8-03",
+      "type": "phrase",
+      "arabic": "فجأة خرب الباص",
+      "bangla": "হঠাৎ বাসটা নষ্ট হয়ে গেল",
+      "english": "Suddenly the bus broke down",
+      "bn_transliteration": "ফাজআ খিরিব আল-বাস",
+      "en_transliteration": "fajʾa khirib al-bāṣ",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l8-04",
+      "type": "phrase",
+      "arabic": "نزلنا كلنا",
+      "bangla": "আমরা সবাই নেমে গেলাম",
+      "english": "We all got off",
+      "bn_transliteration": "নাযালনা কুল্লানা",
+      "en_transliteration": "nazalna killana",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l8-05",
+      "type": "phrase",
+      "arabic": "انتظرنا ساعة",
+      "bangla": "এক ঘণ্টা অপেক্ষা করলাম",
+      "english": "We waited an hour",
+      "bn_transliteration": "ইনতাযারনা সাআ",
+      "en_transliteration": "intaẓarna sāʿa",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l8-06",
+      "type": "phrase",
+      "arabic": "ما جا باص ثاني",
+      "bangla": "আর কোনো বাস আসেনি",
+      "english": "No other bus came",
+      "bn_transliteration": "মা জা বাস সানি",
+      "en_transliteration": "mā ja bāṣ thāni",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l8-07",
+      "type": "phrase",
+      "arabic": "واحد سعودي وقف لنا",
+      "bangla": "এক সৌদি ভাই আমাদের জন্য গাড়ি থামালেন",
+      "english": "A Saudi man stopped for us",
+      "bn_transliteration": "ওয়াহিদ সাউদি ওয়াগাফ লানা",
+      "en_transliteration": "wāḥid saʿūdi wagaf lana",
+      "category_ids": [
+        "story"
+      ]
+    },
+    {
+      "id": "ts-l8-08",
+      "type": "phrase",
+      "arabic": "وصلني لين البيت",
+      "bangla": "আমাকে বাসা পর্যন্ত পৌঁছে দিলেন",
+      "english": "He drove me all the way home",
+      "bn_transliteration": "ওয়াস্সালনি লেইন আল-বেইত",
+      "en_transliteration": "waṣṣalni lēn al-bēt",
+      "category_ids": [
+        "story"
+      ],
+      "note_bn": "'লেইন' = পর্যন্ত।",
+      "note_en": "lēn = until, as far as."
+    },
+    {
+      "id": "ts-l8-09",
+      "type": "phrase",
+      "arabic": "الله يجزاه خير",
+      "bangla": "আল্লাহ তাকে উত্তম প্রতিদান দিন",
+      "english": "May God reward him",
+      "bn_transliteration": "আল্লাহ ইজযাহ খেইর",
+      "en_transliteration": "allāh yjzāh khēr",
+      "category_ids": [
+        "story"
+      ]
     }
   ],
   "course": {
@@ -495,6 +933,82 @@
           "ts-l4-08"
         ],
         "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "story-5",
+        "title_bn": "পাঠ ৫: আরও সংযোগ শব্দ",
+        "title_en": "Lesson 5: More linking words",
+        "category_id": "story",
+        "item_ids": [
+          "ts-l5-01",
+          "ts-l5-02",
+          "ts-l5-03",
+          "ts-l5-04",
+          "ts-l5-05",
+          "ts-l5-06",
+          "ts-l5-07",
+          "ts-l5-08",
+          "ts-l5-09"
+        ],
+        "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "story-6",
+        "title_bn": "পাঠ ৬: কে কী বলল",
+        "title_en": "Lesson 6: Who said what",
+        "category_id": "story",
+        "item_ids": [
+          "ts-l6-01",
+          "ts-l6-02",
+          "ts-l6-03",
+          "ts-l6-04",
+          "ts-l6-05",
+          "ts-l6-06",
+          "ts-l6-07",
+          "ts-l6-08",
+          "ts-l6-09"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "story-7",
+        "title_bn": "পাঠ ৭: গল্প শুনে কী বলবেন",
+        "title_en": "Lesson 7: Reacting to a story",
+        "category_id": "story",
+        "item_ids": [
+          "ts-l7-01",
+          "ts-l7-02",
+          "ts-l7-03",
+          "ts-l7-04",
+          "ts-l7-05",
+          "ts-l7-06",
+          "ts-l7-07",
+          "ts-l7-08",
+          "ts-l7-09"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "story-8",
+        "title_bn": "পাঠ ৮: একটা পুরো গল্প",
+        "title_en": "Lesson 8: A whole story",
+        "category_id": "story",
+        "item_ids": [
+          "ts-l8-01",
+          "ts-l8-02",
+          "ts-l8-03",
+          "ts-l8-04",
+          "ts-l8-05",
+          "ts-l8-06",
+          "ts-l8-07",
+          "ts-l8-08",
+          "ts-l8-09"
+        ],
+        "order": 80,
         "is_free": true
       }
     ]

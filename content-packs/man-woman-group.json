@@ -476,6 +476,298 @@
       "category_ids": [
         "address"
       ]
+    },
+    {
+      "id": "mw-l6-01",
+      "type": "phrase",
+      "arabic": "وين رحتي؟",
+      "bangla": "কোথায় গিয়েছিলে? (মেয়েকে)",
+      "english": "Where did you go? (to a woman)",
+      "bn_transliteration": "ওয়েন রুহতি?",
+      "en_transliteration": "wēn ruḥti?",
+      "category_ids": [
+        "address"
+      ],
+      "note_bn": "অতীতে মেয়েকে শেষে -তি, দলকে -তু: রুহতি, রুহতু।",
+      "note_en": "In the past, add -ti for a woman and -tu for a group: ruḥti, ruḥtu."
+    },
+    {
+      "id": "mw-l6-02",
+      "type": "phrase",
+      "arabic": "وين رحتوا؟",
+      "bangla": "কোথায় গিয়েছিলে? (দলকে)",
+      "english": "Where did you go? (to a group)",
+      "bn_transliteration": "ওয়েন রুহতু?",
+      "en_transliteration": "wēn ruḥtu?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l6-03",
+      "type": "phrase",
+      "arabic": "أكلتي؟",
+      "bangla": "খেয়েছ? (মেয়েকে)",
+      "english": "Have you eaten? (to a woman)",
+      "bn_transliteration": "আকালতি?",
+      "en_transliteration": "akalti?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l6-04",
+      "type": "phrase",
+      "arabic": "أكلتوا؟",
+      "bangla": "খেয়েছ? (দলকে)",
+      "english": "Have you eaten? (to a group)",
+      "bn_transliteration": "আকালতু?",
+      "en_transliteration": "akaltu?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l6-05",
+      "type": "phrase",
+      "arabic": "خلصتي؟",
+      "bangla": "শেষ করেছ? (মেয়েকে)",
+      "english": "Have you finished? (to a woman)",
+      "bn_transliteration": "খালাসতি?",
+      "en_transliteration": "khalaṣti?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l6-06",
+      "type": "phrase",
+      "arabic": "خلصتوا؟",
+      "bangla": "শেষ করেছ? (দলকে)",
+      "english": "Have you finished? (to a group)",
+      "bn_transliteration": "খালাসতু?",
+      "en_transliteration": "khalaṣtu?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l6-07",
+      "type": "phrase",
+      "arabic": "متى جيتي؟",
+      "bangla": "কখন এসেছ? (মেয়েকে)",
+      "english": "When did you come? (to a woman)",
+      "bn_transliteration": "মাতা জীতি?",
+      "en_transliteration": "mata jīti?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l6-08",
+      "type": "phrase",
+      "arabic": "إيش سويتوا؟",
+      "bangla": "কী করেছ? (দলকে)",
+      "english": "What did you do? (to a group)",
+      "bn_transliteration": "এশ সাওয়েইতু?",
+      "en_transliteration": "ēsh sawwētu?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l7-01",
+      "type": "phrase",
+      "arabic": "هي تشتغل هنا",
+      "bangla": "সে (মেয়ে) এখানে কাজ করে",
+      "english": "She works here",
+      "bn_transliteration": "হি তিশতাগিল হিনা",
+      "en_transliteration": "hi tishtaghil hina",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l7-02",
+      "type": "phrase",
+      "arabic": "هم يشتغلون معي",
+      "bangla": "তারা আমার সাথে কাজ করে",
+      "english": "They work with me",
+      "bn_transliteration": "হুম ইশতাগলূন মাঈ",
+      "en_transliteration": "hum yishtaghlūn maʿi",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l7-03",
+      "type": "phrase",
+      "arabic": "هي من وين؟",
+      "bangla": "সে (মেয়ে) কোথাকার?",
+      "english": "Where is she from?",
+      "bn_transliteration": "হি মিন ওয়েন?",
+      "en_transliteration": "hi min wēn?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l7-04",
+      "type": "phrase",
+      "arabic": "هم من بنغلاديش",
+      "bangla": "তারা বাংলাদেশের",
+      "english": "They're from Bangladesh",
+      "bn_transliteration": "হুম মিন বাংলাদেশ",
+      "en_transliteration": "hum min banglādēsh",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l7-05",
+      "type": "phrase",
+      "arabic": "هي تبغى تكلمك",
+      "bangla": "সে (মেয়ে) তোমার সাথে কথা বলতে চায়",
+      "english": "She wants to talk to you",
+      "bn_transliteration": "হি তাবগা তিকাল্লিমাক",
+      "en_transliteration": "hi tabgha tkallimak",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l7-06",
+      "type": "phrase",
+      "arabic": "هم ما جوا",
+      "bangla": "তারা আসেনি",
+      "english": "They didn't come",
+      "bn_transliteration": "হুম মা জাউ",
+      "en_transliteration": "hum mā jaw",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l7-07",
+      "type": "word",
+      "arabic": "عندها",
+      "bangla": "তার (মেয়ের) আছে",
+      "english": "She has",
+      "bn_transliteration": "ইনদাহা",
+      "en_transliteration": "ʿindaha",
+      "category_ids": [
+        "address"
+      ],
+      "note_bn": "'ইনদাহ' = তার (ছেলের) আছে, 'ইনদাহা' = তার (মেয়ের), 'ইনদাহুম' = তাদের।",
+      "note_en": "ʿindah = he has, ʿindaha = she has, ʿindahum = they have."
+    },
+    {
+      "id": "mw-l7-08",
+      "type": "word",
+      "arabic": "عندهم",
+      "bangla": "তাদের আছে",
+      "english": "They have",
+      "bn_transliteration": "ইনদাহুম",
+      "en_transliteration": "ʿindahum",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l8-01",
+      "type": "word",
+      "arabic": "روحي",
+      "bangla": "যাও (মেয়েকে)",
+      "english": "Go (to a woman)",
+      "bn_transliteration": "রূহি",
+      "en_transliteration": "rūḥi",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l8-02",
+      "type": "word",
+      "arabic": "روحوا",
+      "bangla": "যাও (দলকে)",
+      "english": "Go (to a group)",
+      "bn_transliteration": "রূহু",
+      "en_transliteration": "rūḥu",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l8-03",
+      "type": "word",
+      "arabic": "خذي",
+      "bangla": "নাও (মেয়েকে)",
+      "english": "Take (to a woman)",
+      "bn_transliteration": "খুযি",
+      "en_transliteration": "khudhi",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l8-04",
+      "type": "word",
+      "arabic": "خذوا",
+      "bangla": "নাও (দলকে)",
+      "english": "Take (to a group)",
+      "bn_transliteration": "খুযু",
+      "en_transliteration": "khudhu",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l8-05",
+      "type": "phrase",
+      "arabic": "لا تروحين",
+      "bangla": "যেও না (মেয়েকে)",
+      "english": "Don't go (to a woman)",
+      "bn_transliteration": "লা তিরূহীন",
+      "en_transliteration": "lā trūḥīn",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l8-06",
+      "type": "phrase",
+      "arabic": "بتجين؟",
+      "bangla": "আসবে? (মেয়েকে)",
+      "english": "Will you come? (to a woman)",
+      "bn_transliteration": "বিতজীন?",
+      "en_transliteration": "bitjīn?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l8-07",
+      "type": "phrase",
+      "arabic": "بتجون؟",
+      "bangla": "আসবে? (দলকে)",
+      "english": "Will you come? (to a group)",
+      "bn_transliteration": "বিতজূন?",
+      "en_transliteration": "bitjūn?",
+      "category_ids": [
+        "address"
+      ]
+    },
+    {
+      "id": "mw-l8-08",
+      "type": "phrase",
+      "arabic": "يلا يا شباب",
+      "bangla": "চলো ভাইয়েরা",
+      "english": "Come on, guys",
+      "bn_transliteration": "ইয়াল্লা ইয়া শাবাব",
+      "en_transliteration": "yalla yā shabāb",
+      "category_ids": [
+        "address"
+      ]
     }
   ],
   "course": {
@@ -578,6 +870,60 @@
           "mw-l5-06"
         ],
         "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "address-6",
+        "title_bn": "পাঠ ৬: মেয়ে ও দলের সাথে অতীতের কথা",
+        "title_en": "Lesson 6: The past, to a woman or a group",
+        "category_id": "address",
+        "item_ids": [
+          "mw-l6-01",
+          "mw-l6-02",
+          "mw-l6-03",
+          "mw-l6-04",
+          "mw-l6-05",
+          "mw-l6-06",
+          "mw-l6-07",
+          "mw-l6-08"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "address-7",
+        "title_bn": "পাঠ ৭: তার (মেয়ের) ও তাদের কথা",
+        "title_en": "Lesson 7: Talking about her and them",
+        "category_id": "address",
+        "item_ids": [
+          "mw-l7-01",
+          "mw-l7-02",
+          "mw-l7-03",
+          "mw-l7-04",
+          "mw-l7-05",
+          "mw-l7-06",
+          "mw-l7-07",
+          "mw-l7-08"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "address-8",
+        "title_bn": "পাঠ ৮: আরও নির্দেশ, আর 'আসবে?'",
+        "title_en": "Lesson 8: More instructions, and \"will you come?\"",
+        "category_id": "address",
+        "item_ids": [
+          "mw-l8-01",
+          "mw-l8-02",
+          "mw-l8-03",
+          "mw-l8-04",
+          "mw-l8-05",
+          "mw-l8-06",
+          "mw-l8-07",
+          "mw-l8-08"
+        ],
+        "order": 80,
         "is_free": true
       }
     ]
