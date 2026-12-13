@@ -6,7 +6,7 @@ everything needed is below.**
 
 ## Status (update at the end of every session)
 
-- Last updated 2026-12-12. **217 items still have no audio, all in the seven skipped job packs below.**
+- Last updated 2026-12-13. **217 items still have no audio, all in the seven skipped job packs below.**
 - Done: Numbers, Sentence patterns, Hospital, Housing, Ramadan, Phone calls, Family and small talk,
   Iqama, Absher and offices, Getting around, Barber, laundry and tailor, Clothes and the mall,
   Cooking and food at home, Weather and seasons, Police, lost items and problems, Sending money and post,
@@ -15,7 +15,7 @@ everything needed is below.**
   Everyday verbs, Talking about the past, Plans and the future, Telling a story, Talking to a man, a woman or a group, Describing people and things, Feelings, Broken Arabic fixed, Airport and travel home, Life events, Hospitality and the majlis, Respect and taboo, Finding or changing a job, Umrah and Hajj (2026-12-12; committed, not yet pushed or deployed).
 - **Every published course now has audio.** Next: the seven skipped job packs below, only when the owner says so (order in `scripts/audio-takes/next.mjs`). `tools/audio-takes/flow3.txt` lists every session id on the current flow; use old ones to pad a short batch to 20.
 - **Skip for now (owner, 2026-12-10):** seven job packs were set to Draft in Admin > Courses because they have no audio: `je`, `jk`, `jp`, `jh`, `jac`, `jcp`, `jpt` (electrician and plumber, supermarket, petrol station, hotel, AC technician, carpenter, painter). The owner will make their audio later; `next.mjs` still lists them, so skip those prefixes. Publish each course again once it has audio.
-- **New lessons for path step 5 (2026-12-13):** 259 new items (prefixes `ev-l7`–`ev-l12`, `pt-l6`–`pt-l10`, `fu-l5`–`fu-l8`, `ts-l5`–`ts-l8`, `mw-l6`–`mw-l8`, `bg-l5`–`bg-l7`, `fe-l6`–`fe-l9`, `ds-l6`–`ds-l8`) have no audio yet; `next.mjs` lists them. Make their audio only after the owner imports and publishes them.
+- **New lessons for path step 5 (2026-12-13), done locally:** the 8 courses are imported and published in lahjio. All 288 new items have audio files in `public/audio/` (257 made with ElevenLabs from `tools/audio-takes/step5-more/`, checked with 0 problems; 31 copies for shared items). Still to do: commit, push, deploy, then **Link audio files** in Admin > Items.
 - **Conversations (2026-12-13):** all 83 lines of `content-packs/conversations-beginner-1.json` have audio in
   `public/audio/conv/` (80 takes, 681 credits). Recipe in "Conversations" below.
 - Credits: Starter plan, 40,000 a month; about 15,000 left on 2026-12-13. Check with `account_get_usage`.
