@@ -1,0 +1,1 @@
+import{_ as e,h as t,m as n,o as r,p as i}from"./ui-BFpr6tXN.js";import{_ as a}from"./index-BxStAYSb.js";var o=e(t(),1),s=n();function c(){let{contentLocale:e}=i();return(0,o.useEffect)(()=>{window.location.replace(a(e))},[e]),(0,s.jsx)(r,{})}export{c as default};
