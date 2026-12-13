@@ -28,7 +28,7 @@ Status: first version built on 2026-12-13, tested only in the local emulators (n
   level, lines, lines without audio and unpublished words, with Publish (also
   publishes the draft items the lines use), Back to draft and Archive. Start
   fresh and its backup now include conversations.
-- **First 10 beginner conversations (written 2026-12-13, not yet in `lahjio`):**
+- **First 10 beginner conversations (written 2026-12-13; imported and published in `lahjio` the same day, with audio):**
   `content-packs/conversations-beginner-1.json`, built by
   `node scripts/content-packs/conversations.mjs` (Node, because Python isn't
   installed on the owner's computer). Ids `cv-coworker`, `cv-say-again`,
