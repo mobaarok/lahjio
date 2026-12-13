@@ -17,7 +17,7 @@
 //   that isn't an item (a name, "kāsh" repeated from the line before).
 // - wrong: item ids whose pronunciations are the wrong choices in "Your turn"
 //   (only on the learner's lines). Pick replies that are clearly wrong there.
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -72,6 +72,9 @@ function makeLine(conversation, spec, index) {
     english: spec.english ?? joinEnglish(items.map((i) => plainMeaning(i.english))),
     item_ids: spec.ids,
   };
+  // Audio made with scripts/audio-takes/conv.mjs (one file per line, in the speaker's voice)
+  const audio = `audio/conv/${conversation.id}-${line.id}.mp3`;
+  if (existsSync(join(PACKS, "..", "public", audio))) line.audio = audio;
   if (spec.note_bn) line.note_bn = spec.note_bn;
   if (spec.note_en) line.note_en = spec.note_en;
   if (spec.wrong) {

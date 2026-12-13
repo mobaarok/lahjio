@@ -44,10 +44,13 @@ Status: first version built on 2026-12-13, tested only in the local emulators (n
   before, "sabʿa riyāl", "thalāthīn taka" (an example rate) and "tibi", "fīh",
   "khallaṣt?" with a note. Tested in the emulators with the six courses
   imported: all 10 import with no warnings and play through.
+- **Audio (2026-12-13):** every line of the 10 has its own file in
+  `public/audio/conv/`, in two voices (Sultan for the other person, Abdulrahman
+  for the learner's side), and the file's lines carry the `audio` path. Recipe
+  in `AUDIO.md`, "Conversations". Rules published to `lahjio` and the section
+  deployed on 2026-12-13.
 - **Not built yet:** word tiles for intermediate and up (all levels use choices
-  for now), audio per line, a native-speaker check of the 10 conversations, and
-  publishing the rules to `lahjio`. Until the rules are published the app shows
-  no conversations and Admin > Conversations shows an error (nothing else breaks).
+  for now) and a native-speaker check of the 10 conversations (text and audio).
 
 ## 1. The idea
 
