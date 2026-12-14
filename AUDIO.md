@@ -6,16 +6,40 @@ everything needed is below.**
 
 ## Status (update at the end of every session)
 
-- Last updated 2026-12-10. **707 items still have no audio.**
+- Last updated 2026-12-13. **217 items still have no audio, all in the seven skipped job packs below.**
 - Done: Numbers, Sentence patterns, Hospital, Housing, Ramadan, Phone calls, Family and small talk,
   Iqama, Absher and offices, Getting around, Barber, laundry and tailor, Clothes and the mall,
   Cooking and food at home, Weather and seasons, Police, lost items and problems, Sending money and post,
   Office boy and tea boy, Storekeeper and warehouse, Mechanic, Farm and shepherd
-  (all pushed and deployed by 2026-12-10; click **Link audio files** in Admin > Items if not done yet).
-- **Next course: `everyday-verbs` (prefix `ev`)**, then the order in `scripts/audio-takes/next.mjs`.
+  (all pushed and deployed by 2026-12-10; click **Link audio files** in Admin > Items if not done yet),
+  Everyday verbs, Talking about the past, Plans and the future, Telling a story, Talking to a man, a woman or a group, Describing people and things, Feelings, Broken Arabic fixed, Airport and travel home, Life events, Hospitality and the majlis, Respect and taboo, Finding or changing a job, Umrah and Hajj (2026-12-12; committed, not yet pushed or deployed).
+- **Every published course now has audio.** Next: the seven skipped job packs below, only when the owner says so (order in `scripts/audio-takes/next.mjs`). `tools/audio-takes/flow3.txt` lists every session id on the current flow; use old ones to pad a short batch to 20.
 - **Skip for now (owner, 2026-12-10):** seven job packs were set to Draft in Admin > Courses because they have no audio: `je`, `jk`, `jp`, `jh`, `jac`, `jcp`, `jpt` (electrician and plumber, supermarket, petrol station, hotel, AC technician, carpenter, painter). The owner will make their audio later; `next.mjs` still lists them, so skip those prefixes. Publish each course again once it has audio.
-- Credits: Starter plan, 40,000 a month; about 21,600 left on 2026-12-10. Check with `account_get_usage`.
-- ElevenLabs flow for the takes: `V2KnDchgVYX63NH8gigy` (reuse it, pass it as `flow_id`). The first flow `qg4AHkUCP3nB01YeLwmr` is full: a flow holds at most 1,000 takes, so make a new one with `creative_create_flow` when a call says "maximum is 1000", and download each batch with the flow its takes are on.
+- **New lessons for path step 5 (2026-12-13), done locally:** the 8 courses are imported and published in lahjio. All 288 new items have audio files in `public/audio/` (257 made with ElevenLabs from `tools/audio-takes/step5-more/`, checked with 0 problems; 31 copies for shared items). Still to do: commit, push, deploy, then **Link audio files** in Admin > Items.
+- **Conversations (2026-12-13):** all 83 lines of `content-packs/conversations-beginner-1.json` have audio in
+  `public/audio/conv/` (80 takes, 681 credits). Recipe in "Conversations" below.
+- Credits: Starter plan, 40,000 a month; about 15,000 left on 2026-12-13. Check with `account_get_usage`.
+- ElevenLabs flow for the takes: `3E4wMORxoUOKwFXu1D2Y` (since 2026-12-12; reuse it, pass it as `flow_id`). The earlier flows `qg4AHkUCP3nB01YeLwmr` and `V2KnDchgVYX63NH8gigy` are full: a flow holds at most 1,000 takes, so make a new one with `creative_create_flow` when a call says "maximum is 1000", and download each batch with the flow its takes are on.
+
+## Conversations
+
+Conversation lines get **one take per line, in the speaker's voice** (not the male + female join of items):
+the other person (speaker `a`) is Sultan `UF91E28OCq9e1PjZKjWd`, the learner's side (`b`) is Abdulrahman.
+Files are `public/audio/conv/<conversationId>-<lineId>.mp3`; the line's `audio` field holds that path
+(the generator adds it when the file exists). Helper: `scripts/audio-takes/conv.mjs`.
+
+1. `node scripts/audio-takes/conv.mjs prompts content-packs/<file>.json tools/audio-takes/<file>` writes
+   `prompts.tsv` (`key<TAB>voice<TAB>text<TAB>line ids`). Same text and voice share one take. Vowel marks
+   come from the `SAY` table in `conv.mjs`; add to it for new words before generating.
+2. One `creative_generate_speech` per row with that row's voice and exact text (10 per message); append the
+   session ids to `sessions.txt` and to `tools/audio-takes/flow3.txt`.
+3. Download in batches of exactly 20 ids, then
+   `node scripts/audio-takes/conv.mjs grab tools/audio-takes/<file> "<saved file>"...` → `have N/N`.
+4. `node scripts/audio-takes/conv.mjs place tools/audio-takes/<file>` (removes the Info frame, checks length)
+   → `problems 0`.
+5. `node scripts/content-packs/conversations.mjs` so every line gets its `audio` path, then commit.
+   In the live app, a published conversation only gets the paths after **Back to draft**, a re-import of the
+   file in Admin > Import, and **Publish** again (deploy first, so the files exist).
 
 ## Fixed settings
 

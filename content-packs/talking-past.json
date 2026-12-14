@@ -554,6 +554,566 @@
       ],
       "note_bn": "'তাওয়নি' মানে 'এইমাত্র আমি': তাওয়নি আকালত = এইমাত্র খেলাম।",
       "note_en": "tawwni means \"I've just\": tawwni akalt = I've just eaten."
+    },
+    {
+      "id": "pt-l6-01",
+      "type": "word",
+      "arabic": "اشتريت",
+      "bangla": "আমি কিনেছি",
+      "english": "I bought",
+      "bn_transliteration": "ইশতারেইত",
+      "en_transliteration": "ishtarēt",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "যে ক্রিয়ার শেষে স্বরধ্বনি, অতীতে 'আমি' হয় -এইত: ইশতারেইত, সাওয়েইত, আতেইত।",
+      "note_en": "Verbs that end in a vowel make \"I\" with -ēt: ishtarēt, sawwēt, ʿaṭēt."
+    },
+    {
+      "id": "pt-l6-02",
+      "type": "phrase",
+      "arabic": "عطيته",
+      "bangla": "আমি তাকে দিয়েছি",
+      "english": "I gave it to him",
+      "bn_transliteration": "আতেইতাহ",
+      "en_transliteration": "ʿaṭētah",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l6-03",
+      "type": "word",
+      "arabic": "أخذت",
+      "bangla": "আমি নিয়েছি",
+      "english": "I took",
+      "bn_transliteration": "আখাযত",
+      "en_transliteration": "akhadht",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l6-04",
+      "type": "phrase",
+      "arabic": "دفعت",
+      "bangla": "আমি দিয়ে দিয়েছি",
+      "english": "I've paid",
+      "bn_transliteration": "দাফাআত",
+      "en_transliteration": "dafaʿt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l6-05",
+      "type": "word",
+      "arabic": "سمعت",
+      "bangla": "আমি শুনেছি",
+      "english": "I heard",
+      "bn_transliteration": "সিমিত",
+      "en_transliteration": "simiʿt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l6-06",
+      "type": "phrase",
+      "arabic": "كلمته",
+      "bangla": "আমি তার সাথে কথা বলেছি",
+      "english": "I talked to him",
+      "bn_transliteration": "কাল্লামতাহ",
+      "en_transliteration": "kallamtah",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l6-07",
+      "type": "word",
+      "arabic": "رجعت",
+      "bangla": "আমি ফিরে এসেছি",
+      "english": "I came back",
+      "bn_transliteration": "রিজিত",
+      "en_transliteration": "rijiʿt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l6-08",
+      "type": "word",
+      "arabic": "طلعت",
+      "bangla": "আমি বের হয়েছিলাম",
+      "english": "I went out",
+      "bn_transliteration": "তিলিত",
+      "en_transliteration": "ṭiliʿt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l6-09",
+      "type": "word",
+      "arabic": "تعلمت",
+      "bangla": "আমি শিখেছি",
+      "english": "I learned",
+      "bn_transliteration": "তাআল্লামত",
+      "en_transliteration": "taʿallamt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l6-10",
+      "type": "word",
+      "arabic": "نسيت",
+      "bangla": "আমি ভুলে গেছি",
+      "english": "I forgot",
+      "bn_transliteration": "নিসীত",
+      "en_transliteration": "nisīt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-01",
+      "type": "word",
+      "arabic": "جات",
+      "bangla": "সে (মেয়ে) এসেছে",
+      "english": "She came",
+      "bn_transliteration": "জাত",
+      "en_transliteration": "jat",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-02",
+      "type": "word",
+      "arabic": "شاف",
+      "bangla": "সে দেখেছে",
+      "english": "He saw",
+      "bn_transliteration": "শাফ",
+      "en_transliteration": "shāf",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-03",
+      "type": "word",
+      "arabic": "شافت",
+      "bangla": "সে (মেয়ে) দেখেছে",
+      "english": "She saw",
+      "bn_transliteration": "শাফাত",
+      "en_transliteration": "shāfat",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-04",
+      "type": "word",
+      "arabic": "سوى",
+      "bangla": "সে করেছে",
+      "english": "He did",
+      "bn_transliteration": "সাওয়া",
+      "en_transliteration": "sawwa",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-05",
+      "type": "word",
+      "arabic": "سووا",
+      "bangla": "তারা করেছে",
+      "english": "They did",
+      "bn_transliteration": "সাওয়াও",
+      "en_transliteration": "sawwaw",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-06",
+      "type": "word",
+      "arabic": "شفنا",
+      "bangla": "আমরা দেখেছি",
+      "english": "We saw",
+      "bn_transliteration": "শিফনা",
+      "en_transliteration": "shifna",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-07",
+      "type": "word",
+      "arabic": "قلنا",
+      "bangla": "আমরা বলেছি",
+      "english": "We said",
+      "bn_transliteration": "গিলনা",
+      "en_transliteration": "gilna",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-08",
+      "type": "word",
+      "arabic": "ناموا",
+      "bangla": "তারা ঘুমিয়েছে",
+      "english": "They slept",
+      "bn_transliteration": "নামু",
+      "en_transliteration": "nāmu",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-09",
+      "type": "word",
+      "arabic": "رجعوا",
+      "bangla": "তারা ফিরে এসেছে",
+      "english": "They came back",
+      "bn_transliteration": "রিজাউ",
+      "en_transliteration": "rijʿaw",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l7-10",
+      "type": "phrase",
+      "arabic": "رحنا البحر يوم الجمعة",
+      "bangla": "শুক্রবারে আমরা সাগরে গিয়েছিলাম",
+      "english": "We went to the sea on Friday",
+      "bn_transliteration": "রুহনা আল-বাহার ইয়োম আল-জুমআ",
+      "en_transliteration": "ruḥna l-baḥar yōm al-jumʿa",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-01",
+      "type": "word",
+      "arabic": "أمس",
+      "bangla": "গতকাল",
+      "english": "Yesterday",
+      "bn_transliteration": "আমস",
+      "en_transliteration": "ams",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-02",
+      "type": "phrase",
+      "arabic": "أول أمس",
+      "bangla": "গত পরশু",
+      "english": "The day before yesterday",
+      "bn_transliteration": "আওয়াল আমস",
+      "en_transliteration": "awwal ams",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-03",
+      "type": "phrase",
+      "arabic": "أمس في الليل",
+      "bangla": "কাল রাতে",
+      "english": "Last night",
+      "bn_transliteration": "আমস ফিল-লেইল",
+      "en_transliteration": "ams fil-lēl",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-04",
+      "type": "phrase",
+      "arabic": "الشهر اللي فات",
+      "bangla": "গত মাস",
+      "english": "Last month",
+      "bn_transliteration": "আশ-শাহর ইল্লি ফাত",
+      "en_transliteration": "ash-shahar illi fāt",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-05",
+      "type": "phrase",
+      "arabic": "قبل ساعة",
+      "bangla": "এক ঘণ্টা আগে",
+      "english": "An hour ago",
+      "bn_transliteration": "গাবল সাআ",
+      "en_transliteration": "gabl sāʿa",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-06",
+      "type": "phrase",
+      "arabic": "قبل سنتين",
+      "bangla": "দুই বছর আগে",
+      "english": "Two years ago",
+      "bn_transliteration": "গাবল সানাতেইন",
+      "en_transliteration": "gabl sanatēn",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-07",
+      "type": "phrase",
+      "arabic": "آخر مرة",
+      "bangla": "শেষবার",
+      "english": "The last time",
+      "bn_transliteration": "আখির মাররা",
+      "en_transliteration": "ākhir marra",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-08",
+      "type": "phrase",
+      "arabic": "لما كنت صغير",
+      "bangla": "যখন ছোট ছিলাম",
+      "english": "When I was little",
+      "bn_transliteration": "লাম্মা কুনত সাগীর",
+      "en_transliteration": "lamma kunt ṣaghīr",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l8-09",
+      "type": "phrase",
+      "arabic": "من خمس سنين وأنا هنا",
+      "bangla": "পাঁচ বছর ধরে এখানে আছি",
+      "english": "I've been here for five years",
+      "bn_transliteration": "মিন খামস সিনীন ওয়া আনা হিনা",
+      "en_transliteration": "min khams sinīn w-ana hina",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "'মিন' + সময় = ... ধরে।",
+      "note_en": "min + a length of time = for (that long)."
+    },
+    {
+      "id": "pt-l9-01",
+      "type": "phrase",
+      "arabic": "كنت أشتغل في مطعم",
+      "bangla": "আমি একটা রেস্টুরেন্টে কাজ করতাম",
+      "english": "I used to work in a restaurant",
+      "bn_transliteration": "কুনত আশতাগিল ফি মাতআম",
+      "en_transliteration": "kunt ashtaghil fi maṭʿam",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "'কুনত' + এখনকার রূপ = আগে করতাম।",
+      "note_en": "kunt + the present form = I used to."
+    },
+    {
+      "id": "pt-l9-02",
+      "type": "phrase",
+      "arabic": "كان يسكن معنا",
+      "bangla": "সে আমাদের সাথে থাকত",
+      "english": "He used to live with us",
+      "bn_transliteration": "কান ইসকুন মাআনা",
+      "en_transliteration": "kān yiskun maʿna",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l9-03",
+      "type": "word",
+      "arabic": "كانت",
+      "bangla": "সে (মেয়ে) ছিল",
+      "english": "She was",
+      "bn_transliteration": "কানাত",
+      "en_transliteration": "kānat",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l9-04",
+      "type": "word",
+      "arabic": "كنا",
+      "bangla": "আমরা ছিলাম",
+      "english": "We were",
+      "bn_transliteration": "কুন্না",
+      "en_transliteration": "kunna",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l9-05",
+      "type": "word",
+      "arabic": "كانوا",
+      "bangla": "তারা ছিল",
+      "english": "They were",
+      "bn_transliteration": "কানু",
+      "en_transliteration": "kānu",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l9-06",
+      "type": "phrase",
+      "arabic": "كان عندي",
+      "bangla": "আমার ছিল",
+      "english": "I had",
+      "bn_transliteration": "কান ইনদি",
+      "en_transliteration": "kān ʿindi",
+      "category_ids": [
+        "past"
+      ],
+      "note_bn": "'ইনদি' = আমার আছে; অতীতে সামনে 'কান'।",
+      "note_en": "ʿindi = I have; put kān in front for the past."
+    },
+    {
+      "id": "pt-l9-07",
+      "type": "phrase",
+      "arabic": "ما كان فيه أحد",
+      "bangla": "কেউ ছিল না",
+      "english": "There was nobody",
+      "bn_transliteration": "মা কান ফীহ আহাদ",
+      "en_transliteration": "mā kān fīh aḥad",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l9-08",
+      "type": "phrase",
+      "arabic": "كان فيه زحمة",
+      "bangla": "ভিড় ছিল",
+      "english": "There was a lot of traffic",
+      "bn_transliteration": "কান ফীহ যাহমা",
+      "en_transliteration": "kān fīh zaḥma",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l9-09",
+      "type": "phrase",
+      "arabic": "كان الجو حار مرة",
+      "bangla": "আবহাওয়া খুব গরম ছিল",
+      "english": "The weather was very hot",
+      "bn_transliteration": "কান আল-জাও হার্র মাররা",
+      "en_transliteration": "kān al-jaww ḥārr marra",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l10-01",
+      "type": "phrase",
+      "arabic": "إيش صار؟",
+      "bangla": "কী হয়েছে?",
+      "english": "What happened?",
+      "bn_transliteration": "এশ সার?",
+      "en_transliteration": "ēsh ṣār?",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l10-02",
+      "type": "phrase",
+      "arabic": "صار حادث",
+      "bangla": "দুর্ঘটনা হয়েছে",
+      "english": "There's been an accident",
+      "bn_transliteration": "সার হাদিস",
+      "en_transliteration": "ṣār ḥādith",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l10-03",
+      "type": "phrase",
+      "arabic": "إيش سويت اليوم؟",
+      "bangla": "আজ কী করলে?",
+      "english": "What did you do today?",
+      "bn_transliteration": "এশ সাওয়েইত আল-ইয়োম?",
+      "en_transliteration": "ēsh sawwēt al-yōm?",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l10-04",
+      "type": "phrase",
+      "arabic": "كان يوم طويل",
+      "bangla": "লম্বা একটা দিন গেছে",
+      "english": "It was a long day",
+      "bn_transliteration": "কান ইয়োম তাউইল",
+      "en_transliteration": "kān yōm ṭawīl",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l10-05",
+      "type": "phrase",
+      "arabic": "رحت السوق واشتريت خضار",
+      "bangla": "বাজারে গিয়ে সবজি কিনেছি",
+      "english": "I went to the market and bought vegetables",
+      "bn_transliteration": "রুহত আস-সূগ ওয়া ইশতারেইত খুদার",
+      "en_transliteration": "ruḥt as-sūg w-ishtarēt khuḍār",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l10-06",
+      "type": "phrase",
+      "arabic": "نمت بدري أمس",
+      "bangla": "কাল তাড়াতাড়ি ঘুমিয়েছি",
+      "english": "I went to bed early yesterday",
+      "bn_transliteration": "নিমত বাদরি আমস",
+      "en_transliteration": "nimt badri ams",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l10-07",
+      "type": "phrase",
+      "arabic": "تأخرت على الشغل",
+      "bangla": "কাজে দেরি করে ফেলেছি",
+      "english": "I was late for work",
+      "bn_transliteration": "তাআখখারত আলা আশ-শুগুল",
+      "en_transliteration": "taʾakhkhart ʿala sh-shughul",
+      "category_ids": [
+        "past"
+      ]
+    },
+    {
+      "id": "pt-l10-08",
+      "type": "phrase",
+      "arabic": "ما صار شي",
+      "bangla": "কিছু হয়নি",
+      "english": "Nothing happened",
+      "bn_transliteration": "মা সার শাই",
+      "en_transliteration": "mā ṣār shay",
+      "category_ids": [
+        "past"
+      ]
     }
   ],
   "course": {
@@ -662,6 +1222,102 @@
           "pt-l5-08"
         ],
         "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "past-6",
+        "title_bn": "পাঠ ৬: আরও অতীতের ক্রিয়া",
+        "title_en": "Lesson 6: More past verbs",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l6-01",
+          "pt-l6-02",
+          "pt-l6-03",
+          "pt-l6-04",
+          "pt-l6-05",
+          "pt-l6-06",
+          "pt-l6-07",
+          "pt-l6-08",
+          "pt-l6-09",
+          "pt-l6-10"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "past-7",
+        "title_bn": "পাঠ ৭: সে, আমরা ও তারা — আরও",
+        "title_en": "Lesson 7: He, she, we and they: more",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l7-01",
+          "pt-l7-02",
+          "pt-l7-03",
+          "pt-l7-04",
+          "pt-l7-05",
+          "pt-l7-06",
+          "pt-l7-07",
+          "pt-l7-08",
+          "pt-l7-09",
+          "pt-l7-10"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "past-8",
+        "title_bn": "পাঠ ৮: কবে হয়েছিল",
+        "title_en": "Lesson 8: When it happened",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l8-01",
+          "pt-l8-02",
+          "pt-l8-03",
+          "pt-l8-04",
+          "pt-l8-05",
+          "pt-l8-06",
+          "pt-l8-07",
+          "pt-l8-08",
+          "pt-l8-09"
+        ],
+        "order": 80,
+        "is_free": true
+      },
+      {
+        "id": "past-9",
+        "title_bn": "পাঠ ৯: আগে করতাম, ছিল",
+        "title_en": "Lesson 9: Used to, was and had",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l9-01",
+          "pt-l9-02",
+          "pt-l9-03",
+          "pt-l9-04",
+          "pt-l9-05",
+          "pt-l9-06",
+          "pt-l9-07",
+          "pt-l9-08",
+          "pt-l9-09"
+        ],
+        "order": 90,
+        "is_free": true
+      },
+      {
+        "id": "past-10",
+        "title_bn": "পাঠ ১০: কী হয়েছিল? দিনের কথা",
+        "title_en": "Lesson 10: What happened? Telling about your day",
+        "category_id": "past",
+        "item_ids": [
+          "pt-l10-01",
+          "pt-l10-02",
+          "pt-l10-03",
+          "pt-l10-04",
+          "pt-l10-05",
+          "pt-l10-06",
+          "pt-l10-07",
+          "pt-l10-08"
+        ],
+        "order": 100,
         "is_free": true
       }
     ]

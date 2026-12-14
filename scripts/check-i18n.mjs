@@ -19,6 +19,7 @@ const dynamicKeys = [
   ...["due", "new", "hard", "all"].flatMap((k) => [`practice.mode.${k}`, `practice.mode.${k}Text`]),
   ...["shop", "taxi", "boss", "pharmacy", "bank", "iqama"].map((k) => `landing.method.topics.${k}`),
   ...["to_pronunciation", "to_meaning"].map((k) => `reply.prompt.${k}`),
+  ...["listen", "read", "play"].flatMap((k) => [`conversation.step.${k}`, `conversation.hint.${k}`]),
   ...["free", "letters", "dialect", "phone", "time"].flatMap((k) => [`landing.faq.${k}Q`, `landing.faq.${k}A`]),
   ...["collect", "why", "where", "never", "delete", "contact"].flatMap((k) => [`privacy.${k}`, `privacy.${k}Text`]),
   ...["use", "content", "account", "free", "changes", "contact"].flatMap((k) => [`terms.${k}`, `terms.${k}Text`]),

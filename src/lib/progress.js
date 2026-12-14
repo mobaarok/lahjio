@@ -23,15 +23,33 @@ const REVIEW_DAYS = [0, 1, 3, 7, 14, 30];
 export const XP_CORRECT = 10;
 export const XP_WRONG = 2;
 export const XP_LESSON = 50;
+export const XP_CONVERSATION = 30; // for finishing a conversation's role-play
 export const DEFAULT_DAILY_GOAL = 20; // answers per day
 
 const toMillis = (value) => value?.toMillis?.() ?? null;
 
+// Finished conversations. If the security rules for them aren't published
+// yet, Firestore refuses: then nothing is finished yet, and the rest of the
+// learner's progress still loads.
+async function loadConversationProgress(uid) {
+  const map = {};
+  try {
+    const snapshot = await getDocs(collection(db, "users", uid, "conversation_progress"));
+    snapshot.forEach((d) => {
+      map[d.id] = { status: d.data().status, best_score: d.data().best_score ?? 0 };
+    });
+  } catch {
+    // keep the empty map
+  }
+  return map;
+}
+
 export async function loadProgress(uid) {
-  const [progress, lessons, profile] = await Promise.all([
+  const [progress, lessons, profile, conversations] = await Promise.all([
     getDocs(collection(db, "users", uid, "progress")),
     getDocs(collection(db, "users", uid, "lesson_progress")),
     getDoc(doc(db, "users", uid)),
+    loadConversationProgress(uid),
   ]);
 
   const progressMap = {};
@@ -55,6 +73,7 @@ export async function loadProgress(uid) {
   return {
     progress: progressMap,
     lessonProgress: lessonMap,
+    conversationProgress: conversations,
     profile: profile.exists() ? profile.data() : null,
   };
 }
@@ -152,6 +171,23 @@ export async function saveLessonResult(uid, courseId, lessonId, bestScore, oldPr
       status: "completed",
       best_score: bestScore,
       completed_at: serverTimestamp(),
+      updated_at: serverTimestamp(),
+    },
+    { merge: true }
+  );
+  batch.set(doc(db, "users", uid), profileWrite(oldProfile, newProfile, xpGained), { merge: true });
+  await batch.commit();
+}
+
+// users/{uid}/conversation_progress/{conversationId}, saved with the profile
+export async function saveConversationResult(uid, conversationId, bestScore, oldProfile, newProfile, xpGained) {
+  const batch = writeBatch(db);
+  batch.set(
+    doc(db, "users", uid, "conversation_progress", conversationId),
+    {
+      status: "done",
+      best_score: bestScore,
+      last_played_at: serverTimestamp(),
       updated_at: serverTimestamp(),
     },
     { merge: true }

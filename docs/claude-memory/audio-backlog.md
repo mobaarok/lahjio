@@ -1,17 +1,13 @@
 ---
 name: audio-backlog
-description: "1,173 published items still have no audio (2026-12-10); made course by course with the ElevenLabs connector, recipe in AUDIO.md"
+description: "Every published course has audio; only seven job packs (set to Draft) still need it. Recipe and status in AUDIO.md"
 metadata:
-  node_type: memory
   type: project
-  originSessionId: 814e1081-c19a-43d1-a4bb-e3d0a6ab15d0
-  modified: 2026-12-09T22:53:47.511Z
+  modified: 2026-12-13
 ---
 
-On 2026-12-10, 1,173 published items still have no `public/audio/<id>.mp3`. Claude makes them with the ElevenLabs connector (no API key), one course at a time; the step-by-step recipe, current status, next course (`iqama-offices`) and credits live in `AUDIO.md` in the project root.
+By 2026-12-12 every published course has audio. 217 items still have none, all in seven job packs the owner set to Draft on 2026-12-10 because of that: `je`, `jk`, `jp`, `jh`, `jac`, `jcp`, `jpt` (electrician and plumber, supermarket, petrol station, hotel, AC technician, carpenter, painter). The first 10 conversations got their audio on 2026-12-13 (see [[conversation-audio]]).
 
-Done and live by 2026-12-10: Numbers, Sentence patterns, Hospital, Housing, Ramadan, Phone calls, Family and small talk.
+**Why:** content was published faster than audio; the owner's ElevenLabs Starter plan gives 40,000 credits a month (about 15,000 left on 2026-12-13).
 
-**Why:** content was published faster than audio; the owner's ElevenLabs Starter plan gives 40,000 credits a month (about 31,300 left on 2026-12-10).
-
-**How to apply:** for an audio session, read only `AUDIO.md` (see [[audio-sessions-save-tokens]]). After each course: commit; push, deploy and click Link audio files only when the owner says so. Update the Status block in `AUDIO.md` at the end.
+**How to apply:** make the job packs' audio only when the owner asks; publish each course again once it has audio. For an audio session, read only `AUDIO.md` (see [[audio-sessions-save-tokens]]) and update its Status block at the end. Push, deploy and **Link audio files** only on the owner's OK.

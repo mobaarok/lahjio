@@ -3,11 +3,13 @@ import { Link } from "react-router-dom";
 import { Alert, Badge, Field, Spinner } from "../../components/ui";
 import { deleteAllContent, exportContent } from "../../lib/admin";
 import { isReplyPack, planImport, planReplyImport, runImport, runReplyImport } from "../../lib/contentPack";
+import { isConversationPack, planConversationImport, runConversationImport } from "../../lib/conversationPack";
 import { buttonClass, cardClass, inputClass } from "../../lib/styles";
 
 // Load a content pack (a .json file from content-packs/) as drafts.
 // Step 1: pick the file and see what will be added. Step 2: import.
 // A "Build your reply" file (replies-*.json) adds exercises to existing lessons instead.
+// A conversations file (conversations-*.json, lib/conversationPack.js) adds conversations.
 export default function AdminImport() {
   const [plan, setPlan] = useState(null);
   const [busy, setBusy] = useState(false);
@@ -15,6 +17,8 @@ export default function AdminImport() {
   const [done, setDone] = useState(null);
   const [replyPlan, setReplyPlan] = useState(null);
   const [replyDone, setReplyDone] = useState(null);
+  const [conversationPlan, setConversationPlan] = useState(null);
+  const [conversationDone, setConversationDone] = useState(null);
 
   async function handleFile(event) {
     const file = event.target.files[0];
@@ -22,6 +26,8 @@ export default function AdminImport() {
     setDone(null);
     setReplyPlan(null);
     setReplyDone(null);
+    setConversationPlan(null);
+    setConversationDone(null);
     setError("");
     if (!file) return;
 
@@ -29,6 +35,7 @@ export default function AdminImport() {
     try {
       const pack = JSON.parse(await file.text());
       if (isReplyPack(pack)) setReplyPlan(await planReplyImport(pack));
+      else if (isConversationPack(pack)) setConversationPlan(await planConversationImport(pack));
       else setPlan(await planImport(pack));
     } catch (err) {
       setError(err instanceof SyntaxError ? "This file isn't valid JSON." : err.message);
@@ -63,18 +70,37 @@ export default function AdminImport() {
     }
   }
 
+  async function handleConversationImport() {
+    setBusy(true);
+    setError("");
+    try {
+      setConversationDone(await runConversationImport(conversationPlan));
+      setConversationPlan(null);
+    } catch {
+      setError("The import failed. Nothing is published; try again.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
     <div className="max-w-2xl space-y-4">
       <p className="text-sm text-slate-600">
-        Adds new categories, items and a course with lessons from a content pack. Everything comes in as a
-        draft, and nothing that already exists is changed.
+        Adds new categories, items and a course with lessons from a content pack, or conversations from a
+        conversations file. Everything comes in as a draft, and nothing that already exists is changed (except
+        conversations that are still drafts, which a conversations file replaces).
       </p>
 
       <Field label="Content pack file (.json)">
         <input type="file" accept=".json,application/json" onChange={handleFile} className={inputClass} />
       </Field>
 
-      {error && <Alert>{error}</Alert>}
+      {/* Conversation files can list several problems, one per line */}
+      {error && (
+        <Alert>
+          <span className="whitespace-pre-line">{error}</span>
+        </Alert>
+      )}
       {busy && <Spinner label="Working..." />}
 
       {done && (
@@ -95,6 +121,18 @@ export default function AdminImport() {
         </Alert>
       )}
       {replyPlan && !busy && <ReplySummary plan={replyPlan} onImport={handleReplyImport} />}
+
+      {conversationDone && (
+        <Alert tone="success">
+          Imported {conversationDone.conversations} conversations and {conversationDone.items} new items as drafts.{" "}
+          <Link to="/admin/conversations" className="font-semibold underline">
+            Open Conversations
+          </Link>
+        </Alert>
+      )}
+      {conversationPlan && !busy && (
+        <ConversationSummary plan={conversationPlan} onImport={handleConversationImport} />
+      )}
 
       <StartFresh />
     </div>
@@ -251,6 +289,78 @@ function ReplySummary({ plan, onImport }) {
       {plan.updates.length > 0 && (
         <button type="button" onClick={onImport} className={buttonClass("primary")}>
           Save exercises
+        </button>
+      )}
+    </div>
+  );
+}
+
+// What a conversations file will add, replace and skip
+function ConversationSummary({ plan, onImport }) {
+  const title = (c) => c.title_en || c.title_bn;
+  const changes = plan.add.length + plan.replace.length + plan.newItems.length + plan.newCategories.length;
+
+  return (
+    <div className={`${cardClass} space-y-4 p-5`}>
+      <h2 className="font-semibold text-slate-900">{plan.pack.name ?? "Conversations"}</h2>
+      <ul className="space-y-1 text-sm text-slate-700">
+        <li>
+          <Badge tone="emerald">{plan.add.length}</Badge> new conversations
+          {plan.add.length > 0 && `: ${plan.add.map(title).join(", ")}`}
+        </li>
+        <li>
+          <Badge tone="sky">{plan.replace.length}</Badge> drafts replaced by this file
+          {plan.replace.length > 0 && `: ${plan.replace.map(title).join(", ")}`}
+        </li>
+        <li>
+          <Badge tone="emerald">{plan.newItems.length}</Badge> new words and phrases
+        </li>
+        <li>
+          <Badge tone="emerald">{plan.newCategories.length}</Badge> new categories
+        </li>
+      </ul>
+
+      {plan.skip.length > 0 && (
+        <Alert tone="info">
+          Already published or archived, kept as they are:{" "}
+          {plan.skip.map(({ conversation, status }) => `${title(conversation)} (${status})`).join(", ")}.
+          To change one, set it back to draft in Admin &gt; Conversations first.
+        </Alert>
+      )}
+
+      {plan.skippedItems.length > 0 && (
+        <div>
+          <p className="text-sm font-medium text-slate-700">
+            Skipped {plan.skippedItems.length} items that already exist (the lines use the existing ones):
+          </p>
+          <ul className="mt-1 flex flex-wrap gap-1">
+            {plan.skippedItems.map(({ item, existingId }) => (
+              <li key={item.id}>
+                <Badge tone="amber">
+                  <span lang="ar" dir="rtl">{item.arabic}</span> → #{existingId}
+                </Badge>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {plan.warnings.length > 0 && (
+        <div>
+          <p className="text-sm font-medium text-amber-700">Check these before publishing:</p>
+          <ul className="mt-1 list-disc space-y-0.5 ps-5 text-sm text-slate-700">
+            {plan.warnings.map((warning) => (
+              <li key={warning}>{warning}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {changes === 0 ? (
+        <Alert tone="info">Nothing in this file can be imported.</Alert>
+      ) : (
+        <button type="button" onClick={onImport} className={buttonClass("primary")}>
+          Import as drafts
         </button>
       )}
     </div>

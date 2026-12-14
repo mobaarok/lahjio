@@ -708,6 +708,746 @@
       "category_ids": [
         "verbs"
       ]
+    },
+    {
+      "id": "ev-l7-01",
+      "type": "word",
+      "arabic": "تعال",
+      "bangla": "আসো / এদিকে আসো",
+      "english": "Come here",
+      "bn_transliteration": "তাআল",
+      "en_transliteration": "taʿāl",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "বস সবচেয়ে বেশি বলে। নারীকে বললে: 'তাআলি'।",
+      "note_en": "The word bosses use most. To a woman: taʿāli."
+    },
+    {
+      "id": "ev-l7-02",
+      "type": "word",
+      "arabic": "روح",
+      "bangla": "যাও",
+      "english": "Go",
+      "bn_transliteration": "রূহ",
+      "en_transliteration": "rūḥ",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l7-03",
+      "type": "word",
+      "arabic": "خذ",
+      "bangla": "নাও",
+      "english": "Take",
+      "bn_transliteration": "খুদ",
+      "en_transliteration": "khudh",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l7-04",
+      "type": "word",
+      "arabic": "عطني",
+      "bangla": "আমাকে দাও",
+      "english": "Give me",
+      "bn_transliteration": "আতনি",
+      "en_transliteration": "ʿaṭni",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l7-05",
+      "type": "word",
+      "arabic": "انتظر",
+      "bangla": "অপেক্ষা করো",
+      "english": "Wait",
+      "bn_transliteration": "ইনতাদির",
+      "en_transliteration": "intaẓir",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l7-06",
+      "type": "word",
+      "arabic": "قوم",
+      "bangla": "ওঠো",
+      "english": "Get up",
+      "bn_transliteration": "গূম",
+      "en_transliteration": "gūm",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "এগুলো ছেলেকে বলার রূপ। মেয়েকে শেষে -ই (গূমি), দলকে -উ (গূমু)।",
+      "note_en": "These are the forms for a man. For a woman add -i (gūmi), for a group -u (gūmu)."
+    },
+    {
+      "id": "ev-l7-07",
+      "type": "word",
+      "arabic": "شوف",
+      "bangla": "দেখো",
+      "english": "Look",
+      "bn_transliteration": "শূফ",
+      "en_transliteration": "shūf",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "'শূফ' দিয়ে কথা শুরু করলে মানে 'দেখো, ব্যাপারটা হলো...'।",
+      "note_en": "At the start of a sentence, shūf means 'look, the thing is...'."
+    },
+    {
+      "id": "ev-l7-08",
+      "type": "word",
+      "arabic": "اسمع",
+      "bangla": "শোনো",
+      "english": "Listen",
+      "bn_transliteration": "ইসমা",
+      "en_transliteration": "ismaʿ",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l7-09",
+      "type": "word",
+      "arabic": "قل",
+      "bangla": "বলো",
+      "english": "Say",
+      "bn_transliteration": "গুল",
+      "en_transliteration": "gul",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l7-10",
+      "type": "phrase",
+      "arabic": "لا تروح",
+      "bangla": "যেও না",
+      "english": "Don't go",
+      "bn_transliteration": "লা তিরূহ",
+      "en_transliteration": "lā trūḥ",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "নিষেধ করতে 'লা': লা তিরূহ (যেও না), লা তিনসা (ভুলো না)।",
+      "note_en": "To say 'don't', use lā: lā trūḥ (don't go), lā tinsa (don't forget)."
+    },
+    {
+      "id": "ev-l8-01",
+      "type": "word",
+      "arabic": "أفتح",
+      "bangla": "আমি খুলি",
+      "english": "I open",
+      "bn_transliteration": "আফতাহ",
+      "en_transliteration": "aftaḥ",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l8-02",
+      "type": "word",
+      "arabic": "أسكر",
+      "bangla": "আমি বন্ধ করি",
+      "english": "I close",
+      "bn_transliteration": "আসাক্কির",
+      "en_transliteration": "asakkir",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l8-03",
+      "type": "word",
+      "arabic": "أبدأ",
+      "bangla": "আমি শুরু করি",
+      "english": "I start",
+      "bn_transliteration": "আবদা",
+      "en_transliteration": "abda",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l8-04",
+      "type": "word",
+      "arabic": "أخلص",
+      "bangla": "আমি শেষ করি",
+      "english": "I finish",
+      "bn_transliteration": "আখাল্লিস",
+      "en_transliteration": "akhalliṣ",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l8-05",
+      "type": "word",
+      "arabic": "أشغل",
+      "bangla": "আমি চালু করি",
+      "english": "I turn on",
+      "bn_transliteration": "আশাগ্গিল",
+      "en_transliteration": "ashaggil",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "'শাগ্গিল আল-মুকাইয়িফ' = এসি চালাও।",
+      "note_en": "shaggil al-mukayyif = turn on the AC."
+    },
+    {
+      "id": "ev-l8-06",
+      "type": "word",
+      "arabic": "أطفي",
+      "bangla": "আমি বন্ধ করি (বাতি, মেশিন)",
+      "english": "I turn off",
+      "bn_transliteration": "আতাফ্ফি",
+      "en_transliteration": "aṭaffi",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l8-07",
+      "type": "word",
+      "arabic": "أرجع",
+      "bangla": "আমি ফিরে আসি / ফিরে যাই",
+      "english": "I come back, I go back",
+      "bn_transliteration": "আরজা",
+      "en_transliteration": "arjaʿ",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l8-08",
+      "type": "word",
+      "arabic": "أكمل",
+      "bangla": "আমি চালিয়ে যাই",
+      "english": "I carry on",
+      "bn_transliteration": "আকাম্মিল",
+      "en_transliteration": "akammil",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l8-09",
+      "type": "phrase",
+      "arabic": "افتح الباب",
+      "bangla": "দরজা খোলো",
+      "english": "Open the door",
+      "bn_transliteration": "ইফতাহ আল-বাব",
+      "en_transliteration": "iftaḥ al-bāb",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l8-10",
+      "type": "phrase",
+      "arabic": "متى تبدأ الشغل؟",
+      "bangla": "কখন কাজ শুরু করো?",
+      "english": "When do you start work?",
+      "bn_transliteration": "মাতা তিবদা আশ-শুগুল?",
+      "en_transliteration": "mata tibda ash-shughul?",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l9-01",
+      "type": "word",
+      "arabic": "أمشي",
+      "bangla": "আমি হাঁটি / চলে যাই",
+      "english": "I walk, I leave",
+      "bn_transliteration": "আমশি",
+      "en_transliteration": "amshi",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "'আমশি' মানে চলে যাওয়াও: 'ইয়াল্লা নিমশি' = চলো যাই।",
+      "note_en": "amshi also means to leave: yalla nimshi = let's go."
+    },
+    {
+      "id": "ev-l9-02",
+      "type": "word",
+      "arabic": "أسوق",
+      "bangla": "আমি গাড়ি চালাই",
+      "english": "I drive",
+      "bn_transliteration": "আসূগ",
+      "en_transliteration": "asūg",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l9-03",
+      "type": "word",
+      "arabic": "أركب",
+      "bangla": "আমি (গাড়িতে) উঠি",
+      "english": "I get in, I ride",
+      "bn_transliteration": "আরকাব",
+      "en_transliteration": "arkab",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l9-04",
+      "type": "word",
+      "arabic": "أنزل",
+      "bangla": "আমি নামি",
+      "english": "I get out, I go down",
+      "bn_transliteration": "আনযিল",
+      "en_transliteration": "anzil",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l9-05",
+      "type": "word",
+      "arabic": "أوصل",
+      "bangla": "আমি পৌঁছাই",
+      "english": "I arrive",
+      "bn_transliteration": "আওসাল",
+      "en_transliteration": "awṣal",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l9-06",
+      "type": "word",
+      "arabic": "أسافر",
+      "bangla": "আমি সফরে যাই",
+      "english": "I travel",
+      "bn_transliteration": "আসাফির",
+      "en_transliteration": "asāfir",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l9-07",
+      "type": "word",
+      "arabic": "أقوم",
+      "bangla": "আমি উঠি (দাঁড়াই)",
+      "english": "I get up, I stand up",
+      "bn_transliteration": "আগূম",
+      "en_transliteration": "agūm",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l9-08",
+      "type": "word",
+      "arabic": "أقعد",
+      "bangla": "আমি বসি / থাকি",
+      "english": "I sit, I stay",
+      "bn_transliteration": "আগআদ",
+      "en_transliteration": "agʿad",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "'আগআদ' মানে বসা আর থাকা দুটোই: আগআদ ফিল-বেইত = বাসায় থাকি।",
+      "note_en": "agʿad means both sit and stay: agʿad fil-bēt = I stay home."
+    },
+    {
+      "id": "ev-l9-09",
+      "type": "word",
+      "arabic": "أنتقل",
+      "bangla": "আমি বাসা বদলাই",
+      "english": "I move (house)",
+      "bn_transliteration": "আনতাগিল",
+      "en_transliteration": "antagil",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l9-10",
+      "type": "phrase",
+      "arabic": "أروح الشغل بالباص",
+      "bangla": "বাসে করে কাজে যাই",
+      "english": "I go to work by bus",
+      "bn_transliteration": "আরূহ আশ-শুগুল বিল-বাস",
+      "en_transliteration": "arūḥ ash-shughul bil-bāṣ",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-01",
+      "type": "word",
+      "arabic": "أتذكر",
+      "bangla": "আমার মনে আছে",
+      "english": "I remember",
+      "bn_transliteration": "আতযাক্কার",
+      "en_transliteration": "atdhakkar",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-02",
+      "type": "word",
+      "arabic": "أنسى",
+      "bangla": "আমি ভুলে যাই",
+      "english": "I forget",
+      "bn_transliteration": "আনসা",
+      "en_transliteration": "ansa",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-03",
+      "type": "word",
+      "arabic": "أدور",
+      "bangla": "আমি খুঁজি",
+      "english": "I look for",
+      "bn_transliteration": "আদাওয়ির",
+      "en_transliteration": "adawwir",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "'আদাওয়ির শুগুল' = কাজ খুঁজছি।",
+      "note_en": "adawwir shughul = I'm looking for work."
+    },
+    {
+      "id": "ev-l10-04",
+      "type": "word",
+      "arabic": "ألقى",
+      "bangla": "আমি খুঁজে পাই",
+      "english": "I find",
+      "bn_transliteration": "আলগা",
+      "en_transliteration": "algā",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-05",
+      "type": "word",
+      "arabic": "أضيع",
+      "bangla": "আমি হারিয়ে ফেলি",
+      "english": "I lose",
+      "bn_transliteration": "আদাইয়ি",
+      "en_transliteration": "aḍayyiʿ",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-06",
+      "type": "word",
+      "arabic": "أجرب",
+      "bangla": "আমি চেষ্টা করি / চেখে দেখি",
+      "english": "I try",
+      "bn_transliteration": "আজাররিব",
+      "en_transliteration": "ajarrib",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-07",
+      "type": "word",
+      "arabic": "أتعلم",
+      "bangla": "আমি শিখি",
+      "english": "I learn",
+      "bn_transliteration": "আতাআল্লাম",
+      "en_transliteration": "ataʿallam",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-08",
+      "type": "phrase",
+      "arabic": "أعلمك",
+      "bangla": "তোমাকে শেখাব",
+      "english": "I'll teach you",
+      "bn_transliteration": "আআল্লিমাক",
+      "en_transliteration": "aʿallimak",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-09",
+      "type": "word",
+      "arabic": "أفكر",
+      "bangla": "আমি ভাবছি",
+      "english": "I'm thinking (about it)",
+      "bn_transliteration": "আফাক্কির",
+      "en_transliteration": "afakkir",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l10-10",
+      "type": "phrase",
+      "arabic": "أبغى أتعلم عربي",
+      "bangla": "আমি আরবি শিখতে চাই",
+      "english": "I want to learn Arabic",
+      "bn_transliteration": "আবগা আতাআল্লাম আরাবি",
+      "en_transliteration": "abgha ataʿallam ʿarabi",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-01",
+      "type": "word",
+      "arabic": "أنظف",
+      "bangla": "আমি পরিষ্কার করি",
+      "english": "I clean",
+      "bn_transliteration": "আনাযযিফ",
+      "en_transliteration": "anaẓẓif",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-02",
+      "type": "word",
+      "arabic": "أغسل",
+      "bangla": "আমি ধুই",
+      "english": "I wash",
+      "bn_transliteration": "আগসিল",
+      "en_transliteration": "aghsil",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-03",
+      "type": "word",
+      "arabic": "أطبخ",
+      "bangla": "আমি রান্না করি",
+      "english": "I cook",
+      "bn_transliteration": "আতবুখ",
+      "en_transliteration": "aṭbukh",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-04",
+      "type": "word",
+      "arabic": "أصلح",
+      "bangla": "আমি ঠিক করি (মেরামত)",
+      "english": "I fix",
+      "bn_transliteration": "আসাল্লিহ",
+      "en_transliteration": "aṣalliḥ",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-05",
+      "type": "word",
+      "arabic": "أغير",
+      "bangla": "আমি বদলাই",
+      "english": "I change",
+      "bn_transliteration": "আগাইয়ির",
+      "en_transliteration": "aghayyir",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-06",
+      "type": "word",
+      "arabic": "ألبس",
+      "bangla": "আমি পরি",
+      "english": "I wear, I get dressed",
+      "bn_transliteration": "আলবাস",
+      "en_transliteration": "albas",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-07",
+      "type": "word",
+      "arabic": "أشيل",
+      "bangla": "আমি তুলি / বয়ে নিই",
+      "english": "I carry, I lift",
+      "bn_transliteration": "আশীল",
+      "en_transliteration": "ashīl",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "'শীল' মানে সরিয়ে নেওয়াও: শীল হাযা = এটা সরাও।",
+      "note_en": "shīl also means take away: shīl hādha = take this away."
+    },
+    {
+      "id": "ev-l11-08",
+      "type": "word",
+      "arabic": "أستخدم",
+      "bangla": "আমি ব্যবহার করি",
+      "english": "I use",
+      "bn_transliteration": "আসতাখদিম",
+      "en_transliteration": "astakhdim",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-09",
+      "type": "word",
+      "arabic": "أرتب",
+      "bangla": "আমি গুছিয়ে রাখি",
+      "english": "I tidy, I arrange",
+      "bn_transliteration": "আরাত্তিব",
+      "en_transliteration": "arattib",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l11-10",
+      "type": "phrase",
+      "arabic": "أغسل ملابسي يوم الجمعة",
+      "bangla": "শুক্রবারে কাপড় ধুই",
+      "english": "I wash my clothes on Friday",
+      "bn_transliteration": "আগসিল মালাবিসি ইয়োম আল-জুমআ",
+      "en_transliteration": "aghsil malābisi yōm al-jumʿa",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-01",
+      "type": "word",
+      "arabic": "يعرف",
+      "bangla": "সে জানে",
+      "english": "He knows",
+      "bn_transliteration": "ইয়া'রিফ",
+      "en_transliteration": "yaʿrif",
+      "category_ids": [
+        "verbs"
+      ],
+      "note_bn": "আ'রিফ, তা'রিফ, ইয়া'রিফ, না'রিফ, ইয়া'রিফূন: শুধু শুরু আর শেষটা বদলায়।",
+      "note_en": "aʿrif, taʿrif, yaʿrif, naʿrif, yaʿrifūn: only the start and the end change."
+    },
+    {
+      "id": "ev-l12-02",
+      "type": "word",
+      "arabic": "نعرف",
+      "bangla": "আমরা জানি",
+      "english": "We know",
+      "bn_transliteration": "না'রিফ",
+      "en_transliteration": "naʿrif",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-03",
+      "type": "word",
+      "arabic": "يعرفون",
+      "bangla": "তারা জানে",
+      "english": "They know",
+      "bn_transliteration": "ইয়া'রিফূন",
+      "en_transliteration": "yaʿrifūn",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-04",
+      "type": "phrase",
+      "arabic": "هي تعرف عربي",
+      "bangla": "সে (মেয়ে) আরবি জানে",
+      "english": "She knows Arabic",
+      "bn_transliteration": "হি তা'রিফ আরাবি",
+      "en_transliteration": "hi taʿrif ʿarabi",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-05",
+      "type": "word",
+      "arabic": "يبغى",
+      "bangla": "সে চায়",
+      "english": "He wants",
+      "bn_transliteration": "ইবগা",
+      "en_transliteration": "yibgha",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-06",
+      "type": "word",
+      "arabic": "نبغى",
+      "bangla": "আমরা চাই",
+      "english": "We want",
+      "bn_transliteration": "নিবগা",
+      "en_transliteration": "nibgha",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-07",
+      "type": "word",
+      "arabic": "يبغون",
+      "bangla": "তারা চায়",
+      "english": "They want",
+      "bn_transliteration": "ইবগূন",
+      "en_transliteration": "yibghūn",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-08",
+      "type": "phrase",
+      "arabic": "تقدر تساعدني؟",
+      "bangla": "আমাকে সাহায্য করতে পারবে?",
+      "english": "Can you help me?",
+      "bn_transliteration": "তাগদার তিসাইদনি?",
+      "en_transliteration": "tagdar tsāʿidni?",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-09",
+      "type": "phrase",
+      "arabic": "نقدر نجي بكرة",
+      "bangla": "আমরা কাল আসতে পারব",
+      "english": "We can come tomorrow",
+      "bn_transliteration": "নাগদার নিজি বুকরা",
+      "en_transliteration": "nagdar niji bukra",
+      "category_ids": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "ev-l12-10",
+      "type": "phrase",
+      "arabic": "ما يفهمون عربي",
+      "bangla": "ওরা আরবি বোঝে না",
+      "english": "They don't understand Arabic",
+      "bn_transliteration": "মা ইফহামূন আরাবি",
+      "en_transliteration": "mā yifhamūn ʿarabi",
+      "category_ids": [
+        "verbs"
+      ]
     }
   ],
   "course": {
@@ -839,6 +1579,126 @@
           "ev-l6-10"
         ],
         "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "verbs-7",
+        "title_bn": "পাঠ ৭: কাউকে কিছু করতে বলা",
+        "title_en": "Lesson 7: Telling someone to do something",
+        "category_id": "verbs",
+        "item_ids": [
+          "ev-l7-01",
+          "ev-l7-02",
+          "ev-l7-03",
+          "ev-l7-04",
+          "ev-l7-05",
+          "ev-l7-06",
+          "ev-l7-07",
+          "ev-l7-08",
+          "ev-l7-09",
+          "ev-l7-10"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "verbs-8",
+        "title_bn": "পাঠ ৮: খোলা, বন্ধ, শুরু ও শেষ",
+        "title_en": "Lesson 8: Open, close, start and finish",
+        "category_id": "verbs",
+        "item_ids": [
+          "ev-l8-01",
+          "ev-l8-02",
+          "ev-l8-03",
+          "ev-l8-04",
+          "ev-l8-05",
+          "ev-l8-06",
+          "ev-l8-07",
+          "ev-l8-08",
+          "ev-l8-09",
+          "ev-l8-10"
+        ],
+        "order": 80,
+        "is_free": true
+      },
+      {
+        "id": "verbs-9",
+        "title_bn": "পাঠ ৯: চলাফেরা",
+        "title_en": "Lesson 9: Moving around",
+        "category_id": "verbs",
+        "item_ids": [
+          "ev-l9-01",
+          "ev-l9-02",
+          "ev-l9-03",
+          "ev-l9-04",
+          "ev-l9-05",
+          "ev-l9-06",
+          "ev-l9-07",
+          "ev-l9-08",
+          "ev-l9-09",
+          "ev-l9-10"
+        ],
+        "order": 90,
+        "is_free": true
+      },
+      {
+        "id": "verbs-10",
+        "title_bn": "পাঠ ১০: মনে রাখা, ভোলা, খোঁজা ও শেখা",
+        "title_en": "Lesson 10: Remember, forget, look for and learn",
+        "category_id": "verbs",
+        "item_ids": [
+          "ev-l10-01",
+          "ev-l10-02",
+          "ev-l10-03",
+          "ev-l10-04",
+          "ev-l10-05",
+          "ev-l10-06",
+          "ev-l10-07",
+          "ev-l10-08",
+          "ev-l10-09",
+          "ev-l10-10"
+        ],
+        "order": 100,
+        "is_free": true
+      },
+      {
+        "id": "verbs-11",
+        "title_bn": "পাঠ ১১: পরিষ্কার, ধোয়া, রান্না ও পরা",
+        "title_en": "Lesson 11: Clean, wash, cook and wear",
+        "category_id": "verbs",
+        "item_ids": [
+          "ev-l11-01",
+          "ev-l11-02",
+          "ev-l11-03",
+          "ev-l11-04",
+          "ev-l11-05",
+          "ev-l11-06",
+          "ev-l11-07",
+          "ev-l11-08",
+          "ev-l11-09",
+          "ev-l11-10"
+        ],
+        "order": 110,
+        "is_free": true
+      },
+      {
+        "id": "verbs-12",
+        "title_bn": "পাঠ ১২: একটি ক্রিয়া, সবার জন্য",
+        "title_en": "Lesson 12: One verb for everyone",
+        "category_id": "verbs",
+        "item_ids": [
+          "ev-l12-01",
+          "ev-l12-02",
+          "ev-l12-03",
+          "ev-l12-04",
+          "ev-l12-05",
+          "ev-l12-06",
+          "ev-l12-07",
+          "ev-l12-08",
+          "ev-l12-09",
+          "ev-l12-10"
+        ],
+        "order": 120,
         "is_free": true
       }
     ]

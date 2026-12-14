@@ -372,6 +372,328 @@
       ],
       "note_bn": "ভাঙা আরবি: 'আনা ফি সুআল'।",
       "note_en": "Broken Arabic: \"ana fī suʾāl\"."
+    },
+    {
+      "id": "bg-l5-01",
+      "type": "phrase",
+      "arabic": "أنا خلصت",
+      "bangla": "আমি শেষ করেছি",
+      "english": "I've finished",
+      "bn_transliteration": "আনা খালাসত",
+      "en_transliteration": "ana khalaṣt",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা কুলু খালাস'।",
+      "note_en": "Broken Arabic: \"ana kullu khalāṣ\"."
+    },
+    {
+      "id": "bg-l5-02",
+      "type": "phrase",
+      "arabic": "لسا ما خلصت",
+      "bangla": "এখনো শেষ করিনি",
+      "english": "I haven't finished yet",
+      "bn_transliteration": "লিসা মা খালাসত",
+      "en_transliteration": "lissa mā khalaṣt",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা মাফি খালাস'।",
+      "note_en": "Broken Arabic: \"ana mafī khalāṣ\"."
+    },
+    {
+      "id": "bg-l5-03",
+      "type": "phrase",
+      "arabic": "المدير مو موجود",
+      "bangla": "ম্যানেজার এখানে নেই",
+      "english": "The manager isn't here",
+      "bn_transliteration": "আল-মুদীর মূ মাওজূদ",
+      "en_transliteration": "al-mudīr mū mawjūd",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'মুদীর মাফি'। মানুষ না থাকলে বলুন 'মূ মাওজূদ'।",
+      "note_en": "Broken Arabic: \"mudīr mafī\". For a person who isn't here, say mū mawjūd."
+    },
+    {
+      "id": "bg-l5-04",
+      "type": "phrase",
+      "arabic": "أبغى إجازة أسبوع",
+      "bangla": "এক সপ্তাহ ছুটি চাই",
+      "english": "I want a week off",
+      "bn_transliteration": "আবগা ইজাযা উসবূ",
+      "en_transliteration": "abgha ijāza usbūʿ",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ফি ইজাযা ওয়াহিদ উসবূ'।",
+      "note_en": "Broken Arabic: \"ana fī ijāza wāḥid usbūʿ\"."
+    },
+    {
+      "id": "bg-l5-05",
+      "type": "phrase",
+      "arabic": "الراتب ما نزل",
+      "bangla": "বেতন আসেনি",
+      "english": "The salary hasn't come in",
+      "bn_transliteration": "আর-রাতিব মা নাযাল",
+      "en_transliteration": "ar-rātib mā nazal",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'মাআশ মাফি'।",
+      "note_en": "Broken Arabic: \"maʿāsh mafī\"."
+    },
+    {
+      "id": "bg-l5-06",
+      "type": "phrase",
+      "arabic": "إيش أسوي الحين؟",
+      "bangla": "এখন কী করব?",
+      "english": "What shall I do now?",
+      "bn_transliteration": "এশ আসাওয়ি আল-হীন?",
+      "en_transliteration": "ēsh asawwi al-ḥīn?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা সাওয়ি এশ?'।",
+      "note_en": "Broken Arabic: \"ana sawwi ēsh?\"."
+    },
+    {
+      "id": "bg-l5-07",
+      "type": "phrase",
+      "arabic": "هذا مو شغلي",
+      "bangla": "এটা আমার কাজ না",
+      "english": "That's not my job",
+      "bn_transliteration": "হাযা মূ শুগলি",
+      "en_transliteration": "hādha mū shughli",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'হাযা মাফি আনা শুগুল'।",
+      "note_en": "Broken Arabic: \"hādha mafī ana shughul\"."
+    },
+    {
+      "id": "bg-l5-08",
+      "type": "phrase",
+      "arabic": "تعبت اليوم",
+      "bangla": "আজ ক্লান্ত হয়ে গেছি",
+      "english": "I got tired today",
+      "bn_transliteration": "তিইবত আল-ইয়োম",
+      "en_transliteration": "tiʿibt al-yōm",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ফি তা'বান'।",
+      "note_en": "Broken Arabic: \"ana fī taʿbān\"."
+    },
+    {
+      "id": "bg-l6-01",
+      "type": "phrase",
+      "arabic": "كم سعر هذا؟",
+      "bangla": "এটার দাম কত?",
+      "english": "How much is this?",
+      "bn_transliteration": "কাম সি'র হাযা?",
+      "en_transliteration": "kam siʿr hādha?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'হাযা কাম ফুলূস?'।",
+      "note_en": "Broken Arabic: \"hādha kam flūs?\"."
+    },
+    {
+      "id": "bg-l6-02",
+      "type": "phrase",
+      "arabic": "عطني اثنين",
+      "bangla": "আমাকে দুইটা দাও",
+      "english": "Give me two",
+      "bn_transliteration": "আতনি ইসনেইন",
+      "en_transliteration": "ʿaṭni thnēn",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা জীব ইসনিন'।",
+      "note_en": "Broken Arabic: \"inta jīb ithnin\"."
+    },
+    {
+      "id": "bg-l6-03",
+      "type": "phrase",
+      "arabic": "هذا غالي، نزل شوي",
+      "bangla": "এটা দামি, একটু কমাও",
+      "english": "That's expensive, bring it down a bit",
+      "bn_transliteration": "হাযা গালি, নাযযিল শুওয়াই",
+      "en_transliteration": "hādha ghāli, nazzil shway",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'হাযা ফি গালি, শুওয়াই শুওয়াই'।",
+      "note_en": "Broken Arabic: \"hādha fī ghāli, shway shway\"."
+    },
+    {
+      "id": "bg-l6-04",
+      "type": "phrase",
+      "arabic": "خلاص، بآخذه",
+      "bangla": "ঠিক আছে, নেব",
+      "english": "OK, I'll take it",
+      "bn_transliteration": "খালাস, বাখুযাহ",
+      "en_transliteration": "khalāṣ, bākhudhah",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'খালাস, আনা খুদ'।",
+      "note_en": "Broken Arabic: \"khalāṣ, ana khudh\"."
+    },
+    {
+      "id": "bg-l6-05",
+      "type": "phrase",
+      "arabic": "وين أقرب صيدلية؟",
+      "bangla": "সবচেয়ে কাছের ফার্মেসি কোথায়?",
+      "english": "Where's the nearest pharmacy?",
+      "bn_transliteration": "ওয়েন আগরাব সাইদালিয়া?",
+      "en_transliteration": "wēn agrab ṣaydaliyya?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'সাইদালিয়া ফি ওয়েন?'।",
+      "note_en": "Broken Arabic: \"ṣaydaliyya fī wēn?\"."
+    },
+    {
+      "id": "bg-l6-06",
+      "type": "phrase",
+      "arabic": "أبغى أروح البطحاء",
+      "bangla": "বাথায় যেতে চাই",
+      "english": "I want to go to Batha",
+      "bn_transliteration": "আবগা আরূহ আল-বাতহা",
+      "en_transliteration": "abgha arūḥ al-baṭḥa",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা রূহ বাতহা'।",
+      "note_en": "Broken Arabic: \"ana rūḥ baṭḥa\"."
+    },
+    {
+      "id": "bg-l6-07",
+      "type": "phrase",
+      "arabic": "تتكلم بنغالي؟",
+      "bangla": "তুমি বাংলা বলো?",
+      "english": "Do you speak Bangla?",
+      "bn_transliteration": "তিতকাল্লাম বাঙ্গালি?",
+      "en_transliteration": "titkallam bangāli?",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা ফি কালাম বাঙ্গালি?'।",
+      "note_en": "Broken Arabic: \"inta fī kalām bangāli?\"."
+    },
+    {
+      "id": "bg-l7-01",
+      "type": "phrase",
+      "arabic": "أنا أبغى",
+      "bangla": "আমি চাই",
+      "english": "I want",
+      "bn_transliteration": "আনা আবগা",
+      "en_transliteration": "ana abgha",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আনা ইবগা'। 'আমি' হলে শুরুতে আ-: আবগা।",
+      "note_en": "Broken Arabic: \"ana yibgha\". For I, start with a-: abgha."
+    },
+    {
+      "id": "bg-l7-02",
+      "type": "phrase",
+      "arabic": "هو يبغى",
+      "bangla": "সে চায়",
+      "english": "He wants",
+      "bn_transliteration": "হু ইবগা",
+      "en_transliteration": "hu yibgha",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'হু আবগা'। 'সে' হলে শুরুতে ই-: ইবগা।",
+      "note_en": "Broken Arabic: \"hu abgha\". For he, start with y-: yibgha."
+    },
+    {
+      "id": "bg-l7-03",
+      "type": "phrase",
+      "arabic": "انت تعرف",
+      "bangla": "তুমি জানো",
+      "english": "You know",
+      "bn_transliteration": "ইনতা তা'রিফ",
+      "en_transliteration": "inta taʿrif",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইনতা মা'লূম'।",
+      "note_en": "Broken Arabic: \"inta maʿlūm\"."
+    },
+    {
+      "id": "bg-l7-04",
+      "type": "phrase",
+      "arabic": "هو ما يعرف",
+      "bangla": "সে জানে না",
+      "english": "He doesn't know",
+      "bn_transliteration": "হু মা ইয়া'রিফ",
+      "en_transliteration": "hu mā yaʿrif",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'হু মাফি মা'লূম'।",
+      "note_en": "Broken Arabic: \"hu mafī maʿlūm\"."
+    },
+    {
+      "id": "bg-l7-05",
+      "type": "phrase",
+      "arabic": "إحنا نشتغل مع بعض",
+      "bangla": "আমরা একসাথে কাজ করি",
+      "english": "We work together",
+      "bn_transliteration": "ইহনা নিশতাগিল মাআ বা'দ",
+      "en_transliteration": "iḥna nishtaghil maʿ baʿḍ",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'ইহনা কুলু সাওয়া শুগুল'।",
+      "note_en": "Broken Arabic: \"iḥna kullu sawa shughul\"."
+    },
+    {
+      "id": "bg-l7-06",
+      "type": "phrase",
+      "arabic": "هم راحوا",
+      "bangla": "তারা চলে গেছে",
+      "english": "They've gone",
+      "bn_transliteration": "হুম রাহু",
+      "en_transliteration": "hum rāḥu",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'হুম কুলু রূহ'।",
+      "note_en": "Broken Arabic: \"hum kullu rūḥ\"."
+    },
+    {
+      "id": "bg-l7-07",
+      "type": "phrase",
+      "arabic": "أمس رحت السوق",
+      "bangla": "কাল বাজারে গিয়েছিলাম",
+      "english": "Yesterday I went to the market",
+      "bn_transliteration": "আমস রুহত আস-সূগ",
+      "en_transliteration": "ams ruḥt as-sūg",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'আমস আনা রূহ সূগ'। অতীতে ক্রিয়া বদলায়: রুহত।",
+      "note_en": "Broken Arabic: \"ams ana rūḥ sūg\". In the past the verb changes: ruḥt."
+    },
+    {
+      "id": "bg-l7-08",
+      "type": "phrase",
+      "arabic": "بكرة بروح",
+      "bangla": "কাল যাব",
+      "english": "Tomorrow I'll go",
+      "bn_transliteration": "বুকরা বারূহ",
+      "en_transliteration": "bukra barūḥ",
+      "category_ids": [
+        "pidgin"
+      ],
+      "note_bn": "ভাঙা আরবি: 'বুকরা আনা রূহ'। ভবিষ্যতে সামনে বা-: বারূহ।",
+      "note_en": "Broken Arabic: \"bukra ana rūḥ\". For the future, add b-: barūḥ."
     }
   ],
   "course": {
@@ -452,6 +774,59 @@
           "bg-l4-05"
         ],
         "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "pidgin-5",
+        "title_bn": "পাঠ ৫: কাজের জায়গায়",
+        "title_en": "Lesson 5: At work",
+        "category_id": "pidgin",
+        "item_ids": [
+          "bg-l5-01",
+          "bg-l5-02",
+          "bg-l5-03",
+          "bg-l5-04",
+          "bg-l5-05",
+          "bg-l5-06",
+          "bg-l5-07",
+          "bg-l5-08"
+        ],
+        "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "pidgin-6",
+        "title_bn": "পাঠ ৬: দোকানে ও রাস্তায়",
+        "title_en": "Lesson 6: In the shop and on the street",
+        "category_id": "pidgin",
+        "item_ids": [
+          "bg-l6-01",
+          "bg-l6-02",
+          "bg-l6-03",
+          "bg-l6-04",
+          "bg-l6-05",
+          "bg-l6-06",
+          "bg-l6-07"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "pidgin-7",
+        "title_bn": "পাঠ ৭: আমি, তুমি, সে — ঠিকভাবে",
+        "title_en": "Lesson 7: Getting I, you and he right",
+        "category_id": "pidgin",
+        "item_ids": [
+          "bg-l7-01",
+          "bg-l7-02",
+          "bg-l7-03",
+          "bg-l7-04",
+          "bg-l7-05",
+          "bg-l7-06",
+          "bg-l7-07",
+          "bg-l7-08"
+        ],
+        "order": 70,
         "is_free": true
       }
     ]

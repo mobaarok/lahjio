@@ -6,14 +6,16 @@ import {
   nextEntry,
   nextProfile,
   saveAnswer,
+  saveConversationResult,
   saveDailyGoal,
   saveLessonResult,
+  XP_CONVERSATION,
   XP_CORRECT,
   XP_LESSON,
   XP_WRONG,
 } from "../lib/progress";
 
-const emptyProgress = { progress: {}, lessonProgress: {}, profile: null };
+const emptyProgress = { progress: {}, lessonProgress: {}, conversationProgress: {}, profile: null };
 
 // Loads the logged-in user's progress once and shares it with every page.
 // Changes show on screen right away and are saved to Firestore in the background.
@@ -87,6 +89,30 @@ export function ProgressProvider({ children }) {
     }
   }
 
+  // A finished role-play: score is a percentage, answers the replies given
+  // (they count toward the daily goal, like quiz answers)
+  async function completeConversation(conversationId, score, answers, correct) {
+    if (!ready) return;
+    const bestScore = Math.max(data.conversationProgress[conversationId]?.best_score ?? 0, score);
+    const xpGained = XP_CONVERSATION + correct * XP_CORRECT;
+    const newProfile = nextProfile(data.profile, { answers, xp: xpGained }, Date.now());
+
+    setData((prev) => ({
+      ...prev,
+      conversationProgress: {
+        ...prev.conversationProgress,
+        [conversationId]: { status: "done", best_score: bestScore },
+      },
+      profile: { ...prev.profile, ...newProfile },
+    }));
+
+    try {
+      await saveConversationResult(user.uid, conversationId, bestScore, data.profile, newProfile, xpGained);
+    } catch {
+      setError("error.conversationSave");
+    }
+  }
+
   async function setDailyGoal(goal) {
     if (!ready) return;
     setData((prev) => ({ ...prev, profile: { ...prev.profile, daily_goal: goal } }));
@@ -104,6 +130,7 @@ export function ProgressProvider({ children }) {
     ...current,
     recordAnswer,
     completeLesson,
+    completeConversation,
     setDailyGoal,
   };
 

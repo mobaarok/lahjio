@@ -6,6 +6,7 @@ let currentAudio = null; // the audio file playing now, if any
 export async function playWord(word) {
   if (currentAudio) currentAudio.pause(); // stop the previous word
   currentAudio = null;
+  stopWaiting?.(); // and end a "Play all" in Conversations
 
   // 1. Own audio file: used when the item has an "audio" path or link
   if (word.audio) {
@@ -28,7 +29,8 @@ export async function playWord(word) {
   return speakArabic(word.arabic);
 }
 
-export function speakArabic(text) {
+// onEnd (optional) runs when the phone's voice has finished, or failed
+export function speakArabic(text, onEnd) {
   if (!("speechSynthesis" in window)) return false;
 
   const voices = window.speechSynthesis.getVoices();
@@ -43,8 +45,62 @@ export function speakArabic(text) {
   utterance.lang = "ar-SA";
   utterance.rate = 0.8; // a little slower for learners
   if (arabicVoice) utterance.voice = arabicVoice;
+  if (onEnd) {
+    utterance.onend = onEnd;
+    utterance.onerror = onEnd;
+  }
 
   window.speechSynthesis.cancel(); // stop the previous word
   window.speechSynthesis.speak(utterance);
   return true;
+}
+
+// ----- Playing lines one after another (Conversations) -----
+
+let stopWaiting = null; // ends the playToEnd() promise that is waiting now
+
+// Stops whatever is playing, including a playToEnd() that is waiting
+export function stopPlaying() {
+  if (currentAudio) currentAudio.pause();
+  currentAudio = null;
+  window.speechSynthesis?.cancel();
+  stopWaiting?.();
+}
+
+// Plays a line or word and returns a promise that ends when the sound has
+// finished (or failed, or was stopped), so the next line can follow.
+export function playToEnd(word) {
+  stopPlaying();
+  return new Promise((resolve) => {
+    let done = false;
+    let timer = null;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      clearTimeout(timer);
+      if (stopWaiting === finish) stopWaiting = null;
+      resolve();
+    };
+    stopWaiting = finish;
+    // Some phones never say the phone's voice has ended, so don't wait forever
+    timer = setTimeout(finish, 15000);
+
+    const speak = () => {
+      if (!done && !speakArabic(word.arabic, finish)) finish();
+    };
+
+    if (word.audio) {
+      const audio = new Audio(word.audio);
+      currentAudio = audio;
+      audio.onended = finish;
+      audio.play().catch(() => {
+        // Missing or broken file: use the phone's voice, unless it was stopped
+        if (currentAudio !== audio) return;
+        currentAudio = null;
+        speak();
+      });
+    } else {
+      speak();
+    }
+  });
 }

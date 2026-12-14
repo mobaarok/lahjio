@@ -444,6 +444,432 @@
       "category_ids": [
         "feelings"
       ]
+    },
+    {
+      "id": "fe-l6-01",
+      "type": "phrase",
+      "arabic": "عاجبني",
+      "bangla": "আমার ভালো লেগেছে",
+      "english": "I like it",
+      "bn_transliteration": "আজিবনি",
+      "en_transliteration": "ʿājibni",
+      "category_ids": [
+        "feelings"
+      ],
+      "note_bn": "জিনিস ভালো লাগলে 'আজিবনি'; মানুষ বা কাজ ভালোবাসলে 'আহিব্ব'।",
+      "note_en": "For a thing you like: ʿājibni. To love a person or an activity: aḥibb."
+    },
+    {
+      "id": "fe-l6-02",
+      "type": "phrase",
+      "arabic": "ما عجبني",
+      "bangla": "আমার ভালো লাগেনি",
+      "english": "I didn't like it",
+      "bn_transliteration": "মা আজাবনি",
+      "en_transliteration": "mā ʿajabni",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l6-03",
+      "type": "phrase",
+      "arabic": "يعجبك؟",
+      "bangla": "তোমার ভালো লাগে?",
+      "english": "Do you like it?",
+      "bn_transliteration": "ইয়া'জিবাক?",
+      "en_transliteration": "yiʿjibak?",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l6-04",
+      "type": "phrase",
+      "arabic": "أحب الرز",
+      "bangla": "আমি ভাত পছন্দ করি",
+      "english": "I love rice",
+      "bn_transliteration": "আহিব্ব আর-রুয",
+      "en_transliteration": "aḥibb ar-ruzz",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l6-05",
+      "type": "phrase",
+      "arabic": "ما أحب الحار",
+      "bangla": "ঝাল পছন্দ করি না",
+      "english": "I don't like spicy food",
+      "bn_transliteration": "মা আহিব্ব আল-হার্র",
+      "en_transliteration": "mā aḥibb al-ḥārr",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l6-06",
+      "type": "word",
+      "arabic": "أكره",
+      "bangla": "আমি একদম পছন্দ করি না",
+      "english": "I hate",
+      "bn_transliteration": "আকরাহ",
+      "en_transliteration": "akrah",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l6-07",
+      "type": "phrase",
+      "arabic": "أكره الزحمة",
+      "bangla": "ভিড় একদম ভালো লাগে না",
+      "english": "I hate crowds",
+      "bn_transliteration": "আকরাহ আয-যাহমা",
+      "en_transliteration": "akrah az-zaḥma",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l6-08",
+      "type": "phrase",
+      "arabic": "حلو مرة",
+      "bangla": "খুব সুন্দর",
+      "english": "Really nice",
+      "bn_transliteration": "হিলু মাররা",
+      "en_transliteration": "ḥilu marra",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l6-09",
+      "type": "word",
+      "arabic": "عادي",
+      "bangla": "মোটামুটি, চলে",
+      "english": "It's OK, nothing special",
+      "bn_transliteration": "আদি",
+      "en_transliteration": "ʿādi",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l7-01",
+      "type": "word",
+      "arabic": "مضغوط",
+      "bangla": "চাপে আছি",
+      "english": "Stressed, under pressure",
+      "bn_transliteration": "মাদগূত",
+      "en_transliteration": "maḍghūṭ",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l7-02",
+      "type": "word",
+      "arabic": "متوتر",
+      "bangla": "নার্ভাস",
+      "english": "Nervous, tense",
+      "bn_transliteration": "মিতওয়াততির",
+      "en_transliteration": "mitwattir",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l7-03",
+      "type": "word",
+      "arabic": "مرتاح",
+      "bangla": "আরামে আছি, নিশ্চিন্ত",
+      "english": "Relaxed, at ease",
+      "bn_transliteration": "মিরতাহ",
+      "en_transliteration": "mirtāḥ",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l7-04",
+      "type": "phrase",
+      "arabic": "الشغل كثير علي",
+      "bangla": "আমার ওপর কাজের চাপ বেশি",
+      "english": "I have too much work",
+      "bn_transliteration": "আশ-শুগুল কাসীর আলাইয়া",
+      "en_transliteration": "ash-shughul kathīr ʿalayy",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l7-05",
+      "type": "phrase",
+      "arabic": "أحتاج أرتاح",
+      "bangla": "একটু বিশ্রাম দরকার",
+      "english": "I need to rest",
+      "bn_transliteration": "আহতাজ আরতাহ",
+      "en_transliteration": "aḥtāj artāḥ",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l7-06",
+      "type": "phrase",
+      "arabic": "ما لي خلق",
+      "bangla": "মন নেই, ইচ্ছে করছে না",
+      "english": "I'm not in the mood",
+      "bn_transliteration": "মা লি খুলুগ",
+      "en_transliteration": "mā li khulug",
+      "category_ids": [
+        "feelings"
+      ],
+      "note_bn": "'খুলুগ' = মেজাজ, ধৈর্য।",
+      "note_en": "khulug = mood, patience."
+    },
+    {
+      "id": "fe-l7-07",
+      "type": "phrase",
+      "arabic": "ضايق صدري",
+      "bangla": "মনটা ভার লাগছে",
+      "english": "I feel low (my chest feels tight)",
+      "bn_transliteration": "দাইগ সাদরি",
+      "en_transliteration": "ḍāyig ṣadri",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l7-08",
+      "type": "phrase",
+      "arabic": "ما أقدر أنام",
+      "bangla": "ঘুমাতে পারছি না",
+      "english": "I can't sleep",
+      "bn_transliteration": "মা আগদার আনাম",
+      "en_transliteration": "mā agdar anām",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l7-09",
+      "type": "phrase",
+      "arabic": "أبغى أغير جو",
+      "bangla": "একটু পরিবেশ বদলাতে চাই",
+      "english": "I need a change of scene",
+      "bn_transliteration": "আবগা আগাইয়ির জাও",
+      "en_transliteration": "abgha aghayyir jaww",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l8-01",
+      "type": "phrase",
+      "arabic": "زعلت مني؟",
+      "bangla": "আমার ওপর রাগ করেছ?",
+      "english": "Are you upset with me?",
+      "bn_transliteration": "যিইলত মিন্নি?",
+      "en_transliteration": "ziʿilt minni?",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l8-02",
+      "type": "phrase",
+      "arabic": "لا تزعل",
+      "bangla": "রাগ করবেন না",
+      "english": "Please don't be upset",
+      "bn_transliteration": "লা তিযাল",
+      "en_transliteration": "lā tizʿal",
+      "category_ids": [
+        "feelings"
+      ],
+      "note_bn": "রাগী কাস্টমারকে শান্ত করতে। সাথে 'হাক্কাক আলেইনা' (আপনি ঠিক বলছেন)।",
+      "note_en": "To calm an angry customer. Add ḥaggak ʿalēna (you're right)."
+    },
+    {
+      "id": "fe-l8-03",
+      "type": "phrase",
+      "arabic": "الغلط مني",
+      "bangla": "ভুলটা আমার",
+      "english": "It was my fault",
+      "bn_transliteration": "আল-গালাত মিন্নি",
+      "en_transliteration": "al-ghalaṭ minni",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l8-04",
+      "type": "phrase",
+      "arabic": "سامحني",
+      "bangla": "মাফ করবেন",
+      "english": "Forgive me",
+      "bn_transliteration": "সামিহনি",
+      "en_transliteration": "sāmiḥni",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l8-05",
+      "type": "phrase",
+      "arabic": "ولا يهمك",
+      "bangla": "চিন্তা করবেন না",
+      "english": "Don't worry about it",
+      "bn_transliteration": "ওয়ালা ইহিম্মাক",
+      "en_transliteration": "wala yhimmak",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l8-06",
+      "type": "phrase",
+      "arabic": "صار خير",
+      "bangla": "সব ঠিক আছে, চিন্তা নেই",
+      "english": "It's all fine",
+      "bn_transliteration": "সার খেইর",
+      "en_transliteration": "ṣār khēr",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l8-07",
+      "type": "phrase",
+      "arabic": "خلاص، نسينا",
+      "bangla": "ঠিক আছে, ভুলে গেছি",
+      "english": "It's fine, it's forgotten",
+      "bn_transliteration": "খালাস, নিসীনা",
+      "en_transliteration": "khalāṣ, nisīna",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l8-08",
+      "type": "phrase",
+      "arabic": "ما نبغى زعل بيننا",
+      "bangla": "আমাদের মধ্যে রাগ রাখতে চাই না",
+      "english": "Let's not fall out",
+      "bn_transliteration": "মা নিবগা যা'আল বেইনানা",
+      "en_transliteration": "mā nibgha zaʿal bēnana",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-01",
+      "type": "word",
+      "arabic": "مستغرب",
+      "bangla": "অবাক",
+      "english": "Surprised",
+      "bn_transliteration": "মিসতাগরিব",
+      "en_transliteration": "mistaghrib",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-02",
+      "type": "word",
+      "arabic": "مستحي",
+      "bangla": "লজ্জা পাচ্ছি",
+      "english": "Shy",
+      "bn_transliteration": "মিসতিহি",
+      "en_transliteration": "mistiḥi",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-03",
+      "type": "word",
+      "arabic": "محرج",
+      "bangla": "বিব্রত",
+      "english": "Embarrassed",
+      "bn_transliteration": "মুহরাজ",
+      "en_transliteration": "muḥraj",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-04",
+      "type": "word",
+      "arabic": "متفاجئ",
+      "bangla": "চমকে গেছি",
+      "english": "Shocked, caught off guard",
+      "bn_transliteration": "মিতফাজি",
+      "en_transliteration": "mitfāji",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-05",
+      "type": "phrase",
+      "arabic": "ما صدقت",
+      "bangla": "বিশ্বাস করতে পারিনি",
+      "english": "I couldn't believe it",
+      "bn_transliteration": "মা সাদ্দাগত",
+      "en_transliteration": "mā ṣaddagt",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-06",
+      "type": "phrase",
+      "arabic": "لا تستحي",
+      "bangla": "লজ্জা পেয়ো না",
+      "english": "Don't be shy",
+      "bn_transliteration": "লা তিসতিহি",
+      "en_transliteration": "lā tistiḥi",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-07",
+      "type": "phrase",
+      "arabic": "فشلتني",
+      "bangla": "আমাকে লজ্জায় ফেলেছ",
+      "english": "You embarrassed me",
+      "bn_transliteration": "ফাশশালতানি",
+      "en_transliteration": "fashshaltani",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-08",
+      "type": "phrase",
+      "arabic": "خوفتني",
+      "bangla": "আমাকে ভয় পাইয়ে দিয়েছ",
+      "english": "You scared me",
+      "bn_transliteration": "খাওয়াফতানি",
+      "en_transliteration": "khawwaftani",
+      "category_ids": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "fe-l9-09",
+      "type": "phrase",
+      "arabic": "يا الله!",
+      "bangla": "হায় আল্লাহ!",
+      "english": "Oh my God!",
+      "bn_transliteration": "ইয়া আল্লাহ!",
+      "en_transliteration": "yā allāh!",
+      "category_ids": [
+        "feelings"
+      ]
     }
   ],
   "course": {
@@ -544,6 +970,81 @@
           "fe-l5-05"
         ],
         "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "feelings-6",
+        "title_bn": "পাঠ ৬: পছন্দ ও অপছন্দ",
+        "title_en": "Lesson 6: Likes and dislikes",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l6-01",
+          "fe-l6-02",
+          "fe-l6-03",
+          "fe-l6-04",
+          "fe-l6-05",
+          "fe-l6-06",
+          "fe-l6-07",
+          "fe-l6-08",
+          "fe-l6-09"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "feelings-7",
+        "title_bn": "পাঠ ৭: চাপ ও ক্লান্তি",
+        "title_en": "Lesson 7: Stress and tiredness",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l7-01",
+          "fe-l7-02",
+          "fe-l7-03",
+          "fe-l7-04",
+          "fe-l7-05",
+          "fe-l7-06",
+          "fe-l7-07",
+          "fe-l7-08",
+          "fe-l7-09"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "feelings-8",
+        "title_bn": "পাঠ ৮: দুঃখিত বলা ও মিটমাট",
+        "title_en": "Lesson 8: Saying sorry and making up",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l8-01",
+          "fe-l8-02",
+          "fe-l8-03",
+          "fe-l8-04",
+          "fe-l8-05",
+          "fe-l8-06",
+          "fe-l8-07",
+          "fe-l8-08"
+        ],
+        "order": 80,
+        "is_free": true
+      },
+      {
+        "id": "feelings-9",
+        "title_bn": "পাঠ ৯: অবাক, লজ্জা, চমক",
+        "title_en": "Lesson 9: Surprised, shy and embarrassed",
+        "category_id": "feelings",
+        "item_ids": [
+          "fe-l9-01",
+          "fe-l9-02",
+          "fe-l9-03",
+          "fe-l9-04",
+          "fe-l9-05",
+          "fe-l9-06",
+          "fe-l9-07",
+          "fe-l9-08",
+          "fe-l9-09"
+        ],
+        "order": 90,
         "is_free": true
       }
     ]

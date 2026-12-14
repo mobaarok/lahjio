@@ -1,0 +1,126 @@
+[
+  {
+    "id": "test-baqala",
+    "title_bn": "বাকালায় পানি কেনা",
+    "title_en": "Buying water at the baqala",
+    "scene_bn": "আপনি পাড়ার ছোট দোকানে (বাকালা) পানি কিনতে গেছেন।",
+    "scene_en": "You go to the small corner shop (baqala) to buy water.",
+    "level": "beginner",
+    "order": 1,
+    "status": "published",
+    "languages": ["bn", "en"],
+    "is_free": true,
+    "recommended_course_ids": ["survival-7-days", "daily-life-arabic"],
+    "learner_speaker": "b",
+    "speakers": [
+      { "id": "a", "name_bn": "দোকানদার", "name_en": "Shopkeeper", "role_bn": "বাকালার দোকানদার", "role_en": "Baqala shopkeeper", "voice": "male" },
+      { "id": "b", "name_bn": "ক্রেতা", "name_en": "Customer", "role_bn": "ক্রেতা", "role_en": "Customer", "voice": "male" }
+    ],
+    "lines": [
+      {
+        "id": "l1", "speaker": "a",
+        "arabic": "مرحبا", "bn_transliteration": "মারহাবা", "en_transliteration": "marhaba",
+        "bangla": "হ্যালো, স্বাগতম", "english": "Hello, welcome",
+        "item_ids": ["3"]
+      },
+      {
+        "id": "l2", "speaker": "b",
+        "arabic": "السلام عليكم", "bn_transliteration": "আসসালামু আলাইকুম", "en_transliteration": "as-salamu alaykum",
+        "bangla": "আপনার ওপর শান্তি বর্ষিত হোক", "english": "Peace be upon you",
+        "item_ids": ["1"],
+        "wrong_bn": ["মা'আ সালামা", "শুকরান"], "wrong_en": ["ma'a as-salama", "shukran"]
+      },
+      {
+        "id": "l3", "speaker": "a",
+        "arabic": "وعليكم السلام، إيش تبغى؟", "bn_transliteration": "ওয়া আলাইকুমুস সালাম, ঈশ তাবগা?", "en_transliteration": "wa alaykum as-salam, eesh tabgha?",
+        "bangla": "ওয়া আলাইকুমুস সালাম, কী চান?", "english": "And peace be upon you, what do you want?",
+        "item_ids": ["2", "37"],
+        "note_bn": "তাবগা মানে \"আপনি চান\"। নিজের জন্য বললে আবগা (আমি চাই)।",
+        "note_en": "Tabgha means \"you want\". For yourself, say abgha (I want)."
+      },
+      {
+        "id": "l4", "speaker": "b",
+        "arabic": "أبغى موية", "bn_transliteration": "আবগা মোয়া", "en_transliteration": "abgha moya",
+        "bangla": "আমি পানি চাই", "english": "I want water",
+        "item_ids": ["29", "20"],
+        "wrong_bn": ["ওয়েন?", "মাসা আল-খাইর"], "wrong_en": ["wayn?", "masa al-khayr"]
+      },
+      {
+        "id": "l5", "speaker": "a",
+        "arabic": "تفضل", "bn_transliteration": "তফাদ্দাল", "en_transliteration": "tfaddal",
+        "bangla": "এই নিন", "english": "Here you are",
+        "item_ids": []
+      },
+      {
+        "id": "l6", "speaker": "b",
+        "arabic": "كم السعر؟", "bn_transliteration": "কাম আস-সি'র?", "en_transliteration": "kam as-si'r?",
+        "bangla": "দাম কত?", "english": "How much is it?",
+        "item_ids": ["30"],
+        "wrong_bn": ["সাবাহ আল-খাইর", "লা"], "wrong_en": ["sabah al-khayr", "la"]
+      },
+      {
+        "id": "l7", "speaker": "a",
+        "arabic": "ريالين", "bn_transliteration": "রিয়ালাইন", "en_transliteration": "riyalayn",
+        "bangla": "দুই রিয়াল", "english": "Two riyals",
+        "item_ids": [],
+        "note_bn": "\"দুই\" বোঝাতে আরবিতে শব্দের শেষে -াইন যোগ হয়: রিয়াল → রিয়ালাইন।",
+        "note_en": "Arabic adds -ayn to a word to mean \"two\": riyal → riyalayn."
+      },
+      {
+        "id": "l8", "speaker": "b",
+        "arabic": "شكراً، مع السلامة", "bn_transliteration": "শুকরান, মা'আ সালামা", "en_transliteration": "shukran, ma'a as-salama",
+        "bangla": "ধন্যবাদ, বিদায়", "english": "Thank you, goodbye",
+        "item_ids": ["7", "9"],
+        "wrong_bn": ["গালি", "বুকরা"], "wrong_en": ["ghali", "bukra"]
+      }
+    ]
+  },
+  {
+    "id": "test-coworker",
+    "title_bn": "সকালে সহকর্মীর সাথে",
+    "title_en": "Morning with a coworker",
+    "scene_bn": "সকালে কাজে পৌঁছে একজন সৌদি সহকর্মীর সাথে দেখা।",
+    "scene_en": "You arrive at work in the morning and meet a Saudi coworker.",
+    "level": "beginner",
+    "order": 2,
+    "status": "published",
+    "languages": ["bn", "en"],
+    "is_free": true,
+    "recommended_course_ids": ["survival-7-days", "work-arabic"],
+    "learner_speaker": "b",
+    "speakers": [
+      { "id": "a", "name_bn": "ফাহাদ", "name_en": "Fahad", "role_bn": "সহকর্মী", "role_en": "Coworker", "voice": "male" },
+      { "id": "b", "name_bn": "কর্মী", "name_en": "Worker", "role_bn": "কর্মী", "role_en": "Worker", "voice": "male" }
+    ],
+    "lines": [
+      {
+        "id": "l1", "speaker": "a",
+        "arabic": "صباح الخير", "bn_transliteration": "সাবাহ আল-খাইর", "en_transliteration": "sabah al-khayr",
+        "bangla": "সুপ্রভাত", "english": "Good morning",
+        "item_ids": ["4"]
+      },
+      {
+        "id": "l2", "speaker": "b",
+        "arabic": "صباح النور", "bn_transliteration": "সাবাহ আন-নূর", "en_transliteration": "sabah an-noor",
+        "bangla": "সুপ্রভাত (উত্তরে)", "english": "Good morning (the reply)",
+        "item_ids": [],
+        "note_bn": "সাবাহ আল-খাইর-এর উত্তরে সাধারণত সাবাহ আন-নূর বলা হয় (\"আলোময় সকাল\")।",
+        "note_en": "The usual reply to sabah al-khayr is sabah an-noor (\"a morning of light\").",
+        "wrong_bn": ["মাসা আল-খাইর", "আফওয়ান"], "wrong_en": ["masa al-khayr", "afwan"]
+      },
+      {
+        "id": "l3", "speaker": "a",
+        "arabic": "كيف حالك؟", "bn_transliteration": "কাইফা হালাক?", "en_transliteration": "kayf halak?",
+        "bangla": "আপনি কেমন আছেন?", "english": "How are you?",
+        "item_ids": ["6"]
+      },
+      {
+        "id": "l4", "speaker": "b",
+        "arabic": "زين، الحمد لله", "bn_transliteration": "যেইন, আলহামদুলিল্লাহ", "en_transliteration": "zayn, al-hamdu lillah",
+        "bangla": "ভালো, আলহামদুলিল্লাহ", "english": "Good, thank God",
+        "item_ids": ["38"],
+        "wrong_bn": ["লা", "কাম আস-সি'র?"], "wrong_en": ["la", "kam as-si'r?"]
+      }
+    ]
+  }
+]

@@ -11,11 +11,12 @@ import { learnUrl } from "../lib/staticPages";
 import { buttonClass } from "../lib/styles";
 
 // Desktop links (message keys). Phones use <BottomNav> instead.
+// The quiz opens from the Practice page and the dashboard.
 const links = [
   { to: "/courses", key: "nav.courses" },
+  { to: "/conversations", key: "nav.conversations" },
   { to: "/words", key: "nav.words" },
   { to: "/practice", key: "nav.practice" },
-  { to: "/quiz", key: "nav.quiz" },
   { to: "/progress", key: "nav.progress" },
 ];
 

@@ -2,11 +2,12 @@ import { NavLink } from "react-router-dom";
 import Icon from "./Icon";
 import { useLocale } from "../hooks/useLocale";
 
-// App-style tab bar, only shown on phones and tablets
+// App-style tab bar, only shown on phones and tablets.
+// The Words library opens from the Practice page and the dashboard.
 const tabs = [
   { to: "/", key: "nav.home", icon: "home", end: true },
   { to: "/courses", key: "nav.courses", icon: "book" },
-  { to: "/words", key: "nav.words", icon: "list" },
+  { to: "/conversations", key: "nav.conversations", icon: "chat" },
   { to: "/practice", key: "nav.practice", icon: "cards" },
   { to: "/account", key: "nav.profile", icon: "user" },
 ];

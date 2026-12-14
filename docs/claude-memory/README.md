@@ -8,6 +8,8 @@ same frontmatter), and add a line to this list.
 - [edit-files-directly.md](edit-files-directly.md): change project files directly, one step at a time
 - [readable-code.md](readable-code.md): beginner-friendly React with comments in every file
 - [audio-sessions-save-tokens.md](audio-sessions-save-tokens.md): audio sessions read only `AUDIO.md`
+- [live-admin-steps.md](live-admin-steps.md): owner signs in; Claude imports, publishes and deploys rules on their OK
+- [no-python-use-node.md](no-python-use-node.md): no Python on the owner's computer; write generators in Node
 
 **Content rules**
 - [white-dialect-content-rule.md](white-dialect-content-rule.md): one Saudi white-dialect word per meaning
@@ -15,7 +17,9 @@ same frontmatter), and add a line to this list.
 - [blog-no-audio.md](blog-no-audio.md): new blog articles use plain Arabic tables, no audio
 
 **Current work**
-- [audio-backlog.md](audio-backlog.md): 1,173 items still need audio (2026-12-10); recipe in `AUDIO.md`
+- [conversations-section.md](conversations-section.md): Conversations live with 10 published (2026-12-13); menu choice, import rules
+- [conversation-audio.md](conversation-audio.md): one take per line, Sultan and Abdulrahman voices
+- [audio-backlog.md](audio-backlog.md): all published courses have audio; seven draft job packs left; recipe in `AUDIO.md`
 - [bold-redesign-version2.md](bold-redesign-version2.md): the live design and the owner's rules for the look
 
 **Plans and history** (`CLAUDE.md` is the up-to-date source)

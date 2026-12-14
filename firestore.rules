@@ -60,6 +60,12 @@ service cloud.firestore {
       }
     }
 
+    // Real conversations (lib/conversations.js): the same published/admin rule
+    match /conversations/{conversationId} {
+      allow read: if resource.data.status == "published" || isAdmin();
+      allow write: if isAdmin();
+    }
+
     // Content version number for the device cache
     match /meta/{docId} {
       allow read: if true;
@@ -87,6 +93,10 @@ service cloud.firestore {
       match /lesson_progress/{lessonId} {
         allow read, write: if isOwner(userId);
       }
+
+      match /conversation_progress/{conversationId} {
+        allow read, write: if isOwner(userId);
+      }
     }
 
     // Admin > Analytics reads every learner's progress at once
@@ -95,6 +105,9 @@ service cloud.firestore {
       allow read: if isAdmin();
     }
     match /{path=**}/lesson_progress/{lessonId} {
+      allow read: if isAdmin();
+    }
+    match /{path=**}/conversation_progress/{conversationId} {
       allow read: if isAdmin();
     }
 

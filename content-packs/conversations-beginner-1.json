@@ -1,0 +1,3093 @@
+{
+  "type": "conversations",
+  "name": "Beginner conversations 1",
+  "items": [
+    {
+      "id": "s7-d1-01",
+      "type": "phrase",
+      "arabic": "السلام عليكم",
+      "bangla": "আপনার ওপর শান্তি বর্ষিত হোক (সালাম)",
+      "english": "Peace be upon you (hello)",
+      "bn_transliteration": "আসসালামু আলাইকুম",
+      "en_transliteration": "as-salāmu ʿalaykum",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "সৌদিতে সবচেয়ে বেশি ব্যবহৃত সালাম। দোকান, অফিস বা কারো কাছে গেলে আগে এটা বলুন।",
+      "note_en": "The most common greeting in Saudi. Say it first when you walk into a shop or office or up to someone."
+    },
+    {
+      "id": "s7-d1-02",
+      "type": "phrase",
+      "arabic": "وعليكم السلام",
+      "bangla": "আপনার ওপরও শান্তি বর্ষিত হোক",
+      "english": "And peace be upon you (reply)",
+      "bn_transliteration": "ওয়া আলাইকুমুস সালাম",
+      "en_transliteration": "wa ʿalaykum as-salām",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "সালামের উত্তর। কেউ সালাম দিলে এটা বলতেই হবে।",
+      "note_en": "The reply to salām. Always answer a salām with this."
+    },
+    {
+      "id": "s7-d1-10",
+      "type": "phrase",
+      "arabic": "كيف حالك؟",
+      "bangla": "আপনি কেমন আছেন?",
+      "english": "How are you?",
+      "bn_transliteration": "কেইফ হালাক?",
+      "en_transliteration": "kēf ḥālak?",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "পুরুষকে 'হালাক', নারীকে 'হালিক'। সৌদিরা 'কাইফা' না বলে 'কেইফ' বলে।",
+      "note_en": "To a man: ḥālak, to a woman: ḥālik. Saudis say kēf, not the textbook kayfa."
+    },
+    {
+      "id": "s7-d1-12",
+      "type": "phrase",
+      "arabic": "الحمد لله، بخير",
+      "bangla": "আলহামদুলিল্লাহ, ভালো আছি",
+      "english": "Fine, thank God",
+      "bn_transliteration": "আলহামদুলিল্লাহ, বিখেইর",
+      "en_transliteration": "al-ḥamdu lillāh, bikhēr",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "কেমন আছেন জিজ্ঞেস করলে সৌদিরা প্রথমে 'আলহামদুলিল্লাহ' বলে, অবস্থা যেমনই হোক।",
+      "note_en": "Saudis answer 'how are you' with al-ḥamdu lillāh first, whatever their day is like."
+    },
+    {
+      "id": "s7-d1-13",
+      "type": "phrase",
+      "arabic": "وانت؟",
+      "bangla": "আর আপনি?",
+      "english": "And you?",
+      "bn_transliteration": "ওয়া ইনতা?",
+      "en_transliteration": "w-inta?",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "নারীকে বলুন 'ওয়া ইনতি?'",
+      "note_en": "To a woman: w-inti?"
+    },
+    {
+      "id": "s7-d1-15",
+      "type": "phrase",
+      "arabic": "وش اسمك؟",
+      "bangla": "আপনার নাম কী?",
+      "english": "What's your name?",
+      "bn_transliteration": "ওশ ইসমাক?",
+      "en_transliteration": "wesh ismak?",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "জেদ্দায়: 'এশ ইসমাক?' নারীকে: 'ইসমিক'।",
+      "note_en": "In Jeddah: ēsh ismak? To a woman: ismik."
+    },
+    {
+      "id": "s7-d1-16",
+      "type": "phrase",
+      "arabic": "اسمي رحيم",
+      "bangla": "আমার নাম রহিম",
+      "english": "My name is Rahim",
+      "bn_transliteration": "ইসমি রহিম",
+      "en_transliteration": "ismī Rahim",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "'রহিম'-এর জায়গায় নিজের নাম বলুন।",
+      "note_en": "Put your own name in place of Rahim."
+    },
+    {
+      "id": "s7-d3-16",
+      "type": "phrase",
+      "arabic": "أنا من بنغلاديش",
+      "bangla": "আমি বাংলাদেশ থেকে",
+      "english": "I'm from Bangladesh",
+      "bn_transliteration": "আনা মিন বাংলাদেশ",
+      "en_transliteration": "ana min banglādēsh",
+      "category_ids": [
+        "understand"
+      ],
+      "note_bn": "সৌদিরা প্রায়ই জিজ্ঞেস করে 'ইনতা মিন ওয়েন?' — আপনি কোথা থেকে?",
+      "note_en": "Saudis often ask inta min wēn? — where are you from?"
+    },
+    {
+      "id": "s7-d1-17",
+      "type": "word",
+      "arabic": "تشرفنا",
+      "bangla": "পরিচিত হয়ে খুশি হলাম",
+      "english": "Nice to meet you",
+      "bn_transliteration": "তাশাররাফনা",
+      "en_transliteration": "tsharrafna",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "প্রথম পরিচয়ের পর বলে। উত্তরে আপনিও 'তাশাররাফনা' বলতে পারেন।",
+      "note_en": "Said after you first meet someone. You can answer with the same word."
+    },
+    {
+      "id": "s7-d1-05",
+      "type": "phrase",
+      "arabic": "أهلاً وسهلاً",
+      "bangla": "স্বাগতম",
+      "english": "Welcome",
+      "bn_transliteration": "আহলান ওয়া সাহলান",
+      "en_transliteration": "ahlan wa sahlan",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "কেউ আপনাকে এটা বললে উত্তরে বলুন 'আহলান বীক'।",
+      "note_en": "If someone says it to you, answer ahlan bīk."
+    },
+    {
+      "id": "s7-d1-14",
+      "type": "phrase",
+      "arabic": "الله يسلمك",
+      "bangla": "আল্লাহ আপনাকে নিরাপদ রাখুন",
+      "english": "God keep you safe (thanks)",
+      "bn_transliteration": "আল্লাহ ইসাল্লিমাক",
+      "en_transliteration": "allāh ysallimak",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "সৌদিরা খুব বলে: কুশল জিজ্ঞেসের উত্তরে, ধন্যবাদের উত্তরে বা বিদায়ের সময়।",
+      "note_en": "Very common: as a reply when someone asks about you, thanks you or says goodbye."
+    },
+    {
+      "id": "s7-d2-14",
+      "type": "phrase",
+      "arabic": "لو سمحت",
+      "bangla": "দয়া করে / শুনছেন?",
+      "english": "Please / Excuse me",
+      "bn_transliteration": "লাও সামাহত",
+      "en_transliteration": "law samaḥt",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "কাউকে ডাকতে বা কিছু চাইতে শুরুতে বলুন। নারীকে: 'লাও সামাহতি'।",
+      "note_en": "Use it to get someone's attention or before you ask for something. To a woman: law samaḥti."
+    },
+    {
+      "id": "s7-d7-03",
+      "type": "phrase",
+      "arabic": "وين الحمام؟",
+      "bangla": "টয়লেট কোথায়?",
+      "english": "Where is the toilet?",
+      "bn_transliteration": "ওয়েন আল-হাম্মাম?",
+      "en_transliteration": "wēn al-ḥammām?",
+      "category_ids": [
+        "directions"
+      ],
+      "note_bn": "'হাম্মাম' মানে টয়লেট বা বাথরুম।",
+      "note_en": "ḥammām means toilet or bathroom."
+    },
+    {
+      "id": "s7-d2-16",
+      "type": "word",
+      "arabic": "آسف",
+      "bangla": "দুঃখিত",
+      "english": "Sorry",
+      "bn_transliteration": "আসিফ",
+      "en_transliteration": "āsif",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "নারী নিজে বললে: 'আসফা'।",
+      "note_en": "A woman says āsfa."
+    },
+    {
+      "id": "s7-d3-01",
+      "type": "phrase",
+      "arabic": "ما فهمت",
+      "bangla": "বুঝিনি",
+      "english": "I didn't understand",
+      "bn_transliteration": "মা ফিহিমত",
+      "en_transliteration": "mā fhimt",
+      "category_ids": [
+        "understand"
+      ],
+      "note_bn": "সবচেয়ে জরুরি কথা! না বুঝে 'ইহ' (হ্যাঁ) বলবেন না, এটা বলুন। এতে কাজে ভুল কম হয়।",
+      "note_en": "The most important phrase. Don't say 'yes' when you didn't understand; say this. It saves mistakes at work."
+    },
+    {
+      "id": "s7-d3-04",
+      "type": "phrase",
+      "arabic": "ممكن تعيد؟",
+      "bangla": "আবার বলবেন?",
+      "english": "Can you say it again?",
+      "bn_transliteration": "মুমকিন তিঈদ?",
+      "en_transliteration": "mumkin tʿīd?",
+      "category_ids": [
+        "understand"
+      ],
+      "note_bn": "'মুমকিন' মানে 'পারবেন কি' — যেকোনো অনুরোধ ভদ্র করে।",
+      "note_en": "mumkin means 'could you', and makes any request polite."
+    },
+    {
+      "id": "s7-d3-08",
+      "type": "phrase",
+      "arabic": "أتكلم عربي شوي",
+      "bangla": "আমি অল্প আরবি বলি",
+      "english": "I speak a little Arabic",
+      "bn_transliteration": "আতাকাল্লাম আরাবি শুওয়াই",
+      "en_transliteration": "atkallam ʿarabi shway",
+      "category_ids": [
+        "understand"
+      ]
+    },
+    {
+      "id": "s7-d3-07",
+      "type": "phrase",
+      "arabic": "تكلم شوي شوي، لو سمحت",
+      "bangla": "একটু আস্তে বলুন, প্লিজ",
+      "english": "Please speak slowly",
+      "bn_transliteration": "তাকাল্লাম শুওয়াই শুওয়াই, লাও সামাহত",
+      "en_transliteration": "takallam shway shway, law samaḥt",
+      "category_ids": [
+        "understand"
+      ],
+      "note_bn": "সৌদিরা খুব দ্রুত কথা বলে। এটা বললে তারা সাধারণত খুশি হয়ে আস্তে বলে।",
+      "note_en": "Saudis speak fast. Most are happy to slow down when you ask."
+    },
+    {
+      "id": "s7-d2-17",
+      "type": "word",
+      "arabic": "معليش",
+      "bangla": "কিছু মনে করবেন না",
+      "english": "Sorry / Never mind",
+      "bn_transliteration": "মালেশ",
+      "en_transliteration": "maʿlēsh",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "ছোট ভুল হলে খুব বলা হয়। আবার 'বাদ দিন, সমস্যা নেই' অর্থেও বলে।",
+      "note_en": "Said for small mistakes. It also means 'never mind, it's fine'."
+    },
+    {
+      "id": "s7-d3-03",
+      "type": "word",
+      "arabic": "فهمت",
+      "bangla": "বুঝেছি",
+      "english": "I understood",
+      "bn_transliteration": "ফিহিমত",
+      "en_transliteration": "fhimt",
+      "category_ids": [
+        "understand"
+      ]
+    },
+    {
+      "id": "s7-d7-13",
+      "type": "word",
+      "arabic": "هناك",
+      "bangla": "ওখানে",
+      "english": "There",
+      "bn_transliteration": "হিনাক",
+      "en_transliteration": "hnāk",
+      "category_ids": [
+        "directions"
+      ]
+    },
+    {
+      "id": "s7-d7-05",
+      "type": "word",
+      "arabic": "يمين",
+      "bangla": "ডানে",
+      "english": "Right",
+      "bn_transliteration": "ইয়ামীন",
+      "en_transliteration": "yamīn",
+      "category_ids": [
+        "directions"
+      ]
+    },
+    {
+      "id": "s7-d2-10",
+      "type": "word",
+      "arabic": "مشكور",
+      "bangla": "ধন্যবাদ (সৌদি ভঙ্গিতে)",
+      "english": "Thanks",
+      "bn_transliteration": "মাশকুর",
+      "en_transliteration": "mashkūr",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "সৌদিরা 'শুকরান'-এর মতোই 'মাশকুর' বলে। নারীকে: 'মাশকুরা'।",
+      "note_en": "Saudis say mashkūr as often as shukran. To a woman: mashkūra."
+    },
+    {
+      "id": "s7-d2-13",
+      "type": "word",
+      "arabic": "العفو",
+      "bangla": "কোনো ব্যাপার না (ধন্যবাদের উত্তরে)",
+      "english": "You're welcome",
+      "bn_transliteration": "আল-আফু",
+      "en_transliteration": "al-ʿafu",
+      "category_ids": [
+        "polite"
+      ]
+    },
+    {
+      "id": "s7-d6-14",
+      "type": "phrase",
+      "arabic": "أبغى هذا",
+      "bangla": "আমি এটা চাই",
+      "english": "I want this",
+      "bn_transliteration": "আবগা হাদা",
+      "en_transliteration": "abgha hādha",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "'আবগা' মানে 'চাই' — সৌদিতে সবচেয়ে বেশি শোনা শব্দগুলোর একটি। জেদ্দায় 'আবা'ও বলে।",
+      "note_en": "abgha means 'I want', one of the most heard words in Saudi. In Jeddah you also hear aba."
+    },
+    {
+      "id": "s7-d6-01",
+      "type": "word",
+      "arabic": "بكم؟",
+      "bangla": "কত দাম?",
+      "english": "How much?",
+      "bn_transliteration": "বিকাম?",
+      "en_transliteration": "bikam?",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "দাম জিজ্ঞেস করার সবচেয়ে ছোট উপায়। জিনিসটা দেখিয়ে বলুন।",
+      "note_en": "The shortest way to ask a price. Point at the thing and say it."
+    },
+    {
+      "id": "s7-d6-06",
+      "type": "phrase",
+      "arabic": "عشرة ريال",
+      "bangla": "দশ রিয়াল",
+      "english": "Ten riyals",
+      "bn_transliteration": "আশারা রিয়াল",
+      "en_transliteration": "ʿashara riyāl",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "বইয়ে বলে 'রিয়ালাত', কিন্তু দোকানে সবাই বলে 'আশারা রিয়াল'।",
+      "note_en": "Books say riyālāt, but in shops everyone says ʿashara riyāl."
+    },
+    {
+      "id": "s7-d6-08",
+      "type": "word",
+      "arabic": "غالي",
+      "bangla": "দামি",
+      "english": "Expensive",
+      "bn_transliteration": "গালি",
+      "en_transliteration": "ghāli",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "'গ' এখানে গলার ভেতর থেকে আসে (غ)।",
+      "note_en": "The gh is a throaty sound, like a French r."
+    },
+    {
+      "id": "s7-d6-12",
+      "type": "phrase",
+      "arabic": "نزّل شوي",
+      "bangla": "একটু কমান",
+      "english": "Bring it down a bit",
+      "bn_transliteration": "নাজ্জিল শুওয়াই",
+      "en_transliteration": "nazzil shway",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "s7-d2-05",
+      "type": "word",
+      "arabic": "طيب",
+      "bangla": "আচ্ছা, ঠিক আছে",
+      "english": "OK",
+      "bn_transliteration": "তাইয়েব",
+      "en_transliteration": "ṭayyib",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "বস বা কাস্টমারকে 'ঠিক আছে' বলার সবচেয়ে কাজের শব্দ।",
+      "note_en": "The most useful 'OK' for your boss or a customer."
+    },
+    {
+      "id": "s7-d4-08",
+      "type": "word",
+      "arabic": "سبعة",
+      "bangla": "সাত (৭)",
+      "english": "Seven (7)",
+      "bn_transliteration": "সাবআ",
+      "en_transliteration": "sabʿa",
+      "category_ids": [
+        "numbers"
+      ],
+      "note_bn": "আরবি অঙ্কে: ٧",
+      "note_en": "Arabic digit: ٧"
+    },
+    {
+      "id": "s7-d6-04",
+      "type": "word",
+      "arabic": "ريال",
+      "bangla": "রিয়াল (সৌদি টাকা)",
+      "english": "Riyal",
+      "bn_transliteration": "রিয়াল",
+      "en_transliteration": "riyāl",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "১ রিয়াল = ১০০ হালালা। দামের লেখায় দেখবেন 'ر.س' বা 'SAR'।",
+      "note_en": "1 riyal = 100 halalas. Price tags show ر.س or SAR."
+    },
+    {
+      "id": "dl-l4-09",
+      "type": "phrase",
+      "arabic": "خلاص اتفقنا",
+      "bangla": "ঠিক আছে, রাজি",
+      "english": "OK, deal",
+      "bn_transliteration": "খালাস ইত্তাফাগনা",
+      "en_transliteration": "khalāṣ ittafagna",
+      "category_ids": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "s7-d6-16",
+      "type": "phrase",
+      "arabic": "كاش ولا شبكة؟",
+      "bangla": "নগদ নাকি কার্ড?",
+      "english": "Cash or card?",
+      "bn_transliteration": "কাশ ওয়াল্লা শাবাকা?",
+      "en_transliteration": "kāsh walla shabaka?",
+      "category_ids": [
+        "money"
+      ],
+      "note_bn": "দোকানদার জিজ্ঞেস করে। 'শাবাকা' মানে কার্ড মেশিন (মাদা কার্ড)।",
+      "note_en": "Cashiers ask this. shabaka means the card machine (a mada card)."
+    },
+    {
+      "id": "s7-d2-15",
+      "type": "word",
+      "arabic": "تفضل",
+      "bangla": "নিন / আসুন / বসুন",
+      "english": "Here you are / Please, go ahead",
+      "bn_transliteration": "তাফাদ্দাল",
+      "en_transliteration": "tfaḍḍal",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "কিছু দেওয়ার সময়, কাউকে ভেতরে আসতে বা বসতে বলতে। নারীকে: 'তাফাদ্দালি'।",
+      "note_en": "When you hand something over, or invite someone in or to sit. To a woman: tfaḍḍali."
+    },
+    {
+      "id": "s7-d7-02",
+      "type": "phrase",
+      "arabic": "وينك؟",
+      "bangla": "আপনি কোথায়?",
+      "english": "Where are you?",
+      "bn_transliteration": "ওয়েনাক?",
+      "en_transliteration": "wēnak?",
+      "category_ids": [
+        "directions"
+      ],
+      "note_bn": "ড্রাইভার, ডেলিভারি বা বস ফোনে প্রায়ই জিজ্ঞেস করে। নারীকে: 'ওয়েনিক?'",
+      "note_en": "Drivers, delivery riders and bosses ask this on the phone. To a woman: wēnik?"
+    },
+    {
+      "id": "gc-l2-03",
+      "type": "phrase",
+      "arabic": "أنا واقف عند الباب",
+      "bangla": "আমি দরজার সামনে দাঁড়িয়ে আছি",
+      "english": "I'm standing at the door",
+      "bn_transliteration": "আনা ওয়াগিফ ইনদ আল-বাব",
+      "en_transliteration": "ana wāgif ʿind al-bāb",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "dl-l1-01",
+      "type": "phrase",
+      "arabic": "وين تبي؟",
+      "bangla": "কোথায় যাবেন?",
+      "english": "Where do you want to go?",
+      "bn_transliteration": "ওয়েন তিবি?",
+      "en_transliteration": "wēn tibi?",
+      "category_ids": [
+        "transport"
+      ],
+      "note_bn": "ড্রাইভারের প্রথম প্রশ্ন। 'তিবি' = 'তাবগা' (চান) — দুটোই সৌদি।",
+      "note_en": "The driver's first question. tibi and tabgha both mean 'you want'."
+    },
+    {
+      "id": "gc-l3-06",
+      "type": "phrase",
+      "arabic": "جنب المسجد",
+      "bangla": "মসজিদের পাশে",
+      "english": "Next to the mosque",
+      "bn_transliteration": "জাম্ব আল-মাসজিদ",
+      "en_transliteration": "janb al-masjid",
+      "category_ids": [
+        "city"
+      ],
+      "note_bn": "ঠিকানা বোঝাতে সৌদিরা মসজিদ বা দোকানের নাম বলে।",
+      "note_en": "Saudis give directions by nearby mosques and shops."
+    },
+    {
+      "id": "s7-d7-12",
+      "type": "word",
+      "arabic": "هنا",
+      "bangla": "এখানে",
+      "english": "Here",
+      "bn_transliteration": "হিনা",
+      "en_transliteration": "hina",
+      "category_ids": [
+        "directions"
+      ]
+    },
+    {
+      "id": "s7-d2-03",
+      "type": "word",
+      "arabic": "لا",
+      "bangla": "না",
+      "english": "No",
+      "bn_transliteration": "লা",
+      "en_transliteration": "lā",
+      "category_ids": [
+        "polite"
+      ]
+    },
+    {
+      "id": "s7-d7-10",
+      "type": "word",
+      "arabic": "قدام",
+      "bangla": "সামনে",
+      "english": "In front, ahead",
+      "bn_transliteration": "গিদ্দাম",
+      "en_transliteration": "giddām",
+      "category_ids": [
+        "directions"
+      ],
+      "note_bn": "এখানেও 'ق' উচ্চারণ হয় 'গ'।",
+      "note_en": "Here too the qāf sounds like g."
+    },
+    {
+      "id": "s7-d7-17",
+      "type": "phrase",
+      "arabic": "عند الإشارة",
+      "bangla": "সিগন্যালের কাছে",
+      "english": "At the traffic light",
+      "bn_transliteration": "ইনদ আল-ইশারা",
+      "en_transliteration": "ʿind al-ishāra",
+      "category_ids": [
+        "directions"
+      ],
+      "note_bn": "'ইশারা' মানে ট্রাফিক লাইট।",
+      "note_en": "ishāra means traffic light."
+    },
+    {
+      "id": "s7-d7-16",
+      "type": "phrase",
+      "arabic": "وقف هنا",
+      "bangla": "এখানে থামুন",
+      "english": "Stop here",
+      "bn_transliteration": "ওয়াগগিফ হিনা",
+      "en_transliteration": "wagguf hina",
+      "category_ids": [
+        "directions"
+      ],
+      "note_bn": "ট্যাক্সি থেকে নামার সময় বলুন।",
+      "note_en": "Say it when you want to get out of a taxi."
+    },
+    {
+      "id": "dl-l5-02",
+      "type": "phrase",
+      "arabic": "أبغى أطلب",
+      "bangla": "আমি অর্ডার দিতে চাই",
+      "english": "I want to order",
+      "bn_transliteration": "আবগা আতলুব",
+      "en_transliteration": "abgha aṭlub",
+      "category_ids": [
+        "food"
+      ]
+    },
+    {
+      "id": "dl-l5-03",
+      "type": "phrase",
+      "arabic": "وش عندكم؟",
+      "bangla": "আপনাদের কী আছে?",
+      "english": "What do you have?",
+      "bn_transliteration": "ওশ ইনদাকুম?",
+      "en_transliteration": "wesh ʿindakum?",
+      "category_ids": [
+        "food"
+      ]
+    },
+    {
+      "id": "dl-l5-12",
+      "type": "word",
+      "arabic": "شاورما",
+      "bangla": "শাওয়ারমা",
+      "english": "Shawarma",
+      "bn_transliteration": "শাওয়ারমা",
+      "en_transliteration": "shāwarma",
+      "category_ids": [
+        "food"
+      ]
+    },
+    {
+      "id": "dl-l5-13",
+      "type": "word",
+      "arabic": "بروستد",
+      "bangla": "ব্রোস্টেড চিকেন",
+      "english": "Broasted chicken",
+      "bn_transliteration": "ব্রোস্টিদ",
+      "en_transliteration": "brōstid",
+      "category_ids": [
+        "food"
+      ],
+      "note_bn": "ভাজা মুরগি — সৌদিদের খুব প্রিয়।",
+      "note_en": "Fried chicken — a Saudi favourite."
+    },
+    {
+      "id": "dl-l5-07",
+      "type": "phrase",
+      "arabic": "بدون بصل",
+      "bangla": "পেঁয়াজ ছাড়া",
+      "english": "No onions",
+      "bn_transliteration": "বিদূন বাসাল",
+      "en_transliteration": "bidūn baṣal",
+      "category_ids": [
+        "food"
+      ]
+    },
+    {
+      "id": "dl-l5-04",
+      "type": "phrase",
+      "arabic": "سفري ولا محلي؟",
+      "bangla": "নিয়ে যাবেন নাকি এখানে খাবেন?",
+      "english": "Takeaway or eat in?",
+      "bn_transliteration": "সাফারি ওয়াল্লা মাহাল্লি?",
+      "en_transliteration": "safari walla maḥalli?",
+      "category_ids": [
+        "food"
+      ],
+      "note_bn": "ক্যাশিয়ার সবসময় জিজ্ঞেস করে। নিয়ে যেতে 'সাফারি', বসে খেতে 'মাহাল্লি'।",
+      "note_en": "Cashiers always ask. safari = takeaway, maḥalli = eat in."
+    },
+    {
+      "id": "dl-l5-05",
+      "type": "word",
+      "arabic": "سفري",
+      "bangla": "নিয়ে যাব (পার্সেল)",
+      "english": "Takeaway",
+      "bn_transliteration": "সাফারি",
+      "en_transliteration": "safari",
+      "category_ids": [
+        "food"
+      ]
+    },
+    {
+      "id": "dl-l5-11",
+      "type": "word",
+      "arabic": "عصير",
+      "bangla": "জুস",
+      "english": "Juice",
+      "bn_transliteration": "আসীর",
+      "en_transliteration": "ʿaṣīr",
+      "category_ids": [
+        "food"
+      ]
+    },
+    {
+      "id": "s7-d2-07",
+      "type": "word",
+      "arabic": "أبشر",
+      "bangla": "অবশ্যই, এখনই করছি",
+      "english": "Sure, right away",
+      "bn_transliteration": "আবশির",
+      "en_transliteration": "abshir",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "খুব সৌদি শব্দ! কেউ কিছু করতে বললে 'আবশির' বললে বোঝায় আপনি খুশি মনে করে দেবেন। নারীকে: 'আবশিরি'।",
+      "note_en": "Very Saudi: tells someone you'll gladly do what they asked. To a woman: abshiri."
+    },
+    {
+      "id": "dl-l5-14",
+      "type": "phrase",
+      "arabic": "الحساب لو سمحت",
+      "bangla": "বিলটা দিন, প্লিজ",
+      "english": "The bill, please",
+      "bn_transliteration": "আল-হিসাব লাও সামাহত",
+      "en_transliteration": "al-ḥisāb law samaḥt",
+      "category_ids": [
+        "food"
+      ]
+    },
+    {
+      "id": "s7-d1-03",
+      "type": "word",
+      "arabic": "هلا",
+      "bangla": "হ্যালো (আন্তরিক)",
+      "english": "Hi",
+      "bn_transliteration": "হালা",
+      "en_transliteration": "hala",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "খুব প্রচলিত ঘরোয়া সম্ভাষণ। সৌদিরা ফোন ধরেও 'হালা' বলে।",
+      "note_en": "A warm, casual hi. Saudis often answer the phone with it."
+    },
+    {
+      "id": "dl-l6-07",
+      "type": "phrase",
+      "arabic": "يوجعني راسي",
+      "bangla": "মাথা ব্যথা করছে",
+      "english": "My head hurts",
+      "bn_transliteration": "ইউজানি রাসি",
+      "en_transliteration": "yōjaʿni rāsi",
+      "category_ids": [
+        "health"
+      ],
+      "note_bn": "শরীরের যেকোনো অংশ বদলে বলুন: 'ইউজানি বাতনি' = পেট ব্যথা।",
+      "note_en": "Swap in any body part: yōjaʿni baṭni = my stomach hurts."
+    },
+    {
+      "id": "hd-l4-06",
+      "type": "phrase",
+      "arabic": "عندك حساسية؟",
+      "bangla": "আপনার কোনো অ্যালার্জি আছে?",
+      "english": "Do you have any allergies?",
+      "bn_transliteration": "ইনদাক হাসাসিয়া?",
+      "en_transliteration": "ʿindak ḥasāsiyya?",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-07",
+      "type": "word",
+      "arabic": "مسكن",
+      "bangla": "ব্যথার ওষুধ",
+      "english": "Painkiller",
+      "bn_transliteration": "মুসাক্কিন",
+      "en_transliteration": "musakkin",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-02",
+      "type": "phrase",
+      "arabic": "حبة الصبح وحبة بالليل",
+      "bangla": "সকালে একটা, রাতে একটা",
+      "english": "One pill in the morning, one at night",
+      "bn_transliteration": "হাব্বা আস-সুবহ ও হাব্বা বিল-লেইল",
+      "en_transliteration": "ḥabba aṣ-ṣubḥ w-ḥabba bil-lēl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-04",
+      "type": "phrase",
+      "arabic": "قبل الأكل",
+      "bangla": "খাওয়ার আগে",
+      "english": "Before food",
+      "bn_transliteration": "গাবল আল-আকল",
+      "en_transliteration": "gabl al-akl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "hd-l5-05",
+      "type": "phrase",
+      "arabic": "بعد الأكل",
+      "bangla": "খাওয়ার পরে",
+      "english": "After food",
+      "bn_transliteration": "বা'দ আল-আকল",
+      "en_transliteration": "baʿd al-akl",
+      "category_ids": [
+        "health"
+      ]
+    },
+    {
+      "id": "dl-l7-02",
+      "type": "phrase",
+      "arabic": "أبغى شريحة جديدة",
+      "bangla": "আমি নতুন সিম চাই",
+      "english": "I want a new SIM",
+      "bn_transliteration": "আবগা শারীহা জিদীদা",
+      "en_transliteration": "abgha sharīḥa jdīda",
+      "category_ids": [
+        "phone-bank"
+      ],
+      "note_bn": "সিম কিনতে ইকামা আর আঙুলের ছাপ (বাসমা) লাগে।",
+      "note_en": "You need your iqama and a fingerprint (baṣma) to buy a SIM."
+    },
+    {
+      "id": "dl-l7-03",
+      "type": "word",
+      "arabic": "بصمة",
+      "bangla": "আঙুলের ছাপ",
+      "english": "Fingerprint",
+      "bn_transliteration": "বাসমা",
+      "en_transliteration": "baṣma",
+      "category_ids": [
+        "phone-bank"
+      ]
+    },
+    {
+      "id": "dl-l7-06",
+      "type": "word",
+      "arabic": "باقة",
+      "bangla": "প্যাকেজ",
+      "english": "Package, bundle",
+      "bn_transliteration": "বাগা",
+      "en_transliteration": "bāga",
+      "category_ids": [
+        "phone-bank"
+      ]
+    },
+    {
+      "id": "dl-l7-07",
+      "type": "word",
+      "arabic": "نت",
+      "bangla": "ইন্টারনেট",
+      "english": "Internet, data",
+      "bn_transliteration": "নেত",
+      "en_transliteration": "net",
+      "category_ids": [
+        "phone-bank"
+      ]
+    },
+    {
+      "id": "s7-d2-01",
+      "type": "word",
+      "arabic": "إيه",
+      "bangla": "হ্যাঁ",
+      "english": "Yes",
+      "bn_transliteration": "ইহ",
+      "en_transliteration": "ēh",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "সৌদিতে 'হ্যাঁ' বোঝাতে সবচেয়ে বেশি বলে 'ইহ'। বইয়ের 'নাআম' কম শোনা যায়।",
+      "note_en": "The everyday Saudi 'yes'. The textbook naʿam is heard much less."
+    },
+    {
+      "id": "s7-d6-07",
+      "type": "phrase",
+      "arabic": "خمسين ريال",
+      "bangla": "পঞ্চাশ রিয়াল",
+      "english": "Fifty riyals",
+      "bn_transliteration": "খামসীন রিয়াল",
+      "en_transliteration": "khamsīn riyāl",
+      "category_ids": [
+        "money"
+      ]
+    },
+    {
+      "id": "dl-l7-05",
+      "type": "phrase",
+      "arabic": "أبغى أشحن بعشرين",
+      "bangla": "বিশ রিয়াল রিচার্জ করতে চাই",
+      "english": "I want to top up twenty",
+      "bn_transliteration": "আবগা আশহান বি-ইশরীন",
+      "en_transliteration": "abgha ashḥan bʿishrīn",
+      "category_ids": [
+        "phone-bank"
+      ]
+    },
+    {
+      "id": "sm-l1-01",
+      "type": "phrase",
+      "arabic": "أبغى أحول لبنغلاديش",
+      "bangla": "বাংলাদেশে টাকা পাঠাতে চাই",
+      "english": "I want to send money to Bangladesh",
+      "bn_transliteration": "আবগা আহাওয়িল লি-বাংলাদেশ",
+      "en_transliteration": "abgha aḥawwil li-banglādēsh",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l1-04",
+      "type": "phrase",
+      "arabic": "استلام نقدي",
+      "bangla": "নগদ তোলা (ক্যাশ পিকআপ)",
+      "english": "Cash pickup",
+      "bn_transliteration": "ইসতিলাম নাগদি",
+      "en_transliteration": "istilām nagdi",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "sm-l1-06",
+      "type": "phrase",
+      "arabic": "على بكاش",
+      "bangla": "বিকাশে",
+      "english": "To bKash",
+      "bn_transliteration": "আলা বিকাশ",
+      "en_transliteration": "ʿala bikāsh",
+      "category_ids": [
+        "remittance"
+      ],
+      "note_bn": "অনেক সৌদি রেমিট্যান্স অ্যাপ সরাসরি বিকাশে টাকা পাঠায়।",
+      "note_en": "Many Saudi transfer apps send straight to a bKash wallet."
+    },
+    {
+      "id": "sm-l2-02",
+      "type": "phrase",
+      "arabic": "السعر اليوم كم؟",
+      "bangla": "আজকের রেট কত?",
+      "english": "What's the rate today?",
+      "bn_transliteration": "আস-সি'র আল-ইয়োম কাম?",
+      "en_transliteration": "as-siʿr al-yōm kam?",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "s7-d5-12",
+      "type": "word",
+      "arabic": "ثلاثين",
+      "bangla": "ত্রিশ (৩০)",
+      "english": "Thirty (30)",
+      "bn_transliteration": "সালাসীন",
+      "en_transliteration": "thalāthīn",
+      "category_ids": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "dl-l8-08",
+      "type": "word",
+      "arabic": "رسوم",
+      "bangla": "ফি / চার্জ",
+      "english": "Fees",
+      "bn_transliteration": "রুসূম",
+      "en_transliteration": "rusūm",
+      "category_ids": [
+        "phone-bank"
+      ]
+    },
+    {
+      "id": "sm-l2-04",
+      "type": "phrase",
+      "arabic": "بدون رسوم",
+      "bangla": "ফি ছাড়া",
+      "english": "No fees",
+      "bn_transliteration": "বিদূন রুসূম",
+      "en_transliteration": "bidūn rusūm",
+      "category_ids": [
+        "remittance"
+      ]
+    },
+    {
+      "id": "s7-d2-06",
+      "type": "word",
+      "arabic": "تمام",
+      "bangla": "ঠিক আছে, সব ঠিক",
+      "english": "Fine, all good",
+      "bn_transliteration": "তামাম",
+      "en_transliteration": "tamām",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "'সব ঠিক আছে?' জিজ্ঞেস করতেও বলে: 'তামাম?'",
+      "note_en": "Also a question: tamām? means 'all good?'"
+    },
+    {
+      "id": "s7-d7-04",
+      "type": "phrase",
+      "arabic": "وين المسجد؟",
+      "bangla": "মসজিদ কোথায়?",
+      "english": "Where is the mosque?",
+      "bn_transliteration": "ওয়েন আল-মাসজিদ?",
+      "en_transliteration": "wēn al-masjid?",
+      "category_ids": [
+        "directions"
+      ]
+    },
+    {
+      "id": "gc-l3-03",
+      "type": "phrase",
+      "arabic": "امش على طول",
+      "bangla": "সোজা হাঁটুন",
+      "english": "Walk straight on",
+      "bn_transliteration": "ইমশি আলা তূল",
+      "en_transliteration": "imshi ʿala ṭūl",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "gc-l3-02",
+      "type": "phrase",
+      "arabic": "بعيد ولا قريب؟",
+      "bangla": "দূরে না কাছে?",
+      "english": "Far or near?",
+      "bn_transliteration": "বাঈদ ওয়াল্লা গারীব?",
+      "en_transliteration": "baʿīd walla garīb?",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "s7-d7-14",
+      "type": "word",
+      "arabic": "قريب",
+      "bangla": "কাছে",
+      "english": "Near",
+      "bn_transliteration": "গারীব",
+      "en_transliteration": "garīb",
+      "category_ids": [
+        "directions"
+      ],
+      "note_bn": "রিয়াদে 'গারীব', জেদ্দায় বেশি শুনবেন 'কারীব'।",
+      "note_en": "garīb in Riyadh; in Jeddah you'll hear qarīb more."
+    },
+    {
+      "id": "gc-l3-04",
+      "type": "phrase",
+      "arabic": "لف يمين عند الإشارة",
+      "bangla": "সিগন্যালে ডানে ঘুরুন",
+      "english": "Turn right at the light",
+      "bn_transliteration": "লিফ ইয়ামীন ইনদ আল-ইশারা",
+      "en_transliteration": "liff yamīn ʿind al-ishāra",
+      "category_ids": [
+        "city"
+      ]
+    },
+    {
+      "id": "s7-d2-11",
+      "type": "phrase",
+      "arabic": "يعطيك العافية",
+      "bangla": "আল্লাহ আপনাকে শক্তি দিন",
+      "english": "God give you strength (thanks for your work)",
+      "bn_transliteration": "ইয়াতিক আল-আফিয়া",
+      "en_transliteration": "yaʿṭīk al-ʿāfya",
+      "category_ids": [
+        "polite"
+      ],
+      "note_bn": "কেউ কাজ করছে বা আপনার জন্য কিছু করেছে, তাকে বলুন। আপনাকে কেউ বললে উত্তর: 'আল্লাহ ইয়াফিক'।",
+      "note_en": "Said to someone working, or who did something for you. If someone says it to you, answer allāh yʿāfīk."
+    },
+    {
+      "id": "s7-d2-12",
+      "type": "phrase",
+      "arabic": "الله يعافيك",
+      "bangla": "আল্লাহ আপনাকেও ভালো রাখুন (উত্তরে)",
+      "english": "God keep you well (reply)",
+      "bn_transliteration": "আল্লাহ ইয়াফিক",
+      "en_transliteration": "allāh yʿāfīk",
+      "category_ids": [
+        "polite"
+      ]
+    },
+    {
+      "id": "s7-d1-06",
+      "type": "phrase",
+      "arabic": "صباح الخير",
+      "bangla": "শুভ সকাল",
+      "english": "Good morning",
+      "bn_transliteration": "সাবাহ আল-খেইর",
+      "en_transliteration": "ṣabāḥ al-khēr",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "উত্তরে বলে 'সাবাহ আন-নূর'।",
+      "note_en": "The answer is ṣabāḥ an-nūr."
+    },
+    {
+      "id": "wk-l1-10",
+      "type": "word",
+      "arabic": "اسمع",
+      "bangla": "শোনো",
+      "english": "Listen",
+      "bn_transliteration": "ইসমা",
+      "en_transliteration": "ismaʿ",
+      "category_ids": [
+        "boss"
+      ]
+    },
+    {
+      "id": "s7-d1-07",
+      "type": "phrase",
+      "arabic": "صباح النور",
+      "bangla": "শুভ সকাল (উত্তরে)",
+      "english": "Good morning (reply)",
+      "bn_transliteration": "সাবাহ আন-নূর",
+      "en_transliteration": "ṣabāḥ an-nūr",
+      "category_ids": [
+        "greetings"
+      ],
+      "note_bn": "'সাবাহ আল-খেইর'-এর উত্তর। মানে 'আলোর সকাল'।",
+      "note_en": "The reply to ṣabāḥ al-khēr. It means 'a morning of light'."
+    },
+    {
+      "id": "wk-l2-13",
+      "type": "phrase",
+      "arabic": "اليوم الشغل كثير",
+      "bangla": "আজ কাজ অনেক",
+      "english": "There's a lot of work today",
+      "bn_transliteration": "আল-ইয়োম আশ-শুগুল কাসীর",
+      "en_transliteration": "al-yōm ash-shughul kathīr",
+      "category_ids": [
+        "boss"
+      ]
+    },
+    {
+      "id": "wk-l3-01",
+      "type": "word",
+      "arabic": "حاضر",
+      "bangla": "জি, এখনই",
+      "english": "Yes, right away",
+      "bn_transliteration": "হাদির",
+      "en_transliteration": "ḥāḍir",
+      "category_ids": [
+        "boss"
+      ],
+      "note_bn": "বস ডাকলে বা কিছু বললে ভদ্র উত্তর। 'আবশির'-এর মতোই।",
+      "note_en": "A polite answer when your boss calls or asks. Like abshir."
+    },
+    {
+      "id": "wk-l1-07",
+      "type": "phrase",
+      "arabic": "نظف المكان",
+      "bangla": "জায়গাটা পরিষ্কার করো",
+      "english": "Clean the place",
+      "bn_transliteration": "নাদ্দিফ আল-মাকান",
+      "en_transliteration": "naẓẓif al-makān",
+      "category_ids": [
+        "boss"
+      ]
+    },
+    {
+      "id": "wk-l7-04",
+      "type": "word",
+      "arabic": "بعدين",
+      "bangla": "পরে",
+      "english": "Later",
+      "bn_transliteration": "বা'দেইন",
+      "en_transliteration": "baʿdēn",
+      "category_ids": [
+        "time"
+      ],
+      "note_bn": "সাবধান: 'বা'দেইন' কখনো মানে 'হবে না'।",
+      "note_en": "Careful: sometimes baʿdēn politely means 'not happening'."
+    },
+    {
+      "id": "wk-l2-08",
+      "type": "phrase",
+      "arabic": "جيب لي الكرتون",
+      "bangla": "আমাকে কার্টনটা এনে দাও",
+      "english": "Bring me the box",
+      "bn_transliteration": "জীব লি আল-কারতূন",
+      "en_transliteration": "jīb li l-kartūn",
+      "category_ids": [
+        "boss"
+      ]
+    },
+    {
+      "id": "wk-l3-02",
+      "type": "phrase",
+      "arabic": "على راسي",
+      "bangla": "মাথায় তুলে নিলাম (অবশ্যই করব)",
+      "english": "With pleasure (on my head)",
+      "bn_transliteration": "আলা রাসি",
+      "en_transliteration": "ʿala rāsi",
+      "category_ids": [
+        "boss"
+      ],
+      "note_bn": "খুব সম্মান দেখিয়ে 'অবশ্যই করব' বলা।",
+      "note_en": "A very respectful 'of course I'll do it'."
+    },
+    {
+      "id": "wk-l3-04",
+      "type": "word",
+      "arabic": "خلصت",
+      "bangla": "আমি শেষ করেছি",
+      "english": "I've finished",
+      "bn_transliteration": "খাল্লাসত",
+      "en_transliteration": "khallaṣt",
+      "category_ids": [
+        "boss"
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "cv-coworker",
+      "title_bn": "নতুন সহকর্মীর সাথে পরিচয়",
+      "title_en": "Meeting a new coworker",
+      "scene_bn": "কাজের প্রথম দিন। একজন সৌদি সহকর্মী এসে কথা বলছেন।",
+      "scene_en": "It's your first day at work. A Saudi coworker comes over to talk.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "সাদ (সহকর্মী)",
+          "name_en": "Saad (coworker)",
+          "role_bn": "সাদ (সহকর্মী)",
+          "role_en": "Saad (coworker)",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "কর্মী",
+          "name_en": "Worker",
+          "role_bn": "কর্মী",
+          "role_en": "Worker",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 10,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "السلام عليكم",
+          "bn_transliteration": "আসসালামু আলাইকুম",
+          "en_transliteration": "as-salāmu ʿalaykum",
+          "bangla": "আপনার ওপর শান্তি বর্ষিত হোক",
+          "english": "Peace be upon you",
+          "item_ids": [
+            "s7-d1-01"
+          ],
+          "audio": "audio/conv/cv-coworker-l1.mp3"
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "وعليكم السلام",
+          "bn_transliteration": "ওয়া আলাইকুমুস সালাম",
+          "en_transliteration": "wa ʿalaykum as-salām",
+          "bangla": "আপনার ওপরও শান্তি বর্ষিত হোক",
+          "english": "And peace be upon you",
+          "item_ids": [
+            "s7-d1-02"
+          ],
+          "audio": "audio/conv/cv-coworker-l2.mp3",
+          "wrong_bn": [
+            "মাআস সালামা",
+            "শুকরান"
+          ],
+          "wrong_en": [
+            "maʿa s-salāma",
+            "shukran"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "كيف حالك؟",
+          "bn_transliteration": "কেইফ হালাক?",
+          "en_transliteration": "kēf ḥālak?",
+          "bangla": "আপনি কেমন আছেন?",
+          "english": "How are you?",
+          "item_ids": [
+            "s7-d1-10"
+          ],
+          "audio": "audio/conv/cv-coworker-l3.mp3"
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "الحمد لله، بخير، وانت؟",
+          "bn_transliteration": "আলহামদুলিল্লাহ, বিখেইর, ওয়া ইনতা?",
+          "en_transliteration": "al-ḥamdu lillāh, bikhēr, w-inta?",
+          "bangla": "আলহামদুলিল্লাহ, ভালো আছি। আর আপনি?",
+          "english": "Fine, thank God. And you?",
+          "item_ids": [
+            "s7-d1-12",
+            "s7-d1-13"
+          ],
+          "audio": "audio/conv/cv-coworker-l4.mp3",
+          "wrong_bn": [
+            "মা ফিহিমত",
+            "বিকাম?"
+          ],
+          "wrong_en": [
+            "mā fhimt",
+            "bikam?"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "الحمد لله، بخير، وش اسمك؟",
+          "bn_transliteration": "আলহামদুলিল্লাহ, বিখেইর, ওশ ইসমাক?",
+          "en_transliteration": "al-ḥamdu lillāh, bikhēr, wesh ismak?",
+          "bangla": "আলহামদুলিল্লাহ, ভালো। আপনার নাম কী?",
+          "english": "Fine, thank God. What's your name?",
+          "item_ids": [
+            "s7-d1-12",
+            "s7-d1-15"
+          ],
+          "audio": "audio/conv/cv-coworker-l5.mp3"
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "اسمي رحيم، أنا من بنغلاديش",
+          "bn_transliteration": "ইসমি রহিম, আনা মিন বাংলাদেশ",
+          "en_transliteration": "ismī Rahim, ana min banglādēsh",
+          "bangla": "আমার নাম রহিম। আমি বাংলাদেশ থেকে।",
+          "english": "My name is Rahim. I'm from Bangladesh.",
+          "item_ids": [
+            "s7-d1-16",
+            "s7-d3-16"
+          ],
+          "audio": "audio/conv/cv-coworker-l6.mp3",
+          "note_bn": "রহিমের জায়গায় নিজের নাম বলুন: ইসমি + আপনার নাম।",
+          "note_en": "Say your own name instead of Rahim: ismī + your name.",
+          "wrong_bn": [
+            "ওশ আখবারাক?",
+            "আবগা হাদা"
+          ],
+          "wrong_en": [
+            "wesh akhbārak?",
+            "abgha hādha"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "تشرفنا، أهلاً وسهلاً",
+          "bn_transliteration": "তাশাররাফনা, আহলান ওয়া সাহলান",
+          "en_transliteration": "tsharrafna, ahlan wa sahlan",
+          "bangla": "পরিচিত হয়ে খুশি হলাম, স্বাগতম।",
+          "english": "Nice to meet you, welcome.",
+          "item_ids": [
+            "s7-d1-17",
+            "s7-d1-05"
+          ],
+          "audio": "audio/conv/cv-coworker-l7.mp3"
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "الله يسلمك",
+          "bn_transliteration": "আল্লাহ ইসাল্লিমাক",
+          "en_transliteration": "allāh ysallimak",
+          "bangla": "আল্লাহ আপনাকে নিরাপদ রাখুন (ধন্যবাদ)",
+          "english": "God keep you safe (thank you)",
+          "item_ids": [
+            "s7-d1-14"
+          ],
+          "audio": "audio/conv/cv-coworker-l8.mp3",
+          "note_bn": "কেউ স্বাগত জানালে বা ভালো কিছু বললে সৌদিরা ধন্যবাদ হিসেবে এটা বলে।",
+          "note_en": "Saudis say this as a thank-you when someone welcomes them or says something kind.",
+          "wrong_bn": [
+            "মা আবগা",
+            "মাসা আল-খেইর"
+          ],
+          "wrong_en": [
+            "mā abgha",
+            "masā al-khēr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv-say-again",
+      "title_bn": "\"আবার বলবেন?\" কাস্টমার খুব দ্রুত বলছেন",
+      "title_en": "\"Say it again?\" A customer speaks too fast",
+      "scene_bn": "একজন কাস্টমার খুব দ্রুত কিছু জিজ্ঞেস করলেন। আপনি বুঝতে পারেননি।",
+      "scene_en": "A customer asks you something very fast, and you don't catch it.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "কাস্টমার",
+          "name_en": "Customer",
+          "role_bn": "কাস্টমার",
+          "role_en": "Customer",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "কর্মী",
+          "name_en": "Worker",
+          "role_bn": "কর্মী",
+          "role_en": "Worker",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 20,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "لو سمحت، وين الحمام؟",
+          "bn_transliteration": "লাও সামাহত, ওয়েন আল-হাম্মাম?",
+          "en_transliteration": "law samaḥt, wēn al-ḥammām?",
+          "bangla": "শুনছেন, টয়লেট কোথায়?",
+          "english": "Excuse me, where's the toilet?",
+          "item_ids": [
+            "s7-d2-14",
+            "s7-d7-03"
+          ],
+          "audio": "audio/conv/cv-say-again-l1.mp3",
+          "note_bn": "সৌদিরা প্রায়ই খুব দ্রুত বলে। না বুঝলে লজ্জার কিছু নেই, আবার বলতে বলুন।",
+          "note_en": "Saudis often speak fast. Not catching it is normal: ask them to say it again."
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "آسف، ما فهمت، ممكن تعيد؟",
+          "bn_transliteration": "আসিফ, মা ফিহিমত, মুমকিন তিঈদ?",
+          "en_transliteration": "āsif, mā fhimt, mumkin tʿīd?",
+          "bangla": "দুঃখিত, বুঝিনি। আবার বলবেন?",
+          "english": "Sorry, I didn't understand. Can you say it again?",
+          "item_ids": [
+            "s7-d2-16",
+            "s7-d3-01",
+            "s7-d3-04"
+          ],
+          "audio": "audio/conv/cv-say-again-l2.mp3",
+          "wrong_bn": [
+            "ফিহিমত",
+            "আবগা হাদা"
+          ],
+          "wrong_en": [
+            "fhimt",
+            "abgha hādha"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "وين الحمام؟",
+          "bn_transliteration": "ওয়েন আল-হাম্মাম?",
+          "en_transliteration": "wēn al-ḥammām?",
+          "bangla": "টয়লেট কোথায়?",
+          "english": "Where is the toilet?",
+          "item_ids": [
+            "s7-d7-03"
+          ],
+          "audio": "audio/conv/cv-say-again-l3.mp3",
+          "note_bn": "উনি আবার বললেন, কিন্তু আগের মতোই দ্রুত।",
+          "note_en": "He says it again, just as fast."
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "أتكلم عربي شوي، تكلم شوي شوي، لو سمحت",
+          "bn_transliteration": "আতাকাল্লাম আরাবি শুওয়াই, তাকাল্লাম শুওয়াই শুওয়াই, লাও সামাহত",
+          "en_transliteration": "atkallam ʿarabi shway, takallam shway shway, law samaḥt",
+          "bangla": "আমি অল্প আরবি বলি। একটু আস্তে বলুন, প্লিজ।",
+          "english": "I speak a little Arabic. Please speak slowly.",
+          "item_ids": [
+            "s7-d3-08",
+            "s7-d3-07"
+          ],
+          "audio": "audio/conv/cv-say-again-l4.mp3",
+          "wrong_bn": [
+            "নাজ্জিল শুওয়াই",
+            "হালা ওয়াল্লাহ"
+          ],
+          "wrong_en": [
+            "nazzil shway",
+            "hala wallāh"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "معليش، وين الحمام؟",
+          "bn_transliteration": "মালেশ, ওয়েন আল-হাম্মাম?",
+          "en_transliteration": "maʿlēsh, wēn al-ḥammām?",
+          "bangla": "কিছু মনে করবেন না। টয়লেট... কোথায়?",
+          "english": "Sorry. Where... is the toilet?",
+          "item_ids": [
+            "s7-d2-17",
+            "s7-d7-03"
+          ],
+          "audio": "audio/conv/cv-say-again-l5.mp3"
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "فهمت، هناك، يمين",
+          "bn_transliteration": "ফিহিমত, হিনাক, ইয়ামীন",
+          "en_transliteration": "fhimt, hnāk, yamīn",
+          "bangla": "বুঝেছি। ওখানে, ডানে।",
+          "english": "I understand. Over there, on the right.",
+          "item_ids": [
+            "s7-d3-03",
+            "s7-d7-13",
+            "s7-d7-05"
+          ],
+          "audio": "audio/conv/cv-say-again-l6.mp3",
+          "wrong_bn": [
+            "বিকাম?",
+            "মাসা আল-খেইর"
+          ],
+          "wrong_en": [
+            "bikam?",
+            "masā al-khēr"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "مشكور",
+          "bn_transliteration": "মাশকুর",
+          "en_transliteration": "mashkūr",
+          "bangla": "ধন্যবাদ",
+          "english": "Thanks",
+          "item_ids": [
+            "s7-d2-10"
+          ],
+          "audio": "audio/conv/cv-say-again-l7.mp3"
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "العفو",
+          "bn_transliteration": "আল-আফু",
+          "en_transliteration": "al-ʿafu",
+          "bangla": "কোনো ব্যাপার না",
+          "english": "You're welcome",
+          "item_ids": [
+            "s7-d2-13"
+          ],
+          "audio": "audio/conv/cv-say-again-l8.mp3",
+          "wrong_bn": [
+            "ওয়া আলাইকুমুস সালাম",
+            "রাখীস"
+          ],
+          "wrong_en": [
+            "wa ʿalaykum as-salām",
+            "rakhīṣ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv-baqala",
+      "title_bn": "বাকালায়: \"দাম কত?\"",
+      "title_en": "At the baqala: \"How much?\"",
+      "scene_bn": "আপনি পাড়ার মুদি দোকানে (বাকালা) কিছু কিনছেন এবং দাম কমাতে চান।",
+      "scene_en": "You're buying something at the corner shop (baqala) and want a better price.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "দোকানদার",
+          "name_en": "Shopkeeper",
+          "role_bn": "দোকানদার",
+          "role_en": "Shopkeeper",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "ক্রেতা",
+          "name_en": "Customer",
+          "role_bn": "ক্রেতা",
+          "role_en": "Customer",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 30,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days",
+        "daily-life-arabic"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "أهلاً وسهلاً",
+          "bn_transliteration": "আহলান ওয়া সাহলান",
+          "en_transliteration": "ahlan wa sahlan",
+          "bangla": "স্বাগতম",
+          "english": "Welcome",
+          "item_ids": [
+            "s7-d1-05"
+          ],
+          "audio": "audio/conv/cv-baqala-l1.mp3"
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "أبغى هذا، بكم؟",
+          "bn_transliteration": "আবগা হাদা, বিকাম?",
+          "en_transliteration": "abgha hādha, bikam?",
+          "bangla": "আমি এটা চাই। দাম কত?",
+          "english": "I want this. How much?",
+          "item_ids": [
+            "s7-d6-14",
+            "s7-d6-01"
+          ],
+          "audio": "audio/conv/cv-baqala-l2.mp3",
+          "wrong_bn": [
+            "মা আবগা",
+            "ওশ আখবারাক?"
+          ],
+          "wrong_en": [
+            "mā abgha",
+            "wesh akhbārak?"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "عشرة ريال",
+          "bn_transliteration": "আশারা রিয়াল",
+          "en_transliteration": "ʿashara riyāl",
+          "bangla": "দশ রিয়াল",
+          "english": "Ten riyals",
+          "item_ids": [
+            "s7-d6-06"
+          ],
+          "audio": "audio/conv/cv-baqala-l3.mp3"
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "غالي، نزّل شوي",
+          "bn_transliteration": "গালি, নাজ্জিল শুওয়াই",
+          "en_transliteration": "ghāli, nazzil shway",
+          "bangla": "দামি, একটু কমান।",
+          "english": "That's expensive, bring it down a bit.",
+          "item_ids": [
+            "s7-d6-08",
+            "s7-d6-12"
+          ],
+          "audio": "audio/conv/cv-baqala-l4.mp3",
+          "wrong_bn": [
+            "সাবাহ আল-খেইর",
+            "আরিফ"
+          ],
+          "wrong_en": [
+            "ṣabāḥ al-khēr",
+            "aʿrif"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "طيب، سبعة ريال",
+          "bn_transliteration": "তাইয়েব, সাবআ রিয়াল",
+          "en_transliteration": "ṭayyib, sabʿa riyāl",
+          "bangla": "আচ্ছা, সাত রিয়াল",
+          "english": "OK, seven riyals",
+          "item_ids": [
+            "s7-d2-05",
+            "s7-d4-08",
+            "s7-d6-04"
+          ],
+          "audio": "audio/conv/cv-baqala-l5.mp3"
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "خلاص اتفقنا",
+          "bn_transliteration": "খালাস ইত্তাফাগনা",
+          "en_transliteration": "khalāṣ ittafagna",
+          "bangla": "ঠিক আছে, রাজি",
+          "english": "OK, deal",
+          "item_ids": [
+            "dl-l4-09"
+          ],
+          "audio": "audio/conv/cv-baqala-l6.mp3",
+          "wrong_bn": [
+            "ওয়েন আল-মাসজিদ?",
+            "কেইফ আগুল হাদা বিল-আরাবি?"
+          ],
+          "wrong_en": [
+            "wēn al-masjid?",
+            "kēf agūl hādha bil-ʿarabi?"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "كاش ولا شبكة؟",
+          "bn_transliteration": "কাশ ওয়াল্লা শাবাকা?",
+          "en_transliteration": "kāsh walla shabaka?",
+          "bangla": "নগদ নাকি কার্ড?",
+          "english": "Cash or card?",
+          "item_ids": [
+            "s7-d6-16"
+          ],
+          "audio": "audio/conv/cv-baqala-l7.mp3"
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "كاش، تفضل",
+          "bn_transliteration": "কাশ, তাফাদ্দাল",
+          "en_transliteration": "kāsh, tfaḍḍal",
+          "bangla": "নগদ, এই নিন",
+          "english": "Cash, here you are",
+          "item_ids": [
+            "s7-d2-15"
+          ],
+          "audio": "audio/conv/cv-baqala-l8.mp3",
+          "note_bn": "কাশ মানে নগদ টাকা, শাবাকা মানে কার্ড (মেশিনে)।",
+          "note_en": "Kāsh is cash; shabaka is paying by card (on the machine).",
+          "wrong_bn": [
+            "ইয়ামীন",
+            "কেইফ হালাক?"
+          ],
+          "wrong_en": [
+            "yamīn",
+            "kēf ḥālak?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv-uber-batha",
+      "title_bn": "উবারে বাতহা",
+      "title_en": "An Uber to Batha",
+      "scene_bn": "আপনি উবার ডেকেছেন। ড্রাইভার (ক্যাপ্টেন) ফোন করছেন, তারপর আপনাকে বাতহা নিয়ে যাচ্ছেন।",
+      "scene_en": "You ordered an Uber. The driver (the captain) calls you, then takes you to Batha.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "ক্যাপ্টেন (ড্রাইভার)",
+          "name_en": "Captain (driver)",
+          "role_bn": "ক্যাপ্টেন (ড্রাইভার)",
+          "role_en": "Captain (driver)",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "যাত্রী",
+          "name_en": "Passenger",
+          "role_bn": "যাত্রী",
+          "role_en": "Passenger",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 40,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days",
+        "daily-life-arabic",
+        "getting-around"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "السلام عليكم، وينك؟",
+          "bn_transliteration": "আসসালামু আলাইকুম, ওয়েনাক?",
+          "en_transliteration": "as-salāmu ʿalaykum, wēnak?",
+          "bangla": "আসসালামু আলাইকুম, আপনি কোথায়?",
+          "english": "Peace be upon you, where are you?",
+          "item_ids": [
+            "s7-d1-01",
+            "s7-d7-02"
+          ],
+          "audio": "audio/conv/cv-uber-batha-l1.mp3"
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "أنا واقف عند الباب",
+          "bn_transliteration": "আনা ওয়াগিফ ইনদ আল-বাব",
+          "en_transliteration": "ana wāgif ʿind al-bāb",
+          "bangla": "আমি দরজার সামনে দাঁড়িয়ে আছি",
+          "english": "I'm standing at the door",
+          "item_ids": [
+            "gc-l2-03"
+          ],
+          "audio": "audio/conv/cv-uber-batha-l2.mp3",
+          "wrong_bn": [
+            "আল-হিসাব কাম?",
+            "লা, শুকরান"
+          ],
+          "wrong_en": [
+            "al-ḥisāb kam?",
+            "lā, shukran"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "وين تبي؟",
+          "bn_transliteration": "ওয়েন তিবি?",
+          "en_transliteration": "wēn tibi?",
+          "bangla": "কোথায় যাবেন?",
+          "english": "Where do you want to go?",
+          "item_ids": [
+            "dl-l1-01"
+          ],
+          "audio": "audio/conv/cv-uber-batha-l3.mp3"
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "البطحاء، جنب المسجد",
+          "bn_transliteration": "আল-বাতহা, জাম্ব আল-মাসজিদ",
+          "en_transliteration": "al-baṭḥa, janb al-masjid",
+          "bangla": "বাতহা, মসজিদের পাশে",
+          "english": "Batha, next to the mosque",
+          "item_ids": [
+            "gc-l3-06"
+          ],
+          "audio": "audio/conv/cv-uber-batha-l4.mp3",
+          "note_bn": "বাতহা রিয়াদের পুরোনো বাজার এলাকা, অনেক বাংলাদেশির দোকান সেখানে।",
+          "note_en": "Batha is an old market area of Riyadh, with many Bangladeshi shops.",
+          "wrong_bn": [
+            "আখির সির?",
+            "ওশ ইসমাক?"
+          ],
+          "wrong_en": [
+            "ākhir siʿr?",
+            "wesh ismak?"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "هنا؟",
+          "bn_transliteration": "হিনা?",
+          "en_transliteration": "hina?",
+          "bangla": "এখানে?",
+          "english": "Here?",
+          "item_ids": [
+            "s7-d7-12"
+          ],
+          "audio": "audio/conv/cv-uber-batha-l5.mp3"
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "لا، قدام، عند الإشارة",
+          "bn_transliteration": "লা, গিদ্দাম, ইনদ আল-ইশারা",
+          "en_transliteration": "lā, giddām, ʿind al-ishāra",
+          "bangla": "না, সামনে, সিগন্যালের কাছে।",
+          "english": "No, further on, at the traffic light.",
+          "item_ids": [
+            "s7-d2-03",
+            "s7-d7-10",
+            "s7-d7-17"
+          ],
+          "audio": "audio/conv/cv-uber-batha-l6.mp3",
+          "wrong_bn": [
+            "সাবাহ আন-নূর",
+            "ইনদাক ফাক্কা?"
+          ],
+          "wrong_en": [
+            "ṣabāḥ an-nūr",
+            "ʿindak fakka?"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "طيب",
+          "bn_transliteration": "তাইয়েব",
+          "en_transliteration": "ṭayyib",
+          "bangla": "আচ্ছা, ঠিক আছে",
+          "english": "OK",
+          "item_ids": [
+            "s7-d2-05"
+          ],
+          "audio": "audio/conv/cv-uber-batha-l7.mp3"
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "وقف هنا، مشكور",
+          "bn_transliteration": "ওয়াগগিফ হিনা, মাশকুর",
+          "en_transliteration": "wagguf hina, mashkūr",
+          "bangla": "এখানে থামুন, ধন্যবাদ।",
+          "english": "Stop here, thanks.",
+          "item_ids": [
+            "s7-d7-16",
+            "s7-d2-10"
+          ],
+          "audio": "audio/conv/cv-uber-batha-l8.mp3",
+          "wrong_bn": [
+            "আবগা হাদা",
+            "ওশ ইসমাক?"
+          ],
+          "wrong_en": [
+            "abgha hādha",
+            "wesh ismak?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv-restaurant",
+      "title_bn": "রেস্টুরেন্টে অর্ডার",
+      "title_en": "Ordering at a restaurant",
+      "scene_bn": "আপনি একটা ছোট রেস্টুরেন্টে খাবার নিয়ে যেতে (পার্সেল) অর্ডার দিচ্ছেন।",
+      "scene_en": "You order food to take away at a small restaurant.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "ওয়েটার",
+          "name_en": "Waiter",
+          "role_bn": "ওয়েটার",
+          "role_en": "Waiter",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "কাস্টমার",
+          "name_en": "Customer",
+          "role_bn": "কাস্টমার",
+          "role_en": "Customer",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 50,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days",
+        "daily-life-arabic"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "أهلاً وسهلاً، تفضل",
+          "bn_transliteration": "আহলান ওয়া সাহলান, তাফাদ্দাল",
+          "en_transliteration": "ahlan wa sahlan, tfaḍḍal",
+          "bangla": "স্বাগতম, আসুন।",
+          "english": "Welcome, come in.",
+          "item_ids": [
+            "s7-d1-05",
+            "s7-d2-15"
+          ],
+          "audio": "audio/conv/cv-restaurant-l1.mp3"
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "أبغى أطلب، وش عندكم؟",
+          "bn_transliteration": "আবগা আতলুব, ওশ ইনদাকুম?",
+          "en_transliteration": "abgha aṭlub, wesh ʿindakum?",
+          "bangla": "আমি অর্ডার দিতে চাই। আপনাদের কী আছে?",
+          "english": "I want to order. What do you have?",
+          "item_ids": [
+            "dl-l5-02",
+            "dl-l5-03"
+          ],
+          "audio": "audio/conv/cv-restaurant-l2.mp3",
+          "wrong_bn": [
+            "ইউজানি রাসি",
+            "ওয়েন আল-হাম্মাম?"
+          ],
+          "wrong_en": [
+            "yōjaʿni rāsi",
+            "wēn al-ḥammām?"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "شاورما، بروستد",
+          "bn_transliteration": "শাওয়ারমা, ব্রোস্টিদ",
+          "en_transliteration": "shāwarma, brōstid",
+          "bangla": "শাওয়ারমা, ব্রোস্টেড চিকেন",
+          "english": "Shawarma, broasted chicken",
+          "item_ids": [
+            "dl-l5-12",
+            "dl-l5-13"
+          ],
+          "audio": "audio/conv/cv-restaurant-l3.mp3"
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "شاورما، بدون بصل",
+          "bn_transliteration": "শাওয়ারমা, বিদূন বাসাল",
+          "en_transliteration": "shāwarma, bidūn baṣal",
+          "bangla": "শাওয়ারমা, পেঁয়াজ ছাড়া।",
+          "english": "Shawarma, no onions.",
+          "item_ids": [
+            "dl-l5-12",
+            "dl-l5-07"
+          ],
+          "audio": "audio/conv/cv-restaurant-l4.mp3",
+          "wrong_bn": [
+            "আবগা আহাওয়িল ফুলূস",
+            "ইয়াসার"
+          ],
+          "wrong_en": [
+            "abgha aḥawwil flūs",
+            "yasār"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "سفري ولا محلي؟",
+          "bn_transliteration": "সাফারি ওয়াল্লা মাহাল্লি?",
+          "en_transliteration": "safari walla maḥalli?",
+          "bangla": "নিয়ে যাবেন নাকি এখানে খাবেন?",
+          "english": "Takeaway or eat in?",
+          "item_ids": [
+            "dl-l5-04"
+          ],
+          "audio": "audio/conv/cv-restaurant-l5.mp3"
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "سفري، وعصير",
+          "bn_transliteration": "সাফারি, ওয়া আসীর",
+          "en_transliteration": "safari, w-ʿaṣīr",
+          "bangla": "নিয়ে যাব। আর একটা জুস।",
+          "english": "Takeaway. And a juice.",
+          "item_ids": [
+            "dl-l5-05",
+            "dl-l5-11"
+          ],
+          "audio": "audio/conv/cv-restaurant-l6.mp3",
+          "wrong_bn": [
+            "মাসা আল-খেইর",
+            "ইনদি হারারা"
+          ],
+          "wrong_en": [
+            "masā al-khēr",
+            "ʿindi ḥarāra"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "أبشر",
+          "bn_transliteration": "আবশির",
+          "en_transliteration": "abshir",
+          "bangla": "অবশ্যই, এখনই করছি",
+          "english": "Sure, right away",
+          "item_ids": [
+            "s7-d2-07"
+          ],
+          "audio": "audio/conv/cv-restaurant-l7.mp3"
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "الحساب لو سمحت",
+          "bn_transliteration": "আল-হিসাব লাও সামাহত",
+          "en_transliteration": "al-ḥisāb law samaḥt",
+          "bangla": "বিলটা দিন, প্লিজ",
+          "english": "The bill, please",
+          "item_ids": [
+            "dl-l5-14"
+          ],
+          "audio": "audio/conv/cv-restaurant-l8.mp3",
+          "wrong_bn": [
+            "ওশ ইসমাক?",
+            "দাওয়া"
+          ],
+          "wrong_en": [
+            "wesh ismak?",
+            "dawa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv-pharmacy",
+      "title_bn": "মাথা ব্যথা নিয়ে ফার্মেসিতে",
+      "title_en": "At the pharmacy with a headache",
+      "scene_bn": "আপনার মাথা ব্যথা করছে। আপনি ফার্মেসিতে ওষুধ কিনতে গেছেন।",
+      "scene_en": "You have a headache and go to a pharmacy for medicine.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "ফার্মাসিস্ট",
+          "name_en": "Pharmacist",
+          "role_bn": "ফার্মাসিস্ট",
+          "role_en": "Pharmacist",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "কাস্টমার",
+          "name_en": "Customer",
+          "role_bn": "কাস্টমার",
+          "role_en": "Customer",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 60,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days",
+        "daily-life-arabic",
+        "hospital-doctor"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "هلا، تفضل",
+          "bn_transliteration": "হালা, তাফাদ্দাল",
+          "en_transliteration": "hala, tfaḍḍal",
+          "bangla": "হ্যালো, বলুন।",
+          "english": "Hi, go ahead.",
+          "item_ids": [
+            "s7-d1-03",
+            "s7-d2-15"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l1.mp3"
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "يوجعني راسي",
+          "bn_transliteration": "ইউজানি রাসি",
+          "en_transliteration": "yōjaʿni rāsi",
+          "bangla": "মাথা ব্যথা করছে",
+          "english": "My head hurts",
+          "item_ids": [
+            "dl-l6-07"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l2.mp3",
+          "wrong_bn": [
+            "আবগা আতলুব",
+            "আখির সির?"
+          ],
+          "wrong_en": [
+            "abgha aṭlub",
+            "ākhir siʿr?"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "عندك حساسية؟",
+          "bn_transliteration": "ইনদাক হাসাসিয়া?",
+          "en_transliteration": "ʿindak ḥasāsiyya?",
+          "bangla": "আপনার কোনো অ্যালার্জি আছে?",
+          "english": "Do you have any allergies?",
+          "item_ids": [
+            "hd-l4-06"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l3.mp3"
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "لا",
+          "bn_transliteration": "লা",
+          "en_transliteration": "lā",
+          "bangla": "না",
+          "english": "No",
+          "item_ids": [
+            "s7-d2-03"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l4.mp3",
+          "wrong_bn": [
+            "আবগা শারীহা জিদীদা",
+            "তাশাররাফনা"
+          ],
+          "wrong_en": [
+            "abgha sharīḥa jdīda",
+            "tsharrafna"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "هذا مسكن. حبة الصبح وحبة بالليل",
+          "bn_transliteration": "হাদা মুসাক্কিন। হাব্বা আস-সুবহ ও হাব্বা বিল-লেইল",
+          "en_transliteration": "hādha musakkin. ḥabba aṣ-ṣubḥ w-ḥabba bil-lēl",
+          "bangla": "এটা ব্যথার ওষুধ। সকালে একটা, রাতে একটা।",
+          "english": "This is a painkiller. One in the morning, one at night.",
+          "item_ids": [
+            "hd-l5-07",
+            "hd-l5-02"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l5.mp3"
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "قبل الأكل ولا بعد الأكل؟",
+          "bn_transliteration": "গাবল আল-আকল ওয়াল্লা বা'দ আল-আকল?",
+          "en_transliteration": "gabl al-akl walla baʿd al-akl?",
+          "bangla": "খাওয়ার আগে, নাকি পরে?",
+          "english": "Before food or after food?",
+          "item_ids": [
+            "hd-l5-04",
+            "hd-l5-05"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l6.mp3",
+          "note_bn": "ওয়াল্লা মানে \"নাকি\": দুটোর মধ্যে একটা বেছে নিতে বলা।",
+          "note_en": "Walla means \"or\" in a question: this or that?",
+          "wrong_bn": [
+            "আলহামদুলিল্লাহ, বিখেইর",
+            "মাসা আন-নূর"
+          ],
+          "wrong_en": [
+            "al-ḥamdu lillāh, bikhēr",
+            "masā an-nūr"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "بعد الأكل",
+          "bn_transliteration": "বা'দ আল-আকল",
+          "en_transliteration": "baʿd al-akl",
+          "bangla": "খাওয়ার পরে",
+          "english": "After food",
+          "item_ids": [
+            "hd-l5-05"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l7.mp3"
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "بكم؟",
+          "bn_transliteration": "বিকাম?",
+          "en_transliteration": "bikam?",
+          "bangla": "কত দাম?",
+          "english": "How much?",
+          "item_ids": [
+            "s7-d6-01"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l8.mp3",
+          "wrong_bn": [
+            "ওয়া আলাইকুমুস সালাম",
+            "ইয়াসার"
+          ],
+          "wrong_en": [
+            "wa ʿalaykum as-salām",
+            "yasār"
+          ]
+        },
+        {
+          "id": "l9",
+          "speaker": "a",
+          "arabic": "عشرة ريال",
+          "bn_transliteration": "আশারা রিয়াল",
+          "en_transliteration": "ʿashara riyāl",
+          "bangla": "দশ রিয়াল",
+          "english": "Ten riyals",
+          "item_ids": [
+            "s7-d6-06"
+          ],
+          "audio": "audio/conv/cv-pharmacy-l9.mp3"
+        }
+      ]
+    },
+    {
+      "id": "cv-sim-card",
+      "title_bn": "সিম কার্ড কেনা",
+      "title_en": "Buying a SIM card",
+      "scene_bn": "আপনি মোবাইলের দোকানে নতুন সিম কিনতে গেছেন।",
+      "scene_en": "You go to a mobile shop to buy a new SIM card.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "দোকানের কর্মী",
+          "name_en": "Shop assistant",
+          "role_bn": "দোকানের কর্মী",
+          "role_en": "Shop assistant",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "কাস্টমার",
+          "name_en": "Customer",
+          "role_bn": "কাস্টমার",
+          "role_en": "Customer",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 70,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days",
+        "daily-life-arabic"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "أهلاً وسهلاً",
+          "bn_transliteration": "আহলান ওয়া সাহলান",
+          "en_transliteration": "ahlan wa sahlan",
+          "bangla": "স্বাগতম",
+          "english": "Welcome",
+          "item_ids": [
+            "s7-d1-05"
+          ],
+          "audio": "audio/conv/cv-sim-card-l1.mp3"
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "أبغى شريحة جديدة",
+          "bn_transliteration": "আবগা শারীহা জিদীদা",
+          "en_transliteration": "abgha sharīḥa jdīda",
+          "bangla": "আমি নতুন সিম চাই",
+          "english": "I want a new SIM",
+          "item_ids": [
+            "dl-l7-02"
+          ],
+          "audio": "audio/conv/cv-sim-card-l2.mp3",
+          "wrong_bn": [
+            "বিদূন বাসাল",
+            "ওয়েন আল-মাসজিদ?"
+          ],
+          "wrong_en": [
+            "bidūn baṣal",
+            "wēn al-masjid?"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "طيب، البصمة لو سمحت",
+          "bn_transliteration": "তাইয়েব, আল-বাসমা লাও সামাহত",
+          "en_transliteration": "ṭayyib, al-baṣma law samaḥt",
+          "bangla": "আচ্ছা, আঙুলের ছাপ দিন, প্লিজ।",
+          "english": "OK, your fingerprint, please.",
+          "item_ids": [
+            "s7-d2-05",
+            "dl-l7-03",
+            "s7-d2-14"
+          ],
+          "audio": "audio/conv/cv-sim-card-l3.mp3",
+          "note_bn": "সৌদিতে সিম নিতে ইকামা আর আঙুলের ছাপ লাগে।",
+          "note_en": "In Saudi you need your iqama and a fingerprint to get a SIM."
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "تفضل",
+          "bn_transliteration": "তাফাদ্দাল",
+          "en_transliteration": "tfaḍḍal",
+          "bangla": "নিন",
+          "english": "Here you are",
+          "item_ids": [
+            "s7-d2-15"
+          ],
+          "audio": "audio/conv/cv-sim-card-l4.mp3",
+          "wrong_bn": [
+            "গালি",
+            "আনা মারীদ"
+          ],
+          "wrong_en": [
+            "ghāli",
+            "ana marīḍ"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "تبي باقة نت؟",
+          "bn_transliteration": "তিবি বাগা নেত?",
+          "en_transliteration": "tibi bāga net?",
+          "bangla": "ইন্টারনেট প্যাকেজ চান?",
+          "english": "Do you want a data package?",
+          "item_ids": [
+            "dl-l7-06",
+            "dl-l7-07"
+          ],
+          "audio": "audio/conv/cv-sim-card-l5.mp3",
+          "note_bn": "তিবি মানে \"আপনি চান\" (ওয়েন তিবি? = কোথায় যেতে চান?)।",
+          "note_en": "Tibi means \"you want\" (as in wēn tibi? where do you want to go?)."
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "إيه، بكم؟",
+          "bn_transliteration": "ইহ, বিকাম?",
+          "en_transliteration": "ēh, bikam?",
+          "bangla": "হ্যাঁ। দাম কত?",
+          "english": "Yes. How much?",
+          "item_ids": [
+            "s7-d2-01",
+            "s7-d6-01"
+          ],
+          "audio": "audio/conv/cv-sim-card-l6.mp3",
+          "wrong_bn": [
+            "মাআস সালামা",
+            "বাঈদ"
+          ],
+          "wrong_en": [
+            "maʿa s-salāma",
+            "baʿīd"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "خمسين ريال",
+          "bn_transliteration": "খামসীন রিয়াল",
+          "en_transliteration": "khamsīn riyāl",
+          "bangla": "পঞ্চাশ রিয়াল",
+          "english": "Fifty riyals",
+          "item_ids": [
+            "s7-d6-07"
+          ],
+          "audio": "audio/conv/cv-sim-card-l7.mp3"
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "غالي، أبغى أشحن بعشرين",
+          "bn_transliteration": "গালি, আবগা আশহান বি-ইশরীন",
+          "en_transliteration": "ghāli, abgha ashḥan bʿishrīn",
+          "bangla": "দামি। আমি বিশ রিয়াল রিচার্জ করতে চাই।",
+          "english": "That's expensive. I want to top up twenty.",
+          "item_ids": [
+            "s7-d6-08",
+            "dl-l7-05"
+          ],
+          "audio": "audio/conv/cv-sim-card-l8.mp3",
+          "wrong_bn": [
+            "ইনদি হারারা",
+            "ওয়ারা"
+          ],
+          "wrong_en": [
+            "ʿindi ḥarāra",
+            "wara"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv-send-money",
+      "title_bn": "দেশে টাকা পাঠানো",
+      "title_en": "Sending money home",
+      "scene_bn": "বেতন এসেছে। আপনি মানি এক্সচেঞ্জের কাউন্টারে বাংলাদেশে টাকা পাঠাতে গেছেন।",
+      "scene_en": "Your salary came in. You go to a money transfer counter to send money to Bangladesh.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "কাউন্টারের কর্মী",
+          "name_en": "Counter clerk",
+          "role_bn": "কাউন্টারের কর্মী",
+          "role_en": "Counter clerk",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "কাস্টমার",
+          "name_en": "Customer",
+          "role_bn": "কাস্টমার",
+          "role_en": "Customer",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 80,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days",
+        "daily-life-arabic",
+        "sending-money"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "هلا، تفضل",
+          "bn_transliteration": "হালা, তাফাদ্দাল",
+          "en_transliteration": "hala, tfaḍḍal",
+          "bangla": "হ্যালো, বলুন।",
+          "english": "Hi, go ahead.",
+          "item_ids": [
+            "s7-d1-03",
+            "s7-d2-15"
+          ],
+          "audio": "audio/conv/cv-send-money-l1.mp3"
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "أبغى أحول لبنغلاديش",
+          "bn_transliteration": "আবগা আহাওয়িল লি-বাংলাদেশ",
+          "en_transliteration": "abgha aḥawwil li-banglādēsh",
+          "bangla": "বাংলাদেশে টাকা পাঠাতে চাই",
+          "english": "I want to send money to Bangladesh",
+          "item_ids": [
+            "sm-l1-01"
+          ],
+          "audio": "audio/conv/cv-send-money-l2.mp3",
+          "wrong_bn": [
+            "বিদূন বাসাল",
+            "ওয়েন আল-হাম্মাম?"
+          ],
+          "wrong_en": [
+            "bidūn baṣal",
+            "wēn al-ḥammām?"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "استلام نقدي ولا على بكاش؟",
+          "bn_transliteration": "ইসতিলাম নাগদি ওয়াল্লা আলা বিকাশ?",
+          "en_transliteration": "istilām nagdi walla ʿala bikāsh?",
+          "bangla": "নগদ তোলা, নাকি বিকাশে?",
+          "english": "Cash pickup, or to bKash?",
+          "item_ids": [
+            "sm-l1-04",
+            "sm-l1-06"
+          ],
+          "audio": "audio/conv/cv-send-money-l3.mp3"
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "على بكاش، السعر اليوم كم؟",
+          "bn_transliteration": "আলা বিকাশ, আস-সি'র আল-ইয়োম কাম?",
+          "en_transliteration": "ʿala bikāsh, as-siʿr al-yōm kam?",
+          "bangla": "বিকাশে। আজ রেট কত?",
+          "english": "To bKash. What's the rate today?",
+          "item_ids": [
+            "sm-l1-06",
+            "sm-l2-02"
+          ],
+          "audio": "audio/conv/cv-send-money-l4.mp3",
+          "wrong_bn": [
+            "ইউজানি রাসি",
+            "নাজ্জিল শুওয়াই"
+          ],
+          "wrong_en": [
+            "yōjaʿni rāsi",
+            "nazzil shway"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "ثلاثين تاكا",
+          "bn_transliteration": "সালাসীন তাকা",
+          "en_transliteration": "thalāthīn taka",
+          "bangla": "ত্রিশ টাকা (এক রিয়ালে)",
+          "english": "Thirty taka (for one riyal)",
+          "item_ids": [
+            "s7-d5-12"
+          ],
+          "audio": "audio/conv/cv-send-money-l5.mp3",
+          "note_bn": "আসল রেট প্রতিদিন বদলায়; এখানে শুধু উদাহরণ।",
+          "note_en": "The real rate changes every day; this is just an example."
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "فيه رسوم؟",
+          "bn_transliteration": "ফি রুসূম?",
+          "en_transliteration": "fīh rusūm?",
+          "bangla": "কোনো ফি আছে?",
+          "english": "Are there any fees?",
+          "item_ids": [
+            "dl-l8-08"
+          ],
+          "audio": "audio/conv/cv-send-money-l6.mp3",
+          "note_bn": "ফি মানে \"আছে\" (ফি খাসম? = ছাড় আছে?)।",
+          "note_en": "Fīh means \"is there\" (as in fīh khaṣm? is there a discount?).",
+          "wrong_bn": [
+            "ইনদ আল-ইশারা",
+            "হার"
+          ],
+          "wrong_en": [
+            "ʿind al-ishāra",
+            "ḥārr"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "بدون رسوم",
+          "bn_transliteration": "বিদূন রুসূম",
+          "en_transliteration": "bidūn rusūm",
+          "bangla": "ফি ছাড়া",
+          "english": "No fees",
+          "item_ids": [
+            "sm-l2-04"
+          ],
+          "audio": "audio/conv/cv-send-money-l7.mp3"
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "تمام، تفضل",
+          "bn_transliteration": "তামাম, তাফাদ্দাল",
+          "en_transliteration": "tamām, tfaḍḍal",
+          "bangla": "ঠিক আছে, এই নিন।",
+          "english": "All good, here you are.",
+          "item_ids": [
+            "s7-d2-06",
+            "s7-d2-15"
+          ],
+          "audio": "audio/conv/cv-send-money-l8.mp3",
+          "wrong_bn": [
+            "কেইফ হালাক?",
+            "ইনদি হারারা"
+          ],
+          "wrong_en": [
+            "kēf ḥālak?",
+            "ʿindi ḥarāra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cv-mosque-way",
+      "title_bn": "মসজিদের রাস্তা জিজ্ঞেস করা",
+      "title_en": "Asking the way to the mosque",
+      "scene_bn": "নামাজের সময় হয়ে আসছে। আপনি রাস্তায় একজনকে মসজিদের পথ জিজ্ঞেস করছেন।",
+      "scene_en": "It's nearly prayer time. You ask someone in the street the way to the mosque.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "পথচারী",
+          "name_en": "Passer-by",
+          "role_bn": "পথচারী",
+          "role_en": "Passer-by",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "পথ খুঁজছেন যিনি",
+          "name_en": "Person asking",
+          "role_bn": "পথ খুঁজছেন যিনি",
+          "role_en": "Person asking",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 90,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days",
+        "getting-around"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "b",
+          "arabic": "السلام عليكم، لو سمحت، وين المسجد؟",
+          "bn_transliteration": "আসসালামু আলাইকুম, লাও সামাহত, ওয়েন আল-মাসজিদ?",
+          "en_transliteration": "as-salāmu ʿalaykum, law samaḥt, wēn al-masjid?",
+          "bangla": "আসসালামু আলাইকুম। শুনছেন, মসজিদ কোথায়?",
+          "english": "Peace be upon you. Excuse me, where's the mosque?",
+          "item_ids": [
+            "s7-d1-01",
+            "s7-d2-14",
+            "s7-d7-04"
+          ],
+          "audio": "audio/conv/cv-mosque-way-l1.mp3",
+          "wrong_bn": [
+            "বিকাম হাদা?",
+            "তাশাররাফনা"
+          ],
+          "wrong_en": [
+            "bikam hādha?",
+            "tsharrafna"
+          ]
+        },
+        {
+          "id": "l2",
+          "speaker": "a",
+          "arabic": "وعليكم السلام، امش على طول",
+          "bn_transliteration": "ওয়া আলাইকুমুস সালাম, ইমশি আলা তূল",
+          "en_transliteration": "wa ʿalaykum as-salām, imshi ʿala ṭūl",
+          "bangla": "ওয়া আলাইকুমুস সালাম। সোজা হাঁটুন।",
+          "english": "And peace be upon you. Walk straight on.",
+          "item_ids": [
+            "s7-d1-02",
+            "gc-l3-03"
+          ],
+          "audio": "audio/conv/cv-mosque-way-l2.mp3"
+        },
+        {
+          "id": "l3",
+          "speaker": "b",
+          "arabic": "بعيد ولا قريب؟",
+          "bn_transliteration": "বাঈদ ওয়াল্লা গারীব?",
+          "en_transliteration": "baʿīd walla garīb?",
+          "bangla": "দূরে না কাছে?",
+          "english": "Far or near?",
+          "item_ids": [
+            "gc-l3-02"
+          ],
+          "audio": "audio/conv/cv-mosque-way-l3.mp3",
+          "wrong_bn": [
+            "আখির সির?",
+            "ওয়া ইনতা?"
+          ],
+          "wrong_en": [
+            "ākhir siʿr?",
+            "w-inta?"
+          ]
+        },
+        {
+          "id": "l4",
+          "speaker": "a",
+          "arabic": "قريب، لف يمين عند الإشارة",
+          "bn_transliteration": "গারীব, লিফ ইয়ামীন ইনদ আল-ইশারা",
+          "en_transliteration": "garīb, liff yamīn ʿind al-ishāra",
+          "bangla": "কাছে। সিগন্যালে ডানে ঘুরুন।",
+          "english": "Near. Turn right at the light.",
+          "item_ids": [
+            "s7-d7-14",
+            "gc-l3-04"
+          ],
+          "audio": "audio/conv/cv-mosque-way-l4.mp3"
+        },
+        {
+          "id": "l5",
+          "speaker": "b",
+          "arabic": "يمين؟",
+          "bn_transliteration": "ইয়ামীন?",
+          "en_transliteration": "yamīn?",
+          "bangla": "ডানে?",
+          "english": "Right?",
+          "item_ids": [
+            "s7-d7-05"
+          ],
+          "audio": "audio/conv/cv-mosque-way-l5.mp3",
+          "note_bn": "নিশ্চিত হতে শেষ শব্দটা প্রশ্নের সুরে আবার বলুন।",
+          "note_en": "To check, repeat the last word as a question.",
+          "wrong_bn": [
+            "ইয়াসার",
+            "রিয়াল"
+          ],
+          "wrong_en": [
+            "yasār",
+            "riyāl"
+          ]
+        },
+        {
+          "id": "l6",
+          "speaker": "a",
+          "arabic": "إيه، يمين",
+          "bn_transliteration": "ইহ, ইয়ামীন",
+          "en_transliteration": "ēh, yamīn",
+          "bangla": "হ্যাঁ, ডানে।",
+          "english": "Yes, right.",
+          "item_ids": [
+            "s7-d2-01",
+            "s7-d7-05"
+          ],
+          "audio": "audio/conv/cv-mosque-way-l6.mp3"
+        },
+        {
+          "id": "l7",
+          "speaker": "b",
+          "arabic": "مشكور، يعطيك العافية",
+          "bn_transliteration": "মাশকুর, ইয়াতিক আল-আফিয়া",
+          "en_transliteration": "mashkūr, yaʿṭīk al-ʿāfya",
+          "bangla": "ধন্যবাদ, আল্লাহ আপনাকে শক্তি দিন।",
+          "english": "Thanks, God give you strength.",
+          "item_ids": [
+            "s7-d2-10",
+            "s7-d2-11"
+          ],
+          "audio": "audio/conv/cv-mosque-way-l7.mp3",
+          "wrong_bn": [
+            "ইনদাক ফাক্কা?",
+            "ওশ হাদা?"
+          ],
+          "wrong_en": [
+            "ʿindak fakka?",
+            "wesh hādha?"
+          ]
+        },
+        {
+          "id": "l8",
+          "speaker": "a",
+          "arabic": "الله يعافيك",
+          "bn_transliteration": "আল্লাহ ইয়াফিক",
+          "en_transliteration": "allāh yʿāfīk",
+          "bangla": "আল্লাহ আপনাকেও ভালো রাখুন",
+          "english": "God keep you well",
+          "item_ids": [
+            "s7-d2-12"
+          ],
+          "audio": "audio/conv/cv-mosque-way-l8.mp3"
+        }
+      ]
+    },
+    {
+      "id": "cv-boss-jobs",
+      "title_bn": "বস আজকের কাজ বুঝিয়ে দিচ্ছেন",
+      "title_en": "The boss gives today's jobs",
+      "scene_bn": "সকালে কাজে এসেছেন। বস আজকের কাজ বলে দিচ্ছেন।",
+      "scene_en": "You arrive at work in the morning. The boss tells you today's jobs.",
+      "speakers": [
+        {
+          "id": "a",
+          "name_bn": "বস",
+          "name_en": "Boss",
+          "role_bn": "বস",
+          "role_en": "Boss",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_bn": "কর্মী",
+          "name_en": "Worker",
+          "role_bn": "কর্মী",
+          "role_en": "Worker",
+          "voice": "male"
+        }
+      ],
+      "level": "beginner",
+      "order": 100,
+      "languages": [
+        "bn",
+        "en"
+      ],
+      "is_free": true,
+      "recommended_course_ids": [
+        "survival-7-days",
+        "work-arabic"
+      ],
+      "learner_speaker": "b",
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "arabic": "صباح الخير، اسمع",
+          "bn_transliteration": "সাবাহ আল-খেইর, ইসমা",
+          "en_transliteration": "ṣabāḥ al-khēr, ismaʿ",
+          "bangla": "শুভ সকাল। শোনো।",
+          "english": "Good morning. Listen.",
+          "item_ids": [
+            "s7-d1-06",
+            "wk-l1-10"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l1.mp3"
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "arabic": "صباح النور",
+          "bn_transliteration": "সাবাহ আন-নূর",
+          "en_transliteration": "ṣabāḥ an-nūr",
+          "bangla": "শুভ সকাল",
+          "english": "Good morning",
+          "item_ids": [
+            "s7-d1-07"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l2.mp3",
+          "wrong_bn": [
+            "মাসা আল-খেইর",
+            "বিকাম?"
+          ],
+          "wrong_en": [
+            "masā al-khēr",
+            "bikam?"
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "arabic": "اليوم الشغل كثير",
+          "bn_transliteration": "আল-ইয়োম আশ-শুগুল কাসীর",
+          "en_transliteration": "al-yōm ash-shughul kathīr",
+          "bangla": "আজ কাজ অনেক",
+          "english": "There's a lot of work today",
+          "item_ids": [
+            "wk-l2-13"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l3.mp3"
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "arabic": "حاضر",
+          "bn_transliteration": "হাদির",
+          "en_transliteration": "ḥāḍir",
+          "bangla": "জি, এখনই",
+          "english": "Yes, right away",
+          "item_ids": [
+            "wk-l3-01"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l4.mp3",
+          "wrong_bn": [
+            "মা আবগা",
+            "ওশ ইয়ানি?"
+          ],
+          "wrong_en": [
+            "mā abgha",
+            "wesh yaʿni?"
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "arabic": "نظف المكان، بعدين جيب لي الكرتون",
+          "bn_transliteration": "নাদ্দিফ আল-মাকান, বা'দেইন জীব লি আল-কারতূন",
+          "en_transliteration": "naẓẓif al-makān, baʿdēn jīb li l-kartūn",
+          "bangla": "জায়গাটা পরিষ্কার করো, তারপর আমাকে কার্টনটা এনে দাও।",
+          "english": "Clean the place, then bring me the box.",
+          "item_ids": [
+            "wk-l1-07",
+            "wk-l7-04",
+            "wk-l2-08"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l5.mp3"
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "arabic": "على راسي",
+          "bn_transliteration": "আলা রাসি",
+          "en_transliteration": "ʿala rāsi",
+          "bangla": "মাথায় তুলে নিলাম",
+          "english": "With pleasure",
+          "item_ids": [
+            "wk-l3-02"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l6.mp3",
+          "wrong_bn": [
+            "গালি",
+            "বাঈদ"
+          ],
+          "wrong_en": [
+            "ghāli",
+            "baʿīd"
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "arabic": "خلصت؟",
+          "bn_transliteration": "খাল্লাসত?",
+          "en_transliteration": "khallaṣt?",
+          "bangla": "শেষ করেছ?",
+          "english": "Have you finished?",
+          "item_ids": [
+            "wk-l3-04"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l7.mp3",
+          "note_bn": "একই শব্দে \"আমি শেষ করেছি\" আর \"তুমি শেষ করেছ?\" দুটোই হয়; প্রশ্নের সুরেই পার্থক্য।",
+          "note_en": "The same word means \"I've finished\" and \"have you finished?\"; the question tone makes the difference."
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "arabic": "خلصت",
+          "bn_transliteration": "খাল্লাসত",
+          "en_transliteration": "khallaṣt",
+          "bangla": "আমি শেষ করেছি",
+          "english": "I've finished",
+          "item_ids": [
+            "wk-l3-04"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l8.mp3",
+          "wrong_bn": [
+            "ওশ আখবারাক?",
+            "কাম আস-সির?"
+          ],
+          "wrong_en": [
+            "wesh akhbārak?",
+            "kam as-siʿr?"
+          ]
+        },
+        {
+          "id": "l9",
+          "speaker": "a",
+          "arabic": "يعطيك العافية",
+          "bn_transliteration": "ইয়াতিক আল-আফিয়া",
+          "en_transliteration": "yaʿṭīk al-ʿāfya",
+          "bangla": "আল্লাহ আপনাকে শক্তি দিন",
+          "english": "God give you strength",
+          "item_ids": [
+            "s7-d2-11"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l9.mp3"
+        },
+        {
+          "id": "l10",
+          "speaker": "b",
+          "arabic": "الله يعافيك",
+          "bn_transliteration": "আল্লাহ ইয়াফিক",
+          "en_transliteration": "allāh yʿāfīk",
+          "bangla": "আল্লাহ আপনাকেও ভালো রাখুন",
+          "english": "God keep you well",
+          "item_ids": [
+            "s7-d2-12"
+          ],
+          "audio": "audio/conv/cv-boss-jobs-l10.mp3",
+          "wrong_bn": [
+            "ওশ ইসমাক?",
+            "বিকাম হাদা?"
+          ],
+          "wrong_en": [
+            "wesh ismak?",
+            "bikam hādha?"
+          ]
+        }
+      ]
+    }
+  ]
+}

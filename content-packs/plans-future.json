@@ -384,6 +384,458 @@
       "category_ids": [
         "future"
       ]
+    },
+    {
+      "id": "fu-l5-01",
+      "type": "word",
+      "arabic": "بيروح",
+      "bangla": "সে যাবে",
+      "english": "He'll go",
+      "bn_transliteration": "বিইরূহ",
+      "en_transliteration": "biyrūḥ",
+      "category_ids": [
+        "future"
+      ],
+      "note_bn": "ভবিষ্যতের 'বি-' এখনকার রূপের সামনে বসে: বি + ইরূহ = বিইরূহ, বি + তিজি = বিতজি।",
+      "note_en": "The future b- goes in front of the present form: b + yrūḥ = biyrūḥ, b + tiji = bitji."
+    },
+    {
+      "id": "fu-l5-02",
+      "type": "phrase",
+      "arabic": "بتجي؟",
+      "bangla": "তুমি আসবে?",
+      "english": "Will you come?",
+      "bn_transliteration": "বিতজি?",
+      "en_transliteration": "bitji?",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l5-03",
+      "type": "word",
+      "arabic": "بنسافر",
+      "bangla": "আমরা সফরে যাব",
+      "english": "We'll travel",
+      "bn_transliteration": "বিনসাফির",
+      "en_transliteration": "binsāfir",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l5-04",
+      "type": "word",
+      "arabic": "بيجون",
+      "bangla": "তারা আসবে",
+      "english": "They'll come",
+      "bn_transliteration": "বিইজূন",
+      "en_transliteration": "biyjūn",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l5-05",
+      "type": "phrase",
+      "arabic": "بتشتغل بكرة؟",
+      "bangla": "কাল কাজ করবে?",
+      "english": "Will you work tomorrow?",
+      "bn_transliteration": "বিতিশতাগিল বুকরা?",
+      "en_transliteration": "bitishtaghil bukra?",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l5-06",
+      "type": "phrase",
+      "arabic": "بشتري جوال جديد",
+      "bangla": "নতুন মোবাইল কিনব",
+      "english": "I'll buy a new phone",
+      "bn_transliteration": "বাশতারি জাওয়াল জাদীদ",
+      "en_transliteration": "bashtari jawwāl jdīd",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l5-07",
+      "type": "phrase",
+      "arabic": "بكلمك بعدين",
+      "bangla": "পরে তোমাকে ফোন দেব",
+      "english": "I'll call you later",
+      "bn_transliteration": "বাকাল্লিমাক বা'দেইন",
+      "en_transliteration": "bakallimak baʿdēn",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l5-08",
+      "type": "phrase",
+      "arabic": "بيوصلون الليلة",
+      "bangla": "তারা আজ রাতে পৌঁছাবে",
+      "english": "They'll arrive tonight",
+      "bn_transliteration": "বিইওয়াসলূন আল-লেইলা",
+      "en_transliteration": "biywaṣlūn al-lēla",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l5-09",
+      "type": "phrase",
+      "arabic": "إيش بتسوي بكرة؟",
+      "bangla": "কাল কী করবে?",
+      "english": "What will you do tomorrow?",
+      "bn_transliteration": "এশ বিতসাওয়ি বুকরা?",
+      "en_transliteration": "ēsh bitsawwi bukra?",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l6-01",
+      "type": "phrase",
+      "arabic": "إيش رأيك نطلع؟",
+      "bangla": "বের হবে নাকি?",
+      "english": "How about we go out?",
+      "bn_transliteration": "এশ রায়াক নিতলা?",
+      "en_transliteration": "ēsh rāyak niṭlaʿ?",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l6-02",
+      "type": "phrase",
+      "arabic": "خلنا نروح البحر",
+      "bangla": "চলো সাগরে যাই",
+      "english": "Let's go to the sea",
+      "bn_transliteration": "খাল্লিনা নিরূহ আল-বাহার",
+      "en_transliteration": "khallna nrūḥ al-baḥar",
+      "category_ids": [
+        "future"
+      ],
+      "note_bn": "'খাল্লিনা' + আমরা-রূপ = চলো ... করি।",
+      "note_en": "khallna + the we-form = let's ..."
+    },
+    {
+      "id": "fu-l6-03",
+      "type": "phrase",
+      "arabic": "متى نتقابل؟",
+      "bangla": "কখন দেখা করব?",
+      "english": "When shall we meet?",
+      "bn_transliteration": "মাতা নিতগাবাল?",
+      "en_transliteration": "mata nitgābal?",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l6-04",
+      "type": "phrase",
+      "arabic": "وين نتقابل؟",
+      "bangla": "কোথায় দেখা করব?",
+      "english": "Where shall we meet?",
+      "bn_transliteration": "ওয়েন নিতগাবাল?",
+      "en_transliteration": "wēn nitgābal?",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l6-05",
+      "type": "phrase",
+      "arabic": "نتقابل الساعة ثمان",
+      "bangla": "আটটায় দেখা করি",
+      "english": "Let's meet at eight",
+      "bn_transliteration": "নিতগাবাল আস-সাআ সামান",
+      "en_transliteration": "nitgābal as-sāʿa thamān",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l6-06",
+      "type": "phrase",
+      "arabic": "أمر عليك",
+      "bangla": "আমি তোমাকে নিতে আসব",
+      "english": "I'll pick you up (I'll stop by)",
+      "bn_transliteration": "আমুর্র আলেইক",
+      "en_transliteration": "amurr ʿalēk",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l6-07",
+      "type": "word",
+      "arabic": "موافق",
+      "bangla": "রাজি",
+      "english": "Agreed, OK",
+      "bn_transliteration": "মুওয়াফিগ",
+      "en_transliteration": "muwāfig",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l6-08",
+      "type": "phrase",
+      "arabic": "ما أقدر، عندي شغل",
+      "bangla": "পারব না, কাজ আছে",
+      "english": "I can't, I have work",
+      "bn_transliteration": "মা আগদার, ইনদি শুগুল",
+      "en_transliteration": "mā agdar, ʿindi shughul",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l6-09",
+      "type": "phrase",
+      "arabic": "خلها مرة ثانية",
+      "bangla": "অন্য একদিন হবে",
+      "english": "Let's leave it for another time",
+      "bn_transliteration": "খাল্লিহা মাররা সানিয়া",
+      "en_transliteration": "khallha marra thānya",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-01",
+      "type": "word",
+      "arabic": "أتمنى",
+      "bangla": "আমি আশা করি",
+      "english": "I hope, I wish",
+      "bn_transliteration": "আতমান্না",
+      "en_transliteration": "atmanna",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-02",
+      "type": "phrase",
+      "arabic": "أتمنى أشوف أهلي قريب",
+      "bangla": "আশা করি শিগগির পরিবারকে দেখব",
+      "english": "I hope to see my family soon",
+      "bn_transliteration": "আতমান্না আশূফ আহলি গারীব",
+      "en_transliteration": "atmanna ashūf ahli garīb",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-03",
+      "type": "word",
+      "arabic": "حلمي",
+      "bangla": "আমার স্বপ্ন",
+      "english": "My dream",
+      "bn_transliteration": "হিলমি",
+      "en_transliteration": "ḥilmi",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-04",
+      "type": "phrase",
+      "arabic": "حلمي أفتح محل",
+      "bangla": "আমার স্বপ্ন একটা দোকান খোলা",
+      "english": "My dream is to open a shop",
+      "bn_transliteration": "হিলমি আফতাহ মাহাল্ল",
+      "en_transliteration": "ḥilmi aftaḥ maḥall",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-05",
+      "type": "phrase",
+      "arabic": "أبغى أجمع فلوس",
+      "bangla": "টাকা জমাতে চাই",
+      "english": "I want to save money",
+      "bn_transliteration": "আবগা আজমা ফুলূস",
+      "en_transliteration": "abgha ajmaʿ flūs",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-06",
+      "type": "phrase",
+      "arabic": "ودي أتعلم السواقة",
+      "bangla": "গাড়ি চালানো শিখতে ইচ্ছা করে",
+      "english": "I'd love to learn to drive",
+      "bn_transliteration": "উইদ্দি আতাআল্লাম আস-সিওয়াগা",
+      "en_transliteration": "widdi ataʿallam as-swāga",
+      "category_ids": [
+        "future"
+      ],
+      "note_bn": "'উইদ্দি' = আমার ইচ্ছা, 'আবগা'-র নরম রূপ।",
+      "note_en": "widdi = I'd love to, a softer abgha."
+    },
+    {
+      "id": "fu-l7-07",
+      "type": "phrase",
+      "arabic": "لما أرجع بلدي",
+      "bangla": "যখন দেশে ফিরব",
+      "english": "When I go back to my country",
+      "bn_transliteration": "লাম্মা আরজা বালাদি",
+      "en_transliteration": "lamma arjaʿ baladi",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-08",
+      "type": "phrase",
+      "arabic": "ببني بيت",
+      "bangla": "একটা বাড়ি বানাব",
+      "english": "I'll build a house",
+      "bn_transliteration": "বাবনি বেইত",
+      "en_transliteration": "babni bēt",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-09",
+      "type": "phrase",
+      "arabic": "بعد خمس سنين",
+      "bangla": "পাঁচ বছর পরে",
+      "english": "In five years",
+      "bn_transliteration": "বা'দ খামস সিনীন",
+      "en_transliteration": "baʿd khams sinīn",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l7-10",
+      "type": "phrase",
+      "arabic": "إن شاء الله يتحقق",
+      "bangla": "ইনশাআল্লাহ পূরণ হবে",
+      "english": "God willing, it will come true",
+      "bn_transliteration": "ইন শা আল্লাহ ইতহাক্কাগ",
+      "en_transliteration": "in shāʾ allāh yitḥaggag",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l8-01",
+      "type": "phrase",
+      "arabic": "الحين أجي",
+      "bangla": "এখনই আসছি",
+      "english": "I'm coming right now",
+      "bn_transliteration": "আল-হীন আজি",
+      "en_transliteration": "al-ḥīn aji",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l8-02",
+      "type": "phrase",
+      "arabic": "قربت أخلص",
+      "bangla": "প্রায় শেষ করে ফেলেছি",
+      "english": "I'm about to finish",
+      "bn_transliteration": "গিরিবত আখাল্লিস",
+      "en_transliteration": "giribt akhalliṣ",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l8-03",
+      "type": "phrase",
+      "arabic": "باقي شوي",
+      "bangla": "আর একটু বাকি",
+      "english": "Just a little left",
+      "bn_transliteration": "বাগি শুওয়াই",
+      "en_transliteration": "bāgi shway",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l8-04",
+      "type": "phrase",
+      "arabic": "دقيقة وأكون عندك",
+      "bangla": "এক মিনিটে তোমার কাছে আসছি",
+      "english": "I'll be with you in a minute",
+      "bn_transliteration": "দাগীগা ওয়া আকূন ইনদাক",
+      "en_transliteration": "dagīga w-akūn ʿindak",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l8-05",
+      "type": "phrase",
+      "arabic": "أول ما أوصل أكلمك",
+      "bangla": "পৌঁছেই তোমাকে ফোন দেব",
+      "english": "As soon as I arrive, I'll call you",
+      "bn_transliteration": "আওয়াল মা আওসাল আকাল্লিমাক",
+      "en_transliteration": "awwal mā awṣal akallimak",
+      "category_ids": [
+        "future"
+      ],
+      "note_bn": "'আওয়াল মা' = যেইমাত্র।",
+      "note_en": "awwal mā = as soon as."
+    },
+    {
+      "id": "fu-l8-06",
+      "type": "phrase",
+      "arabic": "قبل ما أنام",
+      "bangla": "ঘুমানোর আগে",
+      "english": "Before I sleep",
+      "bn_transliteration": "গাবল মা আনাম",
+      "en_transliteration": "gabl mā anām",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l8-07",
+      "type": "phrase",
+      "arabic": "بعد ما أخلص الشغل",
+      "bangla": "কাজ শেষ করার পর",
+      "english": "After I finish work",
+      "bn_transliteration": "বা'দ মা আখাল্লিস আশ-শুগুল",
+      "en_transliteration": "baʿd mā akhalliṣ ash-shughul",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l8-08",
+      "type": "phrase",
+      "arabic": "راح أحاول",
+      "bangla": "আমি চেষ্টা করব",
+      "english": "I'll try",
+      "bn_transliteration": "রাহ আহাউইল",
+      "en_transliteration": "rāḥ aḥāwil",
+      "category_ids": [
+        "future"
+      ]
+    },
+    {
+      "id": "fu-l8-09",
+      "type": "phrase",
+      "arabic": "لا تشيل هم",
+      "bangla": "চিন্তা কোরো না",
+      "english": "Don't worry",
+      "bn_transliteration": "লা তিশীল হাম্ম",
+      "en_transliteration": "lā tshīl hamm",
+      "category_ids": [
+        "future"
+      ]
     }
   ],
   "course": {
@@ -469,6 +921,83 @@
           "fu-l4-09"
         ],
         "order": 40,
+        "is_free": true
+      },
+      {
+        "id": "future-5",
+        "title_bn": "পাঠ ৫: সবার ভবিষ্যৎ",
+        "title_en": "Lesson 5: Will, for everyone",
+        "category_id": "future",
+        "item_ids": [
+          "fu-l5-01",
+          "fu-l5-02",
+          "fu-l5-03",
+          "fu-l5-04",
+          "fu-l5-05",
+          "fu-l5-06",
+          "fu-l5-07",
+          "fu-l5-08",
+          "fu-l5-09"
+        ],
+        "order": 50,
+        "is_free": true
+      },
+      {
+        "id": "future-6",
+        "title_bn": "পাঠ ৬: বন্ধুর সাথে প্ল্যান",
+        "title_en": "Lesson 6: Making plans with friends",
+        "category_id": "future",
+        "item_ids": [
+          "fu-l6-01",
+          "fu-l6-02",
+          "fu-l6-03",
+          "fu-l6-04",
+          "fu-l6-05",
+          "fu-l6-06",
+          "fu-l6-07",
+          "fu-l6-08",
+          "fu-l6-09"
+        ],
+        "order": 60,
+        "is_free": true
+      },
+      {
+        "id": "future-7",
+        "title_bn": "পাঠ ৭: আশা ও স্বপ্ন",
+        "title_en": "Lesson 7: Hopes and dreams",
+        "category_id": "future",
+        "item_ids": [
+          "fu-l7-01",
+          "fu-l7-02",
+          "fu-l7-03",
+          "fu-l7-04",
+          "fu-l7-05",
+          "fu-l7-06",
+          "fu-l7-07",
+          "fu-l7-08",
+          "fu-l7-09",
+          "fu-l7-10"
+        ],
+        "order": 70,
+        "is_free": true
+      },
+      {
+        "id": "future-8",
+        "title_bn": "পাঠ ৮: এখনই, প্রায় আর যেইমাত্র",
+        "title_en": "Lesson 8: Right now, almost and as soon as",
+        "category_id": "future",
+        "item_ids": [
+          "fu-l8-01",
+          "fu-l8-02",
+          "fu-l8-03",
+          "fu-l8-04",
+          "fu-l8-05",
+          "fu-l8-06",
+          "fu-l8-07",
+          "fu-l8-08",
+          "fu-l8-09"
+        ],
+        "order": 80,
         "is_free": true
       }
     ]
