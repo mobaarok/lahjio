@@ -1,20 +1,23 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { signOut, updateProfile } from "firebase/auth";
 import { auth } from "../firebase";
 import Icon from "../components/Icon";
 import LanguageSwitcher from "../components/LanguageSwitcher";
+import PhoneInput from "../components/PhoneInput";
 import { Alert, Field } from "../components/ui";
 import { useAuth } from "../hooks/useAuth";
 import { useLocale } from "../hooks/useLocale";
 import { markAccountDeleted, sendFeedback } from "../lib/account";
+import { loadPhone, removePhone, savePhone } from "../lib/activity";
 import { authErrorKey } from "../lib/authErrors";
+import { countryName, DEFAULT_PHONE_COUNTRY, formatPhone, localPart, normalizePhone } from "../lib/phone";
 import { buttonClass, cardClass, inputClass } from "../lib/styles";
 
 // Profile, language, feedback, logout and account deletion
 export default function Account() {
   const { user, isAdmin } = useAuth();
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const navigate = useNavigate();
 
   const [name, setName] = useState(user.displayName ?? "");
@@ -23,6 +26,32 @@ export default function Account() {
   const [busy, setBusy] = useState("");
   // The delete button first shows a confirm box; this says if it's open
   const [confirmDelete, setConfirmDelete] = useState(false);
+  // The saved phone number (optional), read straight from the profile:
+  // { phone: "+966501234567", country: "SA" } or null
+  const [phone, setPhone] = useState(null);
+  // What is typed in the phone card
+  const [phoneCountry, setPhoneCountry] = useState(DEFAULT_PHONE_COUNTRY);
+  const [phoneText, setPhoneText] = useState("");
+  const [phoneError, setPhoneError] = useState("");
+
+  // Fills the phone card with a saved number (or empties it)
+  function showPhone(saved) {
+    setPhone(saved);
+    setPhoneCountry(saved?.country ?? DEFAULT_PHONE_COUNTRY);
+    setPhoneText(saved ? localPart(saved.phone, saved.country) : "");
+  }
+
+  useEffect(() => {
+    let ignore = false;
+    loadPhone(user.uid)
+      .then((saved) => {
+        if (!ignore) showPhone(saved);
+      })
+      .catch(() => {}); // not important enough to show an error
+    return () => {
+      ignore = true;
+    };
+  }, [user.uid]);
 
   // Runs one action at a time and shows its result
   async function run(action, task, successKey) {
@@ -41,6 +70,41 @@ export default function Account() {
   function handleName(e) {
     e.preventDefault();
     run("name", () => updateProfile(user, { displayName: name.trim() }), "account.nameSaved");
+  }
+
+  // Saves the typed number; an empty box removes the saved one
+  function handlePhone(e) {
+    e.preventDefault();
+    setPhoneError("");
+    if (!phoneText.trim()) {
+      if (phone) handleRemovePhone();
+      return;
+    }
+    const fullPhone = normalizePhone(phoneText, phoneCountry);
+    if (!fullPhone) {
+      setPhoneError(t("signup.phoneInvalid", { country: countryName(phoneCountry, locale) }));
+      return;
+    }
+    run(
+      "phone",
+      async () => {
+        await savePhone(user.uid, fullPhone, phoneCountry);
+        showPhone({ phone: fullPhone, country: phoneCountry });
+      },
+      "account.phoneSaved"
+    );
+  }
+
+  function handleRemovePhone() {
+    setPhoneError("");
+    run(
+      "phone",
+      async () => {
+        await removePhone(user.uid);
+        showPhone(null);
+      },
+      "account.phoneRemoved"
+    );
   }
 
   function handleFeedback(e) {
@@ -95,6 +159,11 @@ export default function Account() {
             {user.displayName || t("nav.account")}
           </h1>
           <p className="mt-2 break-all text-slate-600">{user.email}</p>
+          {phone && (
+            <p className="mt-1 text-slate-600" dir="ltr">
+              {formatPhone(phone.phone, phone.country)}
+            </p>
+          )}
         </div>
       </div>
 
@@ -117,6 +186,44 @@ export default function Account() {
           >
             {t("account.saveName")}
           </button>
+        </div>
+      </form>
+
+      {/* Phone number: add, change or remove */}
+      <form onSubmit={handlePhone} className={`${cardClass} p-6`}>
+        <h2 className="mb-1 text-2xl font-extrabold text-ink">{t("account.phone")}</h2>
+        <p className="mb-4 text-sm text-slate-600">{t("signup.phoneHint")}</p>
+        <PhoneInput
+          country={phoneCountry}
+          onCountryChange={(code) => {
+            setPhoneCountry(code);
+            setPhoneError("");
+          }}
+          value={phoneText}
+          onChange={(text) => {
+            setPhoneText(text);
+            setPhoneError("");
+          }}
+          error={phoneError}
+        />
+        <div className="mt-3 flex flex-wrap gap-3">
+          <button
+            type="submit"
+            disabled={busy === "phone"}
+            className="min-h-12 rounded-full bg-ink px-7 font-bold text-white hover:bg-slate-800 disabled:opacity-50"
+          >
+            {t("account.savePhone")}
+          </button>
+          {phone && (
+            <button
+              type="button"
+              onClick={handleRemovePhone}
+              disabled={busy === "phone"}
+              className="min-h-12 rounded-full border-2 border-slate-300 px-6 font-bold text-slate-700 hover:border-slate-400 disabled:opacity-50"
+            >
+              {t("account.removePhone")}
+            </button>
+          )}
         </div>
       </form>
 

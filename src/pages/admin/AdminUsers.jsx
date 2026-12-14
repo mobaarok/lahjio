@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Alert, Badge, EmptyState, Spinner } from "../../components/ui";
 import { loadLessonResults, loadUsers, ONLINE_MINUTES } from "../../lib/analytics";
 import { LOCALES } from "../../i18n/locales";
+import { countryName } from "../../lib/phone";
 import { cardClass, inputClass } from "../../lib/styles";
 
 const SORTS = [
@@ -53,7 +54,7 @@ export default function AdminUsers() {
 
   const query = search.trim().toLowerCase();
   const visible = data.users
-    .filter((u) => [u.name, u.email, u.country].some((text) => (text ?? "").toLowerCase().includes(query)))
+    .filter((u) => [u.name, u.email, u.country, u.phone].some((text) => (text ?? "").toLowerCase().includes(query)))
     .sort((a, b) => (b[sort] ?? 0) - (a[sort] ?? 0));
   const isOnline = (u) => u.last_seen_at && data.now - u.last_seen_at < ONLINE_MINUTES * 60000;
   const languageName = (code) => LOCALES.find((l) => l.code === code)?.label ?? "—";
@@ -70,7 +71,7 @@ export default function AdminUsers() {
           type="search"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          placeholder="Search name, email or country"
+          placeholder="Search name, email, phone or country"
           aria-label="Search users"
           className={inputClass}
         />
@@ -87,10 +88,11 @@ export default function AdminUsers() {
         <EmptyState title="No users match">Try a different search.</EmptyState>
       ) : (
         <div className={`${cardClass} overflow-x-auto`}>
-          <table className="w-full min-w-[52rem] text-left text-sm">
+          <table className="w-full min-w-[60rem] text-left text-sm">
             <thead className="border-b border-slate-200 text-xs text-slate-500 uppercase">
               <tr>
                 <th className="px-4 py-3 font-medium">Learner</th>
+                <th className="px-4 py-3 font-medium">Phone</th>
                 <th className="px-4 py-3 font-medium">Country</th>
                 <th className="px-4 py-3 font-medium">Language</th>
                 <th className="px-4 py-3 font-medium">Joined</th>
@@ -107,6 +109,21 @@ export default function AdminUsers() {
                     <p className="truncate font-medium text-slate-900">{u.name || "No name"}</p>
                     <p className="truncate text-xs text-slate-500">{u.email || u.uid}</p>
                     {u.is_deleted && <Badge tone="red">Deleted</Badge>}
+                  </td>
+                  <td className="px-4 py-3 whitespace-nowrap">
+                    {u.phone ? (
+                      <>
+                        {/* A link, so it can be tapped to call on a phone */}
+                        <a href={`tel:${u.phone}`} dir="ltr" className="text-emerald-700 hover:underline">
+                          {u.phone}
+                        </a>
+                        {u.phone_country && (
+                          <span className="block text-xs text-slate-500">{countryName(u.phone_country, "en")}</span>
+                        )}
+                      </>
+                    ) : (
+                      "—"
+                    )}
                   </td>
                   <td className="px-4 py-3">{u.country}</td>
                   <td className="px-4 py-3">{languageName(u.locale)}</td>
