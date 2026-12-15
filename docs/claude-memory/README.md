@@ -23,7 +23,7 @@ same frontmatter), and add a line to this list.
 - [bold-redesign-version2.md](bold-redesign-version2.md): the live design and the owner's rules for the look
 - [logo-smiling-face.md](logo-smiling-face.md): the classic smiling face (ت dots + ن bowl) is the logo and `public/icon.svg` since 2026-12-15
 - [landing-v3-redesign.md](landing-v3-redesign.md): approved v3 landing (midnight, indigo, lime), built and deployed 2026-12-15; plan, real item ids, keep current footer
-- [v3-app-pages.md](v3-app-pages.md): v3 look for the logged-in pages; steps 1–3 (shared base, Dashboard, Courses) done 2026-12-15, next Words
+- [v3-app-pages.md](v3-app-pages.md): v3 look for the logged-in pages; steps 1–4 (shared base, Dashboard, Courses, Words) done 2026-12-15, next lesson screens
 
 **Plans and history** (`CLAUDE.md` is the up-to-date source)
 - [lahjio-startup.md](lahjio-startup.md): the startup idea

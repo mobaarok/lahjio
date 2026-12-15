@@ -147,6 +147,12 @@ export default {
   "words.page": "পৃষ্ঠা {page} / {total}",
   "words.pages": "পৃষ্ঠাগুলো",
   "words.loadingAll": "সব শব্দ আনা হচ্ছে…",
+  "words.count": "{count}টি শব্দ ও বাক্য",
+  "words.knownCount": "তুমি জানো {count}টি",
+  "words.moreTopics": "+ আরও {count}টি",
+  "words.fewerTopics": "কম দেখাও",
+  "words.status.new": "নতুন",
+  "words.status.hard": "কঠিন",
 
   // Flashcards and practice
   "flashcard.flip": "কার্ড উল্টাও",

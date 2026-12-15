@@ -148,6 +148,12 @@ export default {
   "words.page": "صفحہ {page} / {total}",
   "words.pages": "صفحات",
   "words.loadingAll": "تمام الفاظ لوڈ ہو رہے ہیں…",
+  "words.count": "{count} الفاظ اور جملے",
+  "words.knownCount": "آپ {count} جانتے ہیں",
+  "words.moreTopics": "+ {count} مزید",
+  "words.fewerTopics": "کم دکھائیں",
+  "words.status.new": "نیا",
+  "words.status.hard": "مشکل",
 
   // Flashcards and practice
   "flashcard.flip": "کارڈ پلٹیں",

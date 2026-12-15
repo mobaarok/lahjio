@@ -7,15 +7,14 @@ import { useContent } from "../hooks/useContent";
 import { useLocale } from "../hooks/useLocale";
 import { useProgress } from "../hooks/useProgress";
 import { hasSavedContent, loadFirstItems } from "../lib/content";
-import { chipClass } from "../lib/styles";
 
 const typeFilters = ["all", "word", "phrase"];
 
-// The word cards take turns through these Bold colours
-const CARD_LOOKS = ["border-2 border-ink bg-white", "bg-lilac", "bg-lime-soft", "bg-coral-soft"];
+// How many topic chips show before the "+ N more" button
+const SHOWN_TOPICS = 7;
 
 // How many words one page shows
-const PAGE_SIZE = 15;
+const PAGE_SIZE = 24; // fills rows of 2, 3 or 4 cards evenly
 
 // The page numbers to show: always the first and last, and the pages around
 // the current one. "…" stands for the pages that are skipped.
@@ -34,7 +33,7 @@ function Pagination({ page, total, onChange }) {
   if (total <= 1) return null;
 
   const arrowClass =
-    "min-h-11 rounded-full border-2 border-ink bg-white px-4 font-bold text-ink hover:bg-slate-100 disabled:opacity-40 disabled:hover:bg-white";
+    "min-h-11 rounded-2xl border border-slate-200 bg-white px-5 font-semibold text-ink hover:border-ink disabled:opacity-40 disabled:hover:border-slate-200";
 
   return (
     <nav aria-label={t("words.pages")} className="mt-8 flex flex-col items-center gap-3">
@@ -53,8 +52,8 @@ function Pagination({ page, total, onChange }) {
               key={n}
               onClick={() => onChange(n)}
               aria-current={n === page ? "page" : undefined}
-              className={`hidden min-h-11 min-w-11 rounded-full border-2 border-ink px-3 font-bold sm:inline-block ${
-                n === page ? "bg-ink text-white" : "bg-white text-ink hover:bg-slate-100"
+              className={`hidden min-h-11 min-w-11 rounded-2xl border px-3 font-bold sm:inline-block ${
+                n === page ? "border-ink bg-ink text-white" : "border-slate-200 bg-white text-ink hover:border-ink"
               }`}
             >
               {num(n)}
@@ -70,7 +69,10 @@ function Pagination({ page, total, onChange }) {
   );
 }
 
-// The public word and phrase library, with search and filters
+// The public word and phrase library, with search and filters, built like
+// the "Words library" artboard of the v3 design: a title with the card / list
+// switch, a midnight search panel with the word / phrase filter, topic chips
+// (the first few, then "+ N more"), and the word cards
 export default function Words() {
   const { content, loading, error } = useContent();
   const { user } = useAuth();
@@ -82,6 +84,7 @@ export default function Words() {
   const [categoryId, setCategoryId] = useState("all");
   const [listView, setListView] = useState(false);
   const [page, setPage] = useState(1);
+  const [allTopics, setAllTopics] = useState(false);
 
   // First visit only (nothing saved on the phone yet): fetch the first page of
   // words on its own, so cards show at once while all the words download
@@ -148,40 +151,56 @@ export default function Words() {
   const firstIndex = (currentPage - 1) * PAGE_SIZE;
   const pageItems = visible.slice(firstIndex, firstIndex + PAGE_SIZE);
 
+  // For logged-in learners: how many words they know, and each word's status
+  const knownCount = user && ready ? allItems.filter((item) => progress[item.id]?.known).length : 0;
+  function statusOf(item) {
+    if (!user) return null;
+    const entry = progress[item.id];
+    return !entry ? "new" : entry.known ? "known" : "hard";
+  }
+
+  // Topic chips: the first few, unless the learner opened them all
+  // (the chosen topic always stays visible)
+  const shownTopics = allTopics
+    ? categories
+    : categories.filter((c, i) => i < SHOWN_TOPICS || c.id === categoryId);
+
   return (
-    <div>
-      {/* Big title with the Cards / List switch on the right */}
+    <div className="space-y-5">
+      {/* Title and count, with the card / list switch on the right */}
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="text-5xl leading-none font-extrabold text-ink sm:text-7xl">
-            {t("words.title")}
-            <span className="text-emerald-600">.</span>
-          </h1>
-          <p className="mt-3 text-lg text-slate-700 sm:text-xl">{t("words.subtitle")}</p>
+          <h1 className="text-4xl font-extrabold text-ink sm:text-5xl">{t("words.title")}</h1>
+          <p className="mt-1.5 text-slate-500">
+            {ready ? t("words.count", { count: num(allItems.length) }) : t("words.subtitle")}
+            {user && ready && ` · ${t("words.knownCount", { count: num(knownCount) })}`}
+          </p>
         </div>
-        <div className="flex rounded-full border-2 border-ink bg-white p-1">
+        <div className="flex gap-1 rounded-2xl border border-slate-200 bg-white p-1">
           {[
-            { value: false, key: "words.cards" },
-            { value: true, key: "words.list" },
+            { value: false, key: "words.cards", icon: "grid" },
+            { value: true, key: "words.list", icon: "list" },
           ].map((option) => (
             <button
               key={option.key}
               onClick={() => setListView(option.value)}
               aria-pressed={listView === option.value}
-              className={`min-h-10 rounded-full px-5 text-sm font-bold ${
-                listView === option.value ? "bg-ink text-white" : "text-ink"
+              aria-label={t(option.key)}
+              title={t(option.key)}
+              className={`flex h-10 w-11 items-center justify-center rounded-xl transition ${
+                listView === option.value ? "bg-ink text-white" : "text-slate-500 hover:text-ink"
               }`}
             >
-              {t(option.key)}
+              <Icon name={option.icon} className="size-5" />
             </button>
           ))}
         </div>
       </div>
 
-      {/* Round search box and the word / phrase buttons (lime when chosen) */}
-      <div className="mt-7 flex flex-wrap gap-3">
-        <label className="flex min-h-14 flex-[1_1_20rem] items-center gap-3 rounded-full border-2 border-ink bg-white px-5 focus-within:ring-4 focus-within:ring-emerald-600/15">
-          <Icon name="search" className="size-5 shrink-0 text-ink" />
+      {/* Midnight search panel: the search box and all / word / phrase (lime when chosen) */}
+      <div className="flex flex-wrap items-center gap-2.5 rounded-[26px] bg-ink p-3 sm:p-3.5">
+        <label className="flex min-h-14 flex-[1_1_20rem] items-center gap-3 rounded-[18px] bg-white px-4">
+          <Icon name="search" className="size-5 shrink-0 text-slate-500" />
           <input
             type="search"
             placeholder={t("words.search")}
@@ -192,16 +211,16 @@ export default function Words() {
             className="min-w-0 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-slate-400"
           />
         </label>
-        <div className="flex gap-2">
+        <div className="flex flex-1 gap-1 rounded-2xl bg-midnight-card p-1 sm:flex-none">
           {typeFilters.map((value) => (
             <button
               key={value}
               onClick={() => changeType(value)}
               aria-pressed={type === value}
               disabled={!ready}
-              className={`min-h-14 rounded-full border-2 border-ink px-5 font-bold text-ink ${
-                type === value ? "bg-lime" : "bg-white hover:bg-slate-100"
-              } disabled:opacity-50`}
+              className={`min-h-12 flex-1 rounded-xl px-4 text-[15px] font-semibold transition disabled:opacity-50 sm:flex-none ${
+                type === value ? "bg-lime font-bold text-ink" : "text-on-brand hover:text-white"
+              }`}
             >
               {t(`type.${value}`)}
             </button>
@@ -209,35 +228,51 @@ export default function Words() {
         </div>
       </div>
 
-      {/* Topic chips. They scroll sideways on small phones instead of wrapping into many rows. */}
-      <div className="-mx-4 mt-4 flex gap-2 overflow-x-auto px-4 pb-1">
-        <button onClick={() => changeCategory("all")} aria-pressed={categoryId === "all"} className={chipClass(categoryId === "all")}>
-          {t("filter.allTopics")}
-        </button>
-        {categories.map((c) => (
-          <button key={c.id} onClick={() => changeCategory(c.id)} aria-pressed={categoryId === c.id} className={chipClass(categoryId === c.id)}>
-            {localized(c, "name")}
-          </button>
-        ))}
-      </div>
+      {/* Topic chips: indigo when chosen */}
+      {categories.length > 0 && (
+        <div className="flex flex-wrap gap-2">
+          {[{ id: "all", label: t("filter.allTopics") }, ...shownTopics.map((c) => ({ id: c.id, label: localized(c, "name") }))].map(
+            (topic) => (
+              <button
+                key={topic.id}
+                onClick={() => changeCategory(topic.id)}
+                aria-pressed={categoryId === topic.id}
+                className={`min-h-11 rounded-full px-4 text-sm font-semibold transition ${
+                  categoryId === topic.id
+                    ? "bg-emerald-600 text-white"
+                    : "border border-slate-200 bg-white text-slate-800 hover:border-ink"
+                }`}
+              >
+                {topic.label}
+              </button>
+            ),
+          )}
+          {categories.length > SHOWN_TOPICS && (
+            <button
+              onClick={() => setAllTopics(!allTopics)}
+              aria-expanded={allTopics}
+              className="min-h-11 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-emerald-600 hover:border-emerald-600"
+            >
+              {allTopics ? t("words.fewerTopics") : t("words.moreTopics", { count: num(categories.length - SHOWN_TOPICS) })}
+            </button>
+          )}
+        </div>
+      )}
 
-      <p id="words-found" className="mt-5 scroll-mt-24 text-sm font-semibold text-slate-600">
+      <p id="words-found" className="scroll-mt-24 text-sm font-semibold text-slate-500">
         {ready ? t("words.found", { count: num(visible.length) }) : t("words.loadingAll")}
       </p>
 
       {visible.length === 0 ? (
-        <div className="mt-4">
-          <EmptyState title={t("words.noneTitle")}>{t("words.noneText")}</EmptyState>
-        </div>
+        <EmptyState title={t("words.noneTitle")}>{t("words.noneText")}</EmptyState>
       ) : (
-        <div className={`mt-4 grid gap-4 ${listView ? "" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
-          {pageItems.map((item, i) => (
+        <div className={`grid gap-4 ${listView ? "" : "sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"}`}>
+          {pageItems.map((item) => (
             <WordCard
-              look={CARD_LOOKS[(firstIndex + i) % CARD_LOOKS.length]}
               key={item.id}
               item={item}
               categoryLabel={categoryName[item.category_ids?.[0]]}
-              known={Boolean(user) && progress[item.id]?.known}
+              status={statusOf(item)}
               listView={listView}
             />
           ))}

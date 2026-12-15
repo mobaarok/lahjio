@@ -148,6 +148,12 @@ export default {
   "words.page": "पेज {page} / {total}",
   "words.pages": "पेज",
   "words.loadingAll": "सभी शब्द लोड हो रहे हैं…",
+  "words.count": "{count} शब्द और वाक्य",
+  "words.knownCount": "आप {count} जानते हैं",
+  "words.moreTopics": "+ {count} और",
+  "words.fewerTopics": "कम दिखाएँ",
+  "words.status.new": "नया",
+  "words.status.hard": "कठिन",
 
   // Flashcards and practice
   "flashcard.flip": "कार्ड पलटें",

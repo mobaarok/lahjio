@@ -21,7 +21,9 @@ Done in steps the owner tests one at a time.
 
 - Step 3, Courses + Course page (artboards "Courses (learning path)" and "Course detail"): midnight header with step and lessons done, course search (new, client-side), views path / all courses / job packs (`?filter=` still opens one step), finished steps open, current step = indigo panel with a lime continue button, later steps folded into one row. Course page: midnight header, lesson rows done / next (indigo + lime button) / locked (dashed, lock, unlock hint on the first).
 
-**Next steps (suggested order):** Words, lesson screens (Lesson card, Quiz, Results,
+- Step 4, Words (artboard "Words library"): title with count and words known, icon card/list switch, midnight search panel with all/word/phrase (lime), topic chips (first 7, then "+ N more"), white word cards with a status pill (new / known / hard: only these three, since progress only stores whether the last answer was right; hard cards are midnight), 24 per page (was 15).
+
+**Next steps (suggested order):** lesson screens (Lesson card, Quiz, Results,
 Flashcards), Progress, Login/sign-up, Account. Pages not yet redone still have `border-2 border-ink` outlines and
 `press-shadow` in their own code (QuizRunner, ReplyBuilder, Conversation(s), Practice); restyle them in their step.
 

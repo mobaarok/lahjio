@@ -16,6 +16,8 @@ const tones = {
   dark: "rounded-full bg-ink text-lime hover:bg-slate-800",
   brand: "rounded-3xl bg-brand text-white hover:bg-brand-dark",
   peach: "rounded-full bg-coral text-ink hover:bg-[#ff9f86]", // word of the day
+  soft: "rounded-2xl bg-lilac text-emerald-600 hover:bg-emerald-100", // word cards
+  lime: "rounded-2xl bg-lime text-ink hover:bg-lime-soft", // word cards on midnight
 };
 
 // Plays an item's own audio file, or Web Speech when it has none.

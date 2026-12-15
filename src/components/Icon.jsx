@@ -62,7 +62,15 @@ const paths = {
   flame: (
     <path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.2 1-3.6 2.3-4.8.3 1.6 1.1 2.6 2.2 3 0-3 .2-5.5.5-8.2z" />
   ),
-  repeat: <path d="M4 12a8 8 0 0 1 14-5l2-2v6h-6l2-2a5 5 0 1 0 1 6" />,
+  grid: (
+    <>
+      <rect x="4" y="4" width="7" height="7" rx="2" />
+      <rect x="13" y="4" width="7" height="7" rx="2" />
+      <rect x="4" y="13" width="7" height="7" rx="2" />
+      <rect x="13" y="13" width="7" height="7" rx="2" />
+    </>
+  ),
+  repeat:<path d="M4 12a8 8 0 0 1 14-5l2-2v6h-6l2-2a5 5 0 1 0 1 6" />,
   alert: <path d="M12 8v5M12 16h.01M10.3 4h3.4L21 18l-1.7 2H4.7L3 18z" />,
   quiz: (
     <>

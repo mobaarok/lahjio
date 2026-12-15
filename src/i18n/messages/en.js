@@ -148,6 +148,12 @@ export default {
   "words.page": "Page {page} of {total}",
   "words.pages": "Pages",
   "words.loadingAll": "Loading all words…",
+  "words.count": "{count} words and phrases",
+  "words.knownCount": "you know {count}",
+  "words.moreTopics": "+ {count} more",
+  "words.fewerTopics": "Show fewer",
+  "words.status.new": "New",
+  "words.status.hard": "Hard",
 
   // Flashcards and practice
   "flashcard.flip": "Flip the card",
