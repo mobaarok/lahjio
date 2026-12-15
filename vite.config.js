@@ -2,6 +2,9 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { fileURLToPath } from 'node:url'
+import { createHash } from 'node:crypto'
+import { readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
 
 // Content Security Policy: the browser may load scripts, styles, fonts and
 // data only from the places listed here, which blocks most injected code.
@@ -16,11 +19,12 @@ function contentSecurityPolicy(env, mode) {
     "default-src 'self'",
     // Google sign-in (apis.google.com) and Google Analytics
     "script-src 'self' https://apis.google.com https://www.googletagmanager.com",
-    // Google Fonts; unsafe-inline for style attributes some libraries set
-    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-    "font-src 'self' https://fonts.gstatic.com",
-    // Google profile pictures, Analytics pixels
-    "img-src 'self' data: blob: https://*.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com",
+    // unsafe-inline for style attributes some libraries set. Fonts are our own.
+    "style-src 'self' 'unsafe-inline'",
+    "font-src 'self'",
+    // Google profile pictures, Analytics pixels, and the tiny image Firestore
+    // loads from www.google.com to check whether a lost connection is back
+    "img-src 'self' data: blob: https://*.googleusercontent.com https://www.googletagmanager.com https://*.google-analytics.com https://www.google.com",
     "media-src 'self' data: blob:",
     // Firebase Auth and Firestore (*.googleapis.com), Analytics
     `connect-src 'self' https://*.googleapis.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com ${authDomain}${emulators}`,
@@ -32,6 +36,32 @@ function contentSecurityPolicy(env, mode) {
   ].join('; ')
 }
 
+// Offline support: writes dist/sw.js from the template src/service-worker.js,
+// filling in the list of app files of this build and a version made from them
+// (so phones download the files again only when something changed).
+// Admin pages and fonts are left out of the list (fonts are saved when used).
+function serviceWorker() {
+  return {
+    name: 'lahjio-service-worker',
+    apply: 'build',
+    writeBundle(options, bundle) {
+      const isAdmin = (file) => /^(Admin|admin-)/.test(file.split('/').pop())
+      const built = Object.keys(bundle).filter((file) => /\.(js|css|html)$/.test(file) && !isAdmin(file))
+      // Files from public/ that the app page needs
+      const files = [...built, 'icon.svg', 'manifest.webmanifest'].sort()
+      const html = bundle['index.html']?.source ?? ''
+      const template = readFileSync(fileURLToPath(new URL('./src/service-worker.js', import.meta.url)), 'utf8')
+      // Changes when any app file or the service worker's own code changes
+      const version = createHash('sha256').update(files.join('\n') + html + template).digest('hex').slice(0, 12)
+      const code = template
+        .replace('const VERSION = "dev"; /* VERSION */', `const VERSION = "${version}";`)
+        .replace('const APP_FILES = []; /* APP_FILES */', `const APP_FILES = ${JSON.stringify(files)};`)
+      if (code === template) throw new Error('service-worker.js: VERSION or APP_FILES marker not found')
+      writeFileSync(join(options.dir, 'sw.js'), code)
+    },
+  }
+}
+
 // The VITE_ values from .env (or .env.emulators), filled in when the build starts
 let buildEnv = {}
 
@@ -39,6 +69,7 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     tailwindcss(),
+    serviceWorker(),
     {
       name: 'lahjio-csp',
       apply: 'build',

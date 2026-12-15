@@ -63,8 +63,12 @@ function BrandPanel() {
       <span className="absolute -right-10 bottom-32 size-[30rem] rounded-full border border-midnight-line" aria-hidden="true" />
 
       <div className="relative">
-        <p lang="ar" dir="rtl" className="text-left text-5xl text-lime xl:text-6xl">
-          يلا نبدأ
+        {/* Arabic reads right to left, but the line sits at the start of the
+            panel like the text below it (left in Bangla, right in Urdu) */}
+        <p className="text-start">
+          <span lang="ar" dir="rtl" className="inline-block text-5xl text-lime xl:text-6xl">
+            يلا نبدأ
+          </span>
         </p>
         <p className="mt-4 max-w-sm font-display text-2xl leading-snug font-extrabold xl:text-3xl">
           {t("landing.final.quote")}

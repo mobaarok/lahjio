@@ -59,6 +59,8 @@ Line numbers are as of this date; check them again before fixing.
 
 ### 5. The Firebase SDK is old, and `npm audit` reports 20 vulnerabilities (2 critical, 6 high, 12 moderate)
 
+- **Status:** done 2026-12-15 (tested in the emulators: login, admin import and publish, a lesson and its quiz, saved progress and XP, the backup script; not yet deployed). `firebase` 9.14 → 13.5, `firebase-admin` 13.10 → 14.6; `npm audit` finds 0 vulnerabilities. Firestore 13 makes the Firebase file bigger (294 → 439 KB, 90 → 131 KB gzipped) even though `re2js`, a regex library only its unused "pipelines" need, is replaced by `src/lib/stubs/re2js.js` (`resolve.alias` in `vite.config.js`).
+
 `firebase` is 9.14.0, from 2022.
 
 | Package | Severity | Comes from | Fix |
@@ -140,6 +142,11 @@ The app uses `#/` links, so deep links without the `#` fail.
 
 ### 14. Offline
 
+- **Status:** done 2026-12-15 (tested on an emulator build with the web server and Firebase switched off; not yet deployed). No new packages:
+  - `src/service-worker.js` is a template; the `lahjio-service-worker` plugin in `vite.config.js` fills in the build's file list and writes `dist/sw.js`, registered in `src/main.jsx` (builds only). It keeps the app files (not the admin pages) for offline start, and saves each audio file and font when first used (up to 800, cache-first, with byte ranges for the audio player).
+  - `src/firebase.js` turns on Firestore's offline cache (IndexedDB): offline, progress loads from the phone and new answers are kept there and sent when the phone is back online.
+  - The content copy is still in `localStorage` (moving it to IndexedDB is left for later).
+
 There's no service worker, so the app needs a network to load the app files. The 966 KB content copy is in `localStorage` and is parsed on the main thread on every visit, which is slow on cheap Android phones.
 
 - **Fix:** add a small service worker for the app files (for example `vite-plugin-pwa`). Later, move the content copy to IndexedDB.
@@ -151,13 +158,13 @@ There's no service worker, so the app needs a network to load the app files. The
 - **`.env` is committed.** It holds only the Firebase web config, which is public by design and already in the bundle, so it isn't a leak. Do these in the Google Cloud Console:
   - Restrict the API key to HTTP referrers `lahjio.com/*` and `localhost`, and to the Firebase APIs only.
   - Remove `lahjio.app` from Auth's "Authorized domains" if it's still listed.
-- **Fonts:** four Google Font families load as render-blocking CSS. Self-host only the needed subsets, or at least preload the Bangla and Arabic files.
+- **Fonts:** done 2026-12-15 (not yet deployed): self-hosted with Fontsource packages, imported in `src/main.jsx`; no request to Google, and only the scripts a page uses download. Was: four Google Font families load as render-blocking CSS. Self-host only the needed subsets, or at least preload the Bangla and Arabic files.
 - **Google Analytics** loads without a consent prompt. The English text mentions analytics, but check that the Privacy page names Google Analytics.
 - **RTL:**
   - `<html dir>` follows the language (`src/context/LocaleContext.jsx:30`), and every Arabic text has `lang="ar" dir="rtl"`.
-  - A few physical classes (`ml-`, `pl-3`, `pr-7`, `left-5`, 8× `text-right`) could become logical ones (`ms-`, `ps-`, `start-`, `text-end`) so they flip correctly in Urdu.
-  - `src/components/AuthCard.jsx:66` sets `dir="rtl"` together with `text-left`, so check that line in Urdu.
-  - Hindi has no Devanagari web font. Android's own font works, but it won't match the design.
+  - Done 2026-12-15 for the language picker (`ps-3 pe-7`, `ms-1`); `left-5` in Flashcard already had `rtl:` versions, the `text-right` ones are in the English-only admin, and the rest are decorative circles. Was: a few physical classes (`ml-`, `pl-3`, `pr-7`, `left-5`, 8× `text-right`) could become logical ones (`ms-`, `ps-`, `start-`, `text-end`) so they flip correctly in Urdu.
+  - Fixed 2026-12-15: the Arabic line in `AuthCard.jsx` now sits at the start of the panel in every language (was `dir="rtl"` with `text-left`).
+  - Done 2026-12-15: Hindi uses Hind, Hind Siliguri's Devanagari partner font. Was: no Devanagari web font.
   - Urdu uses Naskh, not Nastaliq. That's acceptable.
 - `console.warn` at `src/pages/Signup.jsx:63` logs an error object only. That's fine.
 

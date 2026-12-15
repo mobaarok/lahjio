@@ -28,7 +28,7 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 - **Auth:** email and Google login, signup, password reset, privacy and terms pages
 - **Admin dashboard (`/admin`):** items (draft, published, archived; duplicate check: the same Arabic with the same Bangla is blocked, the same Arabic with another meaning saves as its own item with a notice; Bangla/English notes), categories, courses and lessons (item picker and ordering, "Publish everything"), analytics, users, admins (owner adds or removes admins by email; built 2026-12-09), learner feedback, content import, and "Start fresh" (backup, then delete all content)
 - **Languages:** Bangla (default), English, Hindi and Urdu (right to left). Hindi and Urdu have their own interface text but see English lessons and meanings, with a notice saying so
-- **PWA manifest:** the app can be added to a phone home screen. There is no offline service worker yet.
+- **PWA and offline (2026-12-15):** the app can be added to a phone home screen, and opens without internet. `src/service-worker.js` (a template; `vite.config.js` writes `dist/sw.js` with the build's file list) keeps the app files, plus each audio file and font once used. Firestore's offline cache (`src/firebase.js`) keeps progress on the phone and sends offline answers later. Fonts are self-hosted (Fontsource, imported in `src/main.jsx`; Hind for Hindi). When the app starts using a new outside service, add it to the Content Security Policy in `vite.config.js`.
 - **Testing setup:** local Firebase emulators with seed data and test accounts
 - **Backup and restore scripts** (`npm run backup`, `npm run restore`) for moving a whole Firebase project
 
@@ -88,7 +88,7 @@ The 36 courses cover places and situations; the main gap is building your own se
 - React 19 + Vite 8, plain JavaScript (no TypeScript)
 - Tailwind CSS v4 through `@tailwindcss/vite`; theme fonts and the `full-bleed` utility live in `src/index.css`
 - React Router 7 with `HashRouter` (GitHub Pages can't serve deep links on refresh)
-- Firebase 9 modular SDK: Auth (email/password and Google) and Firestore
+- Firebase 13 modular SDK (upgraded from 9.14 on 2026-12-15): Auth (email/password and Google) and Firestore. `re2js` is replaced by a stub (`src/lib/stubs/re2js.js`), since only Firestore pipelines use it
 - Deployed to GitHub Pages with `npm run deploy` (builds, then pushes `dist` to the `gh-pages` branch)
 
 ## Commands

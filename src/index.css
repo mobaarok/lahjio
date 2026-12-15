@@ -1,12 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  /* Inter for English, Hind Siliguri for Bangla (Inter has no Bangla letters,
-     so the browser picks Hind Siliguri for them automatically) */
-  --font-sans: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
-  /* Big headings: Bricolage Grotesque for English, Hind Siliguri for Bangla */
-  --font-display: "Bricolage Grotesque", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
-  --font-arabic: "Noto Naskh Arabic", "Segoe UI", serif;
+  /* Inter for English, Hind Siliguri for Bangla, Hind for Hindi. Inter has no
+     Bangla or Hindi letters, so the browser picks the next font for them.
+     The fonts are loaded in src/main.jsx. */
+  --font-sans: "Inter Variable", "Hind Siliguri", "Hind", ui-sans-serif, system-ui, sans-serif;
+  /* Big headings: Bricolage Grotesque for English, Hind Siliguri / Hind otherwise */
+  --font-display: "Bricolage Grotesque Variable", "Hind Siliguri", "Hind", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "Noto Naskh Arabic Variable", "Segoe UI", serif;
 
   /* ---- App colours (v3 design, 2026-12-15: midnight, indigo, lime) ----
      The pages were built with Tailwind's emerald (brand) and slate (greys).
