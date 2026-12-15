@@ -11,7 +11,7 @@ https://claude.ai/artifact/34iscKSmiwAQvJxP13gFY9 (page "Version 3 (richer)"). N
 when this note was written; the owner will start the build in a new session. The other v3 artboards
 (dashboard, courses, words, progress, login, phone screens) are design ideas only, not approved for code.
 
-**Status (2026-12-15):** built on `main`, not yet committed or deployed. Each section is its own file in
+**Status (2026-12-15):** built on `main` (commit b38d389) and deployed to lahjio.com the same day. Each section is its own file in
 `src/components/landing/` (Hero, PhoneMockup, MomentCards, StreetArabic, TryItDemo, JobPacks, PathPreview,
 Faq, FinalCta, landingStyles.js); colours are new tokens in `src/index.css` (`midnight*`, `brand*`, `zest*`,
 `peach*`, `sand*`, `deep*`). Changes from the plan: the "কী?" row uses the real item `s7-d3-14` وش هذا؟
