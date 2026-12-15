@@ -167,6 +167,13 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
         ))}
       </div>
 
+      {/* Screen readers read this out when it changes ("Right" or "Wrong" and the
+          answer). It is always on the page, because a live region added at the
+          same time as its text is often not announced. */}
+      <p role="status" className="sr-only">
+        {answered && `${isRight ? t("quiz.right") : t("quiz.wrong")}. ${pronunciationOf(question.item)} = ${meaningOf(question.item)}`}
+      </p>
+
       {/* After an answer: a lime bar when right, peach when wrong, with the next
           button. It sticks to the bottom of the screen, so it is always in view. */}
       {answered && (

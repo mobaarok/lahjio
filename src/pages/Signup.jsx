@@ -88,7 +88,7 @@ export default function Signup() {
 
       <GoogleButton onError={setError} />
 
-      <div className="my-5 flex items-center gap-3 text-sm text-slate-400">
+      <div className="my-5 flex items-center gap-3 text-sm text-slate-500">
         <span className="h-px flex-1 bg-slate-200" />
         {t("auth.orEmail")}
         <span className="h-px flex-1 bg-slate-200" />

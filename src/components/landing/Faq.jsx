@@ -17,7 +17,7 @@ export default function Faq() {
       <div className="mt-8 space-y-3">
         {faqs.map((key) => (
           <details key={key} className="group rounded-[22px] border border-sand-line bg-white px-6 py-5">
-            <summary className="flex min-h-8 cursor-pointer list-none items-center justify-between gap-4 text-lg font-bold text-deep">
+            <summary className="flex min-h-11 cursor-pointer py-1.5 list-none items-center justify-between gap-4 text-lg font-bold text-deep">
               {t(`landing.faq.${key}Q`)}
               {/* A plus that turns into a cross when the answer is open */}
               <Icon name="plus" className="size-5 shrink-0 text-brand transition group-open:rotate-45" />

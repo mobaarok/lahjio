@@ -154,7 +154,7 @@ function NextLessonCard({ course, lesson, items }) {
         <div className="flex min-w-0 flex-[1_1_20rem] flex-col gap-3">
           <div className="flex flex-wrap gap-2">
             <span className="rounded-full bg-lime px-3 py-1.5 text-[13px] font-bold text-ink">{t("dashboard.nextLessonChip")}</span>
-            <span className="rounded-full bg-white/15 px-3 py-1.5 text-[13px] font-semibold text-emerald-100 lg:bg-midnight-card lg:text-on-midnight">
+            <span className="rounded-full bg-white/15 px-3 py-1.5 text-[13px] font-semibold text-white lg:bg-midnight-card lg:text-on-midnight">
               {localized(course, "title")}
             </span>
           </div>

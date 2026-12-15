@@ -148,7 +148,7 @@ export default function Course() {
                   {completed ? details : index === firstLocked ? t("course.unlockHint") : details}
                 </span>
               </span>
-              {!completed && <Icon name="lock" className="size-4.5 shrink-0 text-slate-400" />}
+              {!completed && <Icon name="lock" className="size-4.5 shrink-0 text-slate-500" />}
             </>
           );
 

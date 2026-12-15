@@ -36,7 +36,7 @@ export default function Navbar() {
   return (
     // v3 design: a floating white bar with round corners, on the page colour
     <header className="sticky top-0 z-30 bg-paper/90 px-3 pt-3 pb-1 backdrop-blur-lg sm:px-4">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-[22px] border border-slate-200 bg-white py-2 ps-4 pe-2 sm:ps-5">
+      <nav aria-label={t("nav.mainLabel")} className="mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-[22px] border border-slate-200 bg-white py-2 ps-4 pe-2 sm:ps-5">
         {/* The Bold logo: just the word "lahjio." (see Wordmark.jsx) */}
         <Link to="/" className="shrink-0 py-1">
           <Wordmark className="text-2xl sm:text-[28px]" />

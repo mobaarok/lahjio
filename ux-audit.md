@@ -245,6 +245,13 @@ Line numbers are as of today.
 
 Also cheap: load `gtag` after the page is idle (saves 165 KB at start).
 
+**Done 2026-12-15 (local, on `version2`, checked in the emulators at 360 px):**
+
+- **1 (M1):** `slate-400` text → `slate-500` in Login, Signup, WordCard, ReplyBuilder, the Course lock icon, the search placeholders and `inputClass`; the dashboard course pill is `text-white`. The Footer's `slate-400` stays: it sits on midnight, where it passes.
+- **2 (M2, part):** `buttonSizes.sm`, `chipClass`, the header language select, FAQ `summary` and the "forgot password" link are 44 px. Still open: the Blog/Learn menu links in `scripts/static-layout.mjs`, and the "শুরু করো" / "Learn" links on the static pages.
+- **6 (H5, part):** every bottom-nav tab shows its name under the icon (12 px). Conversations uses the short label `nav.conversationsShort` ("Talk" in English), with the full name as `aria-label`. No label is cut at 360 px in Bangla or English.
+- **10 (L1–L4):** `aria-label` on the top menu, the bottom tabs and the Account shortcuts `<nav>`; `aria-label` on the Progress goal ring; a lime or indigo focus ring on the Words and Courses search boxes; a hidden `role="status"` line in `QuizRunner` that reads out "right/wrong" and the answer.
+
 ---
 
 ## 4. Usability test script (30 minutes, one learner, one phone)

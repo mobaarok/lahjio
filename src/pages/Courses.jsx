@@ -122,7 +122,7 @@ export default function Courses() {
 
       {/* ---------- Search and views ---------- */}
       <div className="flex flex-wrap items-center gap-2.5">
-        <label className="flex min-h-13 flex-[1_1_18rem] items-center gap-2.5 rounded-2xl border border-slate-200 bg-white px-4 focus-within:border-emerald-600">
+        <label className="flex min-h-13 flex-[1_1_18rem] items-center gap-2.5 rounded-2xl border border-slate-200 bg-white px-4 focus-within:border-emerald-600 focus-within:ring-4 focus-within:ring-emerald-600/30">
           <Icon name="search" className="size-5 shrink-0 text-slate-500" />
           <input
             type="search"
@@ -130,7 +130,7 @@ export default function Courses() {
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t("courses.search")}
             aria-label={t("courses.search")}
-            className="min-w-0 flex-1 bg-transparent py-3 outline-none placeholder:text-slate-400"
+            className="min-w-0 flex-1 bg-transparent py-3 outline-none placeholder:text-slate-500"
           />
         </label>
         <div className="-mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">

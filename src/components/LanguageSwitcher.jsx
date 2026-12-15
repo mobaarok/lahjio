@@ -13,7 +13,7 @@ export default function LanguageSwitcher({ compact = false, onDark = false }) {
         value={locale}
         onChange={(e) => setLocale(e.target.value)}
         aria-label={t("language.label")}
-        className="min-h-9 rounded-xl border border-slate-200 bg-white py-1 ps-3 pe-7 text-sm font-bold text-ink"
+        className="min-h-11 rounded-xl border border-slate-200 bg-white py-1 ps-3 pe-7 text-sm font-bold text-ink"
       >
         {/* Short names keep the top bar small on phones. A select is as wide as
             its longest option, so planned languages show only their short name. */}

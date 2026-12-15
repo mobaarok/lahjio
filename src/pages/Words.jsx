@@ -199,7 +199,7 @@ export default function Words() {
 
       {/* Midnight search panel: the search box and all / word / phrase (lime when chosen) */}
       <div className="flex flex-wrap items-center gap-2.5 rounded-[26px] bg-ink p-3 sm:p-3.5">
-        <label className="flex min-h-14 flex-[1_1_20rem] items-center gap-3 rounded-[18px] bg-white px-4">
+        <label className="flex min-h-14 flex-[1_1_20rem] items-center gap-3 rounded-[18px] bg-white px-4 focus-within:ring-4 focus-within:ring-lime">
           <Icon name="search" className="size-5 shrink-0 text-slate-500" />
           <input
             type="search"
@@ -208,7 +208,7 @@ export default function Words() {
             value={search}
             onChange={(e) => changeSearch(e.target.value)}
             disabled={!ready}
-            className="min-w-0 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-slate-400"
+            className="min-w-0 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-slate-500"
           />
         </label>
         <div className="flex flex-1 gap-1 rounded-2xl bg-midnight-card p-1 sm:flex-none">

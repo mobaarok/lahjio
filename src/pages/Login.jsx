@@ -51,7 +51,7 @@ export default function Login() {
 
       <GoogleButton onError={setError} />
 
-      <div className="my-5 flex items-center gap-3 text-sm text-slate-400">
+      <div className="my-5 flex items-center gap-3 text-sm text-slate-500">
         <span className="h-px flex-1 bg-slate-200" />
         {t("auth.orEmail")}
         <span className="h-px flex-1 bg-slate-200" />
@@ -63,11 +63,11 @@ export default function Login() {
         </Field>
         {/* Password label with the "forgot" link on the same line */}
         <div>
-          <div className="mb-1.5 flex flex-wrap items-baseline justify-between gap-2">
+          <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
             <label htmlFor="login-password" className="text-sm font-semibold text-ink">
               {t("auth.password")}
             </label>
-            <Link to="/forgot-password" className="text-sm font-semibold text-emerald-600 hover:underline">
+            <Link to="/forgot-password" className="inline-flex min-h-11 items-center text-sm font-semibold text-emerald-600 hover:underline">
               {t("login.forgot")}
             </Link>
           </div>

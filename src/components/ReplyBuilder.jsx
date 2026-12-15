@@ -89,7 +89,7 @@ export default function ReplyBuilder({ replies, itemById, onFinish }) {
 
       {/* The learner's reply so far: tap a tile to take it back */}
       <div className="mt-6 flex min-h-20 flex-wrap content-start gap-2 rounded-3xl border-2 border-dashed border-slate-300 p-3">
-        {chosen.length === 0 && <p className="self-center px-2 text-slate-400">{t("reply.tapHint")}</p>}
+        {chosen.length === 0 && <p className="self-center px-2 text-slate-500">{t("reply.tapHint")}</p>}
         {chosen.map((key) => (
           <button key={key} type="button" onClick={() => tap(key)} disabled={checked} className={`${tileClass} hover:border-ink`}>
             {tileByKey[key].text}

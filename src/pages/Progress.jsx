@@ -95,6 +95,7 @@ export default function Progress() {
               className="flex size-28 flex-none items-center justify-center rounded-full"
               style={{ background: `conic-gradient(var(--color-lime) 0 ${goalPercent}%, var(--color-lime-soft) ${goalPercent}% 100%)` }}
               role="progressbar"
+              aria-label={t("goal.title")}
               aria-valuenow={goalPercent}
               aria-valuemin={0}
               aria-valuemax={100}

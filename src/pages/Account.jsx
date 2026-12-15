@@ -157,7 +157,7 @@ export default function Account() {
       </form>
 
       {/* Shortcuts and log out, as one list of rows with icon tiles */}
-      <nav className={`${cardClass} divide-y divide-slate-100 overflow-hidden`}>
+      <nav aria-label={t("nav.accountLabel")} className={`${cardClass} divide-y divide-slate-100 overflow-hidden`}>
         {links.map((link) => (
           <Link key={link.to} to={link.to} className="flex min-h-16 items-center gap-3.5 px-4 py-3 hover:bg-slate-50">
             <IconTile name={link.icon} look={link.tile} />

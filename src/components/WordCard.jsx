@@ -60,7 +60,7 @@ export default function WordCard({ item, categoryLabel, status, listView }) {
         </p>
       )}
       {/* The word's topic, and "phrase" for phrases */}
-      <p className={`mt-auto pt-1 text-xs font-semibold ${dark ? "text-on-midnight-faint" : "text-slate-400"}`}>
+      <p className={`mt-auto pt-1 text-xs font-semibold ${dark ? "text-on-midnight-faint" : "text-slate-500"}`}>
         {[categoryLabel, item.type === "phrase" ? t("type.phrase") : null].filter(Boolean).join(" · ")}
       </p>
     </article>
