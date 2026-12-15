@@ -46,6 +46,33 @@
   --color-coral-soft: #ffe2da;
   --color-lilac: #e4e1ff;
 
+  /* ---- v3 landing page colours (approved 2026-12-15) ----
+     Used only by the public landing page for now; the other pages keep the
+     Bold colours above. "midnight" is the dark hero, "brand" the indigo,
+     "zest" the bright lime used for the main buttons. */
+  --color-midnight: #13102b; /* dark sections and dark headings */
+  --color-midnight-card: #1e1a3d; /* cards and chips on midnight */
+  --color-midnight-line: #2c2752; /* thin lines on midnight */
+  --color-midnight-edge: #3a3466; /* outlined buttons on midnight */
+  --color-on-midnight: #b7b2d9; /* soft text on midnight */
+  --color-on-midnight-faint: #8e89b3; /* fainter text on midnight */
+  --color-brand: #5145e5; /* indigo */
+  --color-brand-dark: #3b30c4;
+  --color-brand-ring: #6357ec; /* decorative rings on indigo */
+  --color-brand-tint: #eeecff; /* pale indigo background */
+  --color-on-brand: #dcd8ff; /* soft text on indigo */
+  --color-zest: #c8f26d; /* lime: the main "next step" button */
+  --color-zest-tint: #f2fadd;
+  --color-zest-ink: #3e5410; /* text on zest-tint */
+  --color-peach: #ff8a6b; /* streak */
+  --color-peach-tint: #ffeee8;
+  --color-peach-ink: #a8402a; /* text on peach-tint */
+  --color-sand: #f6f4ef; /* page background */
+  --color-sand-line: #e9e5dd; /* card borders on sand */
+  --color-deep: #1c1a2e; /* body text */
+  --color-deep-soft: #4a4660; /* softer body text */
+  --color-deep-muted: #6e6a80; /* small grey text */
+
   /* Gentle up-and-down motion for the landing page phone and badges */
   --animate-float: float 5s ease-in-out infinite;
 

@@ -11,6 +11,14 @@ https://claude.ai/artifact/34iscKSmiwAQvJxP13gFY9 (page "Version 3 (richer)"). N
 when this note was written; the owner will start the build in a new session. The other v3 artboards
 (dashboard, courses, words, progress, login, phone screens) are design ideas only, not approved for code.
 
+**Status (2026-12-15):** built on `main`, not yet committed or deployed. Each section is its own file in
+`src/components/landing/` (Hero, PhoneMockup, MomentCards, StreetArabic, TryItDemo, JobPacks, PathPreview,
+Faq, FinalCta, landingStyles.js); colours are new tokens in `src/index.css` (`midnight*`, `brand*`, `zest*`,
+`peach*`, `sand*`, `deep*`). Changes from the plan: the "কী?" row uses the real item `s7-d3-14` وش هذا؟
+(ওশ হাদা?, "এটা কী?") against book ما هذا؟, because no single وش item exists; the floating phone badges
+are hidden between 1024 and 1280 px (they covered the phone there). AudioButton got `tone="brand"` and
+`size="xl"`. Hindi and Urdu got the English text for the new keys (their landing text was English already).
+
 **How we got there:** v1 "Oasis" (green) and "Bold improved" were made and then deleted by the owner.
 v3 = the live Bold look with richer colours. Three landing variants exist on the canvas: `V3Landing`
 (live content, new look), `V3LandingPlus` (improved content), `V3LandingLean` (Plus minus 3 cuts:

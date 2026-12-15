@@ -21,7 +21,7 @@ same frontmatter), and add a line to this list.
 - [conversation-audio.md](conversation-audio.md): one take per line, Sultan and Abdulrahman voices
 - [audio-backlog.md](audio-backlog.md): all published courses have audio; seven draft job packs left; recipe in `AUDIO.md`
 - [bold-redesign-version2.md](bold-redesign-version2.md): the live design and the owner's rules for the look
-- [landing-v3-redesign.md](landing-v3-redesign.md): approved v3 landing (midnight, indigo, lime) to build next; full plan, real item ids, keep current footer
+- [landing-v3-redesign.md](landing-v3-redesign.md): approved v3 landing (midnight, indigo, lime), built 2026-12-15 (not deployed); plan, real item ids, keep current footer
 
 **Plans and history** (`CLAUDE.md` is the up-to-date source)
 - [lahjio-startup.md](lahjio-startup.md): the startup idea

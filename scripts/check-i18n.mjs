@@ -17,10 +17,13 @@ const dynamicKeys = [
   ...["beginner", "intermediate", "advanced"].map((k) => `level.${k}`),
   ...["word", "phrase", "topic", "mixed", "reading"].map((k) => `courseType.${k}`),
   ...["due", "new", "hard", "all"].flatMap((k) => [`practice.mode.${k}`, `practice.mode.${k}Text`]),
-  ...["shop", "taxi", "boss", "pharmacy", "bank", "iqama"].map((k) => `landing.method.topics.${k}`),
+  // Landing page (components/landing/)
+  ...["letters", "audio", "free"].map((k) => `landing.check.${k}`),
+  ...["work", "shop", "taxi", "lost"].map((k) => `landing.moments.${k}`),
+  ...["listen", "understand", "check", "remember"].map((k) => `landing.try.${k}`),
   ...["to_pronunciation", "to_meaning"].map((k) => `reply.prompt.${k}`),
   ...["listen", "read", "play"].flatMap((k) => [`conversation.step.${k}`, `conversation.hint.${k}`]),
-  ...["free", "letters", "dialect", "phone", "time"].flatMap((k) => [`landing.faq.${k}Q`, `landing.faq.${k}A`]),
+  ...["free", "phone", "time"].flatMap((k) => [`landing.faq.${k}Q`, `landing.faq.${k}A`]),
   ...["collect", "why", "where", "never", "delete", "contact"].flatMap((k) => [`privacy.${k}`, `privacy.${k}Text`]),
   ...["use", "content", "account", "free", "changes", "contact"].flatMap((k) => [`terms.${k}`, `terms.${k}Text`]),
   // Learning guide (static page made by scripts/make-guide-page.mjs; the survey keys are no longer shown)
