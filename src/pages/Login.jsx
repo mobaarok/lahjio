@@ -37,7 +37,7 @@ export default function Login() {
   }
 
   return (
-    <AuthCard title={t("login.title")} subtitle={t("login.subtitle")}>
+    <AuthCard title={t("login.title")} subtitle={t("login.subtitle")} tab="login">
       {error && (
         <div className="mb-4">
           <Alert>{error}</Alert>
@@ -56,25 +56,23 @@ export default function Login() {
         <Field label={t("auth.email")}>
           <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required className={inputClass} />
         </Field>
-        <Field label={t("auth.password")}>
-          <input type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} required className={inputClass} />
-        </Field>
-        <div className="text-right">
-          <Link to="/forgot-password" className="text-sm text-emerald-700 hover:underline">
-            {t("login.forgot")}
-          </Link>
+        {/* Password label with the "forgot" link on the same line */}
+        <div>
+          <div className="mb-1.5 flex flex-wrap items-baseline justify-between gap-2">
+            <label htmlFor="login-password" className="text-sm font-semibold text-ink">
+              {t("auth.password")}
+            </label>
+            <Link to="/forgot-password" className="text-sm font-semibold text-emerald-600 hover:underline">
+              {t("login.forgot")}
+            </Link>
+          </div>
+          <input id="login-password" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} required className={inputClass} />
         </div>
-        <button type="submit" disabled={loading} className={buttonClass("primary", "lg", "w-full")}>
+        <button type="submit" disabled={loading} className={buttonClass("go", "lg", "w-full")}>
           {loading ? t("login.loading") : t("nav.login")}
+          {!loading && <span aria-hidden="true" className="rtl:rotate-180">→</span>}
         </button>
       </form>
-
-      <p className="mt-6 text-center text-sm text-slate-600">
-        {t("login.new")}{" "}
-        <Link to="/signup" className="font-semibold text-emerald-700 hover:underline">
-          {t("login.signupLink")}
-        </Link>
-      </p>
     </AuthCard>
   );
 }

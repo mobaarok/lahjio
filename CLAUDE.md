@@ -14,7 +14,7 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 
 **Built and live:**
 
-- **v3 design (2026-12-15):** landing page, shared look, Dashboard, Courses, Words and the lesson screens (lesson, quiz, results, flashcards) follow the v3 artboards; lessons, quizzes and practice run in "focus mode" (no menus, one screen), and lesson cards have a slow "0.7×" audio button. Still to do: Progress, Login, Account, Conversations. Details and next steps: `docs/claude-memory/v3-app-pages.md`.
+- **v3 design (2026-12-15):** landing page, shared look, Dashboard, Courses, Words and the lesson screens (lesson, quiz, results, flashcards) follow the v3 artboards; lessons, quizzes and practice run in "focus mode" (no menus, one screen), and lesson cards have a slow "0.7×" audio button. Progress, Login/Signup/Reset, Account and Conversations got the v3 look on 2026-12-15 (local only, not yet deployed). Details and next steps: `docs/claude-memory/v3-app-pages.md`.
 - **Landing page:** premium design with a phone mockup, real-life phrases with audio, a try-it question, an FAQ and live content numbers
 - **Logged-in dashboard:** streak, XP, daily goal, next lesson and word of the day
 - **Words library:** search, word and phrase filter, topic filter, and card or list view

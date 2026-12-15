@@ -13,7 +13,7 @@ export default function LanguageSwitcher({ compact = false, onDark = false }) {
         value={locale}
         onChange={(e) => setLocale(e.target.value)}
         aria-label={t("language.label")}
-        className="min-h-9 rounded-full border-2 border-ink bg-white py-1 pr-7 pl-3 text-sm font-bold text-ink"
+        className="min-h-9 rounded-xl border border-slate-200 bg-white py-1 pr-7 pl-3 text-sm font-bold text-ink"
       >
         {/* Short names keep the top bar small on phones. A select is as wide as
             its longest option, so planned languages show only their short name. */}
@@ -27,7 +27,7 @@ export default function LanguageSwitcher({ compact = false, onDark = false }) {
   }
 
   return (
-    <div className="flex flex-wrap gap-2" role="group" aria-label={t("language.label")}>
+    <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-4" role="group" aria-label={t("language.label")}>
       {LOCALES.map((l) => (
         <button
           key={l.code}
@@ -35,11 +35,11 @@ export default function LanguageSwitcher({ compact = false, onDark = false }) {
           onClick={() => setLocale(l.code)}
           disabled={!l.enabled}
           aria-pressed={locale === l.code}
-          className={`min-h-11 rounded-full border-2 px-5 py-2 text-sm font-bold transition disabled:cursor-not-allowed disabled:opacity-50 ${
+          className={`min-h-11 rounded-xl border px-3 py-2 text-sm font-bold transition disabled:cursor-not-allowed disabled:opacity-50 ${
             locale === l.code
               ? onDark
                 ? "border-lime bg-lime text-ink"
-                : "border-ink bg-ink text-white"
+                : "border-ink bg-ink text-lime"
               : onDark
                 ? "border-white/25 bg-transparent text-white hover:border-white"
                 : "border-slate-200 bg-white text-ink hover:border-ink"

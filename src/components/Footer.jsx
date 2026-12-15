@@ -142,7 +142,7 @@ function LinkColumn({ title, links }) {
 function ContactBox() {
   const { t } = useLocale();
   const button =
-    "inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-2 border-ink px-5 py-2.5 text-sm font-bold transition";
+    "inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl border border-ink px-5 py-2.5 text-sm font-bold transition";
   return (
     <div className="mt-10 flex flex-col gap-4 rounded-3xl bg-lime p-6 text-ink sm:flex-row sm:items-center">
       <div className="flex-1">

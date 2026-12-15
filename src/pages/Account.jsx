@@ -139,28 +139,29 @@ export default function Account() {
     }
   }
 
+  // Shortcut rows: icon tile colour, label, link (and the admin area for admins)
   const links = [
-    { to: "/progress", key: "nav.progress", icon: "chart" },
-    { to: "/quiz", key: "nav.quiz", icon: "quiz" },
-    { to: "/privacy", key: "footer.privacy", icon: "lock" },
+    { to: "/progress", key: "nav.progress", icon: "chart", tile: "bg-lilac text-emerald-600" },
+    { to: "/quiz", key: "nav.quiz", icon: "quiz", tile: "bg-lime-soft text-zest-ink" },
+    { to: "/privacy", key: "footer.privacy", icon: "shield", tile: "bg-slate-50 text-slate-600" },
   ];
 
   const displayName = user.displayName || user.email || "?";
 
   return (
-    <div className="mx-auto max-w-3xl space-y-5">
-      {/* Big coral avatar with the first letter, the name and the email */}
-      <div className="flex flex-wrap items-center gap-5">
-        <span className="flex size-24 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-coral font-display text-5xl font-extrabold text-ink">
+    <div className="mx-auto max-w-3xl space-y-4">
+      <h1 className="text-3xl font-extrabold text-ink sm:text-4xl">{t("nav.account")}</h1>
+
+      {/* Midnight profile card: indigo avatar with the first letter, name, email, phone */}
+      <div className="flex items-center gap-4 rounded-3xl bg-midnight p-5 text-white sm:p-6">
+        <span className="flex size-16 shrink-0 items-center justify-center rounded-[20px] bg-brand font-display text-3xl font-extrabold">
           {displayName.charAt(0).toUpperCase()}
         </span>
         <div className="min-w-0">
-          <h1 className="text-4xl leading-none font-extrabold break-words text-ink sm:text-6xl">
-            {user.displayName || t("nav.account")}
-          </h1>
-          <p className="mt-2 break-all text-slate-600">{user.email}</p>
+          <p className="font-display text-xl font-extrabold break-words sm:text-2xl">{user.displayName || t("nav.account")}</p>
+          <p className="text-sm break-all text-on-midnight">{user.email}</p>
           {phone && (
-            <p className="mt-1 text-slate-600" dir="ltr">
+            <p className="text-sm text-on-midnight" dir="ltr">
               {formatPhone(phone.phone, phone.country)}
             </p>
           )}
@@ -169,30 +170,34 @@ export default function Account() {
 
       {message.text && <Alert tone={message.tone}>{message.text}</Alert>}
 
-      {/* Your name */}
-      <form onSubmit={handleName} className={`${cardClass} p-6`}>
-        <h2 className="mb-4 text-2xl font-extrabold text-ink">{t("account.name")}</h2>
-        <div className="flex flex-wrap gap-3">
-          <input
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            aria-label={t("account.name")}
-            className={`${inputClass} flex-[1_1_16rem]`}
-          />
-          <button
-            type="submit"
-            disabled={busy === "name"}
-            className="min-h-12 rounded-full bg-ink px-7 font-bold text-white hover:bg-slate-800 disabled:opacity-50"
-          >
-            {t("account.saveName")}
-          </button>
-        </div>
-      </form>
+      <div className="grid gap-4 md:grid-cols-2">
+        {/* Your name */}
+        <form onSubmit={handleName} className={`${cardClass} p-5`}>
+          <h2 className="mb-3 text-sm font-bold text-slate-500">{t("account.name")}</h2>
+          <div className="flex flex-wrap gap-2">
+            <input
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              aria-label={t("account.name")}
+              className={`${inputClass} flex-[1_1_12rem]`}
+            />
+            <button type="submit" disabled={busy === "name"} className={buttonClass("primary", "md", "min-h-12")}>
+              {t("account.saveName")}
+            </button>
+          </div>
+        </form>
+
+        {/* App language */}
+        <section className={`${cardClass} p-5`}>
+          <h2 className="mb-3 text-sm font-bold text-slate-500">{t("language.label")}</h2>
+          <LanguageSwitcher />
+        </section>
+      </div>
 
       {/* Phone number: add, change or remove */}
-      <form onSubmit={handlePhone} className={`${cardClass} p-6`}>
-        <h2 className="mb-1 text-2xl font-extrabold text-ink">{t("account.phone")}</h2>
-        <p className="mb-4 text-sm text-slate-600">{t("signup.phoneHint")}</p>
+      <form onSubmit={handlePhone} className={`${cardClass} p-5`}>
+        <h2 className="text-sm font-bold text-slate-500">{t("account.phone")}</h2>
+        <p className="mt-1 mb-3 text-sm text-slate-600">{t("signup.phoneHint")}</p>
         <PhoneInput
           country={phoneCountry}
           onCountryChange={(code) => {
@@ -206,36 +211,26 @@ export default function Account() {
           }}
           error={phoneError}
         />
-        <div className="mt-3 flex flex-wrap gap-3">
-          <button
-            type="submit"
-            disabled={busy === "phone"}
-            className="min-h-12 rounded-full bg-ink px-7 font-bold text-white hover:bg-slate-800 disabled:opacity-50"
-          >
+        <div className="mt-3 flex flex-wrap gap-2">
+          <button type="submit" disabled={busy === "phone"} className={buttonClass("primary", "md", "min-h-12")}>
             {t("account.savePhone")}
           </button>
           {phone && (
-            <button
-              type="button"
-              onClick={handleRemovePhone}
-              disabled={busy === "phone"}
-              className="min-h-12 rounded-full border-2 border-slate-300 px-6 font-bold text-slate-700 hover:border-slate-400 disabled:opacity-50"
-            >
+            <button type="button" onClick={handleRemovePhone} disabled={busy === "phone"} className={buttonClass("secondary", "md", "min-h-12")}>
               {t("account.removePhone")}
             </button>
           )}
         </div>
       </form>
 
-      {/* App language */}
-      <section className={`${cardClass} p-6`}>
-        <h2 className="mb-4 text-2xl font-extrabold text-ink">{t("language.label")}</h2>
-        <LanguageSwitcher />
-      </section>
-
-      {/* Send feedback, on a lilac card */}
-      <form onSubmit={handleFeedback} className="space-y-3 rounded-3xl bg-lilac p-6">
-        <h2 className="text-2xl font-extrabold text-ink">{t("account.feedback")}</h2>
+      {/* Send feedback */}
+      <form onSubmit={handleFeedback} className={`${cardClass} space-y-3 p-5`}>
+        <div className="flex items-center gap-3">
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-lime-soft text-zest-ink">
+            <Icon name="chat" className="size-5" />
+          </span>
+          <h2 className="text-xl font-extrabold text-ink">{t("account.feedback")}</h2>
+        </div>
         <Field label={t("account.feedbackHint")}>
           <textarea
             rows={4}
@@ -250,45 +245,40 @@ export default function Account() {
         </button>
       </form>
 
-      {/* Shortcuts (progress, quiz, privacy, and the admin area for admins) */}
-      <nav className={`${cardClass} divide-y-2 divide-slate-100 overflow-hidden`}>
+      {/* Shortcuts and log out, as one list of rows with icon tiles */}
+      <nav className={`${cardClass} divide-y divide-slate-100 overflow-hidden`}>
         {links.map((link) => (
-          <Link key={link.to} to={link.to} className="flex min-h-14 items-center gap-3 px-5 py-3.5 hover:bg-slate-50">
-            <Icon name={link.icon} className="size-5 text-emerald-600" />
+          <Link key={link.to} to={link.to} className="flex min-h-16 items-center gap-3.5 px-4 py-3 hover:bg-slate-50">
+            <IconTile name={link.icon} look={link.tile} />
             <span className="flex-1 font-semibold text-ink">{t(link.key)}</span>
-            <Icon name="right" className="size-4 text-ink rtl:rotate-180" />
+            <Icon name="right" className="size-4 text-slate-500 rtl:rotate-180" />
           </Link>
         ))}
         {isAdmin && (
-          <Link to="/admin" className="flex min-h-14 items-center gap-3 px-5 py-3.5 hover:bg-slate-50">
-            <Icon name="shield" className="size-5 text-emerald-600" />
+          <Link to="/admin" className="flex min-h-16 items-center gap-3.5 px-4 py-3 hover:bg-slate-50">
+            <IconTile name="lock" look="bg-slate-50 text-slate-600" />
             <span className="flex-1 font-semibold text-ink">Admin dashboard</span>
-            <Icon name="right" className="size-4 text-ink rtl:rotate-180" />
+            <Icon name="right" className="size-4 text-slate-500 rtl:rotate-180" />
           </Link>
         )}
+        <button onClick={handleLogout} className="flex min-h-16 w-full items-center gap-3.5 px-4 py-3 text-start hover:bg-slate-50">
+          <IconTile name="logout" look="bg-slate-50 text-slate-600" />
+          <span className="flex-1 font-semibold text-ink">{t("account.logout")}</span>
+        </button>
       </nav>
 
-      {/* Log out and delete account, side by side */}
-      <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
-        <button onClick={handleLogout} className={buttonClass("secondary", "lg")}>
-          <Icon name="logout" />
-          {t("account.logout")}
+      {/* Delete account: a quiet peach outline, then a confirm box before anything happens */}
+      {!confirmDelete ? (
+        <button
+          onClick={() => setConfirmDelete(true)}
+          className="min-h-12 w-full rounded-2xl border border-[#f3c9bc] font-semibold text-coral-ink hover:bg-coral-soft"
+        >
+          {t("account.delete")}
         </button>
-        {!confirmDelete && (
-          <button
-            onClick={() => setConfirmDelete(true)}
-            className="min-h-12 rounded-full border-2 border-red-700 px-6 font-bold text-red-700 hover:bg-coral-soft"
-          >
-            {t("account.delete")}
-          </button>
-        )}
-      </div>
-
-      {/* Delete account: a confirm box before anything happens */}
-      {confirmDelete && (
-        <section className="space-y-3 rounded-3xl border-2 border-red-700 bg-coral-soft p-6">
-          <p className="text-xl font-extrabold text-red-800">{t("account.delete")}</p>
-          <p className="text-red-800">{t("account.deleteText")}</p>
+      ) : (
+        <section className="space-y-3 rounded-3xl border border-[#f3c9bc] bg-coral-soft p-5">
+          <p className="text-xl font-extrabold text-coral-ink">{t("account.delete")}</p>
+          <p className="text-coral-ink">{t("account.deleteText")}</p>
           <div className="flex flex-wrap gap-2">
             <button onClick={handleDelete} disabled={busy === "delete"} className={buttonClass("danger", "md", "disabled:opacity-60")}>
               {busy === "delete" ? t("account.deleting") : t("account.deleteConfirm")}
@@ -300,5 +290,14 @@ export default function Account() {
         </section>
       )}
     </div>
+  );
+}
+
+// Small rounded square with an icon, at the start of a list row
+function IconTile({ name, look }) {
+  return (
+    <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl ${look}`}>
+      <Icon name={name} className="size-5" />
+    </span>
   );
 }

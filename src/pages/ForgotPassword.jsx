@@ -42,13 +42,13 @@ export default function ForgotPassword() {
           <Field label={t("auth.email")}>
             <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required className={inputClass} />
           </Field>
-          <button type="submit" disabled={loading} className={buttonClass("primary", "lg", "w-full")}>
+          <button type="submit" disabled={loading} className={buttonClass("go", "lg", "w-full")}>
             {loading ? t("reset.sending") : t("reset.button")}
           </button>
         </form>
       )}
       <p className="mt-6 text-center text-sm">
-        <Link to="/login" className="font-semibold text-emerald-700 hover:underline">
+        <Link to="/login" className="font-semibold text-emerald-600 hover:underline">
           ← {t("reset.back")}
         </Link>
       </p>

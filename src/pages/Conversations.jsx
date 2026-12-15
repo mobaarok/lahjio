@@ -8,11 +8,11 @@ import { useProgress } from "../hooks/useProgress";
 import { indexById } from "../lib/content";
 import { CONVERSATION_LEVELS, conversationsForLocale, wordCounts } from "../lib/conversations";
 
-// Card colours for the three levels (Bold design)
+// Level tag colours (v3: lime, peach, pale indigo)
 const LEVEL_LOOKS = {
-  beginner: "bg-lime",
-  intermediate: "bg-coral-soft",
-  advanced: "bg-lilac",
+  beginner: "bg-lime-soft text-zest-ink",
+  intermediate: "bg-coral-soft text-coral-ink",
+  advanced: "bg-lilac text-emerald-700",
 };
 
 // The Conversations page: published conversations in three groups,
@@ -31,12 +31,12 @@ export default function Conversations() {
   const courseById = indexById(content.courses);
 
   return (
-    <div className="mx-auto max-w-4xl">
-      <h1 className="text-5xl leading-none font-extrabold text-ink sm:text-7xl">
-        {t("conversations.title")}
-        <span className="text-emerald-600">.</span>
-      </h1>
-      <p className="mt-3 mb-8 text-lg text-slate-700">{t("conversations.subtitle")}</p>
+    <div className="mx-auto max-w-5xl">
+      {/* Midnight header, like the Courses page */}
+      <section className="mb-8 rounded-[32px] bg-ink p-6 text-white sm:p-10">
+        <h1 className="text-3xl leading-tight font-extrabold sm:text-5xl">{t("conversations.title")}</h1>
+        <p className="mt-3 max-w-xl leading-relaxed text-on-midnight sm:text-lg">{t("conversations.subtitle")}</p>
+      </section>
 
       {conversations.length === 0 && (
         <EmptyState title={t("conversations.emptyTitle")}>{t("conversations.emptyText")}</EmptyState>
@@ -47,7 +47,10 @@ export default function Conversations() {
         if (list.length === 0) return null;
         return (
           <section key={level} className="mb-10">
-            <h2 className="mb-4 text-2xl font-extrabold text-ink sm:text-3xl">{t(`level.${level}`)}</h2>
+            <h2 className="mb-4 flex items-center gap-3 text-2xl font-extrabold text-ink">
+              <span className={`rounded-xl px-3 py-1 text-sm font-bold ${LEVEL_LOOKS[level]}`}>{num(list.length)}</span>
+              {t(`level.${level}`)}
+            </h2>
             <div className="grid gap-4 sm:grid-cols-2">
               {list.map((c) => {
                 const done = conversationProgress[c.id];
@@ -60,19 +63,19 @@ export default function Conversations() {
                   <Link
                     key={c.id}
                     to={`/conversations/${c.id}`}
-                    className={`flex flex-col gap-2 rounded-3xl border-2 border-ink p-5 text-ink press-shadow ${LEVEL_LOOKS[level]}`}
+                    className="flex flex-col gap-2 rounded-3xl border border-slate-200 bg-white p-5 text-ink transition hover:border-ink"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <span className="font-display text-xl leading-tight font-extrabold">{localized(c, "title")}</span>
                       {done && (
-                        <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-ink px-2.5 py-1 text-xs font-bold text-lime">
+                        <span className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-ink px-2.5 py-1 text-xs font-bold text-lime">
                           <Icon name="check" className="size-4" />
                           {num(done.best_score)}%
                         </span>
                       )}
                     </div>
-                    <span className="text-slate-800">{localized(c, "scene")}</span>
-                    <span className="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-2 text-sm font-semibold text-slate-700">
+                    <span className="text-slate-600">{localized(c, "scene")}</span>
+                    <span className="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-2 text-sm font-semibold text-slate-500">
                       <span>{t("conversations.lines", { count: num(c.lines?.length ?? 0) })}</span>
                       {/* Logged in: how many of its words they know. Guests: which courses help. */}
                       {user && words.total > 0 ? (

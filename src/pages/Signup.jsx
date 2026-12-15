@@ -67,7 +67,7 @@ export default function Signup() {
   }
 
   return (
-    <AuthCard title={t("signup.title")} subtitle={t("signup.subtitle")}>
+    <AuthCard title={t("signup.title")} subtitle={t("signup.subtitle")} tab="signup">
       {error && (
         <div className="mb-4">
           <Alert>{error}</Alert>
@@ -111,20 +111,14 @@ export default function Signup() {
         <Field label={t("signup.confirm")}>
           <input type="password" autoComplete="new-password" value={confirm} onChange={(e) => setConfirm(e.target.value)} required className={inputClass} />
         </Field>
-        <button type="submit" disabled={loading} className={buttonClass("primary", "lg", "w-full")}>
+        <button type="submit" disabled={loading} className={buttonClass("go", "lg", "w-full")}>
           {loading ? t("signup.loading") : t("signup.button")}
         </button>
       </form>
 
       <p className="mt-4 text-center text-xs text-slate-500">
         {t("signup.agree")}{" "}
-        <Link to="/privacy" className="underline">{t("footer.privacy")}</Link>
-      </p>
-      <p className="mt-4 text-center text-sm text-slate-600">
-        {t("signup.haveAccount")}{" "}
-        <Link to="/login" className="font-semibold text-emerald-700 hover:underline">
-          {t("nav.login")}
-        </Link>
+        <Link to="/privacy" className="font-semibold text-emerald-600 hover:underline">{t("footer.privacy")}</Link>
       </p>
     </AuthCard>
   );

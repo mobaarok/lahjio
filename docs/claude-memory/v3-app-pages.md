@@ -43,9 +43,16 @@ local `main` briefly dropped the phone-number feature from the live site).
 - Slow audio (owner's request): `SlowAudioButton` ("0.7×") next to play on the lesson card;
   `playWord(item, { rate })` in lib/speak.js (audio files at 0.7 speed, phone voice slowed to match).
 
-**Next steps (suggested order):** Progress ("Progress" artboard), Login/sign-up ("Log in / sign up"), Account
-("Account (phone)"). Conversations and Conversation have no artboard but still use `border-2 border-ink` and
-`press-shadow`; give them the v3 look too. Possible extra: slow button in quiz listen questions.
+- Step 6 (2026-12-15, later session; local, not deployed at the time of writing): Progress (stat tiles
+  streak/XP/known/lessons, lime goal ring with a 10/20/30/50 switch, word-level bar mastered/learning/new, midnight
+  hardest words, topics in two columns; no "hard" level because progress has no such state), AuthCard
+  (midnight brand panel on lg with the landing quote and two true checks, Log in / New account switch; used by
+  Login, Signup, ForgotPassword; keys login.new, login.signupLink, signup.haveAccount removed), Account (midnight
+  profile card, name + language side by side, phone, feedback, list rows with icon tiles incl. logout, quiet peach
+  delete button), LanguageSwitcher (grid of 4), Conversations (midnight header, white cards, level count tags),
+  Conversation + ConversationLine (thin borders, learner bubbles pale indigo, lime next button).
+
+**Next steps:** all artboards are built. Possible extra: slow button in quiz listen questions.
 
 **How each step was done:** read the artboard, then the page code; keep features and data; new texts as keys in
 bn/en/hi/ur (hi/ur may reuse English on landing-only keys), remove keys that become unused, add dynamic keys to

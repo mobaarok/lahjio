@@ -30,14 +30,14 @@ export default function ConversationLine({
   return (
     <div className={`flex ${mine ? "justify-end" : "justify-start"}`}>
       <div
-        className={`w-full max-w-[85%] rounded-3xl border-2 border-ink p-4 sm:max-w-[75%] ${
-          mine ? "rounded-ee-md bg-lime" : "rounded-es-md bg-white"
-        } ${playing ? "ring-4 ring-emerald-600/40" : ""}`}
+        className={`w-full max-w-[85%] rounded-3xl border p-4 sm:max-w-[75%] ${
+          mine ? "rounded-ee-md border-emerald-100 bg-lilac" : "rounded-es-md border-slate-200 bg-white"
+        } ${playing ? "ring-4 ring-lime" : ""}`}
       >
         <div className="flex items-center justify-between gap-3">
-          <p className="text-sm font-bold text-slate-700">
+          <p className="text-sm font-bold text-slate-600">
             {name}
-            {mine && <span className="ms-2 rounded-full bg-ink px-2 py-0.5 text-xs text-lime">{t("conversation.you")}</span>}
+            {mine && <span className="ms-2 rounded-lg bg-ink px-2 py-0.5 text-xs text-lime">{t("conversation.you")}</span>}
           </p>
           <AudioButton item={line} size="sm" autoPlay={autoPlay} />
         </div>
@@ -52,10 +52,10 @@ export default function ConversationLine({
           <>
             {/* Pronunciation big, Arabic small, meaning underneath (like lessons) */}
             <p className="mt-2 font-display text-2xl leading-tight font-extrabold text-ink">{pronunciationOf(line)}</p>
-            <p lang="ar" dir="rtl" className="mt-1 font-arabic text-xl text-slate-700">
+            <p lang="ar" dir="rtl" className="mt-1 font-arabic text-xl text-slate-600">
               {line.arabic}
             </p>
-            <p className="mt-2 border-t-2 border-dashed border-ink/20 pt-2 font-semibold text-ink">{meaningOf(line)}</p>
+            <p className="mt-2 border-t border-dashed border-ink/15 pt-2 font-semibold text-ink">{meaningOf(line)}</p>
 
             {noteOf(line) && (
               <p className="mt-3 rounded-2xl bg-white/70 p-3 text-sm text-ink">
@@ -72,8 +72,8 @@ export default function ConversationLine({
                     key={item.id}
                     type="button"
                     onClick={() => onOpenItem(openItemId === item.id ? null : item.id)}
-                    className={`min-h-9 rounded-full border-2 border-ink px-3 text-sm font-bold ${
-                      openItemId === item.id ? "bg-ink text-lime" : "bg-white text-ink hover:bg-slate-100"
+                    className={`min-h-9 rounded-xl border px-3 text-sm font-bold transition ${
+                      openItemId === item.id ? "border-ink bg-ink text-lime" : "border-slate-200 bg-white text-ink hover:border-ink"
                     }`}
                   >
                     {pronunciationOf(item)}
