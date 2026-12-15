@@ -46,13 +46,13 @@ export default function ReplyBuilder({ replies, itemById, onFinish }) {
     setResult(null);
   }
 
-  const tileClass = `min-h-12 rounded-2xl border-2 border-ink bg-white px-4 py-2 text-lg text-ink ${tileFont}`;
+  const tileClass = `min-h-12 rounded-2xl border border-slate-200 bg-white px-4 py-2 text-lg text-ink ${tileFont}`;
 
   return (
     <div className="mx-auto max-w-3xl">
       {/* "Build your reply", "2 / 3", a dot per exercise, and a skip link */}
       <div className="mb-6 flex items-center gap-3">
-        <span className="rounded-full border-2 border-ink bg-lime px-3 py-1 text-sm font-bold whitespace-nowrap text-ink">
+        <span className="rounded-full bg-lime px-3 py-1 text-sm font-bold whitespace-nowrap text-ink">
           {t("reply.title")}
         </span>
         <span className="font-display text-xl font-extrabold whitespace-nowrap text-ink">
@@ -91,7 +91,7 @@ export default function ReplyBuilder({ replies, itemById, onFinish }) {
       <div className="mt-6 flex min-h-20 flex-wrap content-start gap-2 rounded-3xl border-2 border-dashed border-slate-300 p-3">
         {chosen.length === 0 && <p className="self-center px-2 text-slate-400">{t("reply.tapHint")}</p>}
         {chosen.map((key) => (
-          <button key={key} type="button" onClick={() => tap(key)} disabled={checked} className={`${tileClass} press-shadow`}>
+          <button key={key} type="button" onClick={() => tap(key)} disabled={checked} className={`${tileClass} hover:border-ink`}>
             {tileByKey[key].text}
           </button>
         ))}
@@ -105,7 +105,7 @@ export default function ReplyBuilder({ replies, itemById, onFinish }) {
               {tile.text}
             </span>
           ) : (
-            <button key={tile.key} type="button" onClick={() => tap(tile.key)} disabled={checked} className={`${tileClass} press-shadow hover:bg-slate-100`}>
+            <button key={tile.key} type="button" onClick={() => tap(tile.key)} disabled={checked} className={`${tileClass} hover:border-ink`}>
               {tile.text}
             </button>
           )
@@ -118,7 +118,7 @@ export default function ReplyBuilder({ replies, itemById, onFinish }) {
             type="button"
             onClick={() => setChosen([])}
             disabled={chosen.length === 0}
-            className="min-h-13 rounded-full border-2 border-ink bg-white px-6 font-bold text-ink hover:bg-slate-100 disabled:opacity-40"
+            className="min-h-13 rounded-2xl border border-slate-200 bg-white px-6 font-bold text-ink hover:bg-slate-100 disabled:opacity-40"
           >
             {t("reply.clear")}
           </button>
@@ -126,7 +126,7 @@ export default function ReplyBuilder({ replies, itemById, onFinish }) {
             type="button"
             onClick={check}
             disabled={chosen.length === 0}
-            className="min-h-13 flex-1 rounded-full bg-ink px-7 font-bold text-lime hover:bg-slate-800 disabled:opacity-40"
+            className="min-h-13 flex-1 rounded-2xl bg-ink px-7 font-bold text-lime hover:bg-slate-800 disabled:opacity-40"
           >
             {t("reply.check")}
           </button>
@@ -136,8 +136,8 @@ export default function ReplyBuilder({ replies, itemById, onFinish }) {
       {/* After checking: lime when right, coral when wrong, with the right reply */}
       {checked && (
         <div
-          className={`mt-7 flex flex-wrap items-center justify-between gap-4 rounded-3xl border-2 border-ink p-5 ${
-            result ? "bg-lime" : "bg-coral-soft"
+          className={`mt-7 flex flex-wrap items-center justify-between gap-4 rounded-[22px] p-5 ${
+            result ? "bg-lime" : "bg-coral"
           }`}
         >
           <div className="flex min-w-0 items-center gap-3">
@@ -156,7 +156,7 @@ export default function ReplyBuilder({ replies, itemById, onFinish }) {
             type="button"
             onClick={next}
             autoFocus
-            className="inline-flex min-h-13 items-center gap-2 rounded-full bg-ink px-7 font-bold text-lime hover:bg-slate-800"
+            className="inline-flex min-h-13 items-center gap-2 rounded-2xl bg-ink px-7 font-bold text-white hover:bg-slate-800"
           >
             {index + 1 >= replies.length ? t("quiz.seeResult") : t("quiz.next")}
             <Icon name="right" className="size-5 rtl:rotate-180" />

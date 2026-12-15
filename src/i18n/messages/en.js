@@ -201,6 +201,8 @@ export default {
   "result.keepGoing": "Keep going, practice makes it easy.",
   "result.correct": "correct answers",
   "result.xp": "XP earned",
+  "result.lookAgain": "Look again ({count} wrong)",
+  "flashcard.box": "Box {n}",
 
   // Courses and lessons
   "courses.title": "Courses",
@@ -472,9 +474,7 @@ export default {
   "courses.courseCount": "{count} courses",
   "courses.noResults": "No course matches “{query}”.",
   "course.unlockHint": "Opens when you finish the one before",
-  "practice.cardOf": "Card {n} of {total}",
   "practice.srsHint": "Words you miss come back sooner. Words you know wait longer.",
-  "quiz.correctCount": "{count} correct",
   "quiz.type.ar-bn": "Read",
   "quiz.type.bn-ar": "Pick the Arabic",
   "quiz.type.listen": "Listen",

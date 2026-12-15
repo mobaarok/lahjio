@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import AudioButton from "../components/AudioButton";
+import { CloseButton, DarkStage } from "../components/DarkStage";
 import Icon from "../components/Icon";
 import QuizRunner from "../components/QuizRunner";
 import ReplyBuilder from "../components/ReplyBuilder";
@@ -31,6 +32,7 @@ export default function Lesson() {
   const [questions, setQuestions] = useState([]);
   const [score, setScore] = useState(0);
   const [replies, setReplies] = useState([]);
+  const [mistakes, setMistakes] = useState([]); // items answered wrong in the quiz
 
   if (loading || progressState.loading) return <Spinner />;
   if (error) return <Alert>{t(error)}</Alert>;
@@ -74,8 +76,9 @@ export default function Lesson() {
     setStage("quiz");
   }
 
-  function finishQuiz(finalScore) {
+  function finishQuiz(finalScore, wrongItems = []) {
     setScore(finalScore);
+    setMistakes(wrongItems);
     // The lesson's best score comes from the quiz only, as before
     completeLesson(course.id, lesson.id, Math.round((finalScore / questions.length) * 100));
     const prepared = prepareReplies(lesson.reply_exercises, contentLocale);
@@ -96,9 +99,11 @@ export default function Lesson() {
         score={score}
         total={questions.length}
         xp={XP_LESSON + score * XP_CORRECT + wrong * XP_WRONG}
+        subtitle={localized(lesson, "title")}
+        mistakes={mistakes}
       >
         {next && (
-          <Link to={`/courses/${course.id}/lessons/${next.id}`} className={buttonClass("primary", "lg")}>
+          <Link to={`/courses/${course.id}/lessons/${next.id}`} className={buttonClass("go", "lg")}>
             {t("dashboard.nextLesson", { title: localized(next, "title") })}
           </Link>
         )}
@@ -118,7 +123,15 @@ export default function Lesson() {
 
   if (stage === "quiz") {
     return (
-      <QuizRunner questions={questions} onAnswer={recordAnswer} onFinish={finishQuiz} arabicFirst={arabicFirst} />
+      <DarkStage>
+        <QuizRunner
+          questions={questions}
+          onAnswer={recordAnswer}
+          onFinish={finishQuiz}
+          arabicFirst={arabicFirst}
+          closeTo={backLink}
+        />
+      </DarkStage>
     );
   }
 
@@ -126,85 +139,82 @@ export default function Lesson() {
   const item = items[cardIndex];
   const isLast = cardIndex === items.length - 1;
 
+  // v3 design: a midnight screen with a close button, a lime progress bar
+  // and "5/8"; the item on a light card; the "Good to know" tip on a dark box
+  // with a peach bulb; "previous" and a lime "next" button
   return (
-    <div className="mx-auto max-w-xl">
-      {/* Round close button, a thick lime progress bar and "5/8" (Bold design) */}
-      <div className="mb-5 flex items-center gap-3">
-        <Link
-          to={backLink}
-          aria-label={t("lesson.backToCourse")}
-          className="flex size-11 shrink-0 items-center justify-center rounded-full border-2 border-ink text-ink hover:bg-slate-100"
-        >
-          <Icon name="x" className="size-5" />
-        </Link>
-        <div className="h-4 flex-1 overflow-hidden rounded-full bg-slate-200">
-          <div
-            className="h-full rounded-full border-2 border-ink bg-lime transition-all"
-            style={{ width: `${((cardIndex + 1) / items.length) * 100}%` }}
-          />
+    <DarkStage>
+      <div className="flex items-center gap-3">
+        <CloseButton to={backLink} label={t("lesson.backToCourse")} />
+        <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-midnight-line">
+          <div className="h-full rounded-full bg-lime transition-all" style={{ width: `${((cardIndex + 1) / items.length) * 100}%` }} />
         </div>
-        <span className="shrink-0 font-display text-lg font-extrabold text-ink">
+        <span className="shrink-0 font-display font-extrabold">
           {num(cardIndex + 1)}/{num(items.length)}
         </span>
       </div>
+      <div className="mt-4 flex items-center justify-between gap-3">
+        <span className="min-w-0 truncate text-sm text-on-midnight">{localized(lesson, "title")}</span>
+        <span className="shrink-0 rounded-full bg-midnight-card px-2.5 py-1 text-xs font-bold text-lime">
+          {t(`type.${item.type === "phrase" ? "phrase" : "word"}`)}
+        </span>
+      </div>
 
-      {/* The item on a solid indigo card */}
-      <div className="rounded-[2rem] bg-emerald-600 p-6 text-white sm:p-8">
-        <div className="flex items-start justify-between gap-3">
-          <p className="text-sm font-bold tracking-wide text-emerald-100 uppercase">
-            {localized(lesson, "title")} · {t("lesson.learn")}
-          </p>
-          <AudioButton key={item.id} item={item} size="lg" autoPlay />
-        </div>
-        {/* Pronunciation first and big, so learners can say it straight away; Arabic below.
-            Reading courses swap them, because reading the Arabic is the point. */}
+      {/* The item on a light card. Pronunciation first and big, so learners can
+          say it straight away; Arabic below. Reading courses swap them, because
+          reading the Arabic is the point. */}
+      <div className="mt-4 flex min-h-80 flex-col items-center justify-center gap-3 rounded-[32px] bg-paper px-5 py-8 text-center text-ink">
         {arabicFirst ? (
           <>
-            <p lang="ar" dir="rtl" className="mt-4 font-arabic text-6xl leading-snug font-bold">
+            <p lang="ar" dir="rtl" className="font-arabic text-6xl leading-snug font-bold">
               {item.arabic}
             </p>
-            <p className="mt-2 text-2xl text-emerald-100">{pronunciationOf(item)}</p>
+            <p className="text-2xl text-slate-600">{pronunciationOf(item)}</p>
           </>
         ) : (
           <>
-            <p className="mt-4 font-display text-4xl leading-tight font-extrabold sm:text-5xl">{pronunciationOf(item)}</p>
-            <p lang="ar" dir="rtl" className="mt-2 font-arabic text-2xl text-emerald-100">
+            <p className="font-display text-4xl leading-tight font-extrabold sm:text-5xl">{pronunciationOf(item)}</p>
+            <p lang="ar" dir="rtl" className="font-arabic text-3xl text-slate-600">
               {item.arabic}
             </p>
           </>
         )}
-        <p className="mt-6 border-t-2 border-dashed border-white/40 pt-4 font-display text-2xl font-extrabold">
-          {meaningOf(item)}
-        </p>
+        <p className="text-lg text-slate-500">{meaningOf(item)}</p>
+        <div className="mt-4">
+          <AudioButton key={item.id} item={item} size="xl" tone="brand" autoPlay />
+        </div>
       </div>
 
-      {/* Optional tip from the item: when to say it, or why (lime box) */}
+      {/* Optional tip from the item: when to say it, or why */}
       {noteOf(item) && (
-        <div className="mt-4 rounded-3xl border-2 border-ink bg-lime p-4 text-start text-ink">
-          <p className="text-sm font-bold">{t("lesson.note")}</p>
-          <p className="mt-1">{noteOf(item)}</p>
+        <div className="mt-4 flex gap-3 rounded-[22px] border border-midnight-line bg-midnight-card px-4.5 py-4">
+          <span className="flex size-8 shrink-0 items-center justify-center rounded-[10px] bg-coral text-ink">
+            <Icon name="bulb" className="size-4.5" />
+          </span>
+          <div>
+            <p className="text-[15px] font-bold text-[#ffb29e]">{t("lesson.note")}</p>
+            <p className="mt-0.5 text-[15px] leading-relaxed text-on-brand">{noteOf(item)}</p>
+          </div>
         </div>
       )}
 
-      {/* Round "previous" button and a big ink "next" button */}
-      <div className="mt-6 flex gap-3">
+      <div className="mt-5 flex gap-3">
         <button
           onClick={() => setCardIndex(cardIndex - 1)}
           disabled={cardIndex === 0}
-          aria-label={t("lesson.previous")}
-          title={t("lesson.previous")}
-          className="flex size-16 shrink-0 items-center justify-center rounded-full border-2 border-ink bg-white text-ink hover:bg-slate-100 disabled:opacity-40"
+          className="flex min-h-14 flex-1 items-center justify-center gap-1.5 rounded-[18px] border border-midnight-edge font-bold text-white transition hover:border-on-midnight disabled:opacity-40"
         >
-          <Icon name="left" className="size-6 rtl:rotate-180" />
+          <Icon name="left" className="size-5 rtl:rotate-180" />
+          {t("lesson.previous")}
         </button>
         <button
           onClick={isLast ? startQuiz : () => setCardIndex(cardIndex + 1)}
-          className="flex min-h-16 flex-1 items-center justify-center gap-2 rounded-full bg-ink text-lg font-bold text-lime hover:bg-slate-800"
+          className={buttonClass("go", "lg", "flex-[2]")}
         >
           {isLast ? t("lesson.startQuiz") : t("lesson.next")}
           <Icon name="right" className="size-5 rtl:rotate-180" />
         </button>
       </div>
-    </div>
+    </DarkStage>
   );
 }

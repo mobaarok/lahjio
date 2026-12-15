@@ -22,6 +22,7 @@ const dynamicKeys = [
   ...["work", "shop", "taxi", "lost"].map((k) => `landing.moments.${k}`),
   ...["listen", "understand", "check", "remember"].map((k) => `landing.try.${k}`),
   ...["new", "hard"].map((k) => `words.status.${k}`),
+  ...["perfect", "great", "keepGoing"].map((k) => `result.${k}`),
   ...["to_pronunciation", "to_meaning"].map((k) => `reply.prompt.${k}`),
   ...["listen", "read", "play"].flatMap((k) => [`conversation.step.${k}`, `conversation.hint.${k}`]),
   ...["free", "phone", "time"].flatMap((k) => [`landing.faq.${k}Q`, `landing.faq.${k}A`]),

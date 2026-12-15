@@ -14,17 +14,16 @@ import { buttonClass, chipClass } from "../lib/styles";
 
 const SESSION_SIZE = 20; // short sessions are easier to finish
 
-// Each mode picks which cards go into the deck. pill: colour of its count.
+// Each mode picks which cards go into the deck. tile: colours of its icon tile.
 const modes = [
-  { id: "due", icon: "flame", pill: "bg-coral" },
-  { id: "new", icon: "plus", pill: "bg-lime" },
-  { id: "hard", icon: "x", pill: "bg-lilac" },
-  { id: "all", icon: "shuffle", pill: "bg-slate-200" },
+  { id: "due", icon: "repeat", tile: "bg-coral-soft text-coral-ink" },
+  { id: "new", icon: "plus", tile: "bg-lime-soft text-zest-ink" },
+  { id: "hard", icon: "alert", tile: "bg-lilac text-emerald-600" },
+  { id: "all", icon: "shuffle", tile: "bg-slate-100 text-slate-600" },
 ];
 
-// The big "pressable" answer buttons of the Bold design
-const bigButton =
-  "flex min-h-16 items-center justify-center rounded-full border-2 border-ink px-6 text-lg font-bold text-ink press-shadow";
+// The two big answer buttons under a flipped card (v3 design)
+const bigButton = "flex min-h-16 items-center justify-center gap-2 rounded-[20px] px-6 text-lg font-bold transition";
 
 function itemsForMode(mode, items, progress, now) {
   if (mode === "due") {
@@ -79,10 +78,7 @@ export default function Practice() {
   if (!deck) {
     return (
       <div className="mx-auto max-w-4xl">
-        <h1 className="text-5xl leading-none font-extrabold text-ink sm:text-7xl">
-          {t("practice.title")}
-          <span className="text-emerald-600">.</span>
-        </h1>
+        <h1 className="text-4xl font-extrabold text-ink sm:text-5xl">{t("practice.title")}</h1>
         <p className="mt-3 mb-6 text-lg text-slate-700">{t("practice.subtitle", { count: num(SESSION_SIZE) })}</p>
 
         <div className="-mx-4 mb-6 flex gap-2 overflow-x-auto px-4 pb-1">
@@ -104,16 +100,16 @@ export default function Practice() {
                 key={mode.id}
                 onClick={() => start(mode.id)}
                 disabled={count === 0}
-                className="flex items-center gap-4 rounded-3xl border-2 border-ink bg-white p-5 text-left press-shadow hover:bg-slate-100 disabled:opacity-50 disabled:shadow-none"
+                className="flex items-center gap-4 rounded-3xl border border-slate-200 bg-white p-5 text-start transition hover:border-ink disabled:opacity-50 disabled:hover:border-slate-200"
               >
-                <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-ink text-lime">
+                <span className={`flex size-12 shrink-0 items-center justify-center rounded-2xl ${mode.tile}`}>
                   <Icon name={mode.icon} className="size-6" />
                 </span>
                 <span className="flex-1">
                   <span className="block font-display text-xl font-extrabold text-ink">{t(`practice.mode.${mode.id}`)}</span>
                   <span className="block text-sm text-slate-600">{t(`practice.mode.${mode.id}Text`)}</span>
                 </span>
-                <span className={`rounded-full px-3.5 py-1 font-display text-xl font-extrabold text-ink ${mode.pill}`}>{num(count)}</span>
+                <span className="font-display text-3xl font-extrabold text-ink">{num(count)}</span>
               </button>
             );
           })}
@@ -123,23 +119,23 @@ export default function Practice() {
             On phones this is the way to it (the tab bar has Conversations instead). */}
         <Link
           to="/words"
-          className="mt-4 flex items-center gap-4 rounded-3xl border-2 border-ink bg-lime-soft p-5 press-shadow hover:bg-lime"
+          className="mt-4 flex items-center gap-4 rounded-3xl bg-ink p-5 text-white transition hover:bg-slate-800"
         >
           <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-ink text-lime">
             <Icon name="list" className="size-6" />
           </span>
           <span className="flex-1">
-            <span className="block font-display text-xl font-extrabold text-ink">{t("practice.wordsLibrary")}</span>
-            <span className="block text-sm text-slate-700">
+            <span className="block font-display text-xl font-extrabold">{t("practice.wordsLibrary")}</span>
+            <span className="block text-sm text-on-midnight">
               {t("practice.wordsLibraryText", { count: num(content.items.length) })}
             </span>
           </span>
-          <Icon name="right" className="size-6 text-ink rtl:rotate-180" />
+          <Icon name="right" className="size-6 text-lime rtl:rotate-180" />
         </Link>
 
         <p className="mt-8 text-center text-slate-600">
           {t("practice.quizPrompt")}{" "}
-          <Link to="/quiz" className="font-bold text-ink underline">
+          <Link to="/quiz" className="font-bold text-emerald-600 hover:underline">
             {t("practice.quizLink")}
           </Link>
         </p>
@@ -156,7 +152,7 @@ export default function Practice() {
         total={deck.length}
         xp={results.known * XP_CORRECT + results.unknown * XP_WRONG}
       >
-        <button onClick={() => setDeck(null)} className={buttonClass("primary", "lg")}>
+        <button onClick={() => setDeck(null)} className={buttonClass("go", "lg")}>
           {t("practice.again")}
         </button>
         <Link to="/" className={buttonClass("secondary", "lg")}>
@@ -166,49 +162,76 @@ export default function Practice() {
     );
   }
 
-  // 2. Practising
+  // 2. Practising (v3 design): the title and "8/20", the four modes as a
+  // switch (choosing one starts a new deck), the card stack, and the answer buttons
   const word = deck[index];
   return (
     <div className="mx-auto max-w-xl">
-      {/* "Card 4 of 20" with the mode name, and a thick progress bar */}
-      <div className="mb-3 flex items-center gap-3">
+      <div className="flex items-center gap-3">
         <button
           onClick={() => setDeck(null)}
           aria-label={t("common.close")}
-          className="flex size-11 shrink-0 items-center justify-center rounded-full border-2 border-ink text-ink hover:bg-slate-100"
+          title={t("common.close")}
+          className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-slate-200 bg-white text-ink hover:border-ink"
         >
           <Icon name="x" className="size-5" />
         </button>
-        <span className="flex-1 font-bold text-ink">
-          {t("practice.cardOf", { n: num(index + 1), total: num(deck.length) })}
+        <h1 className="flex-1 text-2xl font-extrabold text-ink">{t("practice.title")}</h1>
+        <span className="font-bold text-emerald-600">
+          {num(index + 1)}/{num(deck.length)}
         </span>
-        <span className="font-bold text-emerald-600">{t(`practice.mode.${modeId}`)}</span>
-      </div>
-      <div className="mb-7 h-4 overflow-hidden rounded-full border-2 border-ink bg-slate-100">
-        <div className="h-full rounded-full bg-emerald-600 transition-all" style={{ width: `${(index / deck.length) * 100}%` }} />
       </div>
 
-      {/* A new key per card, so a flipped card doesn't spin back and reveal the next answer */}
-      <Flashcard key={word.id} word={word} flipped={flipped} onFlip={() => setFlipped(!flipped)} />
+      <div className="mt-4 grid grid-cols-4 gap-1 rounded-2xl border border-slate-200 bg-white p-1">
+        {modes.map((mode) => {
+          const count = itemsForMode(mode.id, items, progress, now).length;
+          return (
+            <button
+              key={mode.id}
+              onClick={() => start(mode.id)}
+              disabled={count === 0}
+              aria-pressed={mode.id === modeId}
+              className={`min-h-10 rounded-xl px-1 text-[13px] transition disabled:opacity-40 ${
+                mode.id === modeId ? "bg-ink font-bold text-white" : "font-semibold text-slate-600 hover:text-ink"
+              }`}
+            >
+              {t(`practice.mode.${mode.id}`)}
+            </button>
+          );
+        })}
+      </div>
+
+      <div className="mt-5">
+        {/* A new key per card, so a flipped card doesn't spin back and reveal the next answer */}
+        <Flashcard
+          key={word.id}
+          word={word}
+          flipped={flipped}
+          onFlip={() => setFlipped(!flipped)}
+          box={progress[word.id] ? progress[word.id].box ?? 0 : null}
+        />
+      </div>
 
       {flipped ? (
-        <div className="mt-10 grid grid-cols-2 gap-3">
-          <button onClick={() => mark(false)} className={`${bigButton} bg-coral-soft`}>
+        <div className="mt-6 grid grid-cols-2 gap-3">
+          <button onClick={() => mark(false)} className={`${bigButton} bg-coral-soft text-coral-ink hover:bg-coral`}>
+            <Icon name="x" className="size-5" />
             {t("practice.dontKnow")}
           </button>
-          <button onClick={() => mark(true)} className={`${bigButton} bg-lime`}>
+          <button onClick={() => mark(true)} className={`${bigButton} bg-lime text-ink hover:bg-lime-soft`}>
+            <Icon name="check" className="size-5" />
             {t("practice.know")}
           </button>
         </div>
       ) : (
         <button
           onClick={() => setFlipped(true)}
-          className="mt-10 flex min-h-16 w-full items-center justify-center rounded-full bg-ink text-lg font-bold text-lime hover:bg-slate-800"
+          className={`${bigButton} mt-6 w-full bg-ink text-white hover:bg-slate-800`}
         >
           {t("practice.showMeaning")}
         </button>
       )}
-      <p className="mt-4 text-center text-sm text-slate-600">{t("practice.srsHint")}</p>
+      <p className="mt-4 text-center text-sm text-slate-500">{t("practice.srsHint")}</p>
     </div>
   );
 }

@@ -23,9 +23,10 @@ Done in steps the owner tests one at a time.
 
 - Step 4, Words (artboard "Words library"): title with count and words known, icon card/list switch, midnight search panel with all/word/phrase (lime), topic chips (first 7, then "+ N more"), white word cards with a status pill (new / known / hard: only these three, since progress only stores whether the last answer was right; hard cards are midnight), 24 per page (was 15).
 
-**Next steps (suggested order):** lesson screens (Lesson card, Quiz, Results,
-Flashcards), Progress, Login/sign-up, Account. Pages not yet redone still have `border-2 border-ink` outlines and
-`press-shadow` in their own code (QuizRunner, ReplyBuilder, Conversation(s), Practice); restyle them in their step.
+- Step 5, lesson screens (artboards "Lesson card", "Quiz", "Lesson results", "Flashcards"): `components/DarkStage.jsx` (midnight full-width frame + close button) for the lesson learn stage and quizzes; quiz bars per answer (lime / peach), answers as dark rows, lime or peach feedback bar with +XP; QuizRunner now calls onFinish(score, wrongItems). ResultScreen: indigo top with a lime score ring and a real praise phrase (fs-l5-06, ts-l7-04 or wk-l1-03 by score), paper sheet with XP / streak / right, "look again" list of wrong answers. Flashcards: indigo card stack with "Box N"; Practice: modes as a switch on the session screen. ReplyBuilder lost its thick outlines. Not built: the design's slow-audio "0.7×" button.
+
+**Next steps (suggested order):** Progress, Login/sign-up, Account. Conversations and Conversation (no artboard) still have
+`border-2 border-ink` outlines and `press-shadow` in their own code; give them the v3 look too.
 
 **Rules:** same as the Bold redesign: change the look only, keep features, texts and Firestore untouched;
 pronunciation big, Arabic small (except Read Arabic); touch targets >= 44 px; new texts in all four languages.

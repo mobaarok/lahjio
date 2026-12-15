@@ -201,6 +201,8 @@ export default {
   "result.keepGoing": "लगे रहें, अभ्यास से आसान हो जाता है।",
   "result.correct": "सही जवाब",
   "result.xp": "मिले XP",
+  "result.lookAgain": "फिर से देखें ({count} गलत)",
+  "flashcard.box": "बॉक्स {n}",
 
   // Courses and lessons
   "courses.title": "कोर्स",
@@ -472,9 +474,7 @@ export default {
   "courses.courseCount": "{count} कोर्स",
   "courses.noResults": "“{query}” से कोई कोर्स नहीं मिला।",
   "course.unlockHint": "पिछला पूरा करने पर खुलेगा",
-  "practice.cardOf": "Card {n} of {total}",
   "practice.srsHint": "Words you miss come back sooner. Words you know wait longer.",
-  "quiz.correctCount": "{count} correct",
   "quiz.type.ar-bn": "Read",
   "quiz.type.bn-ar": "Pick the Arabic",
   "quiz.type.listen": "Listen",

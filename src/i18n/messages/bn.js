@@ -200,6 +200,8 @@ export default {
   "result.keepGoing": "চালিয়ে যাও, প্র্যাকটিসে সব সহজ হবে।",
   "result.correct": "সঠিক উত্তর",
   "result.xp": "XP পেয়েছো",
+  "result.lookAgain": "আবার দেখো ({count}টি ভুল)",
+  "flashcard.box": "বক্স {n}",
 
   // Courses and lessons
   "courses.title": "কোর্স",
@@ -471,9 +473,7 @@ export default {
   "courses.courseCount": "{count}টি কোর্স",
   "courses.noResults": "“{query}” নামে কোনো কোর্স পাওয়া যায়নি।",
   "course.unlockHint": "আগেরটা শেষ করলে খুলবে",
-  "practice.cardOf": "কার্ড {n}/{total}",
   "practice.srsHint": "যে শব্দ ভুল হয় সেটা তাড়াতাড়ি ফিরে আসে। যেটা জানো সেটা পরে আসে।",
-  "quiz.correctCount": "{count}টি সঠিক",
   "quiz.type.ar-bn": "পড়ো",
   "quiz.type.bn-ar": "আরবিটা বাছো",
   "quiz.type.listen": "শোনো",

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { DarkStage } from "../components/DarkStage";
 import QuizRunner from "../components/QuizRunner";
 import ResultScreen from "../components/ResultScreen";
 import { Alert, Spinner } from "../components/ui";
@@ -24,6 +25,7 @@ export default function Quiz() {
   const [categoryId, setCategoryId] = useState("all");
   const [questions, setQuestions] = useState(null); // null = start screen
   const [finalScore, setFinalScore] = useState(null);
+  const [mistakes, setMistakes] = useState([]); // items answered wrong
 
   if (loading) return <Spinner />;
   if (error) return <Alert>{t(error)}</Alert>;
@@ -44,8 +46,9 @@ export default function Quiz() {
         score={finalScore}
         total={questions.length}
         xp={finalScore * XP_CORRECT + wrong * XP_WRONG}
+        mistakes={mistakes}
       >
-        <button onClick={start} className={buttonClass("primary", "lg")}>
+        <button onClick={start} className={buttonClass("go", "lg")}>
           {t("quiz.playAgain")}
         </button>
         <button onClick={() => setQuestions(null)} className={buttonClass("secondary", "lg")}>
@@ -61,15 +64,24 @@ export default function Quiz() {
   }
 
   if (questions) {
-    return <QuizRunner questions={questions} onAnswer={recordAnswer} onFinish={setFinalScore} />;
+    return (
+      <DarkStage>
+        <QuizRunner
+          questions={questions}
+          onAnswer={recordAnswer}
+          onFinish={(score, wrongItems) => {
+            setMistakes(wrongItems);
+            setFinalScore(score);
+          }}
+          onClose={() => setQuestions(null)}
+        />
+      </DarkStage>
+    );
   }
 
   return (
     <div className="mx-auto max-w-3xl">
-      <h1 className="text-5xl leading-none font-extrabold text-ink sm:text-7xl">
-        {t("nav.quiz")}
-        <span className="text-emerald-600">.</span>
-      </h1>
+      <h1 className="text-4xl font-extrabold text-ink sm:text-5xl">{t("nav.quiz")}</h1>
       <p className="mt-3 mb-7 text-lg text-slate-700">{t("quiz.subtitle", { count: num(QUESTION_COUNT) })}</p>
 
       <div className={`${cardClass} p-6`}>
@@ -85,7 +97,7 @@ export default function Quiz() {
           ))}
         </div>
 
-        <button onClick={start} disabled={topicItems.length < 2} className={buttonClass("primary", "lg", "mt-6 w-full")}>
+        <button onClick={start} disabled={topicItems.length < 2} className={buttonClass("go", "lg", "mt-6 w-full")}>
           {t("quiz.start")}
         </button>
         {topicItems.length < 2 && <p className="mt-2 text-center text-sm text-slate-500">{t("quiz.notEnough")}</p>}
@@ -93,7 +105,7 @@ export default function Quiz() {
 
       <p className="mt-8 text-center text-slate-600">
         {t("quiz.learnFirst")}{" "}
-        <Link to="/practice" className="font-bold text-ink underline">
+        <Link to="/practice" className="font-bold text-emerald-600 hover:underline">
           {t("quiz.practiceLink")}
         </Link>
       </p>
