@@ -1,1 +1,0 @@
-import{_ as e,h as t,m as n,o as r,p as i}from"./ui-C1u2PvO_.js";import{A as a}from"./index-CHkEJ3Ri.js";var o=e(t(),1),s=n();function c(){let{contentLocale:e}=i();return(0,o.useEffect)(()=>{window.location.replace(a(e))},[e]),(0,s.jsx)(r,{})}export{c as default};
