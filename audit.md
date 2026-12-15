@@ -157,7 +157,7 @@ There's no service worker, so the app needs a network to load the app files. The
 
 - **`.env` is committed.** It holds only the Firebase web config, which is public by design and already in the bundle, so it isn't a leak. Do these in the Google Cloud Console:
   - Restrict the API key to HTTP referrers `lahjio.com/*` and `localhost`, and to the Firebase APIs only.
-  - Remove `lahjio.app` from Auth's "Authorized domains" if it's still listed.
+  - Done 2026-12-15 (owner): `lahjio.app` removed from Auth's "Authorized domains".
 - **Fonts:** done 2026-12-15 (not yet deployed): self-hosted with Fontsource packages, imported in `src/main.jsx`; no request to Google, and only the scripts a page uses download. Was: four Google Font families load as render-blocking CSS. Self-host only the needed subsets, or at least preload the Bangla and Arabic files.
 - **Google Analytics** loads without a consent prompt. The English text mentions analytics, but check that the Privacy page names Google Analytics.
 - **RTL:**
