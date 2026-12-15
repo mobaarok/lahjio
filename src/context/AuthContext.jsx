@@ -36,6 +36,10 @@ export function AuthProvider({ children }) {
         return;
       }
 
+      // An account that may log in did: an old "this account was deleted"
+      // notice from an earlier attempt no longer applies
+      if (firebaseUser) setDeletedSignIn(false);
+
       let admin = false;
 
       // A user is an admin if admins/{uid} exists in Firestore

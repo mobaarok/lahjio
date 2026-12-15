@@ -116,11 +116,15 @@ XP, streaks, name and email aren't type- or size-checked, so a learner can give 
 
 ### 11. WhatsApp and Facebook shares show no picture
 
+- **Status:** fixed 2026-12-15 (local, not yet deployed). `public/og-image.png` (Bangla) and `og-image-en.png` (English), made from `brand/social/og-image.html` by `node scripts/make-og-image.mjs`. `index.html` and the Bangla static pages use the Bangla picture, the English pages the English one (`scripts/static-layout.mjs`).
+
 `index.html` has no `og:image` and no `twitter:card`.
 
 - **Fix:** add a 1200×630 PNG and include `og:image`, `og:image:width`/`og:image:height` and `twitter:card=summary_large_image`.
 
 ### 12. lahjio.com/courses shows GitHub's English 404 page
+
+- **Status:** fixed 2026-12-15 (local, not yet deployed). `public/404.html` sends app addresses to their `/#/` form and shows a Bangla and English "page not found" for the rest.
 
 The app uses `#/` links, so deep links without the `#` fail.
 

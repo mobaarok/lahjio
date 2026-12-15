@@ -173,6 +173,31 @@ function sectionBar(lang, section, here) {
       </nav>`;
 }
 
+// The picture shown when a page is shared (WhatsApp, Facebook...): the
+// Bangla one on Bangla pages, the English one on English pages. Both are
+// made by scripts/make-og-image.mjs. Only pages that already have share
+// tags (og:title) get it. Written between markers, so running again
+// replaces it.
+const SHARE_START = "<!-- SHARE IMAGE: written by scripts/static-layout.mjs, don't edit here -->";
+const SHARE_END = "<!-- /SHARE IMAGE -->";
+function shareImage(lang) {
+  const file = lang === "en" ? "og-image-en.png" : "og-image.png";
+  const alt =
+    lang === "en"
+      ? "Lahjio: Learn real Saudi Arabic. kam as-siʿr? كم السعر؟ What's the price?"
+      : "Lahjio: বাংলায় সৌদি আরবি শেখো। কাম আস-সির? كم السعر؟ দাম কত?";
+  return [
+    SHARE_START,
+    `<meta property="og:image" content="https://lahjio.com/${file}" />`,
+    '<meta property="og:image:type" content="image/png" />',
+    '<meta property="og:image:width" content="1200" />',
+    '<meta property="og:image:height" content="630" />',
+    `<meta property="og:image:alt" content="${escape(alt)}" />`,
+    '<meta name="twitter:card" content="summary_large_image" />',
+    SHARE_END,
+  ].join("\n    ");
+}
+
 // Every .html file in public/, except the app itself (public/index.html isn't there; the
 // app's page is the root index.html) and anything inside the audio folder
 function htmlFiles(dir) {
@@ -186,8 +211,20 @@ function htmlFiles(dir) {
 for (const file of htmlFiles(PUBLIC)) {
   // Redirect pages (old /learn/ addresses, /blog/) stay bare: no header or footer
   if (readFileSync(file, "utf8").includes('http-equiv="refresh"')) continue;
+  // The "page not found" page (public/404.html) has its own small design
+  if (relative(PUBLIC, file) === "404.html") continue;
   let html = readFileSync(file, "utf8").replace(OLD_START, START).replace(OLD_CSS_LINK, CSS_LINK);
   const lang = /<html lang="en"/.test(html) ? "en" : "bn";
+
+  // Share picture: take out the one written last time, then put it after
+  // the page's last og: tag
+  // (the exact opposite of the insert below, so running again changes nothing)
+  html = html.replace(/\n[ \t]*<!-- SHARE IMAGE: written[\s\S]*?<!-- \/SHARE IMAGE -->/, "");
+  if (html.includes('property="og:title"')) {
+    const lastOg = html.lastIndexOf('<meta property="og:');
+    const lineEnd = html.indexOf("\n", lastOg);
+    html = html.slice(0, lineEnd) + "\n    " + shareImage(lang) + html.slice(lineEnd);
+  }
 
   // Take out the footer written last time, or the page's own small footer
   if (html.includes(START)) {
