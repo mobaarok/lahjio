@@ -273,6 +273,12 @@ export default {
   "account.deleteCancel": "Keep my account",
   "account.deleting": "Deleting...",
   "account.deletedNotice": "This account was deleted, so you can't log in with it.",
+  "verify.title": "Verify your email",
+  "verify.text": "Open the link we sent to {email} to confirm this email is yours. No email? Check your spam folder, or tap \"Send again\".",
+  "verify.done": "I've verified",
+  "verify.resend": "Send again",
+  "verify.sent": "Sent. Check your inbox.",
+  "verify.notYet": "Not verified yet. Open the link in the email first, then tap again.",
 
   // Login, signup and password reset
   "auth.email": "Email",

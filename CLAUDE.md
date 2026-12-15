@@ -196,6 +196,12 @@ users/{uid}                  xp, current_streak, longest_streak, last_active_dat
                              name, email, locale, time_zone, signed_up_at, last_seen_at
                              is_deleted, deleted_at (set by "Delete account"; only an admin can undo it,
                              in Admin > Users > Restore, which also sets restored_at, restored_by)
+                             email must equal the login's email, and email_verified (since
+                             2026-12-15, written by VisitTracker from the login token) can only be
+                             true when the login is verified (firestore.rules profileEmailOk).
+                             Admin > Admins only makes verified, unique emails admins.
+                             Email/password signups get a verification email; VerifyEmailBanner
+                             asks until it's done (learning works without it)
                              phone, phone_country (optional, since 2026-12-14: mobile number in
                              international form "+966501234567" and a country code like "SA";
                              set at signup or in Account, checked by src/lib/phone.js,
@@ -209,7 +215,7 @@ activity/{uid}_{day}         uid, day: one note per learner per day they open th
 
 Security rules are in `firestore.rules`. They are **not** deployed automatically. Publish them after any change, with the owner's OK, either in Firebase Console > Firestore > Rules or with the Firebase CLI in `tools/` (signed in as the owner):
 `node tools/firebase-tools/node_modules/firebase-tools/lib/bin/firebase.js deploy --only firestore:rules --project lahjio`.
-The published rules in `lahjio` match this file (2026-12-15, adding the admin "restore a deleted account" rule on `users`; 2026-12-13, adding the `conversations` and `conversation_progress` rules; 2026-12-09 added the owner-only admins rules for Admin > Admins; the owner's `admins/{uid}` has `owner: true`).
+**Not yet published (2026-12-15):** the email rules (`profileEmailOk` on `users`, the reply address on `feedback`). Publish them together with the deploy of the code that writes `email_verified`. Before that, the published rules in `lahjio` matched this file (2026-12-15, adding the admin "restore a deleted account" rule on `users`; 2026-12-13, adding the `conversations` and `conversation_progress` rules; 2026-12-09 added the owner-only admins rules for Admin > Admins; the owner's `admins/{uid}` has `owner: true`).
 
 ## Languages (i18n)
 

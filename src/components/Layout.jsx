@@ -5,6 +5,7 @@ import BottomNav from "./BottomNav";
 import ContentLanguageNotice from "./ContentLanguageNotice";
 import Footer from "./Footer";
 import VisitTracker from "./VisitTracker";
+import VerifyEmailBanner from "./VerifyEmailBanner";
 import PageViewTracker from "./PageViewTracker";
 import { Alert, Spinner } from "./ui";
 import { useAuth } from "../hooks/useAuth";
@@ -61,6 +62,8 @@ export default function Layout() {
             </button>
           </div>
         )}
+        {/* Email/password accounts: "verify your email" until they click the link */}
+        {!focus && !onAuthPage && <VerifyEmailBanner />}
         {/* Hindi and Urdu: lessons are in English for now */}
         <ContentLanguageNotice />
         <Suspense fallback={<Spinner />}>

@@ -18,6 +18,9 @@ function timeZone() {
 // Called when a logged-in learner opens the app (and when they change language)
 export async function recordVisit(user, locale) {
   const signedUp = Date.parse(user.metadata?.creationTime ?? "");
+  // From the login token, the same one the security rules check, so the two
+  // always agree (user.emailVerified can be newer than the token)
+  const token = await user.getIdTokenResult();
 
   await Promise.all([
     setDoc(
@@ -25,6 +28,8 @@ export async function recordVisit(user, locale) {
       {
         name: user.displayName ?? null,
         email: user.email ?? null,
+        // Admin > Admins only makes verified emails admins (lib/adminAccess.js)
+        email_verified: token.claims.email_verified === true,
         locale,
         time_zone: timeZone(),
         last_seen_at: serverTimestamp(),

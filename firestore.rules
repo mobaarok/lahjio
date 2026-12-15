@@ -23,6 +23,16 @@ service cloud.firestore {
         get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.get("owner", false) == true;
     }
 
+    // A profile's email must be the login's own email, and email_verified
+    // can only be true when the login really is verified. Admin > Admins
+    // finds people by this email, so nobody can pose as someone else.
+    function profileEmailOk(data) {
+      return (data.get("email", null) == null ||
+              data.email == request.auth.token.get("email", null)) &&
+             (data.get("email_verified", false) != true ||
+              request.auth.token.get("email_verified", false) == true);
+    }
+
     // Admins can see the admin list (Admin > Admins); everyone can check
     // their own admin document. Only the owner adds or removes admins.
     match /admins/{userId} {
@@ -78,11 +88,15 @@ service cloud.firestore {
       allow read: if isOwner(userId) || isAdmin();
       allow delete: if isOwner(userId);
       allow create: if isOwner(userId) &&
-        !request.resource.data.keys().hasAny(["plan", "plan_expires_at"]);
+        !request.resource.data.keys().hasAny(["plan", "plan_expires_at"]) &&
+        profileEmailOk(request.resource.data);
       // A learner can mark their account deleted (is_deleted: true) but never
-      // undo it; only the owner can, in the Firebase Console
+      // undo it; only an admin can (the next rule). The email check only runs
+      // when the email fields change, so older profiles keep working.
       allow update: if isOwner(userId) &&
         !request.resource.data.diff(resource.data).affectedKeys().hasAny(["plan", "plan_expires_at"]) &&
+        (!request.resource.data.diff(resource.data).affectedKeys().hasAny(["email", "email_verified"]) ||
+          profileEmailOk(request.resource.data)) &&
         !(resource.data.get("is_deleted", false) == true &&
           request.resource.data.get("is_deleted", false) != true);
       // An admin can restore a deleted account (Admin > Users > Restore):
@@ -133,6 +147,8 @@ service cloud.firestore {
     match /feedback/{feedbackId} {
       allow create: if signedIn() &&
         request.resource.data.uid == request.auth.uid &&
+        // The reply address must be the sender's own (or empty)
+        request.resource.data.get("email", "") in ["", request.auth.token.get("email", "")] &&
         request.resource.data.message is string &&
         request.resource.data.message.size() > 0 &&
         request.resource.data.message.size() <= 2000;

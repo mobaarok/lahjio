@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { onAuthStateChanged, signOut } from "firebase/auth";
 import { doc, getDoc } from "firebase/firestore";
 import { auth, db } from "../firebase";
@@ -21,6 +21,9 @@ export function AuthProvider({ children }) {
   const [loading, setLoading] = useState(true);
   // Set when a deleted account tried to sign in, so Layout can say why
   const [deletedSignIn, setDeletedSignIn] = useState(false);
+  // Kept as its own state: Firebase changes user.emailVerified in place,
+  // which React wouldn't notice
+  const [emailVerified, setEmailVerified] = useState(false);
 
   useEffect(() => {
     // Firebase calls this on page load and on every login/logout
@@ -47,16 +50,33 @@ export function AuthProvider({ children }) {
 
       setUser(firebaseUser);
       setIsAdmin(admin);
+      setEmailVerified(firebaseUser?.emailVerified ?? false);
       setLoading(false);
     });
 
     return unsubscribe; // cleanup on unmount
   }, []);
 
+  // Asks Firebase again whether the email is verified (after the learner
+  // clicked the link in the email). Returns true when it is.
+  // useCallback keeps it the same function between renders, so effects that
+  // use it don't run again for nothing
+  const checkEmailVerified = useCallback(async () => {
+    const current = auth.currentUser;
+    if (!current) return false;
+    await current.reload();
+    // A fresh login token, so the security rules see email_verified too
+    if (current.emailVerified) await current.getIdToken(true);
+    setEmailVerified(current.emailVerified);
+    return current.emailVerified;
+  }, []);
+
   const value = {
     user,
     isAdmin,
     loading,
+    emailVerified,
+    checkEmailVerified,
     deletedSignIn,
     clearDeletedSignIn: () => setDeletedSignIn(false),
   };

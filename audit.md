@@ -34,6 +34,7 @@ Line numbers are as of this date; check them again before fixing.
 
 - **Where:** `src/lib/adminAccess.js:49-51` finds the person by the `email` field in `users/{uid}`, which the learner's own device writes. `firestore.rules:80-87` doesn't check that field.
 - **What happens:** an attacker can store someone else's email in their profile. They can also sign up with that email directly, because nothing checks email ownership (see 3). If you later add that email in Admin > Admins, the attacker's account might be the one picked (`limit(1)`), and it becomes an admin.
+- **Status:** fixed 2026-12-15 (local, tested in the emulators). The rules are not yet published and the code is not yet deployed.
 - **Fix, both parts:**
   - In the rules, on create and update: `request.resource.data.email == request.auth.token.email && request.auth.token.email_verified == true` (or block learners from writing `email` at all).
   - In `findUserByEmail`, drop `limit(1)` and refuse when more than one profile matches. Also check that the profile's email is verified.
@@ -42,6 +43,7 @@ Line numbers are as of this date; check them again before fixing.
 
 - **Where:** there is no `sendEmailVerification` anywhere in `src/`.
 - **Why it matters:** anyone can sign up with someone else's email. That makes issue 2 possible, and password-reset and delete-account emails can go to people who never signed up.
+- **Status:** fixed 2026-12-15 (local, tested in the emulators, not yet deployed).
 - **Fix:** call `sendEmailVerification(user)` after email signup. Show a "check your inbox" banner until `user.emailVerified` is true. Google sign-in is already verified.
 
 ### 4. The main JavaScript file is large for mobile data

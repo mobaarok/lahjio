@@ -10,6 +10,7 @@ import { useAuth } from "../hooks/useAuth";
 import { useLocale } from "../hooks/useLocale";
 import { savePhone } from "../lib/activity";
 import { authErrorKey } from "../lib/authErrors";
+import { sendVerificationEmail } from "../lib/emailVerification";
 import { countryName, DEFAULT_PHONE_COUNTRY, normalizePhone } from "../lib/phone";
 import { buttonClass, inputClass } from "../lib/styles";
 
@@ -55,6 +56,13 @@ export default function Signup() {
       const { user } = await createUserWithEmailAndPassword(auth, email, password);
       // The name shows on the home page greeting
       if (name.trim()) await updateProfile(user, { displayName: name.trim() });
+      // The link that proves the email is theirs. If sending fails, the
+      // banner on every page lets them send it again (VerifyEmailBanner).
+      try {
+        await sendVerificationEmail(user);
+      } catch (err) {
+        console.warn("Could not send the verification email", err);
+      }
       // If saving the phone number fails, the account still works
       if (fullPhone) {
         try {

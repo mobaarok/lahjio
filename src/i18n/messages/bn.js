@@ -272,6 +272,12 @@ export default {
   "account.deleteCancel": "অ্যাকাউন্ট রাখো",
   "account.deleting": "মুছে ফেলা হচ্ছে...",
   "account.deletedNotice": "এই অ্যাকাউন্টটি মুছে ফেলা হয়েছে, তাই এটা দিয়ে লগইন করা যাবে না।",
+  "verify.title": "তোমার ইমেইল যাচাই করো",
+  "verify.text": "{email} যে তোমার ইমেইল, তা নিশ্চিত করতে আমাদের পাঠানো লিংকটি খোলো। ইমেইল পাওনি? স্প্যাম ফোল্ডার দেখো, অথবা \"আবার পাঠাও\" চাপো।",
+  "verify.done": "যাচাই করেছি",
+  "verify.resend": "আবার পাঠাও",
+  "verify.sent": "পাঠানো হয়েছে। ইনবক্স দেখো।",
+  "verify.notYet": "এখনো যাচাই হয়নি। আগে ইমেইলের লিংকটি খোলো, তারপর আবার চাপো।",
 
   // Login, signup and password reset
   "auth.email": "ইমেইল",

@@ -161,13 +161,19 @@ export default function AdminAdmins() {
           {found && found !== "none" && (
             <div className="mt-3 flex flex-wrap items-center gap-3 rounded-2xl bg-slate-100 p-3">
               <div className="min-w-0 flex-1">
-                <p className="truncate font-medium text-slate-900">{found.name || "No name"}</p>
+                <p className="truncate font-medium text-slate-900">
+                  {found.duplicate ? "Several accounts" : found.name || "No name"}
+                </p>
                 <p className="truncate text-xs text-slate-500">{found.email}</p>
               </div>
-              {found.is_deleted ? (
+              {found.duplicate ? (
+                <Badge tone="red">More than one account has this email: check Admin &gt; Users</Badge>
+              ) : found.is_deleted ? (
                 <Badge tone="red">Deleted account: can't be an admin</Badge>
               ) : alreadyAdmin ? (
                 <Badge>Already an admin</Badge>
+              ) : !found.email_verified ? (
+                <Badge tone="red">Email not verified: ask them to verify it, then open the app once</Badge>
               ) : (
                 <button type="button" onClick={handleAdd} disabled={busy} className={buttonClass("primary", "sm")}>
                   Make admin

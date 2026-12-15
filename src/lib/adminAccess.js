@@ -46,10 +46,16 @@ export async function loadAdmins() {
 
 // Finds a learner by the email they signed up with, or returns null.
 // They need a profile, so they must have opened the app once.
+// duplicate: more than one profile has this email (only possible with
+// profiles saved before the email rule of 2026-12-15); then nobody is picked,
+// because we can't tell which account is the real one.
+// email_verified: the learner proved the email is theirs (Google sign-in, or
+// the link in the verification email); only then can they become an admin.
 export async function findUserByEmail(email) {
   const wanted = email.trim().toLowerCase();
-  const results = await getDocs(query(collection(db, "users"), where("email", "==", wanted), limit(1)));
+  const results = await getDocs(query(collection(db, "users"), where("email", "==", wanted), limit(2)));
   if (results.empty) return null;
+  if (results.size > 1) return { duplicate: true, email: wanted };
 
   const found = results.docs[0];
   const data = found.data();
@@ -57,6 +63,7 @@ export async function findUserByEmail(email) {
     uid: found.id,
     name: data.name ?? null,
     email: data.email ?? wanted,
+    email_verified: data.email_verified === true,
     is_deleted: data.is_deleted === true,
   };
 }
