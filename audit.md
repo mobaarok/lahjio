@@ -90,6 +90,8 @@ Every file, including `index-*.js` and the audio, comes with `Cache-Control: max
 
 ### 8. "Deleted" accounts can still use their data, and the deletion can be undone
 
+- **Status:** fixed 2026-12-15 in `firestore.rules` (tested in the emulators, not yet published).
+
 - **Where:** `firestore.rules:79` lets a learner hard-delete their own `users/{uid}` doc and then create it again without `is_deleted`.
 - The sign-out of deleted accounts happens only in the app (`AuthProvider`). Through the API, a deleted user can still read and write their own progress.
 - **Fix:**
@@ -99,11 +101,15 @@ Every file, including `index-*.js` and the audio, comes with `Cache-Control: max
 
 ### 9. Learners can write any fields to their own profile
 
+- **Status:** fixed 2026-12-15 in `firestore.rules` (tested in the emulators, not yet published). Values are checked only on the fields a write changes, so older profiles keep working.
+
 XP, streaks, name and email aren't type- or size-checked, so a learner can give themself 10 million XP, a 1 MB name, or a fake email (see 2).
 
 - **Fix:** add `request.resource.data.keys().hasOnly([...])` plus type and length checks to the `users` rules.
 
 ### 10. Activity and feedback have no limits
+
+- **Status:** fixed 2026-12-15 in `firestore.rules` (tested in the emulators, not yet published). There is still no rate limit on feedback.
 
 - `activity` accepts any `day` string, so one user can create unlimited documents. Fix: add `request.resource.data.day.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')` and `keys().hasOnly(["uid","day"])`.
 - `feedback` has no rate limit. Fix: limit keys and check `created_at == request.time`.

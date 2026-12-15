@@ -82,23 +82,91 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // ---------- Learner profiles (users/{uid}) ----------
+    // The only fields a learner's app may write on its own profile. Never
+    // plan or plan_expires_at (payments set those from a server later), and
+    // never restored_at / restored_by (admins only). The Android app writes
+    // the same documents, so it must keep to this list too.
+    function learnerProfileFields() {
+      return [
+        "name", "email", "email_verified", "locale", "time_zone",
+        "signed_up_at", "last_seen_at", "phone", "phone_country",
+        "is_deleted", "deleted_at",
+        "xp", "current_streak", "longest_streak", "last_active_date",
+        "today_key", "today_count", "daily_goal", "last_active_at", "created_at"
+      ];
+    }
+
+    function isDay(value) {
+      return value is string && value.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function isCount(value, max) {
+      return value is number && value >= 0 && value <= max;
+    }
+
+    // Checks the value of every field in "changed" (the fields this write
+    // adds, changes or removes). Fields the write doesn't touch aren't
+    // checked, so older profiles with odd values still work. A removed field
+    // (deleteField) is fine: it's no longer in data.
+    function profileValuesOk(data, changed, oldXp) {
+      return (!changed.hasAny(["name"]) || data.get("name", null) == null ||
+                (data.name is string && data.name.size() <= 100)) &&
+             (!changed.hasAny(["locale"]) || data.get("locale", "bn") in ["bn", "en", "hi", "ur"]) &&
+             (!changed.hasAny(["time_zone"]) || data.get("time_zone", null) == null ||
+                (data.time_zone is string && data.time_zone.size() <= 64)) &&
+             (!changed.hasAny(["phone"]) || !("phone" in data) ||
+                (data.phone is string && data.phone.matches('^[+][0-9]{6,15}$'))) &&
+             (!changed.hasAny(["phone_country"]) || !("phone_country" in data) ||
+                (data.phone_country is string && data.phone_country.matches('^[A-Z]{2}$'))) &&
+             (!changed.hasAny(["email_verified"]) || data.email_verified is bool) &&
+             (!changed.hasAny(["is_deleted"]) || data.is_deleted is bool) &&
+             // XP grows by at most 1,000 in one write (a lesson gives 50,
+             // a long conversation a few hundred)
+             (!changed.hasAny(["xp"]) || isCount(data.xp, oldXp + 1000)) &&
+             (!changed.hasAny(["current_streak"]) || isCount(data.current_streak, 100000)) &&
+             (!changed.hasAny(["longest_streak"]) || isCount(data.longest_streak, 100000)) &&
+             (!changed.hasAny(["today_count"]) || isCount(data.today_count, 100000)) &&
+             (!changed.hasAny(["daily_goal"]) || (isCount(data.daily_goal, 1000) && data.daily_goal >= 1)) &&
+             (!changed.hasAny(["last_active_date"]) || isDay(data.last_active_date)) &&
+             (!changed.hasAny(["today_key"]) || isDay(data.today_key)) &&
+             (!changed.hasAny(["signed_up_at"]) || data.signed_up_at is timestamp) &&
+             (!changed.hasAny(["last_seen_at"]) || data.last_seen_at is timestamp) &&
+             (!changed.hasAny(["last_active_at"]) || data.last_active_at is timestamp) &&
+             (!changed.hasAny(["created_at"]) || data.created_at is timestamp) &&
+             (!changed.hasAny(["deleted_at"]) || !("deleted_at" in data) || data.deleted_at is timestamp);
+    }
+
+    // True unless the learner's profile is marked deleted (Delete account).
+    // Costs one document read per progress write.
+    function profileNotDeleted(userId) {
+      let path = /databases/$(database)/documents/users/$(userId);
+      return !exists(path) || get(path).data.get("is_deleted", false) != true;
+    }
+
     // Profile: streak, XP, daily goal. Users can never set their own plan.
     match /users/{userId} {
       // Admins can read every profile for Admin > Analytics
       allow read: if isOwner(userId) || isAdmin();
-      allow delete: if isOwner(userId);
+      // Never hard-deleted from the app: "Delete account" only marks it
+      // (is_deleted), and deleting the document would undo that mark
+      allow delete: if false;
       allow create: if isOwner(userId) &&
-        !request.resource.data.keys().hasAny(["plan", "plan_expires_at"]) &&
+        request.resource.data.keys().hasOnly(learnerProfileFields()) &&
+        profileValuesOk(request.resource.data, request.resource.data.keys(), 0) &&
         profileEmailOk(request.resource.data);
-      // A learner can mark their account deleted (is_deleted: true) but never
-      // undo it; only an admin can (the next rule). The email check only runs
-      // when the email fields change, so older profiles keep working.
+      // A learner can mark their account deleted (is_deleted: true); after
+      // that the learner can't change the profile at all, only an admin can
+      // restore it (the next rule). The email check only runs when the email
+      // fields change, so older profiles keep working.
       allow update: if isOwner(userId) &&
-        !request.resource.data.diff(resource.data).affectedKeys().hasAny(["plan", "plan_expires_at"]) &&
+        resource.data.get("is_deleted", false) != true &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(learnerProfileFields()) &&
+        profileValuesOk(request.resource.data,
+          request.resource.data.diff(resource.data).affectedKeys(),
+          resource.data.get("xp", 0)) &&
         (!request.resource.data.diff(resource.data).affectedKeys().hasAny(["email", "email_verified"]) ||
-          profileEmailOk(request.resource.data)) &&
-        !(resource.data.get("is_deleted", false) == true &&
-          request.resource.data.get("is_deleted", false) != true);
+          profileEmailOk(request.resource.data));
       // An admin can restore a deleted account (Admin > Users > Restore):
       // only from deleted to not deleted, and only these four fields
       allow update: if isAdmin() &&
@@ -108,16 +176,20 @@ service cloud.firestore {
         request.resource.data.diff(resource.data).affectedKeys()
           .hasOnly(["is_deleted", "deleted_at", "restored_at", "restored_by"]);
 
+      // A deleted account can still read its progress, but not change it
       match /progress/{itemId} {
-        allow read, write: if isOwner(userId);
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId) && profileNotDeleted(userId);
       }
 
       match /lesson_progress/{lessonId} {
-        allow read, write: if isOwner(userId);
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId) && profileNotDeleted(userId);
       }
 
       match /conversation_progress/{conversationId} {
-        allow read, write: if isOwner(userId);
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId) && profileNotDeleted(userId);
       }
     }
 
@@ -136,8 +208,12 @@ service cloud.firestore {
     // One note per learner per day they open the app: {uid}_{day}.
     // Learners can only write their own; admins read them for the charts.
     match /activity/{activityId} {
+      // Only { uid, day }, and day must be a real date key like "2026-12-15",
+      // so nobody can fill the collection with made-up documents
       allow create, update: if signedIn() &&
+        request.resource.data.keys().hasOnly(["uid", "day"]) &&
         request.resource.data.uid == request.auth.uid &&
+        isDay(request.resource.data.day) &&
         activityId == (request.auth.uid + "_" + request.resource.data.day);
       allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
       allow delete: if signedIn() && resource.data.uid == request.auth.uid;
@@ -146,6 +222,8 @@ service cloud.firestore {
     // Learners send feedback; only admins read it all
     match /feedback/{feedbackId} {
       allow create: if signedIn() &&
+        request.resource.data.keys().hasOnly(["uid", "email", "message", "created_at"]) &&
+        request.resource.data.created_at == request.time &&
         request.resource.data.uid == request.auth.uid &&
         // The reply address must be the sender's own (or empty)
         request.resource.data.get("email", "") in ["", request.auth.token.get("email", "")] &&
