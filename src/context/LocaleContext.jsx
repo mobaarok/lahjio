@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { LocaleContext } from "../hooks/useLocale";
 import { DEFAULT_LOCALE, LOCALES } from "../i18n/locales";
-import { messages } from "../i18n/messages";
+import { loadMessages, messages } from "../i18n/messages";
 
 const STORAGE_KEY = "lahjio-locale";
 
@@ -19,17 +19,30 @@ function savedLocale() {
 // Holds the interface language and gives every page translation helpers
 export function LocaleProvider({ children }) {
   const [locale, setLocaleState] = useState(savedLocale);
+  // Hindi and Urdu texts once downloaded (i18n/messages/index.js), e.g. { hi: {...} }
+  const [loaded, setLoaded] = useState({});
   const current = LOCALES.find((l) => l.code === locale);
   // Language of lessons and meanings; Hindi and Urdu use English for now
   const contentLocale = current.content;
+  // This language's texts; undefined for a moment while Hindi or Urdu
+  // downloads, and t() shows English until then
+  const texts = messages[locale] ?? loaded[locale];
+
+  // Downloads the Hindi or Urdu texts the first time they're needed
+  useEffect(() => {
+    if (messages[locale] || loaded[locale] || !loadMessages[locale]) return;
+    loadMessages[locale]()
+      .then((module) => setLoaded((all) => ({ ...all, [locale]: module.default })))
+      .catch(() => {}); // offline: the page stays in English until the next try
+  }, [locale, loaded]);
 
   // Keeps <html lang>, the text direction and the browser tab title in the
   // chosen language. Urdu is right to left.
   useEffect(() => {
     document.documentElement.lang = locale;
     document.documentElement.dir = current.dir;
-    document.title = messages[locale]?.["meta.title"] ?? messages.en["meta.title"];
-  }, [locale, current.dir]);
+    document.title = texts?.["meta.title"] ?? messages.en["meta.title"];
+  }, [locale, current.dir, texts]);
 
   function setLocale(code) {
     setLocaleState(code);
@@ -43,7 +56,7 @@ export function LocaleProvider({ children }) {
   // Looks up a message, falling back to English, then to the key itself.
   // "{name}" in a message is replaced with vars.name.
   function t(key, vars = {}) {
-    const text = messages[locale]?.[key] ?? messages.en[key] ?? key;
+    const text = texts?.[key] ?? messages.en[key] ?? key;
     return text.replace(/\{(\w+)\}/g, (_, name) => String(vars[name] ?? ""));
   }
 

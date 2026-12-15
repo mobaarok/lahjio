@@ -48,6 +48,8 @@ Line numbers are as of this date; check them again before fixing.
 
 ### 4. The main JavaScript file is large for mobile data
 
+- **Status:** done 2026-12-15 (tested on a local build and with the emulators, committed, **not yet deployed**). Main file 746 KB → 157 KB; Firebase (294 KB) and React (258 KB) in their own cached files; Hindi/Urdu texts, Login, Signup and Not found load only when needed. First visit 800 → 709 KB (238 → 215 KB gzipped); after later deploys returning visitors download about 44 KB instead of about 219 KB.
+
 - **Numbers:** `dist/assets/index-*.js` is **758 KB (224 KB gzipped)**, and Vite warns about chunks over 500 KB. `CLAUDE.md` still says 385 KB, so that note is out of date.
 - **Why:** Firebase Auth and Firestore are in the main file. The landing page, dashboard, login and signup are loaded up front, not lazy-loaded.
 - **Fix:**

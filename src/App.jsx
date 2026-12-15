@@ -2,13 +2,15 @@ import { lazy } from "react";
 import { Navigate, Route, Routes, useParams } from "react-router-dom";
 import Layout from "./components/Layout";
 import ProtectedRoute from "./components/ProtectedRoute";
+// Home (the landing page or the dashboard) is in the main file: most visitors
+// start there, and loading it separately would add a second wait.
 import Home from "./pages/Home";
-import Login from "./pages/Login";
-import Signup from "./pages/Signup";
-import NotFound from "./pages/NotFound";
 
 // These pages download only when first opened, so the app starts faster.
 // Layout shows a spinner while they load.
+const Login = lazy(() => import("./pages/Login"));
+const Signup = lazy(() => import("./pages/Signup"));
+const NotFound = lazy(() => import("./pages/NotFound"));
 const ForgotPassword = lazy(() => import("./pages/ForgotPassword"));
 const Words = lazy(() => import("./pages/Words"));
 const Courses = lazy(() => import("./pages/Courses"));
