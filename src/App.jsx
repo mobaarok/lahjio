@@ -20,6 +20,7 @@ const Conversation = lazy(() => import("./pages/Conversation"));
 const Quiz = lazy(() => import("./pages/Quiz"));
 const Progress = lazy(() => import("./pages/Progress"));
 const Account = lazy(() => import("./pages/Account"));
+const EditProfile = lazy(() => import("./pages/EditProfile"));
 const Privacy = lazy(() => import("./pages/Privacy"));
 const Terms = lazy(() => import("./pages/Terms"));
 const GuideRedirect = lazy(() => import("./pages/GuideRedirect"));
@@ -77,6 +78,7 @@ export default function App() {
         <Route path="/practice" element={loggedIn(<Practice />)} />
         <Route path="/progress" element={loggedIn(<Progress />)} />
         <Route path="/account" element={loggedIn(<Account />)} />
+        <Route path="/account/profile" element={loggedIn(<EditProfile />)} />
 
         {/* The old flashcards link still works */}
         <Route path="/flashcards" element={<Navigate to="/practice" replace />} />
