@@ -20,10 +20,10 @@ const links = [
   { to: "/progress", key: "nav.progress" },
 ];
 
-// Bold design: the open page is a black pill, the others plain text
+// v3 design: the menu sits in a pale "segmented" box; the open page is midnight
 const linkClass = ({ isActive }) =>
-  `rounded-full px-4 py-2 text-sm font-semibold transition ${
-    isActive ? "bg-ink text-white" : "text-slate-700 hover:bg-slate-200"
+  `rounded-xl px-4 py-2 text-sm font-semibold whitespace-nowrap transition ${
+    isActive ? "bg-ink text-white" : "text-slate-600 hover:bg-white hover:text-ink"
   }`;
 
 export default function Navbar() {
@@ -34,15 +34,16 @@ export default function Navbar() {
   const streak = liveStreak(profile, now);
 
   return (
-    <header className="sticky top-0 z-30 border-b-2 border-ink bg-paper/90 backdrop-blur-lg">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+    // v3 design: a floating white bar with round corners, on the page colour
+    <header className="sticky top-0 z-30 bg-paper/90 px-3 pt-3 pb-1 backdrop-blur-lg sm:px-4">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-[22px] border border-slate-200 bg-white py-2 ps-4 pe-2 sm:ps-5">
         {/* The Bold logo: just the word "lahjio." (see Wordmark.jsx) */}
         <Link to="/" className="shrink-0 py-1">
           <Wordmark className="text-2xl sm:text-[28px]" />
         </Link>
 
         {user && (
-          <div className="hidden items-center gap-1 lg:flex">
+          <div className="hidden items-center gap-1 rounded-2xl bg-slate-50 p-1 lg:flex">
             {links.map((l) => (
               <NavLink key={l.to} to={l.to} end={l.end} className={linkClass}>
                 {t(l.key)}
@@ -59,18 +60,25 @@ export default function Navbar() {
           <LanguageSwitcher compact />
           {user ? (
             <>
+              {/* Streak (peach) and XP (pale indigo); XP is hidden on small phones */}
               <span
-                className="inline-flex min-h-9 items-center gap-1 rounded-full border-2 border-ink bg-ink px-3 py-1 text-sm font-bold text-lime"
+                className="inline-flex min-h-10 items-center gap-1 rounded-xl bg-coral-soft px-3 text-sm font-bold text-coral-ink"
                 title={t("stats.streak")}
               >
-                <Icon name="flame" className="size-4" />
+                <Icon name="flame" className="size-4 text-coral" />
                 {num(streak)}
+              </span>
+              <span
+                className="hidden min-h-10 items-center rounded-xl bg-lilac px-3 text-sm font-bold whitespace-nowrap text-emerald-700 sm:inline-flex"
+                title={t("stats.xp")}
+              >
+                {num(profile?.xp ?? 0)} XP
               </span>
               {isAdmin && (
                 <NavLink
                   to="/admin"
                   className={({ isActive }) =>
-                    `rounded-full p-2 transition ${isActive ? "bg-ink text-white" : "text-slate-700 hover:bg-slate-200"}`
+                    `rounded-xl p-2 transition ${isActive ? "bg-ink text-white" : "text-slate-700 hover:bg-slate-100"}`
                   }
                   title="Admin dashboard"
                 >
@@ -79,7 +87,7 @@ export default function Navbar() {
               )}
               <Link
                 to="/account"
-                className="flex size-10 items-center justify-center rounded-full border-2 border-ink bg-coral font-bold text-ink"
+                className="flex size-10 items-center justify-center rounded-xl bg-emerald-600 font-bold text-white"
                 aria-label={t("nav.account")}
               >
                 {(user.displayName || user.email || "?").charAt(0).toUpperCase()}

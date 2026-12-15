@@ -8,47 +8,50 @@
   --font-display: "Bricolage Grotesque", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
   --font-arabic: "Noto Naskh Arabic", "Segoe UI", serif;
 
-  /* ---- Bold design colours ----
+  /* ---- App colours (v3 design, 2026-12-15: midnight, indigo, lime) ----
      The pages were built with Tailwind's emerald (brand) and slate (greys).
      Redefining those two scales here restyles every page at once:
-     emerald becomes the electric indigo brand colour, slate becomes warm
-     ink greys on paper. Tailwind's other colours stay as they are. */
-  --color-emerald-50: #eeedfe;
-  --color-emerald-100: #e0defd;
-  --color-emerald-200: #c5c1fb;
-  --color-emerald-300: #a49ef8;
-  --color-emerald-400: #7d74f4;
-  --color-emerald-500: #5a4ff2;
-  --color-emerald-600: #3a2ef0;
-  --color-emerald-700: #2e23cc;
-  --color-emerald-800: #261da3;
-  --color-emerald-900: #1f1880;
-  --color-emerald-950: #130f4d;
+     emerald becomes the indigo brand colour (600 = #5145E5), slate becomes
+     soft greys on paper, ending in midnight (900 = #13102B).
+     Tailwind's other colours stay as they are. */
+  --color-emerald-50: #eeecff;
+  --color-emerald-100: #dcd8ff;
+  --color-emerald-200: #c3bdfb;
+  --color-emerald-300: #a59df6;
+  --color-emerald-400: #7f74ee;
+  --color-emerald-500: #6357ec;
+  --color-emerald-600: #5145e5;
+  --color-emerald-700: #3b30c4;
+  --color-emerald-800: #2f269c;
+  --color-emerald-900: #241d78;
+  --color-emerald-950: #13102b;
 
-  --color-slate-50: #fbf8f3;
-  --color-slate-100: #f3efe8;
-  --color-slate-200: #e7e2da;
-  --color-slate-300: #d3cdc4;
-  --color-slate-400: #a29c94;
-  --color-slate-500: #6b6670;
-  --color-slate-600: #514d57;
-  --color-slate-700: #3d3a44;
-  --color-slate-800: #26242b;
-  --color-slate-900: #111014;
-  --color-slate-950: #08070a;
+  --color-slate-50: #f6f4ef;
+  --color-slate-100: #f1eee8;
+  --color-slate-200: #e9e5dd;
+  --color-slate-300: #d6d1c7;
+  --color-slate-400: #a8a3b3;
+  --color-slate-500: #6e6a80;
+  --color-slate-600: #4a4660;
+  --color-slate-700: #3a3650;
+  --color-slate-800: #1c1a2e;
+  --color-slate-900: #13102b;
+  --color-slate-950: #0b0920;
 
-  /* Accent colours of the Bold design */
-  --color-ink: #111014;
-  --color-paper: #fbf8f3;
-  --color-lime: #d4f25c;
-  --color-lime-soft: #eef8c8;
-  --color-coral: #ff6b4a;
-  --color-coral-soft: #ffe2da;
-  --color-lilac: #e4e1ff;
+  /* Accent colours (names from the Bold design, values from v3):
+     ink = midnight, lime = the one "go" colour, coral = peach (streak and
+     word of the day), lilac = pale indigo */
+  --color-ink: #13102b;
+  --color-paper: #f6f4ef;
+  --color-lime: #c8f26d;
+  --color-lime-soft: #f2fadd;
+  --color-coral: #ff8a6b;
+  --color-coral-soft: #ffeee8;
+  --color-coral-ink: #a8402a; /* text on coral-soft */
+  --color-lilac: #eeecff;
 
-  /* ---- v3 landing page colours (approved 2026-12-15) ----
-     Used only by the public landing page for now; the other pages keep the
-     Bold colours above. "midnight" is the dark hero, "brand" the indigo,
+  /* ---- Extra v3 colours ----
+     First made for the landing page; any page may use them. "midnight" is the dark hero, "brand" the indigo,
      "zest" the bright lime used for the main buttons. */
   --color-midnight: #13102b; /* dark sections and dark headings */
   --color-midnight-card: #1e1a3d; /* cards and chips on midnight */

@@ -12,35 +12,33 @@ const tabs = [
   { to: "/account", key: "nav.profile", icon: "user" },
 ];
 
+// v3 design: a floating midnight bar. The open tab is a lime pill with its
+// name; the other tabs show only their icon (the name is read out by screen
+// readers and shown as a tooltip).
 export default function BottomNav() {
   const { t } = useLocale();
 
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-ink bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden">
-      <div className="grid grid-cols-5">
+    <nav className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom))] z-30 rounded-3xl bg-ink shadow-[0_16px_32px_-16px_rgba(19,16,43,0.6)] lg:hidden">
+      <div className="flex h-16 items-center justify-around px-1.5">
         {tabs.map((tab) => (
           <NavLink
             key={tab.to}
             to={tab.to}
             end={tab.end}
+            aria-label={t(tab.key)}
+            title={t(tab.key)}
             className={({ isActive }) =>
-              `flex min-h-14 flex-col items-center gap-0.5 py-1.5 text-xs ${
-                isActive ? "font-bold text-ink" : "font-medium text-slate-600"
+              `flex min-h-12 min-w-12 items-center justify-center gap-1.5 rounded-2xl px-3 text-[13px] font-bold transition ${
+                isActive ? "bg-lime text-ink" : "text-on-midnight-faint hover:text-white"
               }`
             }
           >
-            {/* NavLink tells its children if this tab's page is open.
-                Bold design: a lime pill behind the open tab's icon. */}
+            {/* NavLink tells its children if this tab's page is open */}
             {({ isActive }) => (
               <>
-                <span
-                  className={`flex h-8 w-14 items-center justify-center rounded-full transition ${
-                    isActive ? "bg-lime" : ""
-                  }`}
-                >
-                  <Icon name={tab.icon} className="size-6" />
-                </span>
-                {t(tab.key)}
+                <Icon name={tab.icon} className="size-5.5 shrink-0" />
+                {isActive && <span className="whitespace-nowrap">{t(tab.key)}</span>}
               </>
             )}
           </NavLink>

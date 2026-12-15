@@ -33,7 +33,7 @@ const alertTones = {
 
 export function Alert({ children, tone = "error" }) {
   return (
-    <div role={tone === "error" ? "alert" : "status"} className={`rounded-2xl border-2 p-3.5 text-sm font-medium ${alertTones[tone]}`}>
+    <div role={tone === "error" ? "alert" : "status"} className={`rounded-2xl border p-3.5 text-sm font-medium ${alertTones[tone]}`}>
       {children}
     </div>
   );

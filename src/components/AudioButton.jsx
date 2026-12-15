@@ -15,6 +15,7 @@ const sizes = {
 const tones = {
   dark: "rounded-full bg-ink text-lime hover:bg-slate-800",
   brand: "rounded-3xl bg-brand text-white hover:bg-brand-dark",
+  peach: "rounded-full bg-coral text-ink hover:bg-[#ff9f86]", // word of the day
 };
 
 // Plays an item's own audio file, or Web Speech when it has none.

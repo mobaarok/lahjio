@@ -8,13 +8,19 @@ import { useProgress } from "../hooks/useProgress";
 import { completedCount, lessonStates, nextLesson } from "../lib/courses";
 import { buttonClass } from "../lib/styles";
 
-// Small outlined fact pill under the header, e.g. "7 lessons"
-function FactPill({ children, className = "border-2 border-ink" }) {
-  return <span className={`rounded-full px-4 py-2 text-sm font-semibold text-ink ${className}`}>{children}</span>;
+// A small fact chip in the header, e.g. "7 lessons"
+function FactChip({ children, lime = false }) {
+  return (
+    <span className={`rounded-full px-3 py-1.5 text-[13px] font-bold ${lime ? "bg-lime text-ink" : "bg-midnight-card text-on-midnight"}`}>
+      {children}
+    </span>
+  );
 }
 
-// One course in the Bold design: a full-width indigo header with a dark
-// progress card, then the lessons as big rows (done, current or locked)
+// One course, built like the "Course detail" artboard of the v3 design:
+// a midnight header with the course, its facts and the learner's progress,
+// then the lessons as rows: done (lime tick), the next one (indigo, with a
+// lime button) and locked ones (dashed outline, with a lock)
 export default function Course() {
   const { courseId } = useParams();
   const { content, loading, error } = useContent();
@@ -40,61 +46,49 @@ export default function Course() {
   const next = nextLesson(course, lessonProgress);
   const itemCount = new Set(course.lessons.flatMap((l) => l.item_ids ?? [])).size;
   const topicName = Object.fromEntries(content.categories.map((c) => [c.id, localized(c, "name")]));
+  // Only the first locked lesson says how to open it
+  const firstLocked = states.findIndex((s) => !s.unlocked);
 
   return (
-    <div>
-      {/* Full-width indigo header. -mt-6 removes the page frame's top gap. */}
-      <section className="full-bleed -mt-6 bg-emerald-600 px-4 text-white">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-8 py-10 sm:py-12">
-          <div className="min-w-0 flex-[1_1_28rem]">
-            <Link to="/courses" className="inline-flex min-h-11 items-center gap-1 font-semibold text-lime hover:underline">
-              <Icon name="left" className="size-4 rtl:rotate-180" /> {t("course.allCourses")}
-            </Link>
-            <h1 className="mt-3 text-4xl leading-[1.02] font-extrabold sm:text-6xl">{localized(course, "title")}</h1>
-            <p className="mt-4 max-w-2xl text-lg text-emerald-50">{localized(course, "description")}</p>
+    <div className="mx-auto max-w-3xl">
+      {/* ---------- Midnight header. On phones it touches the top bar. ---------- */}
+      <section className="-mx-4 -mt-6 flex flex-col gap-3 rounded-b-[30px] bg-ink px-5 pt-5 pb-6 text-white sm:mx-0 sm:mt-0 sm:rounded-[32px] sm:p-8">
+        <div className="flex items-center justify-between gap-3">
+          <Link
+            to="/courses"
+            aria-label={t("course.allCourses")}
+            title={t("course.allCourses")}
+            className="flex size-11 items-center justify-center rounded-2xl bg-midnight-card transition hover:bg-midnight-line"
+          >
+            <Icon name="left" className="size-5 rtl:rotate-180" />
+          </Link>
+          <div className="flex flex-wrap justify-end gap-1.5">
+            {course.is_free && <FactChip lime>{t("course.free")}</FactChip>}
+            <FactChip>{t(`level.${course.level}`)}</FactChip>
           </div>
-
-          {/* Dark progress card with the "continue" button */}
-          {total > 0 && (
-            <div className="w-full rounded-3xl bg-ink p-6 sm:w-80">
-              <div className="flex justify-between font-bold">
-                <span>{t("course.yourProgress")}</span>
-                <span className="text-lime">
-                  {num(done)}/{num(total)}
-                </span>
-              </div>
-              <div className="mt-3 mb-4 h-4 overflow-hidden rounded-full bg-white/15">
-                <div className="h-full rounded-full bg-lime" style={{ width: `${(done / total) * 100}%` }} />
-              </div>
-              {user && next ? (
-                <Link
-                  to={`/courses/${course.id}/lessons/${next.id}`}
-                  className="block rounded-full bg-lime px-5 py-3.5 text-center font-bold text-ink hover:bg-lime-soft"
-                >
-                  {t("course.continue", { title: localized(next, "title") })}
-                </Link>
-              ) : !user ? (
-                <Link to="/signup" className="block rounded-full bg-lime px-5 py-3.5 text-center font-bold text-ink hover:bg-lime-soft">
-                  {t("course.signupLink")}
-                </Link>
-              ) : (
-                <p className="text-center font-bold text-lime">{t("course.allDone")}</p>
-              )}
-            </div>
-          )}
         </div>
+
+        <h1 className="mt-1 text-3xl leading-tight font-extrabold sm:text-5xl">{localized(course, "title")}</h1>
+        <p className="leading-relaxed text-on-midnight">{localized(course, "description")}</p>
+        <p className="text-sm text-on-midnight-faint">
+          {t("courses.lessonCount", { count: num(total) })} · {t("course.itemCount", { count: num(itemCount) })}
+        </p>
+
+        {total > 0 && (
+          <div className="flex items-center gap-2.5" aria-label={t("course.yourProgress")}>
+            <div className="h-2 flex-1 overflow-hidden rounded-full bg-midnight-line">
+              <div className="h-full rounded-full bg-lime" style={{ width: `${(done / total) * 100}%` }} />
+            </div>
+            <span className="text-[13px] font-bold">
+              {num(done)}/{num(total)}
+            </span>
+          </div>
+        )}
+        {user && total > 0 && !next && <p className="font-bold text-lime">{t("course.allDone")}</p>}
       </section>
 
-      {/* Facts about the course */}
-      <div className="mt-8 flex flex-wrap gap-2">
-        <FactPill>{t("courses.lessonCount", { count: num(total) })}</FactPill>
-        <FactPill>{t("course.itemCount", { count: num(itemCount) })}</FactPill>
-        <FactPill>{t(`level.${course.level}`)}</FactPill>
-        {course.is_free && <FactPill className="border-2 border-ink bg-lime">{t("course.free")}</FactPill>}
-      </div>
-
       {!user && (
-        <div className="mt-6">
+        <div className="mt-5">
           <Alert tone="info">
             {t("course.signupHint")}{" "}
             <Link to="/signup" className="font-semibold underline">{t("course.signupLink")}</Link>
@@ -102,63 +96,74 @@ export default function Course() {
         </div>
       )}
 
-      {/* The lessons: the next one is dark, done ones are white with a lime tick, locked ones are grey */}
-      <ol className="mt-6 space-y-3">
+      {/* ---------- The lessons ---------- */}
+      <ol className="mt-4 space-y-2.5">
         {states.map(({ lesson, completed, unlocked }, index) => {
-          const current = unlocked && !completed;
+          const link = `/courses/${course.id}/lessons/${lesson.id}`;
           const topic = topicName[lesson.category_id];
-          const row = current
-            ? "bg-ink text-white"
-            : completed
-              ? "border-2 border-ink bg-white text-ink"
-              : "bg-slate-100 text-slate-500";
-          const badge = completed
-            ? "border-2 border-ink bg-lime text-ink"
-            : current
-              ? "bg-emerald-600 text-white"
-              : "bg-slate-200 text-slate-500";
-          const pill = current
-            ? "bg-lime text-ink"
-            : completed
-              ? "border-2 border-ink"
-              : "border-2 border-dashed border-slate-400";
+          const details = [
+            t("course.itemCount", { count: num(lesson.item_ids?.length ?? 0) }),
+            completed ? t("course.best", { score: num(lessonProgress[lesson.id]?.best_score ?? 0) }) : topic,
+          ]
+            .filter(Boolean)
+            .join(" · ");
 
-          const body = (
+          // The next lesson: an indigo block with its own lime button
+          if (unlocked && !completed) {
+            return (
+              <li key={lesson.id}>
+                <Link to={link} className="flex flex-col gap-3 rounded-[22px] bg-emerald-600 p-4 text-white transition hover:bg-emerald-700">
+                  <span className="flex items-center gap-3.5">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-white font-display font-extrabold text-emerald-600">
+                      {num(index + 1)}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-bold">{localized(lesson, "title")}</span>
+                      <span className="block text-xs text-emerald-100">{details}</span>
+                    </span>
+                  </span>
+                  <span className="flex min-h-12 items-center justify-center gap-1.5 rounded-2xl bg-lime font-bold text-ink">
+                    {t("dashboard.startLesson")}
+                    <Icon name="right" className="size-4 rtl:rotate-180" />
+                  </span>
+                </Link>
+              </li>
+            );
+          }
+
+          const row = (
             <>
-              <span className={`flex size-12 shrink-0 items-center justify-center rounded-full font-display text-lg font-extrabold ${badge}`}>
-                {completed ? <Icon name="check" /> : unlocked ? num(index + 1) : <Icon name="lock" className="size-4" />}
+              <span
+                className={`flex size-10 shrink-0 items-center justify-center rounded-xl font-display font-extrabold ${
+                  completed ? "bg-lime text-ink" : "bg-slate-100 text-slate-500"
+                }`}
+              >
+                {completed ? <Icon name="check" className="size-4.5" /> : num(index + 1)}
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-display text-xl leading-tight font-extrabold sm:text-2xl">
+                <span className={`block font-bold ${completed ? "text-slate-800" : "text-slate-600"}`}>
                   {localized(lesson, "title")}
                 </span>
-                <span className="mt-1 block text-sm opacity-80">
-                  {t("course.itemCount", { count: num(lesson.item_ids?.length ?? 0) })}
-                  {topic ? ` · ${topic}` : ""}
+                <span className="block text-xs text-slate-500">
+                  {completed ? details : index === firstLocked ? t("course.unlockHint") : details}
                 </span>
               </span>
-              <span className={`hidden shrink-0 rounded-full px-5 py-2.5 text-sm font-bold sm:inline-block ${pill}`}>
-                {completed
-                  ? t("course.best", { score: num(lessonProgress[lesson.id]?.best_score ?? 0) })
-                  : current
-                    ? t("course.start")
-                    : t("course.lockedShort")}
-              </span>
+              {!completed && <Icon name="lock" className="size-4.5 shrink-0 text-slate-400" />}
             </>
           );
 
           return (
             <li key={lesson.id}>
-              {unlocked ? (
-                <Link
-                  to={`/courses/${course.id}/lessons/${lesson.id}`}
-                  className={`flex items-center gap-4 rounded-3xl p-4 transition hover:-translate-y-0.5 sm:p-5 ${row}`}
-                >
-                  {body}
+              {completed ? (
+                <Link to={link} className="flex items-center gap-3.5 rounded-[18px] border border-slate-200 bg-white px-3.5 py-3 transition hover:border-ink">
+                  {row}
                 </Link>
               ) : (
-                <div className={`flex items-center gap-4 rounded-3xl p-4 sm:p-5 ${row}`} aria-label={t("course.locked")}>
-                  {body}
+                <div
+                  className="flex items-center gap-3.5 rounded-[18px] border border-dashed border-slate-300 px-3.5 py-3"
+                  aria-label={t("course.locked")}
+                >
+                  {row}
                 </div>
               )}
             </li>
@@ -169,7 +174,7 @@ export default function Course() {
       {total === 0 && <p className="mt-6 text-center text-slate-500">{t("course.noLessons")}</p>}
 
       {!user && total > 0 && (
-        <Link to="/signup" className={buttonClass("primary", "lg", "mt-6 w-full")}>
+        <Link to="/signup" className={buttonClass("go", "lg", "mt-6 w-full")}>
           {t("landing.ctaStart")}
         </Link>
       )}
