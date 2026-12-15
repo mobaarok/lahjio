@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react";
+import { useAuth } from "../../hooks/useAuth";
+import { restoreAccount } from "../../lib/account";
 import { Alert, Badge, EmptyState, Spinner } from "../../components/ui";
 import { loadLessonResults, loadUsers, ONLINE_MINUTES } from "../../lib/analytics";
 import { LOCALES } from "../../i18n/locales";
 import { countryName } from "../../lib/phone";
-import { cardClass, inputClass } from "../../lib/styles";
+import { buttonClass, cardClass, chipClass, inputClass } from "../../lib/styles";
 
 const SORTS = [
   { value: "last_seen_at", label: "Last seen" },
@@ -33,6 +35,10 @@ export default function AdminUsers() {
   const [error, setError] = useState("");
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState("last_seen_at");
+  const [deletedOnly, setDeletedOnly] = useState(false);
+  const [restoring, setRestoring] = useState(""); // uid being restored
+  const [notice, setNotice] = useState({ tone: "", text: "" });
+  const { user } = useAuth();
 
   useEffect(() => {
     let ignore = false;
@@ -49,15 +55,35 @@ export default function AdminUsers() {
     };
   }, []);
 
+  // Restores an account the learner deleted, after a confirm box
+  async function handleRestore(u) {
+    const who = u.name || u.email || u.uid;
+    if (!window.confirm(`Restore the account of ${who}? They can log in again and keep all their progress.`)) return;
+    setRestoring(u.uid);
+    setNotice({ tone: "", text: "" });
+    try {
+      await restoreAccount(u.uid, user.uid);
+      // Show it as restored straight away, without reloading every user
+      setData({ ...data, users: data.users.map((x) => (x.uid === u.uid ? { ...x, is_deleted: false, deleted_at: null } : x)) });
+      setNotice({ tone: "success", text: `${who} can log in again.` });
+    } catch {
+      setNotice({ tone: "error", text: "Couldn't restore the account. Check that the new Firestore rules are published." });
+    } finally {
+      setRestoring("");
+    }
+  }
+
   if (error) return <Alert>{error}</Alert>;
   if (!data) return <Spinner label="Loading users..." />;
 
   const query = search.trim().toLowerCase();
   const visible = data.users
+    .filter((u) => !deletedOnly || u.is_deleted)
     .filter((u) => [u.name, u.email, u.country, u.phone].some((text) => (text ?? "").toLowerCase().includes(query)))
     .sort((a, b) => (b[sort] ?? 0) - (a[sort] ?? 0));
   const isOnline = (u) => u.last_seen_at && data.now - u.last_seen_at < ONLINE_MINUTES * 60000;
   const languageName = (code) => LOCALES.find((l) => l.code === code)?.label ?? "—";
+  const deletedCount = data.users.filter((u) => u.is_deleted).length;
 
   return (
     <div>
@@ -65,6 +91,25 @@ export default function AdminUsers() {
         {data.users.length} learners. Learners who never opened the app after this update may have no name or country
         yet.
       </p>
+
+      {/* Deleted accounts: restore within 30 days, or delete them for good (see the delete-account page) */}
+      {/* Stays while the filter is on, so it can be turned off after the last restore */}
+      {(deletedCount > 0 || deletedOnly) && (
+        <div className="mb-4 flex flex-wrap items-center gap-3">
+          <button type="button" onClick={() => setDeletedOnly(!deletedOnly)} aria-pressed={deletedOnly} className={chipClass(deletedOnly)}>
+            Deleted accounts only ({deletedCount})
+          </button>
+          <span className="text-xs text-slate-500">
+            We promise to restore on request within 30 days, and to delete them for good after that.
+          </span>
+        </div>
+      )}
+
+      {notice.text && (
+        <div className="mb-4">
+          <Alert tone={notice.tone}>{notice.text}</Alert>
+        </div>
+      )}
 
       <div className="mb-4 grid gap-2 sm:grid-cols-2">
         <input
@@ -108,7 +153,19 @@ export default function AdminUsers() {
                   <td className="max-w-56 px-4 py-3">
                     <p className="truncate font-medium text-slate-900">{u.name || "No name"}</p>
                     <p className="truncate text-xs text-slate-500">{u.email || u.uid}</p>
-                    {u.is_deleted && <Badge tone="red">Deleted</Badge>}
+                    {u.is_deleted && (
+                      <div className="mt-1 flex flex-wrap items-center gap-2">
+                        <Badge tone="red">Deleted {u.deleted_at ? timeAgo(u.deleted_at, data.now) : ""}</Badge>
+                        <button
+                          type="button"
+                          onClick={() => handleRestore(u)}
+                          disabled={restoring === u.uid}
+                          className={buttonClass("secondary", "sm")}
+                        >
+                          {restoring === u.uid ? "Restoring..." : "Restore"}
+                        </button>
+                      </div>
+                    )}
                   </td>
                   <td className="px-4 py-3 whitespace-nowrap">
                     {u.phone ? (

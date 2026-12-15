@@ -85,6 +85,14 @@ service cloud.firestore {
         !request.resource.data.diff(resource.data).affectedKeys().hasAny(["plan", "plan_expires_at"]) &&
         !(resource.data.get("is_deleted", false) == true &&
           request.resource.data.get("is_deleted", false) != true);
+      // An admin can restore a deleted account (Admin > Users > Restore):
+      // only from deleted to not deleted, and only these four fields
+      allow update: if isAdmin() &&
+        resource.data.get("is_deleted", false) == true &&
+        request.resource.data.is_deleted == false &&
+        request.resource.data.restored_by == request.auth.uid &&
+        request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(["is_deleted", "deleted_at", "restored_at", "restored_by"]);
 
       match /progress/{itemId} {
         allow read, write: if isOwner(userId);

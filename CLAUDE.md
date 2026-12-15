@@ -23,7 +23,7 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 - **Practice:** flashcards in four modes (due review, new, hard, all) with spaced repetition
 - **Quiz:** 10 questions of three types (read, pick the Arabic, listen), with the pronunciation shown next to the Arabic and audio played automatically. Guests can play too.
 - **Progress page:** stats, daily goal setting, mastery levels, progress by topic and hardest words
-- **Account:** profile card with a pencil button that opens **Edit profile** (`/account/profile`, name and phone number; since 2026-12-15), language, feedback, logout and "Delete account" (soft delete since 2026-11-14: it sets `is_deleted: true` and `deleted_at` on `users/{uid}` and removes nothing; `AuthProvider` signs that account out again on every login and shows a notice; Admin > Users shows a "Deleted" badge. Learners can't undo it; to restore someone, set `is_deleted` to false in the Firebase Console. The Android app should do the same check)
+- **Account:** profile card with a pencil button that opens **Edit profile** (`/account/profile`, name and phone number; since 2026-12-15), language, feedback, logout and "Delete account" (soft delete since 2026-11-14: it sets `is_deleted: true` and `deleted_at` on `users/{uid}` and removes nothing; `AuthProvider` signs that account out again on every login and shows a notice; Admin > Users shows a "Deleted" badge. Learners can't undo it; an admin restores someone with **Restore** in Admin > Users (since 2026-12-15; it sets `is_deleted: false`, removes `deleted_at` and adds `restored_at`, `restored_by`; there is a "Deleted accounts only" filter that shows how long ago each was deleted). The Android app should do the same check)
 - **Public delete-account pages:** `public/bn/delete-account/` and `public/en/delete-account/` (plain HTML, one language each, Bold design; split on 2026-12-10). The old address https://lahjio.com/delete-account/ is the "Delete account URL" given to Google Play (2026-11-15), so `public/delete-account/index.html` must stay: it now redirects (`#bn`/`#en`, else the phone language, else English). It promises: the account closes at once (in-app button, or an email to lahjioapp@gmail.com), and the login, profile, progress, lesson results, activity and feedback are **permanently deleted within 30 days**; only anonymous totals are kept, and the account can be restored on request within those 30 days. So the owner must really delete accounts marked `is_deleted` within 30 days (by hand in the Firebase Console for now; a purge tool isn't built yet). The Privacy page has a matching "Deleting your account" section; keep both in step.
 - **Auth:** email and Google login, signup, password reset, privacy and terms pages
 - **Admin dashboard (`/admin`):** items (draft, published, archived; duplicate check: the same Arabic with the same Bangla is blocked, the same Arabic with another meaning saves as its own item with a notice; Bangla/English notes), categories, courses and lessons (item picker and ordering, "Publish everything"), analytics, users, admins (owner adds or removes admins by email; built 2026-12-09), learner feedback, content import, and "Start fresh" (backup, then delete all content)
@@ -187,7 +187,8 @@ admins/{uid}                 exists = admin (the Android app checks the same).
 users/{uid}                  xp, current_streak, longest_streak, last_active_date,
                              today_key, today_count, daily_goal (never plan from the app),
                              name, email, locale, time_zone, signed_up_at, last_seen_at
-                             is_deleted, deleted_at (set by "Delete account"; never undone from the app)
+                             is_deleted, deleted_at (set by "Delete account"; only an admin can undo it,
+                             in Admin > Users > Restore, which also sets restored_at, restored_by)
                              phone, phone_country (optional, since 2026-12-14: mobile number in
                              international form "+966501234567" and a country code like "SA";
                              set at signup or in Account, checked by src/lib/phone.js,
@@ -201,7 +202,7 @@ activity/{uid}_{day}         uid, day: one note per learner per day they open th
 
 Security rules are in `firestore.rules`. They are **not** deployed automatically. Publish them after any change, with the owner's OK, either in Firebase Console > Firestore > Rules or with the Firebase CLI in `tools/` (signed in as the owner):
 `node tools/firebase-tools/node_modules/firebase-tools/lib/bin/firebase.js deploy --only firestore:rules --project lahjio`.
-The published rules in `lahjio` match this file (2026-12-13, adding the `conversations` and `conversation_progress` rules; 2026-12-09 added the owner-only admins rules for Admin > Admins; the owner's `admins/{uid}` has `owner: true`).
+The published rules in `lahjio` match this file **except the admin "restore a deleted account" rule on `users` (added 2026-12-15, not yet published)** (2026-12-13, adding the `conversations` and `conversation_progress` rules; 2026-12-09 added the owner-only admins rules for Admin > Admins; the owner's `admins/{uid}` has `owner: true`).
 
 ## Languages (i18n)
 
