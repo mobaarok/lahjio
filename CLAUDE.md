@@ -10,11 +10,11 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 
 ## Project status (last updated 2026-12-10)
 
-**At a glance (2026-12-10):** live at https://lahjio.com from `version2` (v3 design: midnight, indigo, lime, since 2026-12-15; local `main` = `version2`, not yet pushed), Firebase project `lahjio`. 53 published courses, 221 lessons, 2,357 items. 1,184 items have audio files and 1,173 still need audio (being made course by course, see `AUDIO.md`). Not yet reviewed by a native speaker; no payments yet; Android app in a separate project.
+**At a glance (2026-12-10):** live at https://lahjio.com from `version2` (v3 design: midnight, indigo, lime, deployed and pushed 2026-12-15), Firebase project `lahjio`. 53 published courses, 221 lessons, 2,357 items. 1,184 items have audio files and 1,173 still need audio (being made course by course, see `AUDIO.md`). Not yet reviewed by a native speaker; no payments yet; Android app in a separate project.
 
 **Built and live:**
 
-- **v3 design (2026-12-15):** landing page, shared look, Dashboard, Courses, Words and the lesson screens (lesson, quiz, results, flashcards) follow the v3 artboards; lessons, quizzes and practice run in "focus mode" (no menus, one screen), and lesson cards have a slow "0.7×" audio button. Progress, Login/Signup/Reset, Account and Conversations got the v3 look on 2026-12-15 (local only, not yet deployed). Details and next steps: `docs/claude-memory/v3-app-pages.md`.
+- **v3 design (2026-12-15):** landing page, shared look, Dashboard, Courses, Words and the lesson screens (lesson, quiz, results, flashcards) follow the v3 artboards; lessons, quizzes and practice run in "focus mode" (no menus, one screen), and lesson cards have a slow "0.7×" audio button. Progress, Login/Signup/Reset, Account and Conversations got the v3 look on 2026-12-15 (live since the 2026-12-15 deploy, with the accessibility fixes from `ux-audit.md`: darker grey text, 44 px tap targets, bottom tabs that always show their names, and screen-reader labels). Details and next steps: `docs/claude-memory/v3-app-pages.md`.
 - **Landing page:** premium design with a phone mockup, real-life phrases with audio, a try-it question, an FAQ and live content numbers
 - **Logged-in dashboard:** streak, XP, daily goal, next lesson and word of the day
 - **Words library:** search, word and phrase filter, topic filter, and card or list view
