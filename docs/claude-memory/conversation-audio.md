@@ -10,4 +10,4 @@ Conversation audio is one file per line, `public/audio/conv/<conversationId>-<li
 
 **Why:** learners must hear two different people talking; Abdulrahman is the voice of every item, so the learner's own lines sound like the words they studied. Items keep their own male + female recipe.
 
-**How to apply:** follow "Conversations" in `AUDIO.md` (helper `scripts/audio-takes/conv.mjs`: prompts, grab, place). Add vowel marks for new tricky words to its `SAY` table before generating. After placing, rebuild the conversations file so lines get their `audio` path, commit, deploy, then re-import (Back to draft first if published). Related: [[conversations-section]], [[audio-sessions-save-tokens]].
+**How to apply:** follow "Conversations" in `AUDIO.md` (helper `scripts/audio-takes/conv.mjs`: prompts, grab, place). Add vowel marks for new tricky words to its `SAY` table before generating. After placing, rebuild the conversations file so lines get their `audio` path, commit, deploy, then re-import (Back to draft first if published). Related: [[conversations-section]].

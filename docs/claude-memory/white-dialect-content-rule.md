@@ -21,4 +21,4 @@ Other regional words that learners will often hear (e.g. Najdi وش for "what") 
 
 **Do not touch the live courses (owner, 2026-12-03):** when building the 2,000-word list, change nothing in the 13 current courses, their 773 items or their content packs / build scripts, even where an item uses a non-white-dialect word (e.g. وش). They are live and already have generated audio. New words go in new files only; existing items that overlap are just marked as "already in app". Any fix to a live item is the owner's call, item by item.
 
-**How to apply:** follow this in any new content pack or word list. The ~1,200 new words (beyond the 773 existing items) are not generated yet; the owner decides when to start. Related: [[lahjio-startup]], [[database-design]].
+**How to apply:** follow this in any new content pack or word list. The ~1,200 new words (beyond the 773 existing items) are not generated yet; the owner decides when to start. Related: [[lahjio-startup]].
