@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import { fileURLToPath } from 'node:url'
 
 // Content Security Policy: the browser may load scripts, styles, fonts and
 // data only from the places listed here, which blocks most injected code.
@@ -53,6 +54,11 @@ export default defineConfig(({ mode }) => ({
       },
     },
   ],
+  // Firestore 13 imports a large regex library it needs only for a feature
+  // we don't use; see src/lib/stubs/re2js.js
+  resolve: {
+    alias: { re2js: fileURLToPath(new URL('./src/lib/stubs/re2js.js', import.meta.url)) },
+  },
   base: './',
   build: {
     rolldownOptions: {
