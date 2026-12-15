@@ -266,6 +266,7 @@ export default {
   "account.feedbackHint": "What do you like, what's hard, which words do you want? Tell us anything.",
   "account.send": "Send",
   "account.feedbackSent": "Thank you! We got your message.",
+  "account.feedbackTooSoon": "You just sent a message. Please wait a minute before sending another.",
   "account.logout": "Log out",
   "account.delete": "Delete account",
   "account.deleteText": "Your account will be closed and you won't be able to log in with it again. This can't be undone from the app.",

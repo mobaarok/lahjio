@@ -16,6 +16,8 @@ const keys = {
   "auth/cancelled-popup-request": "auth.popupClosed",
   "auth/popup-blocked": "auth.popupBlocked",
   "auth/requires-recent-login": "auth.recentLogin",
+  // Not from Firebase: set by sendFeedback() in lib/account.js
+  "feedback/too-soon": "account.feedbackTooSoon",
 };
 
 export function authErrorKey(code) {

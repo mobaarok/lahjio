@@ -219,9 +219,29 @@ service cloud.firestore {
       allow delete: if signedIn() && resource.data.uid == request.auth.uid;
     }
 
+    // At most one feedback message a minute per learner. Sending one writes
+    // two documents in one batch: the feedback, and feedback_limits/{uid}
+    // with the time and that feedback's id. The limit doc can only move
+    // forward once a minute has passed, and a feedback doc is only accepted
+    // when the same batch points the limit doc at it, so one batch can
+    // never hold more than one message.
+    match /feedback_limits/{userId} {
+      allow read: if isOwner(userId) || isAdmin();
+      allow create: if isOwner(userId) && feedbackLimitOk();
+      allow update: if isOwner(userId) && feedbackLimitOk() &&
+        request.time > resource.data.last_sent_at + duration.value(1, "m");
+    }
+
+    function feedbackLimitOk() {
+      return request.resource.data.keys().hasOnly(["last_sent_at", "last_feedback_id"]) &&
+        request.resource.data.last_sent_at == request.time &&
+        request.resource.data.last_feedback_id is string;
+    }
+
     // Learners send feedback; only admins read it all
     match /feedback/{feedbackId} {
       allow create: if signedIn() &&
+        getAfter(/databases/$(database)/documents/feedback_limits/$(request.auth.uid)).data.last_feedback_id == feedbackId &&
         request.resource.data.keys().hasOnly(["uid", "email", "message", "created_at"]) &&
         request.resource.data.created_at == request.time &&
         request.resource.data.uid == request.auth.uid &&

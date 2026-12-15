@@ -1,5 +1,5 @@
 // Account actions: deleting the account and sending feedback
-import { addDoc, collection, deleteField, doc, serverTimestamp, setDoc, updateDoc } from "firebase/firestore";
+import { collection, deleteField, doc, serverTimestamp, setDoc, updateDoc, writeBatch } from "firebase/firestore";
 import { db } from "../firebase";
 
 // "Deletes" an account without removing anything: it only marks the profile
@@ -25,11 +25,27 @@ export function restoreAccount(uid, adminUid) {
   });
 }
 
-export function sendFeedback(user, message) {
-  return addDoc(collection(db, "feedback"), {
+// Sends a feedback message. firestore.rules allows one a minute per learner:
+// the message and feedback_limits/{uid} (time sent, message id) are written
+// together in one batch, and the rules check the two match.
+export async function sendFeedback(user, message) {
+  const feedbackRef = doc(collection(db, "feedback"));
+  const batch = writeBatch(db);
+  batch.set(feedbackRef, {
     uid: user.uid,
     email: user.email ?? "",
     message: message.trim(),
     created_at: serverTimestamp(),
   });
+  batch.set(doc(db, "feedback_limits", user.uid), {
+    last_sent_at: serverTimestamp(),
+    last_feedback_id: feedbackRef.id,
+  });
+  try {
+    await batch.commit();
+  } catch (err) {
+    // The only rule a normal message can break is the one-a-minute limit
+    if (err.code === "permission-denied") err.code = "feedback/too-soon";
+    throw err;
+  }
 }

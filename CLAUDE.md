@@ -210,6 +210,10 @@ users/{uid}                  xp, current_streak, longest_streak, last_active_dat
   progress/{itemId}          known, box, times_correct, times_wrong, next_review_at
   lesson_progress/{lessonId} course_id, status, best_score
 feedback/{id}                uid, email, message, created_at
+feedback_limits/{uid}        last_sent_at, last_feedback_id (since 2026-12-15: one feedback
+                             message a minute; written in the same batch as the feedback,
+                             see sendFeedback() in src/lib/account.js. The Android app must
+                             send feedback the same way, or the rules refuse it)
 activity/{uid}_{day}         uid, day: one note per learner per day they open the app
 ```
 
