@@ -177,11 +177,12 @@ function ContactBox() {
 
 // Site footer: logo, links, notes and copyright, on a dark ink background (Bold design).
 // Extra bottom padding on phones so the tab bar never covers it.
-export default function Footer() {
+// roomForTabs: leave space at the bottom for the phone tab bar
+export default function Footer({ roomForTabs = true }) {
   const { t, num, contentLocale } = useLocale();
 
   return (
-    <footer className="bg-ink pb-24 text-sm text-slate-300 lg:pb-0">
+    <footer className={`bg-ink text-sm text-slate-300 lg:pb-0 ${roomForTabs ? "pb-24" : "pb-[env(safe-area-inset-bottom)]"}`}>
       <div className="mx-auto max-w-6xl px-4 py-12">
         <div className="grid gap-8 sm:grid-cols-[2fr_1fr_1fr]">
           <div className="space-y-3">

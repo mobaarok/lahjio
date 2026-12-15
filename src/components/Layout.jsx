@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { Outlet } from "react-router-dom";
+import { Outlet, useMatch } from "react-router-dom";
 import Navbar from "./Navbar";
 import BottomNav from "./BottomNav";
 import ContentLanguageNotice from "./ContentLanguageNotice";
@@ -16,9 +16,13 @@ import { useProgress } from "../hooks/useProgress";
 export default function Layout() {
   const { t } = useLocale();
   const { error, clearError } = useProgress();
-  const { deletedSignIn, clearDeletedSignIn } = useAuth();
+  const { user, deletedSignIn, clearDeletedSignIn } = useAuth();
   // In a lesson the top bar, footer and phone tab bar are hidden (hooks/useFocusMode.js)
   const focus = useFocusMode();
+  // The phone tab bar is for the app: visitors on the landing page (home, not
+  // logged in) don't see it
+  const onLanding = Boolean(useMatch("/")) && !user;
+  const showTabs = !focus && !onLanding;
 
   // overflow-x-clip lets full-bleed sections reach the screen edges without
   // adding a sideways scrollbar
@@ -59,9 +63,9 @@ export default function Layout() {
         </Suspense>
       </main>
 
-      {!focus && <Footer />}
+      {!focus && <Footer roomForTabs={showTabs} />}
 
-      {!focus && <BottomNav />}
+      {showTabs && <BottomNav />}
     </div>
   );
 }
