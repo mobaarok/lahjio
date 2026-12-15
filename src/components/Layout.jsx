@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { Outlet, useMatch } from "react-router-dom";
+import { Outlet, useLocation, useMatch } from "react-router-dom";
 import Navbar from "./Navbar";
 import BottomNav from "./BottomNav";
 import ContentLanguageNotice from "./ContentLanguageNotice";
@@ -12,6 +12,9 @@ import { useFocusMode } from "../hooks/useFocusMode";
 import { useLocale } from "../hooks/useLocale";
 import { useProgress } from "../hooks/useProgress";
 
+// Login, signup and password reset: no phone tab bar there
+const AUTH_PAGES = ["/login", "/signup", "/forgot-password"];
+
 // Page frame: top bar, the current page, footer, and a tab bar on phones
 export default function Layout() {
   const { t } = useLocale();
@@ -22,7 +25,9 @@ export default function Layout() {
   // The phone tab bar is for the app: visitors on the landing page (home, not
   // logged in) don't see it
   const onLanding = Boolean(useMatch("/")) && !user;
-  const showTabs = !focus && !onLanding;
+  // ...nor on the login screens, which are only a form
+  const onAuthPage = AUTH_PAGES.includes(useLocation().pathname);
+  const showTabs = !focus && !onLanding && !onAuthPage;
 
   // overflow-x-clip lets full-bleed sections reach the screen edges without
   // adding a sideways scrollbar

@@ -9,10 +9,12 @@ export default function AuthCard({ title, subtitle, tab, children }) {
   const { t } = useLocale();
 
   return (
-    <div className="mx-auto grid max-w-5xl overflow-hidden rounded-[28px] border border-slate-200 bg-white lg:grid-cols-2">
+    <div className="mx-auto grid max-w-5xl grid-cols-1 overflow-hidden rounded-[28px] border border-slate-200 bg-white lg:grid-cols-2">
       <BrandPanel />
 
-      <div className="flex items-center justify-center px-5 py-8 sm:px-10 sm:py-10">
+      {/* min-w-0 and grid-cols-1 let this column shrink to the phone width (the
+          phone number row made it wider than the card on Signup) */}
+      <div className="flex min-w-0 items-center justify-center px-5 py-8 sm:px-10 sm:py-10">
         <div className="w-full max-w-md space-y-6">
           {tab && (
             <div className="grid grid-cols-2 gap-1 rounded-2xl bg-slate-50 p-1">

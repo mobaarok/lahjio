@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
 import { signInWithPopup } from "firebase/auth";
 import { auth, googleProvider } from "../firebase";
 import { useLocale } from "../hooks/useLocale";
@@ -7,11 +6,11 @@ import { authErrorKey } from "../lib/authErrors";
 import { buttonClass } from "../lib/styles";
 
 // "Continue with Google" for both login and signup.
-// onError gets a translated message; redirectTo is where to go after login.
-export default function GoogleButton({ onError, redirectTo = "/" }) {
+// onError gets a translated message. After login the page itself moves on
+// (Login and Signup redirect as soon as AuthProvider knows the user).
+export default function GoogleButton({ onError }) {
   const { t } = useLocale();
   const [loading, setLoading] = useState(false);
-  const navigate = useNavigate();
 
   async function handleClick() {
     onError("");
@@ -19,7 +18,6 @@ export default function GoogleButton({ onError, redirectTo = "/" }) {
     try {
       setLoading(true);
       await signInWithPopup(auth, googleProvider);
-      navigate(redirectTo, { replace: true });
     } catch (err) {
       onError(t(authErrorKey(err.code)));
     } finally {

@@ -1,11 +1,12 @@
 import { useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, Navigate } from "react-router-dom";
 import { createUserWithEmailAndPassword, updateProfile } from "firebase/auth";
 import { auth } from "../firebase";
 import AuthCard from "../components/AuthCard";
 import GoogleButton from "../components/GoogleButton";
 import PhoneInput from "../components/PhoneInput";
 import { Alert, Field } from "../components/ui";
+import { useAuth } from "../hooks/useAuth";
 import { useLocale } from "../hooks/useLocale";
 import { savePhone } from "../lib/activity";
 import { authErrorKey } from "../lib/authErrors";
@@ -24,7 +25,11 @@ export default function Signup() {
   const [confirm, setConfirm] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
-  const navigate = useNavigate();
+  const { user } = useAuth();
+
+  // Logged in: go home, but only after the name and phone number are saved
+  // (loading is true while the new account is being set up)
+  if (user && !loading) return <Navigate to="/" replace />;
 
   async function handleSubmit(e) {
     e.preventDefault();
@@ -58,7 +63,6 @@ export default function Signup() {
           console.warn("Could not save phone number", err);
         }
       }
-      navigate("/", { replace: true });
     } catch (err) {
       setError(t(authErrorKey(err.code)));
     } finally {

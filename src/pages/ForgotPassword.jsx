@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, Navigate } from "react-router-dom";
 import { sendPasswordResetEmail } from "firebase/auth";
 import { auth } from "../firebase";
 import AuthCard from "../components/AuthCard";
 import { Alert, Field } from "../components/ui";
+import { useAuth } from "../hooks/useAuth";
 import { useLocale } from "../hooks/useLocale";
 import { authErrorKey } from "../lib/authErrors";
 import { buttonClass, inputClass } from "../lib/styles";
@@ -15,6 +16,10 @@ export default function ForgotPassword() {
   const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const { user } = useAuth();
+
+  // Already logged in: nothing to reset here
+  if (user) return <Navigate to="/" replace />;
 
   async function handleSubmit(e) {
     e.preventDefault();
