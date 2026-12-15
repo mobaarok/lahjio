@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 200 200">
+  <!-- Lahjio Instagram profile picture (shown as a circle). Classic smiling face: eyes = the dots of ت, smile = the bowl of ن, nose = its dot. -->
+  <rect x="0" y="0" width="200" height="200" fill="#C8F26D"/>
+  <circle cx="74" cy="64" r="13" fill="#13102B"/>
+  <circle cx="126" cy="64" r="13" fill="#13102B"/>
+  <path d="M46 94 Q46 146 100 146 Q154 146 154 94" fill="none" stroke="#13102B" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="100" cy="110" r="10" fill="#5145E5"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="-12 -12 224 224">
+  <!-- Lahjio LinkedIn company logo (shown as a square). Classic smiling face: eyes = the dots of ت, smile = the bowl of ن, nose = its dot. -->
+  <rect x="-12" y="-12" width="224" height="224" fill="#C8F26D"/>
+  <circle cx="74" cy="64" r="13" fill="#13102B"/>
+  <circle cx="126" cy="64" r="13" fill="#13102B"/>
+  <path d="M46 94 Q46 146 100 146 Q154 146 154 94" fill="none" stroke="#13102B" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="100" cy="110" r="10" fill="#5145E5"/>
+</svg>

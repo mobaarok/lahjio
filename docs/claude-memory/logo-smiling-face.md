@@ -19,6 +19,11 @@ canvas https://claude.ai/artifact/34iscKSmiwAQvJxP13gFY9, page "Logo & social". 
 mascot moods (correct, oops, wow, streak, sleepy) and lockups with the "lahjio." wordmark, for later use
 in the app and on social media.
 
+**Social profile pictures (2026-12-15):** `brand/social/` holds PNG (to upload) and SVG files for Facebook
+and Instagram (1080), WhatsApp (640) and LinkedIn (400, a bit more space, shown square), all the classic
+face on lime, moved up so it sits in the middle of a round crop. Rebuild them with
+`node scripts/make-social-logos.mjs` (paints the PNGs itself, no packages needed).
+
 **Rejected:** the "speaking ل" redraw, the speech bubble, the "l." wordmark, ল meets ل, the palm waveform,
 the expat stamp, and the smiling ل (lam) variations ("no, the old smiling face is good").
 Social media images (profile, cover, post) were drafted and then deleted by the owner; none are final.
