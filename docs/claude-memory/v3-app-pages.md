@@ -52,6 +52,12 @@ local `main` briefly dropped the phone-number feature from the live site).
   delete button), LanguageSwitcher (grid of 4), Conversations (midnight header, white cards, level count tags),
   Conversation + ConversationLine (thin borders, learner bubbles pale indigo, lime next button).
 
+- Conversation page, full v3 screen (owner asked, 2026-12-15; no artboard): focus mode on
+  `/conversations/:id` (useFocusMode), DarkStage with CloseButton and a three-part lime step bar, scene on a
+  midnight card with a peach hint, ConversationLine bubbles (others: paper bubble + peach letter avatar; learner:
+  indigo bubble + lime avatar; open word = small midnight card), quiz-style reply rows, lime/peach answer bar,
+  sticky bottom bar with a midnight fade; role-play scrolls the newest line into view (chatEnd ref).
+
 **Next steps:** all artboards are built. Possible extra: slow button in quiz listen questions.
 
 **How each step was done:** read the artboard, then the page code; keep features and data; new texts as keys in
