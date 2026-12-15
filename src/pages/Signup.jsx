@@ -1,18 +1,25 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { createUserWithEmailAndPassword, updateProfile } from "firebase/auth";
 import { auth } from "../firebase";
 import AuthCard from "../components/AuthCard";
 import GoogleButton from "../components/GoogleButton";
+import PhoneInput from "../components/PhoneInput";
 import { Alert, Field } from "../components/ui";
 import { useLocale } from "../hooks/useLocale";
+import { savePhone } from "../lib/activity";
 import { authErrorKey } from "../lib/authErrors";
+import { countryName, DEFAULT_PHONE_COUNTRY, normalizePhone } from "../lib/phone";
 import { buttonClass, inputClass } from "../lib/styles";
 
 export default function Signup() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
+  const [phone, setPhone] = useState(""); // optional
+  const [phoneCountry, setPhoneCountry] = useState(DEFAULT_PHONE_COUNTRY);
+  const [phoneError, setPhoneError] = useState("");
+  const phoneInput = useRef(null); // to jump back to the box when the number is wrong
   const [password, setPassword] = useState("");
   const [confirm, setConfirm] = useState("");
   const [error, setError] = useState("");
@@ -22,6 +29,16 @@ export default function Signup() {
   async function handleSubmit(e) {
     e.preventDefault();
     setError("");
+    setPhoneError("");
+
+    // The phone number is optional, but if one is typed it must look right
+    const fullPhone = phone.trim() ? normalizePhone(phone, phoneCountry) : null;
+    if (phone.trim() && !fullPhone) {
+      setPhoneError(t("signup.phoneInvalid", { country: countryName(phoneCountry, locale) }));
+      phoneInput.current?.focus({ preventScroll: true });
+      phoneInput.current?.scrollIntoView({ block: "center", behavior: "smooth" });
+      return;
+    }
 
     if (password !== confirm) {
       setError(t("signup.mismatch"));
@@ -33,6 +50,14 @@ export default function Signup() {
       const { user } = await createUserWithEmailAndPassword(auth, email, password);
       // The name shows on the home page greeting
       if (name.trim()) await updateProfile(user, { displayName: name.trim() });
+      // If saving the phone number fails, the account still works
+      if (fullPhone) {
+        try {
+          await savePhone(user.uid, fullPhone, phoneCountry);
+        } catch (err) {
+          console.warn("Could not save phone number", err);
+        }
+      }
       navigate("/", { replace: true });
     } catch (err) {
       setError(t(authErrorKey(err.code)));
@@ -63,6 +88,22 @@ export default function Signup() {
         </Field>
         <Field label={t("auth.email")}>
           <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} required className={inputClass} />
+        </Field>
+        <Field label={t("signup.phone")} hint={phoneError ? null : t("signup.phoneHint")}>
+          <PhoneInput
+            country={phoneCountry}
+            onCountryChange={(code) => {
+              setPhoneCountry(code);
+              setPhoneError("");
+            }}
+            value={phone}
+            onChange={(text) => {
+              setPhone(text);
+              setPhoneError("");
+            }}
+            error={phoneError}
+            inputRef={phoneInput}
+          />
         </Field>
         <Field label={t("auth.password")} hint={t("signup.passwordHint")}>
           <input type="password" autoComplete="new-password" value={password} onChange={(e) => setPassword(e.target.value)} required minLength={6} className={inputClass} />

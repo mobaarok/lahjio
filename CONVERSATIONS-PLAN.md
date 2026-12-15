@@ -58,11 +58,24 @@ Courses teach words and phrases one at a time. **Conversations** show them in us
 two people talking in a real situation (a shop, a taxi, the boss), from beginner
 to advanced. It is its own section of the app, not a course.
 
+**Conversations follow the learning path** (owner, 2026-12-10). The Conversations
+page uses the same numbered steps as the Courses page (`meta/path`, edited in
+Admin > Path): Start here, Everyday life, Work, Job packs, Speak your own sentences,
+People and culture. Each conversation belongs to one step and practises that step's
+courses, so a learner finishes a step's courses and then talks through them.
+
 Every conversation says which courses it builds on ("Best after: Survival Arabic,
 Daily Life Arabic"). That is a **suggestion, not a lock**: a learner who has a
-doctor's appointment tomorrow can open the hospital conversation today.
+doctor's appointment tomorrow can open the hospital conversation today, like any
+course can be opened on the Courses page.
 
 ## 2. Levels
+
+Levels are a label on each conversation, not how the page is grouped (the path
+steps do that). Steps 1–4 hold beginner conversations; Speak your own sentences
+and People and culture hold intermediate and advanced ones, matching each step's
+own level in `meta/path`. A step can have a few easy conversations first and a
+harder one last.
 
 | Level | Length | Speed | Language |
 |---|---|---|---|
@@ -77,9 +90,18 @@ Intermediate and advanced may add new words; each new word becomes an item too.
 ## 3. What the learner sees
 
 ### Conversations page (`/#/conversations`)
-- Three groups: Beginner, Intermediate, Advanced.
+- The same numbered steps as the Courses page, in the same order, read from
+  `meta/path` (or the suggested path in `src/lib/path.js` until it is saved).
+  Each step shows its title, its one-line "about" and its conversations in order.
+- **"You are here"** sits on the same step as on the Courses page (the first step
+  with an unfinished course), so both pages point the learner to the same place.
+- Steps with no conversations yet are left out. The **Job packs** step shows only
+  the conversations for job packs that are published; a learner's own trade could be
+  shown first later.
+- Conversations whose step no longer exists in the path (an admin removed or renamed
+  it) appear under "More conversations" at the end, like "More courses".
 - Each card: title, the scene in one line ("You buy a SIM card at a mobile shop"),
-  number of lines, and a done tick with the best score.
+  level label, number of lines, and a done tick with the best score.
 - A small line under the title: **"You know 18 of 24 words"**, worked out from the
   learner's saved progress (an item counts as known once its box is 1 or higher).
   Guests see "Best after: ..." instead.
@@ -103,14 +125,15 @@ Intermediate and advanced may add new words; each new word becomes an item too.
 Results screen like lessons: score, XP, "Practise again", "Next conversation",
 and buttons to the recommended courses.
 
-### Where it lives in the menu (owner to choose)
-The phone tab bar already has 5 tabs (Home, Courses, Words, Practice, Profile).
-Options:
-- **A (recommended):** add "Conversations" to the desktop navbar, and on phones put
-  it at the top of the **Practice** page next to flashcards (no new tab).
-- **B:** replace "Words" in the phone tab bar with "Conversations" (Words stays
-  reachable from Home and the navbar).
-- **C:** a sixth tab (tight on small phones).
+### Where it lives in the menu (decided 2026-12-10: option B)
+The phone tab bar has 5 tabs (Home, Courses, Words, Practice, Profile).
+**The owner chose B:** "Conversations" replaces "Words" in the phone tab bar, so it
+becomes Home, Courses, Conversations, Practice, Profile. Words stays reachable from
+Home and the desktop navbar (add a clear link to it on the dashboard so it isn't lost).
+The desktop navbar gets a "Conversations" link too.
+
+Options that were not chosen: A, put it on the Practice page with no new tab; C, a
+sixth tab.
 
 Links into the section from other places:
 - At the end of a lesson: "Practise this in a conversation" when a conversation
@@ -126,8 +149,9 @@ conversation (they are small, so one read loads everything).
 conversations/{conversationId}
   title_bn, title_en             "SIM কার্ড কেনা" / "Buying a SIM card"
   scene_bn, scene_en             the situation in one line
-  level                          beginner | intermediate | advanced
-  order                          sort order inside its level
+  path_step_id                   "life": the meta/path step it belongs to
+  level                          beginner | intermediate | advanced (a label)
+  order                          sort order inside its path step
   status                         draft | published | archived
   languages                      ["bn", "en"] (like courses)
   is_free                        true for now (Phase 6 decides)
@@ -158,6 +182,10 @@ Notes:
 - Field names use snake_case and the same names as items (`arabic`, `bangla`,
   `bn_transliteration`...), so screens and the Android app can share display code.
 - This **replaces** the old plan of a `dialogue` field on lessons.
+- `path_step_id` points at a step id in `meta/path`; `meta/path` itself does not
+  change. Admin > Path keeps editing only courses, and the Conversations page groups
+  by step id. Renaming a step's title is safe; deleting a step sends its
+  conversations to "More conversations" until they are given another step.
 - Only published conversations reach learners; the rules must require
   `status == "published"`, like items and courses.
 - Firestore rules need two new blocks (`conversations`, `conversation_progress`).
@@ -190,24 +218,55 @@ Notes:
 - Written by a Python script in `scripts/content-packs/` like the courses, so the
   local copy stays right.
 
-## 7. The first 10 conversations (beginner)
+## 7. Conversations along the path
 
-| # | Conversation | Learner plays | Best after |
-|---|---|---|---|
-| 1 | Meeting a new coworker | Worker | Survival (days 1–2) |
-| 2 | "Sorry, say it again": a customer speaks too fast | Worker | Survival (day 3) |
-| 3 | Buying from the baqala: "how much?" | Customer | Survival (day 6), Daily Life (groceries) |
-| 4 | Taking an Uber to Batha | Passenger | Daily Life (taxi), Getting around |
-| 5 | Ordering at a restaurant | Customer | Daily Life (restaurant) |
-| 6 | At the pharmacy with a headache | Customer | Daily Life (pharmacy), Hospital |
-| 7 | Buying a SIM card | Customer | Daily Life (SIM and phone) |
-| 8 | Sending money home | Customer | Daily Life (bank), Sending money |
-| 9 | Asking the way to the mosque | Person asking | Survival (day 7), Getting around |
-| 10 | The boss gives today's jobs | Worker | Work Arabic (lessons 1–3) |
+Grouped by path step, in the path's order. **First batch: 10 beginner conversations**
+(marked ★), spread over steps 1–3 so the start of the path has conversations first.
+The rest come later, step by step.
 
-Then intermediate (for example: explaining why you were late, a problem with the
-salary, the doctor's questions, a landlord who wants more rent) and advanced
-(a Saudi friend's fast slang, negotiating, a misunderstanding at a checkpoint).
+**Step 1. Start here** (Survival, Read Arabic, Numbers, Sentence patterns)
+
+| # | Conversation | Learner plays | Level | Best after |
+|---|---|---|---|---|
+| ★1 | Meeting a new coworker | Worker | Beginner | Survival (days 1–2) |
+| ★2 | "Sorry, say it again": someone speaks too fast | Worker | Beginner | Survival (day 3) |
+| ★3 | Buying from the baqala: "how much?" | Customer | Beginner | Survival (day 6), Numbers |
+| ★4 | Asking the way to the mosque | Person asking | Beginner | Survival (day 7) |
+
+**Step 2. Everyday life** (Daily Life, Housing, Hospital, Getting around, Phone calls, Sending money...)
+
+| # | Conversation | Learner plays | Level | Best after |
+|---|---|---|---|---|
+| ★5 | Taking an Uber to Batha | Passenger | Beginner | Daily Life (taxi), Getting around |
+| ★6 | Ordering at a restaurant | Customer | Beginner | Daily Life (restaurant) |
+| ★7 | At the pharmacy with a headache | Customer | Beginner | Daily Life (pharmacy), Hospital |
+| ★8 | Buying a SIM card | Customer | Beginner | Daily Life (SIM and phone) |
+| ★9 | Sending money home | Customer | Beginner | Sending money |
+| 10 | The doctor's questions | Patient | Intermediate | Hospital and doctor |
+| 11 | A landlord who wants more rent | Tenant | Intermediate | Housing |
+
+**Step 3. Work** (Work Arabic, Finding or changing a job)
+
+| # | Conversation | Learner plays | Level | Best after |
+|---|---|---|---|---|
+| ★12 | The boss gives today's jobs | Worker | Beginner | Work Arabic (lessons 1–3) |
+| 13 | Explaining why you were late | Worker | Intermediate | Work Arabic |
+| 14 | A problem with the salary | Worker | Intermediate | Work Arabic |
+| 15 | A job interview | Applicant | Intermediate | Finding or changing a job |
+
+**Step 4. Job packs**: one short conversation per published job pack, written
+from that pack's own items (the driver and a passenger, the restaurant worker and a
+customer, the guard at the gate...). The packs in Draft (electrician, supermarket,
+petrol, hotel, AC, carpenter, painter) get theirs when they are published.
+
+**Step 5. Speak your own sentences** (verbs, past, future, stories, feelings): intermediate
+and advanced, for example "What did you do on the weekend?", plans for Eid
+holidays, telling a friend about an accident, comforting a friend.
+
+**Step 6. People and culture** (Understanding Saudis, small talk, the majlis, Ramadan,
+Umrah): intermediate and advanced, for example a Saudi friend's fast slang,
+a visit to a Saudi home, Ramadan greetings at work, a misunderstanding at a
+checkpoint.
 
 ## 8. Steps to build (one at a time, the owner tests each)
 
@@ -217,13 +276,13 @@ salary, the doctor's questions, a landlord who wants more rent) and advanced
 3. **Listen and Your turn steps:** audio per line, choices and tiles, results, XP,
    `conversation_progress`, Firestore rules (publish with the owner's OK).
 4. **"You know X of Y words"** and the links from lessons.
-5. **The first 10 beginner conversations** with audio, checked by a native speaker,
+5. **The first 10 beginner conversations** (★ in section 7, steps 1–3 of the path) with audio, checked by a native speaker,
    then published. Show them in the Phase 5 real-user test.
 6. Intermediate and advanced conversations, based on what learners use.
 
 ## 9. Questions for the owner
 
-1. **Menu:** option A, B or C (section 3)?
+1. ~~**Menu:** option A, B or C (section 3)?~~ Decided 2026-12-10: **B**.
 2. **Guests:** can visitors without an account try the first 1–2 conversations
    (good for the landing page), or are conversations for signed-up learners only?
 3. **Free or paid (Phase 6):** are conversations part of the paid plan later?

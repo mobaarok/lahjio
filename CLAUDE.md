@@ -187,6 +187,10 @@ users/{uid}                  xp, current_streak, longest_streak, last_active_dat
                              today_key, today_count, daily_goal (never plan from the app),
                              name, email, locale, time_zone, signed_up_at, last_seen_at
                              is_deleted, deleted_at (set by "Delete account"; never undone from the app)
+                             phone, phone_country (optional, since 2026-12-14: mobile number in
+                             international form "+966501234567" and a country code like "SA";
+                             set at signup or in Account, checked by src/lib/phone.js,
+                             removed when the learner clears it; shown in Admin > Users)
                              (written by VisitTracker on every visit, for analytics)
   progress/{itemId}          known, box, times_correct, times_wrong, next_review_at
   lesson_progress/{lessonId} course_id, status, best_score

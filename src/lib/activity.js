@@ -2,7 +2,7 @@
 // - users/{uid}: name, email, signup date, language, time zone, last_seen_at
 // - activity/{uid}_{day}: one note per learner per day they open the app
 // Only the learner and admins can read these (see firestore.rules).
-import { doc, serverTimestamp, setDoc, Timestamp } from "firebase/firestore";
+import { deleteField, doc, getDoc, serverTimestamp, setDoc, Timestamp } from "firebase/firestore";
 import { db } from "../firebase";
 import { dayKey } from "./format";
 
@@ -34,6 +34,24 @@ export async function recordVisit(user, locale) {
     ),
     markActiveToday(user.uid),
   ]);
+}
+
+// Saves the optional phone number from the signup page:
+// phone in international form ("+966512345678"), phone_country like "SA"
+export async function savePhone(uid, phone, country) {
+  await setDoc(doc(db, "users", uid), { phone, phone_country: country }, { merge: true });
+}
+
+// Removes the phone number (the learner cleared it on the Account page)
+export async function removePhone(uid) {
+  await setDoc(doc(db, "users", uid), { phone: deleteField(), phone_country: deleteField() }, { merge: true });
+}
+
+// The saved phone number for the Account page, or null if there is none
+export async function loadPhone(uid) {
+  const snapshot = await getDoc(doc(db, "users", uid));
+  const data = snapshot.data() ?? {};
+  return data.phone ? { phone: data.phone, country: data.phone_country ?? null } : null;
 }
 
 // Called every few minutes while the app is open, for "online now"

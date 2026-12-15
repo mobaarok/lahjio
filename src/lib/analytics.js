@@ -46,6 +46,9 @@ export async function loadUsers(lessonResults) {
       uid: d.id,
       name: data.name ?? null,
       email: data.email ?? null,
+      // Optional, from the signup page: "+966512345678" and "SA"
+      phone: data.phone ?? null,
+      phone_country: data.phone_country ?? null,
       // Older profiles have no signup date: use their first activity instead
       signed_up_at: toMillis(data.signed_up_at) ?? toMillis(data.created_at),
       last_seen_at: toMillis(data.last_seen_at) ?? toMillis(data.last_active_at),
