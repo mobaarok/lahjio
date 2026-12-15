@@ -1,4 +1,5 @@
 import { useLocale } from "../hooks/useLocale";
+import { useFocusMode } from "../hooks/useFocusMode";
 import { useNow } from "../hooks/useNow";
 import { useProgress } from "../hooks/useProgress";
 import { liveStreak } from "../lib/progress";
@@ -25,9 +26,15 @@ export default function ResultScreen({ title, subtitle, score, total, xp, mistak
   const percent = total > 0 ? Math.round((score / total) * 100) : 0;
   const level = percent === 100 ? "perfect" : percent >= 70 ? "great" : "keepGoing";
   const praise = PRAISE[level];
+  // In a lesson (no top bar or tab bar) the screen fills the whole height
+  const focus = useFocusMode();
 
   return (
-    <div className="full-bleed -mt-6 -mb-12 flex min-h-[calc(100dvh-5rem)] flex-col overflow-hidden bg-emerald-600 text-white">
+    <div
+      className={`full-bleed -mt-6 -mb-12 flex flex-col overflow-hidden bg-emerald-600 text-white ${
+        focus ? "min-h-dvh" : "min-h-[calc(100dvh-5rem)]"
+      }`}
+    >
       {/* ---------- Indigo top ---------- */}
       <div className="relative px-4 pt-12 pb-8 text-center">
         {/* Decorative shapes */}
@@ -57,7 +64,11 @@ export default function ResultScreen({ title, subtitle, score, total, xp, mistak
       </div>
 
       {/* ---------- Paper sheet ---------- */}
-      <div className="relative flex-1 rounded-t-[32px] bg-paper px-4 pt-6 pb-28 text-slate-800 lg:pb-14">
+      <div
+        className={`relative flex-1 rounded-t-[32px] bg-paper px-4 pt-6 text-slate-800 ${
+          focus ? "pb-[calc(1.5rem+env(safe-area-inset-bottom))]" : "pb-28 lg:pb-14"
+        }`}
+      >
         <div className="mx-auto flex max-w-md flex-col gap-3.5">
           <div className="grid grid-cols-3 gap-2.5">
             <Stat value={`+${num(xp)}`} label={t("result.xp")} className="text-emerald-600" />

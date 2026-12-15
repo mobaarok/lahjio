@@ -1,9 +1,10 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import AudioButton from "../components/AudioButton";
 import { CloseButton, DarkStage } from "../components/DarkStage";
 import Icon from "../components/Icon";
 import QuizRunner from "../components/QuizRunner";
+import SlowAudioButton from "../components/SlowAudioButton";
 import ReplyBuilder from "../components/ReplyBuilder";
 import ResultScreen from "../components/ResultScreen";
 import { Alert, EmptyState, Spinner } from "../components/ui";
@@ -33,6 +34,12 @@ export default function Lesson() {
   const [score, setScore] = useState(0);
   const [replies, setReplies] = useState([]);
   const [mistakes, setMistakes] = useState([]); // items answered wrong in the quiz
+
+  // The lesson fills one screen (focus mode): start each card and stage at the
+  // top, so the page never opens half scrolled
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [stage, cardIndex]);
 
   if (loading || progressState.loading) return <Spinner />;
   if (error) return <Alert>{t(error)}</Alert>;
@@ -153,7 +160,7 @@ export default function Lesson() {
           {num(cardIndex + 1)}/{num(items.length)}
         </span>
       </div>
-      <div className="mt-4 flex items-center justify-between gap-3">
+      <div className="mt-4 flex items-center justify-between gap-3 short:mt-2.5">
         <span className="min-w-0 truncate text-sm text-on-midnight">{localized(lesson, "title")}</span>
         <span className="shrink-0 rounded-full bg-midnight-card px-2.5 py-1 text-xs font-bold text-lime">
           {t(`type.${item.type === "phrase" ? "phrase" : "word"}`)}
@@ -163,7 +170,7 @@ export default function Lesson() {
       {/* The item on a light card. Pronunciation first and big, so learners can
           say it straight away; Arabic below. Reading courses swap them, because
           reading the Arabic is the point. */}
-      <div className="mt-4 flex min-h-80 flex-col items-center justify-center gap-3 rounded-[32px] bg-paper px-5 py-8 text-center text-ink">
+      <div className="mt-4 flex min-h-64 flex-1 flex-col items-center justify-center gap-3 rounded-[32px] bg-paper px-5 py-6 text-center text-ink short:mt-2.5 short:min-h-0 short:gap-1.5 short:py-4">
         {arabicFirst ? (
           <>
             <p lang="ar" dir="rtl" className="font-arabic text-6xl leading-snug font-bold">
@@ -173,32 +180,34 @@ export default function Lesson() {
           </>
         ) : (
           <>
-            <p className="font-display text-4xl leading-tight font-extrabold sm:text-5xl">{pronunciationOf(item)}</p>
-            <p lang="ar" dir="rtl" className="font-arabic text-3xl text-slate-600">
+            <p className="font-display text-4xl leading-tight font-extrabold sm:text-5xl short:text-3xl">{pronunciationOf(item)}</p>
+            <p lang="ar" dir="rtl" className="font-arabic text-3xl text-slate-600 short:text-2xl">
               {item.arabic}
             </p>
           </>
         )}
-        <p className="text-lg text-slate-500">{meaningOf(item)}</p>
-        <div className="mt-4">
-          <AudioButton key={item.id} item={item} size="xl" tone="brand" autoPlay />
+        <p className="text-lg text-slate-500 short:text-base">{meaningOf(item)}</p>
+        {/* Play, and play slowly */}
+        <div className="mt-4 flex gap-3 short:mt-1">
+          <AudioButton key={item.id} item={item} size="xl" tone="brand" autoPlay className="short:size-14" />
+          <SlowAudioButton item={item} className="short:size-14" />
         </div>
       </div>
 
       {/* Optional tip from the item: when to say it, or why */}
       {noteOf(item) && (
-        <div className="mt-4 flex gap-3 rounded-[22px] border border-midnight-line bg-midnight-card px-4.5 py-4">
+        <div className="mt-4 flex gap-3 rounded-[22px] border border-midnight-line bg-midnight-card px-4.5 py-4 short:mt-2.5 short:py-3">
           <span className="flex size-8 shrink-0 items-center justify-center rounded-[10px] bg-coral text-ink">
             <Icon name="bulb" className="size-4.5" />
           </span>
           <div>
             <p className="text-[15px] font-bold text-[#ffb29e]">{t("lesson.note")}</p>
-            <p className="mt-0.5 text-[15px] leading-relaxed text-on-brand">{noteOf(item)}</p>
+            <p className="mt-0.5 text-[15px] leading-relaxed text-on-brand short:text-sm short:leading-snug">{noteOf(item)}</p>
           </div>
         </div>
       )}
 
-      <div className="mt-5 flex gap-3">
+      <div className="mt-5 flex gap-3 short:mt-3">
         <button
           onClick={() => setCardIndex(cardIndex - 1)}
           disabled={cardIndex === 0}

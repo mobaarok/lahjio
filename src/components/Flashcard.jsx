@@ -21,7 +21,7 @@ export default function Flashcard({ word, flipped, onFlip, box }) {
   );
 
   return (
-    <div className="relative mx-auto h-[26rem] w-full max-w-xl perspective-distant">
+    <div className="relative mx-auto h-[26rem] w-full max-w-xl perspective-distant short:h-80">
       {/* The stack behind the card (only a decoration) */}
       <div aria-hidden="true" className="absolute inset-x-6 top-6 -bottom-2.5 rounded-[32px] bg-emerald-100" />
       <div aria-hidden="true" className="absolute inset-x-3 top-3 bottom-0 rounded-[32px] bg-emerald-400" />

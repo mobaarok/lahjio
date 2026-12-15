@@ -3,7 +3,9 @@
 let currentAudio = null; // the audio file playing now, if any
 
 // Plays a word. Returns true if it played, false if no sound was possible.
-export async function playWord(word) {
+// rate: playing speed, 1 = normal; the "slow" button uses 0.7. Audio files
+// keep their pitch when slowed down (browsers do that by default).
+export async function playWord(word, { rate = 1 } = {}) {
   if (currentAudio) currentAudio.pause(); // stop the previous word
   currentAudio = null;
   stopWaiting?.(); // and end a "Play all" in Conversations
@@ -11,6 +13,7 @@ export async function playWord(word) {
   // 1. Own audio file: used when the item has an "audio" path or link
   if (word.audio) {
     const audio = new Audio(word.audio);
+    audio.playbackRate = rate;
     currentAudio = audio;
     window.speechSynthesis?.cancel();
 
@@ -26,11 +29,12 @@ export async function playWord(word) {
   }
 
   // 2. Fallback: no audio file, or it failed, so use Web Speech
-  return speakArabic(word.arabic);
+  return speakArabic(word.arabic, undefined, rate);
 }
 
-// onEnd (optional) runs when the phone's voice has finished, or failed
-export function speakArabic(text, onEnd) {
+// onEnd (optional) runs when the phone's voice has finished, or failed.
+// rate: 1 = the usual (already a little slow) speed, 0.7 = slower still.
+export function speakArabic(text, onEnd, rate = 1) {
   if (!("speechSynthesis" in window)) return false;
 
   const voices = window.speechSynthesis.getVoices();
@@ -43,7 +47,7 @@ export function speakArabic(text, onEnd) {
 
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = "ar-SA";
-  utterance.rate = 0.8; // a little slower for learners
+  utterance.rate = 0.8 * rate; // a little slower for learners
   if (arabicVoice) utterance.voice = arabicVoice;
   if (onEnd) {
     utterance.onend = onEnd;

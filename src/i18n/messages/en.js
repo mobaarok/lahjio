@@ -51,6 +51,7 @@ export default {
   "courseType.mixed": "Mixed course",
   "courseType.reading": "Reading course",
   "audio.listen": "Listen to the pronunciation",
+  "audio.slow": "Listen slowly",
   "audio.noVoice": "This device has no Arabic voice",
   "error.contentLoad": "Couldn't load lessons. Check your internet connection and try again.",
   "error.progressLoad": "Couldn't load your earlier progress.",

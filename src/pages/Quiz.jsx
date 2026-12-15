@@ -6,6 +6,7 @@ import ResultScreen from "../components/ResultScreen";
 import { Alert, Spinner } from "../components/ui";
 import { useAuth } from "../hooks/useAuth";
 import { useContent } from "../hooks/useContent";
+import { useFocusSession } from "../hooks/useFocusMode";
 import { useLocale } from "../hooks/useLocale";
 import { useProgress } from "../hooks/useProgress";
 import { XP_CORRECT, XP_WRONG } from "../lib/progress";
@@ -26,6 +27,8 @@ export default function Quiz() {
   const [questions, setQuestions] = useState(null); // null = start screen
   const [finalScore, setFinalScore] = useState(null);
   const [mistakes, setMistakes] = useState([]); // items answered wrong
+  // While questions or the result show, hide the menus (focus mode)
+  useFocusSession(Boolean(questions));
 
   if (loading) return <Spinner />;
   if (error) return <Alert>{t(error)}</Alert>;

@@ -1,14 +1,22 @@
 import Icon from "./Icon";
 import { Link } from "react-router-dom";
+import { useFocusMode } from "../hooks/useFocusMode";
 
 // The midnight background of the v3 lesson and quiz screens. It reaches the
 // screen edges and cancels the page frame's padding (-mt-6, -mb-12), so the
-// screen feels like a focused "app" view. pb-28 keeps the content above the
-// phone tab bar.
+// screen feels like a focused "app" view.
+// In focus mode (a lesson: no top bar or tab bar) it fills exactly the whole
+// screen and its content is a column, so a lesson card can stretch to fit.
+// Elsewhere (the Quiz page) pb-28 keeps the content above the phone tab bar.
 export function DarkStage({ children }) {
+  const focus = useFocusMode();
   return (
-    <div className="full-bleed -mt-6 -mb-12 min-h-[calc(100dvh-5rem)] bg-ink px-4 pt-6 pb-28 text-white lg:pb-14">
-      <div className="mx-auto max-w-xl">{children}</div>
+    <div
+      className={`full-bleed -mt-6 -mb-12 flex flex-col bg-ink px-4 text-white ${
+        focus ? "min-h-dvh pt-[calc(1rem+env(safe-area-inset-top))] pb-[calc(1rem+env(safe-area-inset-bottom))]" : "min-h-[calc(100dvh-5rem)] pt-6 pb-28 lg:pb-14"
+      }`}
+    >
+      <div className="mx-auto flex w-full max-w-xl flex-1 flex-col">{children}</div>
     </div>
   );
 }

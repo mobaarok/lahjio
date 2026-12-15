@@ -51,6 +51,7 @@ export default {
   "courseType.mixed": "ملا جلا کورس",
   "courseType.reading": "پڑھنا سیکھنے کا کورس",
   "audio.listen": "تلفظ سنیں",
+  "audio.slow": "آہستہ سنیں",
   "audio.noVoice": "اس ڈیوائس میں عربی آواز نہیں ہے",
   "error.contentLoad": "اسباق لوڈ نہیں ہو سکے۔ انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔",
   "error.progressLoad": "آپ کی پچھلی پیش رفت لوڈ نہیں ہو سکی۔",

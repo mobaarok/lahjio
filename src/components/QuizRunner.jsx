@@ -52,7 +52,7 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
 
   // Colours each answer row: lime for right, peach for a wrong pick
   function optionClass(option) {
-    const base = "flex min-h-15 w-full items-center justify-between gap-3 rounded-[18px] border px-4.5 py-3 text-start text-[17px] transition";
+    const base = "flex min-h-15 short:min-h-12 w-full items-center justify-between gap-3 rounded-[18px] border px-4.5 py-3 text-start text-[17px] transition";
     if (!answered) return `${base} border-midnight-line bg-midnight-card font-semibold text-white hover:border-on-midnight`;
     if (option.id === question.item.id) return `${base} border-lime bg-lime font-bold text-ink`;
     if (option.id === selectedId) return `${base} border-coral bg-coral font-bold text-ink`;
@@ -90,13 +90,13 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
       </div>
 
       {/* The question */}
-      <p className="mt-6 text-[15px] text-on-midnight">{t(`quiz.prompt.${question.type}`)}</p>
-      <div className="mt-3 flex flex-col items-center gap-3.5 rounded-[30px] border border-midnight-line bg-midnight-card px-5 py-7 text-center">
+      <p className="mt-6 text-[15px] text-on-midnight short:mt-3">{t(`quiz.prompt.${question.type}`)}</p>
+      <div className="mt-3 flex flex-col items-center gap-3.5 rounded-[30px] border border-midnight-line bg-midnight-card px-5 py-7 text-center short:mt-2 short:gap-1.5 short:py-4">
         {question.type === "bn-ar" ? (
           <p className="font-display text-3xl leading-tight font-extrabold">“{meaningOf(question.item)}”</p>
         ) : (
           <>
-            <AudioButton item={question.item} size="xl" tone="brand" className="ring-[10px] ring-midnight-line" />
+            <AudioButton item={question.item} size="xl" tone="brand" className="ring-[10px] ring-midnight-line short:size-14 short:ring-[6px]" />
             {/* Reading courses: only the Arabic. Others: pronunciation big, Arabic small. */}
             {arabicFirst && question.type === "ar-bn" ? (
               <p lang="ar" dir="rtl" className="mt-2 font-arabic text-5xl font-bold">
@@ -115,7 +115,7 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
       </div>
 
       {/* The answers */}
-      <div className="mt-4 flex flex-col gap-2.5">
+      <div className="mt-4 flex flex-col gap-2.5 short:mt-3 short:gap-2">
         {question.options.map((option) => (
           <button key={option.id} type="button" onClick={() => choose(option)} className={optionClass(option)}>
             {showArabicOptions && arabicFirst ? (
@@ -139,9 +139,10 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
         ))}
       </div>
 
-      {/* After an answer: a lime bar when right, peach when wrong, with the next button */}
+      {/* After an answer: a lime bar when right, peach when wrong, with the next
+          button. It sticks to the bottom of the screen, so it is always in view. */}
       {answered && (
-        <div className={`mt-5 flex items-center gap-3.5 rounded-[22px] p-4 text-ink ${isRight ? "bg-lime" : "bg-coral"}`}>
+        <div className={`sticky bottom-3 mt-5 flex items-center shadow-[0_12px_30px_-10px_rgba(0,0,0,0.6)] gap-3.5 rounded-[22px] p-4 text-ink ${isRight ? "bg-lime" : "bg-coral"}`}>
           <span className={`flex size-10 shrink-0 items-center justify-center rounded-xl bg-ink ${isRight ? "text-lime" : "text-coral"}`}>
             <Icon name={isRight ? "check" : "x"} className="size-5" />
           </span>

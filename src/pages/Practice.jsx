@@ -5,6 +5,7 @@ import Icon from "../components/Icon";
 import ResultScreen from "../components/ResultScreen";
 import { Alert, Spinner } from "../components/ui";
 import { useContent } from "../hooks/useContent";
+import { useFocusSession } from "../hooks/useFocusMode";
 import { useLocale } from "../hooks/useLocale";
 import { useNow } from "../hooks/useNow";
 import { useProgress } from "../hooks/useProgress";
@@ -51,6 +52,8 @@ export default function Practice() {
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [results, setResults] = useState({ known: 0, unknown: 0 });
+  // While cards or the result show, hide the menus (focus mode)
+  useFocusSession(Boolean(deck));
 
   if (loading || progressState.loading) return <Spinner />;
   if (error) return <Alert>{t(error)}</Alert>;
@@ -201,7 +204,7 @@ export default function Practice() {
         })}
       </div>
 
-      <div className="mt-5">
+      <div className="mt-5 short:mt-3">
         {/* A new key per card, so a flipped card doesn't spin back and reveal the next answer */}
         <Flashcard
           key={word.id}
@@ -213,7 +216,7 @@ export default function Practice() {
       </div>
 
       {flipped ? (
-        <div className="mt-6 grid grid-cols-2 gap-3">
+        <div className="mt-6 grid grid-cols-2 gap-3 short:mt-4">
           <button onClick={() => mark(false)} className={`${bigButton} bg-coral-soft text-coral-ink hover:bg-coral`}>
             <Icon name="x" className="size-5" />
             {t("practice.dontKnow")}
@@ -226,12 +229,12 @@ export default function Practice() {
       ) : (
         <button
           onClick={() => setFlipped(true)}
-          className={`${bigButton} mt-6 w-full bg-ink text-white hover:bg-slate-800`}
+          className={`${bigButton} mt-6 w-full bg-ink text-white hover:bg-slate-800 short:mt-4`}
         >
           {t("practice.showMeaning")}
         </button>
       )}
-      <p className="mt-4 text-center text-sm text-slate-500">{t("practice.srsHint")}</p>
+      <p className="mt-4 text-center text-sm text-slate-500 short:mt-2 short:text-xs">{t("practice.srsHint")}</p>
     </div>
   );
 }

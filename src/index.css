@@ -130,6 +130,10 @@
   }
 }
 
+/* "short:" applies on short screens (small phones), e.g. short:gap-2.
+   The lesson uses it to fit on one screen without scrolling. */
+@custom-variant short (@media (max-height: 700px));
+
 /* Lets a section stretch to the full screen width inside the centered page */
 @utility full-bleed {
   margin-inline: calc(50% - 50vw);

@@ -8,6 +8,7 @@ import VisitTracker from "./VisitTracker";
 import PageViewTracker from "./PageViewTracker";
 import { Alert, Spinner } from "./ui";
 import { useAuth } from "../hooks/useAuth";
+import { useFocusMode } from "../hooks/useFocusMode";
 import { useLocale } from "../hooks/useLocale";
 import { useProgress } from "../hooks/useProgress";
 
@@ -16,6 +17,8 @@ export default function Layout() {
   const { t } = useLocale();
   const { error, clearError } = useProgress();
   const { deletedSignIn, clearDeletedSignIn } = useAuth();
+  // In a lesson the top bar, footer and phone tab bar are hidden (hooks/useFocusMode.js)
+  const focus = useFocusMode();
 
   // overflow-x-clip lets full-bleed sections reach the screen edges without
   // adding a sideways scrollbar
@@ -24,7 +27,7 @@ export default function Layout() {
       {/* Usage tracking for Admin > Analytics and Google Analytics; shows nothing */}
       <VisitTracker />
       <PageViewTracker />
-      <Navbar />
+      {!focus && <Navbar />}
 
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 pt-6 pb-12">
         {/* Saving progress failed (usually no internet) */}
@@ -56,9 +59,9 @@ export default function Layout() {
         </Suspense>
       </main>
 
-      <Footer />
+      {!focus && <Footer />}
 
-      <BottomNav />
+      {!focus && <BottomNav />}
     </div>
   );
 }
