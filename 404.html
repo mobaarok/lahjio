@@ -1,0 +1,80 @@
+<!doctype html>
+<!--
+  GitHub Pages shows this page for every address it has no file for.
+
+  The app uses HashRouter, so its pages live at lahjio.com/#/courses and so
+  on. Someone who types or shares lahjio.com/courses (without the #) lands
+  here; the script below sends app addresses to their /#/ form, keeping the
+  rest of the address. Anything else gets a short "page not found" in
+  Bangla and English, with links home.
+
+  APP_PAGES must list the first part of every app route in src/App.jsx.
+  Folders that exist in public/ (blog, learn, guide, bn, en, ...) never
+  reach this page, so they are not listed.
+-->
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Lahjio · পাতাটি পাওয়া যায়নি</title>
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <script>
+      (function () {
+        var APP_PAGES = [
+          "courses", "words", "practice", "progress", "account", "quiz",
+          "conversations", "login", "signup", "forgot-password", "privacy",
+          "terms", "admin", "flashcards",
+        ];
+        // "/courses/survival-7-days/" -> "/courses/survival-7-days"
+        var path = location.pathname.replace(/\/+$/, "");
+        var first = path.split("/")[1] || "";
+        if (APP_PAGES.indexOf(first.toLowerCase()) !== -1) {
+          // replace(): the wrong address doesn't stay in the Back history
+          location.replace("/#" + path + location.search);
+        }
+      })();
+    </script>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+        background: #13102b; color: #fff; padding: 24px;
+        font-family: "Hind Siliguri", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      main { max-width: 440px; text-align: center; }
+      .logo { width: 72px; height: 72px; }
+      h1 { margin: 22px 0 6px; font-size: 28px; line-height: 1.35; }
+      .en { margin: 0; color: #c9c5e3; font-size: 17px; }
+      p { line-height: 1.6; }
+      .links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+      a {
+        display: inline-flex; align-items: center; min-height: 48px; padding: 10px 20px;
+        border-radius: 16px; font-weight: 700; text-decoration: none; font-size: 16px;
+      }
+      .go { background: #c8f26d; color: #13102b; }
+      .soft { border: 1px solid #3a3466; color: #fff; }
+      a:focus-visible { outline: 3px solid #c8f26d; outline-offset: 3px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <!-- The Lahjio logo (public/icon.svg) -->
+      <svg class="logo" viewBox="0 0 200 200" aria-hidden="true">
+        <rect width="200" height="200" rx="44" fill="#C8F26D" />
+        <circle cx="74" cy="78" r="13" fill="#13102B" />
+        <circle cx="126" cy="78" r="13" fill="#13102B" />
+        <path d="M46 108 Q46 160 100 160 Q154 160 154 108" fill="none" stroke="#13102B" stroke-width="16" stroke-linecap="round" />
+        <circle cx="100" cy="124" r="10" fill="#5145E5" />
+      </svg>
+      <h1>এই পাতাটি পাওয়া যায়নি</h1>
+      <p class="en" lang="en">This page doesn't exist.</p>
+      <p>লিংকটি হয়তো পুরনো বা ভুল। হোম পেজ থেকে আবার শুরু করো।</p>
+      <div class="links">
+        <a class="go" href="/">হোম · Home</a>
+        <a class="soft" href="/#/courses">কোর্স · Courses</a>
+        <a class="soft" href="/bn/blog/">ব্লগ · Blog</a>
+      </div>
+    </main>
+  </body>
+</html>
