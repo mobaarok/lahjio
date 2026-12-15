@@ -17,9 +17,16 @@ import { makeQuestions } from "../lib/quiz";
 import { prepareReplies } from "../lib/reply";
 import { buttonClass } from "../lib/styles";
 
-// A lesson has three stages: learn each item, take a short quiz, see results.
-// Lessons with "Build your reply" exercises (lib/reply.js) add one more stage
-// between the quiz and the results.
+// A lesson counts as completed (and opens the next one) only with this quiz
+// score, or after the learner practises the questions they got wrong
+// (learning-audit.md, B7)
+const PASS_MARK = 70;
+
+// A lesson has three stages: learn each item, take a quiz on every item, see
+// results. Lessons with "Build your reply" exercises (lib/reply.js) add one
+// more stage between the quiz and the results.
+// Below the pass mark, the result screen offers a short quiz on the mistakes
+// ("mistakes" round); finishing it completes the lesson.
 // App.jsx gives this page a new key per lesson, so its state starts fresh.
 export default function Lesson() {
   const { courseId, lessonId } = useParams();
@@ -34,6 +41,9 @@ export default function Lesson() {
   const [score, setScore] = useState(0);
   const [replies, setReplies] = useState([]);
   const [mistakes, setMistakes] = useState([]); // items answered wrong in the quiz
+  const [round, setRound] = useState("main"); // "main" quiz, or "mistakes" after a low score
+  const [passed, setPassed] = useState(false); // this lesson was completed now
+  const [xp, setXp] = useState(0); // XP earned in the last quiz round
 
   // The lesson fills one screen (focus mode): start each card and stage at the
   // top, so the page never opens half scrolled
@@ -78,19 +88,45 @@ export default function Lesson() {
     return <EmptyState title={t("lesson.emptyTitle")}>{t("lesson.emptyText")}</EmptyState>;
   }
 
+  // Every item in the lesson is asked, so each one enters the review
+  // schedule (learning-audit.md, B3)
   function startQuiz() {
-    setQuestions(makeQuestions(items, content.items, Math.min(items.length, 10)));
+    setQuestions(makeQuestions(items, content.items, items.length));
+    setRound("main");
+    setPassed(false);
     setStage("quiz");
   }
 
-  function finishQuiz(finalScore, wrongItems = []) {
-    setScore(finalScore);
-    setMistakes(wrongItems);
-    // The lesson's best score comes from the quiz only, as before
-    completeLesson(course.id, lesson.id, Math.round((finalScore / questions.length) * 100));
+  // After a low score: a quiz on just the items answered wrong
+  function startMistakes() {
+    setQuestions(makeQuestions(mistakes, content.items, mistakes.length));
+    setRound("mistakes");
+    setStage("quiz");
+  }
+
+  // The lesson is done: save it, then the reply exercises (if any) or the results
+  function complete(percent) {
+    completeLesson(course.id, lesson.id, percent); // best_score keeps the highest
+    setPassed(true);
     const prepared = prepareReplies(lesson.reply_exercises, contentLocale);
     setReplies(prepared);
     setStage(prepared.length > 0 ? "reply" : "done");
+  }
+
+  function finishQuiz(finalScore, wrongItems, stats) {
+    setXp(stats.correct * XP_CORRECT + (stats.answers - stats.correct) * XP_WRONG);
+    if (round === "mistakes") {
+      // Practising the mistakes completes the lesson. Its best score stays the
+      // main quiz score, which `score` still holds.
+      setMistakes(wrongItems);
+      complete(Math.round((score / items.length) * 100));
+      return;
+    }
+    setScore(finalScore);
+    setMistakes(wrongItems);
+    const percent = Math.round((finalScore / questions.length) * 100);
+    if (percent >= PASS_MARK) complete(percent);
+    else setStage("done"); // not yet: the result screen offers the mistakes
   }
 
   function restart() {
@@ -99,15 +135,39 @@ export default function Lesson() {
   }
 
   if (stage === "done") {
-    const wrong = questions.length - score;
+    // The score shown is always the main quiz's
+    const total = items.length;
+    // Not passed yet: say what's needed and offer the mistakes
+    if (!passed) {
+      return (
+        <ResultScreen
+          title={t("lesson.notPassed")}
+          score={score}
+          total={total}
+          xp={xp}
+          subtitle={t("lesson.passMark", { percent: num(PASS_MARK) })}
+          mistakes={mistakes}
+        >
+          <button onClick={startMistakes} className={buttonClass("go", "lg")}>
+            {t("lesson.practiseMistakes")}
+          </button>
+          <button onClick={restart} className={buttonClass("secondary", "lg")}>
+            {t("lesson.again")}
+          </button>
+          <Link to={backLink} className={buttonClass("ghost", "lg")}>
+            {t("lesson.backToCourse")}
+          </Link>
+        </ResultScreen>
+      );
+    }
     return (
       <ResultScreen
         title={t("lesson.done")}
         score={score}
-        total={questions.length}
-        xp={XP_LESSON + score * XP_CORRECT + wrong * XP_WRONG}
+        total={total}
+        xp={XP_LESSON + xp}
         subtitle={localized(lesson, "title")}
-        mistakes={mistakes}
+        mistakes={round === "main" ? mistakes : []}
       >
         {next && (
           <Link to={`/courses/${course.id}/lessons/${next.id}`} className={buttonClass("go", "lg")}>
@@ -132,6 +192,7 @@ export default function Lesson() {
     return (
       <DarkStage>
         <QuizRunner
+          key={round}
           questions={questions}
           onAnswer={recordAnswer}
           onFinish={finishQuiz}

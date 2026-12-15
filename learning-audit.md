@@ -5,6 +5,8 @@ What I read: `src/lib/progress.js`, `quiz.js`, `reply.js`, `speak.js`, `courses.
 
 This is separate from `audit.md`, which is the QA and security audit.
 
+**Status (2026-12-15):** B1, B2, B3, B4 and B7 are built (local, not yet deployed). B3 was done by quizzing every lesson item, not by writing box-0 entries, because "no `known`" counts as a hard word in Dashboard, Words and Practice.
+
 ---
 
 ## 1. Spaced retrieval: score 3/5

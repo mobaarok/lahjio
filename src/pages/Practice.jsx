@@ -14,6 +14,7 @@ import { isDue, XP_CORRECT, XP_WRONG } from "../lib/progress";
 import { buttonClass, chipClass } from "../lib/styles";
 
 const SESSION_SIZE = 20; // short sessions are easier to finish
+const RETRY_GAP = 3; // cards before a "don't know" card comes back
 
 // Each mode picks which cards go into the deck. tile: colours of its icon tile.
 const modes = [
@@ -51,7 +52,8 @@ export default function Practice() {
   const [modeId, setModeId] = useState("due");
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const [results, setResults] = useState({ known: 0, unknown: 0 });
+  const [results, setResults] = useState({ known: 0, unknown: 0, xp: 0 });
+  const [retried, setRetried] = useState(() => new Set()); // ids already put back once
   // While cards or the result show, hide the menus (focus mode)
   useFocusSession(Boolean(deck));
 
@@ -67,12 +69,27 @@ export default function Practice() {
     setModeId(mode);
     setIndex(0);
     setFlipped(false);
-    setResults({ known: 0, unknown: 0 });
+    setResults({ known: 0, unknown: 0, xp: 0 });
+    setRetried(new Set());
   }
 
+  // A card marked "don't know" comes back once, RETRY_GAP cards later (or at
+  // the end), so the session ends with it seen again (learning-audit.md, B4).
+  // The result counts first tries only; retries still save the answer.
   function mark(known) {
-    recordAnswer(deck[index].id, known);
-    setResults((r) => ({ known: r.known + (known ? 1 : 0), unknown: r.unknown + (known ? 0 : 1) }));
+    const card = deck[index];
+    recordAnswer(card.id, known);
+    const firstTry = !retried.has(card.id);
+    setResults((r) => ({
+      known: r.known + (firstTry && known ? 1 : 0),
+      unknown: r.unknown + (firstTry && !known ? 1 : 0),
+      xp: r.xp + (known ? XP_CORRECT : XP_WRONG), // every answer earns XP, retries too
+    }));
+    if (!known && firstTry) {
+      const at = Math.min(index + 1 + RETRY_GAP, deck.length);
+      setDeck([...deck.slice(0, at), card, ...deck.slice(at)]);
+      setRetried(new Set(retried).add(card.id));
+    }
     setIndex(index + 1);
     setFlipped(false);
   }
@@ -152,8 +169,8 @@ export default function Practice() {
       <ResultScreen
         title={t("practice.done")}
         score={results.known}
-        total={deck.length}
-        xp={results.known * XP_CORRECT + results.unknown * XP_WRONG}
+        total={results.known + results.unknown}
+        xp={results.xp}
       >
         <button onClick={() => setDeck(null)} className={buttonClass("go", "lg")}>
           {t("practice.again")}

@@ -16,8 +16,8 @@ import { dayKey } from "./format";
 const MINUTE = 60 * 1000;
 const DAY = 24 * 60 * MINUTE;
 
-// Days until the next review for each box. A correct answer moves a word up
-// one box; a wrong answer sends it back to box 0.
+// Days until the next review for each box. A correct answer on a due word
+// moves it up one box; a wrong answer sends it back to box 0 (see nextEntry).
 const REVIEW_DAYS = [0, 1, 3, 7, 14, 30];
 
 export const XP_CORRECT = 10;
@@ -82,16 +82,26 @@ export function isDue(entry, now) {
   return Boolean(entry) && (entry.next_review_at ?? 0) <= now;
 }
 
+// The progress entry after one answer.
+// - Wrong: back to box 0, and it comes back after 10 minutes.
+// - Right when the item is due (or new): up one box, next review after that box's days.
+// - Right before it is due: the box and the review date stay the same, only
+//   the count goes up. Otherwise a few quizzes in one afternoon could push a
+//   word to the 30-day box without any spacing (learning-audit.md, B2).
 export function nextEntry(entry, correct, now) {
-  const box = correct ? Math.min((entry?.box ?? 0) + 1, REVIEW_DAYS.length - 1) : 0;
-  return {
+  const box = entry?.box ?? 0;
+  const due = !entry || (entry.next_review_at ?? 0) <= now;
+  const counts = {
     known: correct,
-    box,
     times_correct: (entry?.times_correct ?? 0) + (correct ? 1 : 0),
     times_wrong: (entry?.times_wrong ?? 0) + (correct ? 0 : 1),
-    // Wrong answers come back after 10 minutes
-    next_review_at: now + (correct ? REVIEW_DAYS[box] * DAY : 10 * MINUTE),
   };
+
+  if (!correct) return { ...counts, box: 0, next_review_at: now + 10 * MINUTE };
+  if (!due) return { ...counts, box, next_review_at: entry.next_review_at };
+
+  const newBox = Math.min(box + 1, REVIEW_DAYS.length - 1);
+  return { ...counts, box: newBox, next_review_at: now + REVIEW_DAYS[newBox] * DAY };
 }
 
 // Streak grows when you learn on consecutive days, and resets after a missed day

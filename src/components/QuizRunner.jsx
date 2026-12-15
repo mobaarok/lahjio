@@ -3,6 +3,7 @@ import AudioButton from "./AudioButton";
 import { CloseButton } from "./DarkStage";
 import Icon from "./Icon";
 import { useLocale } from "../hooks/useLocale";
+import { shuffled } from "../lib/format";
 import { XP_CORRECT } from "../lib/progress";
 import { playWord } from "../lib/speak";
 
@@ -11,19 +12,32 @@ import { playWord } from "../lib/speak";
 // indigo now), the question on a dark card, the answers as big rows, and a
 // lime or peach bar with the "next" button after each answer.
 // questions come from lib/quiz.js makeQuestions().
-// onAnswer(itemId, correct) runs after every answer; onFinish(score, wrongItems) at the end.
+// onAnswer(itemId, correct) runs after every answer (retries too).
+// onFinish(score, wrongItems, stats) runs at the end. score and wrongItems
+// count first tries only, out of questions.length; stats = { answers, correct }
+// counts every answer, retries included (for XP).
 // arabicFirst (reading courses) shows only the Arabic, so learners practise reading it.
 // closeTo: where the close button goes (or onClose to run instead).
+//
+// A question answered wrong comes back once, RETRY_GAP questions later (or at
+// the end), with its answers in a new order, so the learner gets it right
+// before the quiz ends (learning-audit.md, B4).
+const RETRY_GAP = 3;
+
 export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst = false, closeTo, onClose }) {
   const { t, num, meaningOf, pronunciationOf } = useLocale();
+  // The questions still to come, with retries added as the learner goes
+  const [queue, setQueue] = useState(questions);
   const [index, setIndex] = useState(0);
   const [selectedId, setSelectedId] = useState(null);
-  const [results, setResults] = useState([]); // true / false per answered question
+  const [results, setResults] = useState([]); // true / false per answered question in the queue
 
-  const question = questions[index];
+  const question = queue[index];
   const answered = selectedId !== null;
   const isRight = selectedId === question.item.id;
-  const score = results.filter(Boolean).length;
+  // "Listen" questions show no text until they're answered, so the learner
+  // has to listen (learning-audit.md, B1)
+  const hideText = question.type === "listen" && !answered;
 
   // Listen and read questions play the word as soon as they appear.
   // "Pick the Arabic" waits until it's answered, so the sound doesn't give it away.
@@ -38,12 +52,22 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
     if (question.type === "bn-ar") playWord(question.item); // hear the right answer
     setResults([...results, correct]);
     onAnswer?.(question.item.id, correct);
+
+    // Wrong the first time: put it back a few questions later
+    if (!correct && !question.retry) {
+      const retry = { ...question, retry: true, options: shuffled(question.options) };
+      const at = Math.min(index + 1 + RETRY_GAP, queue.length);
+      setQueue([...queue.slice(0, at), retry, ...queue.slice(at)]);
+    }
   }
 
   function next() {
-    if (index + 1 >= questions.length) {
-      const wrongItems = questions.filter((q, i) => results[i] === false).map((q) => q.item);
-      onFinish(score, wrongItems);
+    if (index + 1 >= queue.length) {
+      // Score and mistakes from first tries only
+      const firstTries = queue.map((q, i) => ({ q, ok: results[i] })).filter(({ q }) => !q.retry);
+      const score = firstTries.filter(({ ok }) => ok).length;
+      const wrongItems = firstTries.filter(({ ok }) => ok === false).map(({ q }) => q.item);
+      onFinish(score, wrongItems, { answers: results.length, correct: results.filter(Boolean).length });
       return;
     }
     setIndex(index + 1);
@@ -69,7 +93,7 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
       <div className="flex items-center gap-3">
         <CloseButton to={closeTo} onClick={onClose} label={closeLabel} />
         <div className="flex flex-1 gap-1" aria-hidden="true">
-          {questions.map((q, i) => (
+          {queue.map((q, i) => (
             <span
               key={i}
               className={`h-2 flex-1 rounded-full ${
@@ -85,20 +109,24 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
           ))}
         </div>
         <span className="font-display font-extrabold whitespace-nowrap">
-          {num(index + 1)}/{num(questions.length)}
+          {num(index + 1)}/{num(queue.length)}
         </span>
       </div>
 
-      {/* The question */}
-      <p className="mt-6 text-[15px] text-on-midnight short:mt-3">{t(`quiz.prompt.${question.type}`)}</p>
+      {/* The question ("Try this one again" on a retry) */}
+      <p className="mt-6 text-[15px] text-on-midnight short:mt-3">
+        {question.retry && <span className="font-bold text-coral">{t("quiz.retry")} · </span>}
+        {t(`quiz.prompt.${question.type}`)}
+      </p>
       <div className="mt-3 flex flex-col items-center gap-3.5 rounded-[30px] border border-midnight-line bg-midnight-card px-5 py-7 text-center short:mt-2 short:gap-1.5 short:py-4">
         {question.type === "bn-ar" ? (
           <p className="font-display text-3xl leading-tight font-extrabold">“{meaningOf(question.item)}”</p>
         ) : (
           <>
             <AudioButton item={question.item} size="xl" tone="brand" className="ring-[10px] ring-midnight-line short:size-14 short:ring-[6px]" />
-            {/* Reading courses: only the Arabic. Others: pronunciation big, Arabic small. */}
-            {arabicFirst && question.type === "ar-bn" ? (
+            {/* Listen, before answering: only the play button.
+                Reading courses: only the Arabic. Others: pronunciation big, Arabic small. */}
+            {hideText ? null : arabicFirst && question.type === "ar-bn" ? (
               <p lang="ar" dir="rtl" className="mt-2 font-arabic text-5xl font-bold">
                 {question.item.arabic}
               </p>
@@ -160,7 +188,7 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
             autoFocus
             className="inline-flex min-h-12 shrink-0 items-center gap-1.5 rounded-2xl bg-ink px-4.5 font-bold text-white hover:bg-slate-800"
           >
-            {index + 1 >= questions.length ? t("quiz.seeResult") : t("quiz.next")}
+            {index + 1 >= queue.length ? t("quiz.seeResult") : t("quiz.next")}
             <Icon name="right" className="size-4 rtl:rotate-180" />
           </button>
         </div>

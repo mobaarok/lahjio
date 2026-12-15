@@ -27,6 +27,7 @@ export default function Quiz() {
   const [questions, setQuestions] = useState(null); // null = start screen
   const [finalScore, setFinalScore] = useState(null);
   const [mistakes, setMistakes] = useState([]); // items answered wrong
+  const [xp, setXp] = useState(0); // from every answer, retries included
   // While questions or the result show, hide the menus (focus mode)
   useFocusSession(Boolean(questions));
 
@@ -42,13 +43,12 @@ export default function Quiz() {
   }
 
   if (questions && finalScore !== null) {
-    const wrong = questions.length - finalScore;
     return (
       <ResultScreen
         title={t("quiz.done")}
         score={finalScore}
         total={questions.length}
-        xp={finalScore * XP_CORRECT + wrong * XP_WRONG}
+        xp={xp}
         mistakes={mistakes}
       >
         <button onClick={start} className={buttonClass("go", "lg")}>
@@ -72,8 +72,9 @@ export default function Quiz() {
         <QuizRunner
           questions={questions}
           onAnswer={recordAnswer}
-          onFinish={(score, wrongItems) => {
+          onFinish={(score, wrongItems, stats) => {
             setMistakes(wrongItems);
+            setXp(stats.correct * XP_CORRECT + (stats.answers - stats.correct) * XP_WRONG);
             setFinalScore(score);
           }}
           onClose={() => setQuestions(null)}
