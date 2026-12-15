@@ -33,3 +33,6 @@ backups/
 
 # ElevenLabs API key for npm run audio (scripts/make-audio.mjs), never commit
 .env.elevenlabs
+
+# Static content file for the website (npm run content, made at every deploy)
+public/content/

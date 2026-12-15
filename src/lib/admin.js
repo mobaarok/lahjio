@@ -5,6 +5,7 @@ import {
   deleteDoc,
   doc,
   getDoc,
+  getCountFromServer,
   getDocs,
   increment,
   orderBy,
@@ -12,9 +13,11 @@ import {
   serverTimestamp,
   setDoc,
   updateDoc,
+  where,
   writeBatch,
 } from "firebase/firestore";
 import { db } from "../firebase";
+import { byOrder } from "./format";
 import { refreshContent } from "../hooks/useContent";
 
 // Every content change bumps the version, so learners download fresh content
@@ -25,6 +28,62 @@ export async function bumpVersion() {
     { merge: true }
   );
   refreshContent();
+}
+
+// The home page summary, saved in meta/content as "summary" so the landing
+// page reads one document instead of the whole library (lib/content.js,
+// loadSummary). Uses count queries, so it costs about 100 reads, not 2,700:
+//
+//   summary: { version, items, courses: [{ id, title_bn, title_en, languages,
+//              published_lessons }], updated_at }
+//
+// version is the content version it was built from; AdminLayout builds it
+// again when it is older than the current one. It never bumps the version.
+export async function updateContentSummary() {
+  const meta = await getDoc(doc(db, "meta", "content"));
+  const version = meta.exists() ? (meta.data().version ?? 0) : 0;
+
+  const published = (...path) => query(collection(db, ...path), where("status", "==", "published"));
+  const [courseSnap, itemCount] = await Promise.all([
+    getDocs(published("courses")),
+    getCountFromServer(published("items")),
+  ]);
+
+  const courses = await Promise.all(
+    courseSnap.docs.map(async (courseDoc) => {
+      const course = courseDoc.data();
+      const lessons = await getCountFromServer(published("courses", courseDoc.id, "lessons"));
+      return {
+        id: courseDoc.id,
+        title_bn: course.title_bn ?? "",
+        title_en: course.title_en ?? "",
+        languages: course.languages ?? null,
+        order: course.order ?? 0,
+        published_lessons: lessons.data().count,
+      };
+    })
+  );
+
+  await setDoc(
+    doc(db, "meta", "content"),
+    {
+      summary: {
+        version,
+        items: itemCount.data().count,
+        courses: courses.sort(byOrder),
+        updated_at: serverTimestamp(),
+      },
+    },
+    { merge: true }
+  );
+}
+
+// True when meta/content has no summary, or one built from an older version
+export async function summaryIsStale() {
+  const meta = await getDoc(doc(db, "meta", "content"));
+  if (!meta.exists()) return false; // no content yet: nothing to summarise
+  const data = meta.data();
+  return data.summary?.version !== (data.version ?? 0);
 }
 
 export async function listAll(...path) {
@@ -117,6 +176,8 @@ export async function publishCourse(courseId) {
 
   await updateLessonCount(courseId);
   await bumpVersion();
+  // A course was published: the landing page numbers change now, not next visit
+  await updateContentSummary().catch((err) => console.warn("Could not update the home page summary", err));
   return { lessons: lessonsToPublish.length, items: itemsToPublish.length };
 }
 

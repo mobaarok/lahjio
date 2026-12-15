@@ -7,11 +7,12 @@ import { pathSteps } from "../../lib/path";
 // A preview of the learning path from the Courses page: one card per step
 // (the path saved in Admin > Path, or the suggested one in lib/path.js).
 // Each card opens the Courses page on that step.
-export default function PathPreview({ content, courses }) {
+// summary comes from useSiteSummary(); courses are its courses for this language.
+export default function PathPreview({ summary, courses }) {
   const { t, num, localized } = useLocale();
 
-  const steps = pathSteps(content.path, content.courses);
-  const lessonCount = courses.reduce((sum, c) => sum + c.lessons.length, 0);
+  const steps = pathSteps(summary.path, summary.courses);
+  const lessonCount = courses.reduce((sum, c) => sum + c.published_lessons, 0);
 
   return (
     <section id="path" className="mx-auto max-w-6xl scroll-mt-20 px-4 pt-16 sm:pt-24">
@@ -22,7 +23,7 @@ export default function PathPreview({ content, courses }) {
             {t("landing.courses.stats", {
               courses: num(courses.length),
               lessons: num(lessonCount),
-              items: num(content.items.length),
+              items: num(summary.items),
             })}
           </p>
         </div>

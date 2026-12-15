@@ -96,6 +96,7 @@ The 36 courses cover places and situations; the main gap is building your own se
 - `npm run dev`: dev server on http://localhost:5173, using the **real** Firebase project
 - `npm run build`, `npx eslint src`
 - `npm run check:i18n`: every text key used in the code exists in every language file
+- `npm run content` (`:emulators` for the emulators): `scripts/export-content.mjs` saves all published content to `public/content/content.json` and `version.json` (git-ignored). It runs automatically in `npm run deploy`. The app loads content from that file when its version matches `meta/content.version`, so new devices cost no Firestore reads; after an admin edit the file is outdated and the app falls back to Firestore (~2,700 reads per new device) until the next deploy, and Admin shows a notice saying so. Reads only published content (no login), about 2,700 reads per run. Shared fetch code: `src/lib/contentFetch.js` (must stay Node-safe).
 - `npm run deploy`: publishes the current local code to the live site (https://lahjio.com). It builds, then `scripts/deploy.mjs` pushes `dist` to `gh-pages` (since 2026-12-10; the `gh-pages` package failed on Windows with `spawn ENAMETOOLONG` once the site had ~1,700 files). It never copies dotfiles. `npm run deploy:dry` shows what would change without pushing.
 - `npm run backup` / `npm run restore`: see "Backup and restore" below
 
@@ -176,6 +177,12 @@ courses/{courseId}           title_bn/en, description_bn/en, type, level,
                              reply_exercises (optional, web only since 2026-12-05:
                              "Build your reply" tiles; shape in src/lib/reply.js)
 meta/content                 version, bumped on every content change
+                             summary (web only, since 2026-12-15): { version, items,
+                             courses: [{ id, title_bn, title_en, languages, order,
+                             published_lessons }], updated_at } for the landing page, so
+                             guests read 2 docs, not ~2,700. Built by updateContentSummary()
+                             (lib/admin.js) when an admin opens /admin and it is older than
+                             version, and after Publish everything
 meta/path                    the learning path on the Courses page (Admin > Path, web only):
                              steps: [{ id, title_en, title_bn, about_en, about_bn,
                              level, course_ids }]. Missing = learners see the suggested

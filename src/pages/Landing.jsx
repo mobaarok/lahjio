@@ -7,7 +7,7 @@ import PathPreview from "../components/landing/PathPreview";
 import Faq from "../components/landing/Faq";
 import FinalCta from "../components/landing/FinalCta";
 import { sectionTitle } from "../components/landing/landingStyles";
-import { useContent } from "../hooks/useContent";
+import { useSiteSummary } from "../hooks/useSiteSummary";
 import { useLocale } from "../hooks/useLocale";
 import { coursesForLocale } from "../lib/courses";
 
@@ -34,10 +34,12 @@ const trySteps = ["listen", "understand", "check", "remember"];
 
 export default function Landing() {
   const { t, locale, pronunciationOf } = useLocale();
-  const { content } = useContent();
+  // A small summary, not the whole library: visitors who only look at the
+  // home page cost two Firestore reads instead of about 2,700
+  const summary = useSiteSummary();
 
-  // Real courses, once the content has loaded
-  const courses = content ? coursesForLocale(content.courses, locale) : [];
+  // Real courses, once the summary has loaded
+  const courses = summary ? coursesForLocale(summary.courses, locale) : [];
   const jobPacks = courses.filter((c) => c.id.startsWith("job-"));
 
   // full-bleed lets every section reach the screen edges; -mt-6 and -mb-12
@@ -103,7 +105,7 @@ export default function Landing() {
       </section>
 
       {jobPacks.length > 0 && <JobPacks jobPacks={jobPacks} />}
-      {courses.length > 0 && <PathPreview content={content} courses={courses} />}
+      {courses.length > 0 && <PathPreview summary={summary} courses={courses} />}
       <Faq />
       <FinalCta />
     </div>

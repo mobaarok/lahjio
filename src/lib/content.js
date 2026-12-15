@@ -1,20 +1,21 @@
 // Learner content: published items, categories, courses, lessons and conversations.
 // A copy saved before conversations existed has no "conversations" list, so
 // pages read it as content.conversations ?? [].
-// Saved on the device and downloaded again only when meta/content.version changes.
+//
+// Where it comes from, cheapest first:
+//   1. the copy saved on this device, while meta/content.version is unchanged
+//   2. the static file content/content.json on the website, made at every
+//      deploy by scripts/export-content.mjs (no Firestore reads at all)
+//   3. Firestore itself (about 2,700 reads), only when the file is older than
+//      the content, i.e. an admin changed something since the last deploy
 import { collection, doc, getDoc, getDocs, limit, query, where } from "firebase/firestore";
 import { db } from "../firebase";
-import { byOrder } from "./format";
+import { fetchPublished, fetchVersion, toPlain } from "./contentFetch";
 
 const CACHE_KEY = "lahjio-content-v1";
 
-// Firestore timestamps can't be saved as JSON, and learners don't need them
-function toPlain(snapshot) {
-  const data = { id: snapshot.id, ...snapshot.data() };
-  delete data.created_at;
-  delete data.updated_at;
-  return data;
-}
+// The static files on the website (public/content/, made at deploy time)
+const STATIC_DIR = `${import.meta.env.BASE_URL}content/`;
 
 function readCache() {
   try {
@@ -32,52 +33,31 @@ function writeCache(content) {
   }
 }
 
-function published(path) {
-  return getDocs(query(collection(db, ...path), where("status", "==", "published")));
-}
-
-// Published conversations (lib/conversations.js). If the security rules for
-// them aren't published yet, Firestore refuses the query: then there are
-// simply no conversations, and the rest of the app still loads.
-async function publishedConversations() {
+// The version number of the static content file, or null when there is none
+// (for example with npm run dev). version.json is tiny, so this check is
+// cheap; the big file is only downloaded when its version is the right one.
+export async function staticContentVersion() {
   try {
-    const snapshot = await published(["conversations"]);
-    return snapshot.docs.map(toPlain).sort(byOrder);
+    const response = await fetch(`${STATIC_DIR}version.json`, { cache: "no-cache" });
+    if (!response.ok) return null;
+    return (await response.json()).version ?? null;
   } catch {
-    return [];
+    return null;
   }
 }
 
-async function fetchPublished() {
-  const [items, categories, courses, path, conversations] = await Promise.all([
-    published(["items"]),
-    getDocs(collection(db, "categories")),
-    published(["courses"]),
-    getDoc(doc(db, "meta", "path")), // the learning path (lib/path.js)
-    publishedConversations(),
-  ]);
-
-  const courseList = courses.docs.map(toPlain).sort(byOrder);
-  const lessons = await Promise.all(
-    courseList.map((course) => published(["courses", course.id, "lessons"]))
-  );
-  courseList.forEach((course, i) => {
-    course.lessons = lessons[i].docs.map(toPlain).sort(byOrder);
-  });
-
-  // Learners only see topics that have published words, so topics whose
-  // words were all archived disappear from the filters
-  const itemList = items.docs.map(toPlain);
-  const usedTopics = new Set(itemList.flatMap((item) => item.category_ids ?? []));
-
-  return {
-    items: itemList,
-    categories: categories.docs.map(toPlain).filter((c) => usedTopics.has(c.id)).sort(byOrder),
-    courses: courseList,
-    // null until an admin saves a path in Admin > Path
-    path: path.exists() ? { steps: path.data().steps ?? [] } : null,
-    conversations,
-  };
+// The static content file, but only when it holds exactly this version
+async function fetchStaticContent(version) {
+  if ((await staticContentVersion()) !== version) return null;
+  try {
+    // ?v= makes sure the browser doesn't use an older copy from its own cache
+    const response = await fetch(`${STATIC_DIR}content.json?v=${version}`);
+    if (!response.ok) return null;
+    const content = await response.json();
+    return content.version === version ? content : null;
+  } catch {
+    return null;
+  }
 }
 
 export async function loadContent() {
@@ -85,8 +65,7 @@ export async function loadContent() {
   let version;
 
   try {
-    const meta = await getDoc(doc(db, "meta", "content"));
-    version = meta.exists() ? meta.data().version : 0;
+    version = await fetchVersion(db);
   } catch (err) {
     if (cached) return cached; // offline: use the saved copy
     throw err;
@@ -94,9 +73,35 @@ export async function loadContent() {
 
   if (cached && cached.version === version) return cached;
 
-  const content = { version, ...(await fetchPublished()) };
+  const content = (await fetchStaticContent(version)) ?? { version, ...(await fetchPublished(db)) };
   writeCache(content);
   return content;
+}
+
+// For the landing page: the small summary in meta/content (built by
+// updateContentSummary in lib/admin.js) and the learning path, two reads
+// instead of downloading every item. When the device already has the full
+// content saved, the numbers come from it and nothing is read.
+// Returns { courses, items, path } or null when there is no summary yet.
+export async function loadSummary() {
+  const cached = readCache();
+  if (cached) {
+    return {
+      courses: cached.courses.map((c) => ({ ...c, published_lessons: c.lessons.length })),
+      items: cached.items.length,
+      path: cached.path,
+    };
+  }
+
+  const [meta, path] = await Promise.all([getDoc(doc(db, "meta", "content")), getDoc(doc(db, "meta", "path"))]);
+  const summary = meta.exists() ? meta.data().summary : null;
+  if (!summary) return null;
+
+  return {
+    courses: summary.courses ?? [],
+    items: summary.items ?? 0,
+    path: path.exists() ? { steps: path.data().steps ?? [] } : null,
+  };
 }
 
 // True when the device already has a saved copy of the content
