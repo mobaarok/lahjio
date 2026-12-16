@@ -16,7 +16,7 @@ import { byOrder, dayKey } from "./format";
 
 const MINUTE = 60 * 1000;
 const DAY = 24 * 60 * MINUTE;
-export const ONLINE_MINUTES = 5;
+export const ONLINE_MINUTES = 12; // a little longer than the 10-minute heartbeat (VisitTracker)
 
 const toMillis = (value) => value?.toMillis?.() ?? null;
 

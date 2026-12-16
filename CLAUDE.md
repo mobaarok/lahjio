@@ -111,7 +111,8 @@ The admin test account can open `/admin`. `npm run seed:learners` adds 8 fake le
 ### Analytics
 
 - **Admin > Analytics** and **Admin > Users** read Firestore directly (`src/lib/analytics.js`): every user profile and lesson result on each load, count queries for daily activity, and all saved answers only when "Load word stats" is clicked. Fine on the free plan for a few thousand learners; after that, move the sums to a daily Cloud Function.
-- `VisitTracker` saves a visit when the app opens and a heartbeat every 3 minutes while it's on screen ("online now" = seen in the last 5 minutes). Country comes from the phone's time zone (`src/lib/countries.js`), so it's a good guess, not exact.
+- `VisitTracker` saves a visit when the app opens and a heartbeat every 10 minutes while it's on screen ("online now" = seen in the last 12 minutes; the daily `activity` note is written once a day per open app).
+- **Saving Firestore reads (2026-12-16):** Admin pages keep the collections they read until the content version changes (`listAll` in `src/lib/admin.js`), and `loadProgress` reads a learner's progress in full once a day, then only documents with a newer `updated_at` (`FULL_READ_DAYS` in `src/lib/progress.js`; can go to 7 once the Android app is known to set `updated_at` with the server time). Country comes from the phone's time zone (`src/lib/countries.js`), so it's a good guess, not exact.
 - Google Analytics (`src/lib/googleAnalytics.js`, `PageViewTracker`) covers visitors who don't sign up. It's off until `VITE_FIREBASE_MEASUREMENT_ID` is in `.env`, and always off with the emulators. Its reports are in the Firebase Console, not the admin.
 
 ### Backup and restore

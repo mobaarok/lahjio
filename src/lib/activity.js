@@ -67,7 +67,16 @@ export async function recordHeartbeat(uid) {
   ]);
 }
 
+// The day this app last wrote the daily note, per learner, so heartbeats
+// write it once a day instead of every few minutes
+const markedDay = {};
+
 function markActiveToday(uid) {
   const day = dayKey();
-  return setDoc(doc(db, "activity", `${uid}_${day}`), { uid, day });
+  if (markedDay[uid] === day) return Promise.resolve();
+  markedDay[uid] = day;
+  return setDoc(doc(db, "activity", `${uid}_${day}`), { uid, day }).catch((error) => {
+    delete markedDay[uid]; // try again at the next heartbeat
+    throw error;
+  });
 }

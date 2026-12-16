@@ -4,10 +4,13 @@ import {
   doc,
   getDoc,
   getDocs,
+  getDocsFromCache,
   increment,
+  query,
   serverTimestamp,
   setDoc,
   Timestamp,
+  where,
   writeBatch,
 } from "firebase/firestore";
 import { db } from "../firebase";
@@ -28,14 +31,79 @@ export const DEFAULT_DAILY_GOAL = 20; // answers per day
 
 const toMillis = (value) => value?.toMillis?.() ?? null;
 
+// ---------- Loading progress with few Firestore reads ----------
+// Reading a whole progress collection costs one read per document: a learner
+// who has practised 500 words cost 500 reads on every app open. Firestore
+// already keeps a copy on the phone (firebase.js), so after one full read we
+// take the documents from that copy (free) and ask the server only for those
+// whose updated_at is newer than the newest one we have seen. Every save in
+// this file sets updated_at.
+//
+// A full read still happens on a new device, when the phone's copy looks
+// incomplete, and once every FULL_READ_DAYS, to pick up documents saved
+// without updated_at (older entries, or another app).
+const FULL_READ_DAYS = 1;
+const SYNC_MARGIN = 10 * MINUTE; // re-read a little before the newest, to be safe
+const SYNC_KEY = "lahjio.progressSync.v1.";
+
+function readSyncState(uid) {
+  try {
+    return JSON.parse(localStorage.getItem(SYNC_KEY + uid)) ?? {};
+  } catch {
+    return {};
+  }
+}
+
+function saveSyncState(uid, state) {
+  try {
+    localStorage.setItem(SYNC_KEY + uid, JSON.stringify(state));
+  } catch {
+    // no storage (private mode): the next open does a full read
+  }
+}
+
+// The newest updated_at among these documents, in milliseconds (0 if none)
+function newestUpdate(docs, start = 0) {
+  return docs.reduce((newest, d) => Math.max(newest, toMillis(d.data().updated_at) ?? 0), start);
+}
+
+// All documents of users/{uid}/{name}, reading only what changed when it can.
+// syncState is updated in place; the caller saves it.
+async function loadCollection(uid, name, syncState) {
+  const ref = collection(db, "users", uid, name);
+  const last = syncState[name];
+  const now = Date.now();
+
+  if (last && now - last.full_at < FULL_READ_DAYS * DAY) {
+    try {
+      const cached = await getDocsFromCache(ref);
+      // Fewer documents than last time means the phone's copy was cleared
+      if (cached.size >= last.count) {
+        const since = Timestamp.fromMillis(Math.max(0, last.newest - SYNC_MARGIN));
+        const changed = await getDocs(query(ref, where("updated_at", ">", since)));
+        const byId = new Map(cached.docs.map((d) => [d.id, d]));
+        changed.forEach((d) => byId.set(d.id, d));
+        syncState[name] = { ...last, count: byId.size, newest: newestUpdate(changed.docs, last.newest) };
+        return [...byId.values()];
+      }
+    } catch {
+      // fall back to a full read below
+    }
+  }
+
+  const snapshot = await getDocs(ref);
+  syncState[name] = { full_at: now, count: snapshot.size, newest: newestUpdate(snapshot.docs) };
+  return snapshot.docs;
+}
+
 // Finished conversations. If the security rules for them aren't published
 // yet, Firestore refuses: then nothing is finished yet, and the rest of the
 // learner's progress still loads.
-async function loadConversationProgress(uid) {
+async function loadConversationProgress(uid, syncState) {
   const map = {};
   try {
-    const snapshot = await getDocs(collection(db, "users", uid, "conversation_progress"));
-    snapshot.forEach((d) => {
+    const docs = await loadCollection(uid, "conversation_progress", syncState);
+    docs.forEach((d) => {
       map[d.id] = { status: d.data().status, best_score: d.data().best_score ?? 0 };
     });
   } catch {
@@ -45,12 +113,14 @@ async function loadConversationProgress(uid) {
 }
 
 export async function loadProgress(uid) {
+  const syncState = readSyncState(uid);
   const [progress, lessons, profile, conversations] = await Promise.all([
-    getDocs(collection(db, "users", uid, "progress")),
-    getDocs(collection(db, "users", uid, "lesson_progress")),
+    loadCollection(uid, "progress", syncState),
+    loadCollection(uid, "lesson_progress", syncState),
     getDoc(doc(db, "users", uid)),
-    loadConversationProgress(uid),
+    loadConversationProgress(uid, syncState),
   ]);
+  saveSyncState(uid, syncState);
 
   const progressMap = {};
   progress.forEach((d) => {

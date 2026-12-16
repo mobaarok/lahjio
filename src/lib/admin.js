@@ -27,6 +27,7 @@ export async function bumpVersion() {
     { version: increment(1), updated_at: serverTimestamp() },
     { merge: true }
   );
+  listCache.clear(); // the admin's saved lists are now out of date
   refreshContent();
 }
 
@@ -86,9 +87,29 @@ export async function summaryIsStale() {
   return data.summary?.version !== (data.version ?? 0);
 }
 
+// Collections the admin already read in this visit, so moving between admin
+// pages doesn't read all ~2,400 items again (that alone could use up the free
+// daily read limit). Each copy remembers the content version it was read at:
+// every content write bumps the version (bumpVersion), so a copy is reused
+// only while nothing has changed, checked with one read of meta/content.
+const listCache = new Map(); // "items" or "courses/x/lessons" -> { version, rows }
+
+async function currentVersion() {
+  const meta = await getDoc(doc(db, "meta", "content"));
+  return meta.exists() ? (meta.data().version ?? 0) : 0;
+}
+
 export async function listAll(...path) {
+  const key = path.join("/");
+  const version = await currentVersion();
+  const cached = listCache.get(key);
+  // A copy of the rows, so a page that changes them can't change the cache
+  if (cached && cached.version === version) return cached.rows.map((row) => ({ ...row }));
+
   const snapshot = await getDocs(collection(db, ...path));
-  return snapshot.docs.map((d) => ({ id: d.id, ...d.data() }));
+  const rows = snapshot.docs.map((d) => ({ id: d.id, ...d.data() }));
+  listCache.set(key, { version, rows });
+  return rows.map((row) => ({ ...row }));
 }
 
 export async function getOne(...path) {

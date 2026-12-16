@@ -3,8 +3,11 @@ import { useAuth } from "../hooks/useAuth";
 import { useLocale } from "../hooks/useLocale";
 import { recordHeartbeat, recordVisit } from "../lib/activity";
 
-// How often an open app says "still here", for "online now" in the admin
-const HEARTBEAT_MS = 3 * 60 * 1000;
+// How often an open app says "still here", for "online now" in the admin.
+// Every 10 minutes, not 3: each heartbeat is a Firestore write, and writes
+// count against the free daily limit (ONLINE_MINUTES in lib/analytics.js
+// must stay a little longer than this).
+const HEARTBEAT_MS = 10 * 60 * 1000;
 
 // Shows nothing. Records visits of logged-in learners for Admin > Analytics.
 // Tracking errors are ignored: they must never get in a learner's way.
