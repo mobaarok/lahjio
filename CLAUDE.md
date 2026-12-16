@@ -32,14 +32,14 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 - **Testing setup:** local Firebase emulators with seed data and test accounts
 - **Backup and restore scripts** (`npm run backup`, `npm run restore`) for moving a whole Firebase project
 
-**Firebase project:** `lahjio` (Firestore in `nam5`), since 2026-11-09. Everything was moved from the old project `lahjio-beta` (the owner deleted it in the Firebase Console on 2026-12-09; Google can restore it until about 2027-01-08; the local backup of it was deleted by the owner on 2026-12-10, so after that date there is no copy): all 979 documents and the 4 login accounts with the same user ids, so progress and admin access carried over. The one email/password account came over without its password and needs "Forgot password" once.
+**Firebase project:** `lahjio` (Firestore in `nam5`), since 2026-11-09. Everything was moved from the old project `lahjio-beta` (the owner deleted it in the Firebase Console on 2026-12-09; Google can restore it until about 2027-01-08; the local backup of it was deleted by the owner on 2026-12-10, so after that date there is no copy): all 979 documents and the 4 login accounts with the same user ids, so progress and admin access carried over.
 
 **Real Firestore content** (replaced on 2026-11-04: all old courses, items and categories were deleted with Start fresh):
 
 - 53 published courses, all free for now (`is_free: true`) and for Bangla and English learners, in this order: Survival Arabic: 7 days, Work Arabic, Daily Life Arabic, Understanding Saudis, 8 job packs (drivers, delivery riders, construction, restaurant staff, cleaners, security, sales, optical shop), Read Arabic in 10 days, then (published 2026-12-09) Numbers, money, time and dates; Make your own sentences; Hospital and doctor; Housing and room; Ramadan, Eid and mosque; Phone calls; Family and small talk, then (published 2026-12-09, second batch) Iqama, Absher and offices; Getting around the city; Barber, laundry and tailor; Clothes and the mall; Cooking and food at home; Weather and seasons; Police, lost items and problems; Sending money and post, then (published 2026-12-09, third batch) eight more job packs: office boy and tea boy, storekeeper and warehouse, mechanic, farm and shepherd, electrician and plumber, supermarket, petrol station and car wash, hotel staff, then (published 2026-12-09, fourth batch, after deploying the same-Arabic import rule) seventeen more: Everyday verbs; Talking about the past; Plans and the future; Telling a story; Talking to a man, a woman or a group; Describing people and things; Feelings; Broken Arabic, fixed; Airport and travel home; Life events; Hospitality and the majlis; Respect and taboo; Finding or changing a job; Umrah and Hajj; job packs AC technician, carpenter, painter
 - 221 lessons and 2,357 items (Admin > Items, 2026-12-09; all published) in Saudi (Riyadh/Jeddah) dialect, many with Bangla and English notes. Not yet reviewed by a native speaker.
 - The owner's plan: Survival and Read Arabic lesson 1 stay free; the other courses become paid once payments exist (Phase 6)
-- Admins: the owner adds and removes them in **Admin > Admins** (by the email they signed up with; they must have opened the app once). Only an admin whose `admins/{uid}` has `owner: true` can do that, and nobody can remove themself, so the owner always stays. `owner: true` is set by hand in the Firebase Console, never from the app. In `lahjio` only the owner (`mobarokhrsa@gmail.com`) is an admin so far; the old project's second admin was not moved.
+- Admins: the owner adds and removes them in **Admin > Admins** (by the email they signed up with; they must have opened the app once). Only an admin whose `admins/{uid}` has `owner: true` can do that, and nobody can remove themself, so the owner always stays. `owner: true` is set by hand in the Firebase Console, never from the app. In `lahjio` only the owner (`mobarokhrsa@gmail.com`) is an admin so far.
 
 **Known gaps:**
 
@@ -56,10 +56,8 @@ Code: https://github.com/mobaarok/lahjio (renamed from `lahjio-beta` on 2026-11-
 **Android app:** the owner is building an Android app in a separate project that uses the same Firebase project (`lahjio`) and the same Firestore data. Keep data changes compatible with it: don't rename fields or change what a field holds without checking with the owner.
 - JavaScript files (2026-12-15, `vite.config.js` `codeSplitting`): our code about 157 KB, Firebase about 294 KB, React about 258 KB (44, 90 and 82 KB gzipped). Firebase and React are separate files so phones keep them cached across deploys; Google Analytics, the Hindi and Urdu texts and every page except Home load only when needed
 
-**Loose ends from the 2026-11-09 move** (check with the owner):
+**After the 2026-11-09 move:**
 
-- The one email/password learner must use "Forgot password" once
-- The old project's second admin is not an admin in `lahjio`; add their uid to `admins` if needed
 - Login on https://lahjio.com works and the Google sign-in branding is verified (owner confirmed 2026-11-14)
 - The Android app must use `https://lahjio.com/` in front of audio paths; `lahjio.app` no longer serves the site
 
