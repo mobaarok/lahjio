@@ -1,5 +1,5 @@
 // Builds content-packs/conversations-beginner-1.json: the first 10 beginner
-// conversations (CONVERSATIONS-PLAN.md, section 7). Load the file in
+// conversations (CLAUDE.md, "Conversations"). Load the file in
 // Admin > Import. Run from the project folder:  node scripts/content-packs/conversations.mjs
 //
 // Written in Node, not Python like the course scripts, because Python isn't

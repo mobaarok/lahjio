@@ -1,4 +1,4 @@
-# Conversations pack (see CONVERSATIONS-PLAN.md). Writes
+# Conversations pack (see CLAUDE.md, "Conversations"). Writes
 # content-packs/conversations-1.json, which Admin > Import loads as drafts.
 # Run from this folder:  python conversations.py
 #

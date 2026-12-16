@@ -1,6 +1,6 @@
 // Real conversations: two people talking in a real situation, from beginner
 // to advanced. Its own section of the app (/conversations), not a course.
-// The full plan is in CONVERSATIONS-PLAN.md.
+// A summary is in CLAUDE.md, "Conversations".
 //
 // conversations/{conversationId}
 //   title_bn, title_en, scene_bn, scene_en   the situation in one line

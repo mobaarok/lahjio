@@ -77,7 +77,7 @@ for (const { id, ...item } of items) {
   await setDoc(doc(db, "items", id), { ...item, created_at: serverTimestamp(), updated_at: serverTimestamp() });
 }
 
-// Two short test conversations that use the seed items (CONVERSATIONS-PLAN.md)
+// Two short test conversations that use the seed items (CLAUDE.md, "Conversations")
 const conversations = JSON.parse(readFileSync(new URL("./seed-conversations.json", import.meta.url), "utf8"));
 for (const { id, ...conversation } of conversations) {
   await setDoc(doc(db, "conversations", id), { ...conversation, created_at: serverTimestamp(), updated_at: serverTimestamp() });

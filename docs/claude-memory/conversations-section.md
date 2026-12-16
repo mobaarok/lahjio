@@ -6,7 +6,7 @@ metadata:
   modified: 2026-12-13
 ---
 
-The Conversations section (roadmap step 3, full plan in `CONVERSATIONS-PLAN.md`) went live on 2026-12-13: learner pages `/#/conversations` (Listen, Read, Your turn with 3 reply choices, results with XP), Admin > Conversations, conversation files in Admin > Import, Firestore rules published to `lahjio`, and the first 10 beginner conversations (`cv-*`, 83 lines, with audio) imported and published.
+The Conversations section (roadmap step 3, summary in CLAUDE.md, "Conversations") went live on 2026-12-13: learner pages `/#/conversations` (Listen, Read, Your turn with 3 reply choices, results with XP), Admin > Conversations, conversation files in Admin > Import, Firestore rules published to `lahjio`, and the first 10 beginner conversations (`cv-*`, 83 lines, with audio) imported and published.
 
 **Menu (owner's choice, "option 1"):** Conversations took the Words place in the phone tab bar. The Words library opens from a card on Practice and a "See all words" link under the word of the day. Desktop navbar: Courses, Conversations, Words, Practice, Progress, Learn (Quiz is linked from Practice and the dashboard).
 
