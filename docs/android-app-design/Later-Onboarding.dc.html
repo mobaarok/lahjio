@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Onboarding: pick your job</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F6F4EF; font-family: 'Hind Siliguri', sans-serif; color: #13102B; display: flex; flex-direction: column; padding: 20px 20px 24px">
+
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="Now-Language.dc.html" aria-label="পেছনে যাও" style="width: 44px; height: 44px; flex: none; box-sizing: border-box; border-radius: 14px; border: 2px solid #E4E1D8; background: #fff; display: flex; align-items: center; justify-content: center; color: #13102B">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+</a>
+<div role="img" aria-label="ধাপ ২, মোট ৩" style="flex: 1; height: 14px; background: #E4E1D8; border-radius: 99px"><div style="width: 66%; height: 100%; background: #5145E5; border-radius: 99px; box-shadow: inset 0 -3px 0 #3A30B8"></div></div>
+</div>
+
+<div style="margin-top: 26px; display: flex; gap: 12px; align-items: flex-end">
+<svg width="56" height="56" viewBox="0 0 200 200" aria-hidden="true" style="flex: none"><rect width="200" height="200" rx="44" fill="#C8F26D"></rect><circle cx="74" cy="78" r="13" fill="#13102B"></circle><circle cx="126" cy="78" r="13" fill="#13102B"></circle><path d="M46 108 Q46 160 100 160 Q154 160 154 108" fill="none" stroke="#13102B" stroke-width="16" stroke-linecap="round"></path><circle cx="100" cy="124" r="10" fill="#5145E5"></circle></svg>
+<div style="position: relative; background: #fff; border: 2px solid #E4E1D8; border-radius: 18px 18px 18px 4px; padding: 10px 14px; font-size: 15px; font-weight: 500; line-height: 1.4">তোমার কাজের আরবি আগে শেখাবো। পরে বদলাতে পারবে।</div>
+</div>
+
+<h1 style="margin: 22px 0 4px; font-size: 28px; font-weight: 700; line-height: 1.2">তুমি কী কাজ করো?</h1>
+<p style="margin: 0 0 16px; font-size: 15px; color: #5B5770">একটা বেছে নাও</p>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{jobs}}" as="job" hint-placeholder-count="8">
+<button onClick="{{job.pick}}" aria-pressed="{{job.pressed}}" style="{{job.style}}">
+<span style="{{job.iconStyle}}">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{job.d}}"></path></svg>
+</span>
+<span style="font-size: 16px; font-weight: 600; text-align: left; line-height: 1.25">{{job.label}}</span>
+</button>
+</sc-for>
+</div>
+
+<div style="flex: 1"></div>
+<a href="Now-Goal.dc.html" style="min-height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: #C8F26D; box-shadow: 0 6px 0 #9BC43F; color: #13102B; font-size: 18px; font-weight: 700; text-decoration: none">চালিয়ে যাও</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { picked: 'driver' };
+  }
+  renderVals() {
+    const jobs = [
+      { id: 'driver', label: 'ড্রাইভার', d: 'M5 16h14M5 16l1.5-5h11L19 16M5 16v3h3v-3M16 16v3h3v-3M8 13.5h.01M16 13.5h.01' },
+      { id: 'delivery', label: 'ডেলিভারি রাইডার', d: 'M3 7l9-4 9 4v10l-9 4-9-4V7zM3 7l9 4 9-4M12 11v10' },
+      { id: 'build', label: 'নির্মাণ কাজ', d: 'M4 16a8 8 0 0 1 16 0M2 16h20v3H2zM10 9V5h4v4' },
+      { id: 'food', label: 'রেস্টুরেন্ট', d: 'M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-2 6 0 8v10' },
+      { id: 'clean', label: 'পরিষ্কারের কাজ', d: 'M12 3v9M8 12h8l2 9H6l2-9z' },
+      { id: 'guard', label: 'সিকিউরিটি', d: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z' },
+      { id: 'sales', label: 'সেলস / দোকান', d: 'M3 12V4h8l10 10-8 8L3 12zM7.5 8.5h.01' },
+      { id: 'other', label: 'অন্য কাজ', d: 'M5 12h.01M12 12h.01M19 12h.01' }
+    ];
+    const picked = this.state.picked;
+    return {
+      jobs: jobs.map((j) => {
+        const on = j.id === picked;
+        return {
+          ...j,
+          pressed: on ? 'true' : 'false',
+          pick: () => this.setState({ picked: j.id }),
+          style: 'min-height: 64px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 18px; font-family: inherit; color: #13102B; cursor: pointer; ' +
+            (on ? 'background: #EEECFF; border: 2px solid #5145E5; box-shadow: 0 4px 0 #5145E5;' : 'background: #fff; border: 2px solid #E4E1D8; box-shadow: 0 4px 0 #E4E1D8;'),
+          iconStyle: 'width: 40px; height: 40px; flex: none; border-radius: 12px; display: flex; align-items: center; justify-content: center; ' +
+            (on ? 'background: #5145E5; color: #fff;' : 'background: #F6F4EF; color: #5145E5;')
+        };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

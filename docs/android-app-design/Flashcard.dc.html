@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Flashcards</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Noto+Naskh+Arabic:wght@500;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; background: #13102B; font-family: 'Hind Siliguri', sans-serif; color: #fff; display: flex; flex-direction: column; padding: 18px 20px 24px">
+
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="Practice.dc.html" aria-label="বন্ধ করো" style="width: 44px; height: 44px; flex: none; border-radius: 14px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #C9C4E8">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</a>
+<div style="flex: 1; font-size: 16px; font-weight: 700">রিভিউ বাকি</div>
+<div style="font: 700 15px 'Bricolage Grotesque', sans-serif; color: #C9C4E8">৭/২৪</div>
+</div>
+
+<div style="flex: 1; position: relative; margin-top: 26px">
+<div aria-hidden="true" style="position: absolute; left: 24px; right: 24px; top: 0; bottom: 36px; border-radius: 30px; background: #2B2560; transform: rotate(-4deg)"></div>
+<div aria-hidden="true" style="position: absolute; left: 12px; right: 12px; top: 0; bottom: 30px; border-radius: 30px; background: #3A30B8; transform: rotate(3deg)"></div>
+<button onClick="{{flip}}" aria-label="কার্ড উল্টাও" style="position: absolute; left: 0; right: 0; top: 0; bottom: 24px; border: 0; border-radius: 30px; background: #5145E5; box-shadow: 0 8px 0 #2B2560; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 24px; font-family: inherit; cursor: pointer">
+<span style="font-size: 38px; font-weight: 700; line-height: 1.2">মাসা আল-খেইর</span>
+<span lang="ar" dir="rtl" style="font: 700 26px 'Noto Naskh Arabic', serif; color: #DCD8FF">مساء الخير</span>
+<sc-if value="{{showBack}}" hint-placeholder-val="{{ false }}">
+<span style="margin-top: 12px; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<span style="width: 48px; height: 4px; border-radius: 99px; background: #C8F26D"></span>
+<span style="font-size: 22px; font-weight: 700; color: #C8F26D">শুভ সন্ধ্যা</span>
+<span style="font-size: 14px; color: #DCD8FF">উত্তর: 'মাসা আন-নূর'</span>
+</span>
+</sc-if>
+<sc-if value="{{showFront}}" hint-placeholder-val="{{ true }}">
+<span style="margin-top: 16px; font-size: 14px; color: #DCD8FF; display: flex; align-items: center; gap: 6px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3M20 4v4h-4"></path></svg>
+মানে দেখতে ট্যাপ করো</span>
+</sc-if>
+</button>
+</div>
+
+<div style="margin-top: 14px; display: flex; gap: 12px">
+<button style="flex: 1; min-height: 58px; border: 0; border-radius: 18px; background: #FF8A6B; box-shadow: 0 6px 0 #E0664A; color: #13102B; font: 700 17px 'Hind Siliguri', sans-serif">আবার দেখাও</button>
+<button style="flex: 1; min-height: 58px; border: 0; border-radius: 18px; background: #C8F26D; box-shadow: 0 6px 0 #9BC43F; color: #13102B; font: 700 17px 'Hind Siliguri', sans-serif">জানি</button>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { back: false };
+  }
+  renderVals() {
+    const back = this.state.back;
+    return {
+      showBack: back,
+      showFront: !back,
+      flip: () => this.setState({ back: !back })
+    };
+  }
+}
+</script>
+</body>
+</html>

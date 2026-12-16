@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Daily goal</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; background: #F6F4EF; font-family: 'Hind Siliguri', sans-serif; color: #13102B; display: flex; flex-direction: column; padding: 20px 20px 24px">
+
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="Now-Language.dc.html" aria-label="পেছনে যাও" style="width: 44px; height: 44px; flex: none; box-sizing: border-box; border-radius: 14px; border: 2px solid #E4E1D8; background: #fff; display: flex; align-items: center; justify-content: center; color: #13102B">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+</a>
+<div role="img" aria-label="ধাপ ৩, মোট ৩" style="flex: 1; height: 14px; background: #E4E1D8; border-radius: 99px"><div style="width: 100%; height: 100%; background: #5145E5; border-radius: 99px; box-shadow: inset 0 -3px 0 #3A30B8"></div></div>
+</div>
+
+<div style="margin-top: 28px; display: flex; align-items: center; gap: 14px">
+<div style="width: 64px; height: 64px; flex: none; border-radius: 22px; background: #FF8A6B; box-shadow: 0 5px 0 #E0664A; display: flex; align-items: center; justify-content: center">
+<svg width="34" height="34" viewBox="0 0 24 24" fill="#13102B" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z"></path></svg>
+</div>
+<h1 style="margin: 0; font-size: 26px; font-weight: 700; line-height: 1.25">প্রতিদিন কতটুকু শিখবে?</h1>
+</div>
+<p style="margin: 12px 0 20px; font-size: 15px; line-height: 1.5; color: #5B5770">প্রতিটা উত্তর লক্ষ্যে যোগ হয়। প্রতিদিন লক্ষ্য পূরণ করলে টানা দিন বাড়ে।</p>
+
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{goals}}" as="g" hint-placeholder-count="4">
+<button onClick="{{g.pick}}" aria-pressed="{{g.pressed}}" style="{{g.style}}">
+<span style="flex: 1; text-align: left; font: 700 18px 'Hind Siliguri', sans-serif">{{g.name}}</span>
+<span style="font: 600 15px 'Hind Siliguri', sans-serif; color: #5B5770">দিনে {{g.count}}টা উত্তর</span>
+</button>
+</sc-for>
+</div>
+
+<div style="flex: 1"></div>
+<a href="Now-Signup.dc.html" style="min-height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: #C8F26D; box-shadow: 0 6px 0 #9BC43F; color: #13102B; font-size: 18px; font-weight: 700; text-decoration: none">এটাই আমার লক্ষ্য</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { picked: 20 };
+  }
+  renderVals() {
+    const goals = [
+      { n: 10, name: 'হালকা', count: '১০' },
+      { n: 20, name: 'নিয়মিত', count: '২০' },
+      { n: 30, name: 'সিরিয়াস', count: '৩০' },
+      { n: 50, name: 'তুখোড়', count: '৫০' }
+    ];
+    const picked = this.state.picked;
+    return {
+      goals: goals.map((g) => {
+        const on = g.n === picked;
+        return {
+          ...g,
+          pressed: on ? 'true' : 'false',
+          pick: () => this.setState({ picked: g.n }),
+          style: 'min-height: 64px; display: flex; align-items: center; gap: 10px; padding: 10px 18px; border-radius: 20px; cursor: pointer; color: #13102B; ' +
+            (on ? 'background: #EEECFF; border: 2px solid #5145E5; box-shadow: 0 4px 0 #5145E5;' : 'background: #fff; border: 2px solid #E4E1D8; box-shadow: 0 4px 0 #E4E1D8;')
+        };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

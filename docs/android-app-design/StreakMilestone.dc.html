@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Streak milestone or lost</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #13102B; font-family: 'Hind Siliguri', sans-serif; color: #fff; display: flex; flex-direction: column; padding: 18px 24px 24px">
+
+<div role="tablist" aria-label="কোন অবস্থা" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; background: rgba(255,255,255,0.08); padding: 4px; border-radius: 16px">
+<button role="tab" onClick="{{showWin}}" aria-selected="{{winSel}}" style="{{winTab}}">মাইলফলক</button>
+<button role="tab" onClick="{{showLost}}" aria-selected="{{lostSel}}" style="{{lostTab}}">টানা দিন ভেঙেছে</button>
+</div>
+
+<sc-if value="{{isWin}}" hint-placeholder-val="{{ true }}">
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center">
+<div style="margin-top: 56px; position: relative; width: 170px; height: 190px">
+<svg width="170" height="190" viewBox="0 0 24 27" aria-hidden="true"><path d="M12 1c1.4 5.6 7 8.4 7 15.4a7 7 0 0 1-14 0c0-2.8 1.4-4.9 2.8-6.3 0 2.8 1.4 4.2 2.8 4.2 0-4.2-1.4-8.4 1.4-13.3z" fill="#FF8A6B"></path></svg>
+<div style="position: absolute; left: 0; right: 0; top: 96px; font: 800 58px/1 'Bricolage Grotesque', sans-serif; color: #13102B">৭</div>
+</div>
+<h1 style="margin: 18px 0 6px; font-size: 32px; font-weight: 700">৭ দিন টানা!</h1>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #C9C4E8">পুরো এক সপ্তাহ, একদিনও বাদ দাওনি।</p>
+<div style="margin-top: 24px; display: flex; gap: 8px">
+<sc-for list="{{week}}" as="d" hint-placeholder-count="7">
+<span style="width: 36px; height: 36px; border-radius: 50%; background: #FF8A6B; box-shadow: 0 3px 0 #E0664A; display: flex; align-items: center; justify-content: center; color: #13102B; font-size: 12px; font-weight: 700">{{d}}</span>
+</sc-for>
+</div>
+<div style="margin-top: 22px; font-size: 15px; font-weight: 600; color: #C8F26D">পরের মাইলফলক: ৩০ দিন</div>
+<div style="flex: 1"></div>
+<a href="BadgeUnlocked.dc.html" style="align-self: stretch; min-height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: #C8F26D; box-shadow: 0 6px 0 #9BC43F; color: #13102B; font-size: 18px; font-weight: 700; text-decoration: none">চালিয়ে যাও</a>
+<button style="margin-top: 10px; align-self: stretch; min-height: 48px; border: 0; background: transparent; color: #C9C4E8; font: 600 16px 'Hind Siliguri', sans-serif">বন্ধুদের দেখাও</button>
+</div>
+</sc-if>
+
+<sc-if value="{{isLost}}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center">
+<div style="margin-top: 56px; position: relative; width: 170px; height: 190px">
+<svg width="170" height="190" viewBox="0 0 24 27" aria-hidden="true"><path d="M12 1c1.4 5.6 7 8.4 7 15.4a7 7 0 0 1-14 0c0-2.8 1.4-4.9 2.8-6.3 0 2.8 1.4 4.2 2.8 4.2 0-4.2-1.4-8.4 1.4-13.3z" fill="#3A355E"></path></svg>
+<div style="position: absolute; left: 0; right: 0; top: 96px; font: 800 58px/1 'Bricolage Grotesque', sans-serif; color: #C9C4E8">০</div>
+</div>
+<h1 style="margin: 18px 0 6px; font-size: 28px; font-weight: 700">টানা দিন ভেঙে গেছে</h1>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #C9C4E8">কোনো সমস্যা নেই। যা শিখেছ সব রয়ে গেছে। আজ একটা লেসন করে আবার শুরু করো।</p>
+<div style="margin-top: 22px; align-self: stretch; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 18px; padding: 14px; display: flex; justify-content: space-between; align-items: center">
+<span style="font-size: 15px; color: #C9C4E8">তোমার সেরা</span>
+<span style="font: 800 20px 'Bricolage Grotesque', sans-serif; color: #FF8A6B">১৩ দিন</span>
+</div>
+<div style="flex: 1"></div>
+<a href="LessonStart.dc.html" style="align-self: stretch; min-height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: #C8F26D; box-shadow: 0 6px 0 #9BC43F; color: #13102B; font-size: 18px; font-weight: 700; text-decoration: none">আবার শুরু করো</a>
+<a href="Notifications.dc.html" style="margin-top: 10px; align-self: stretch; min-height: 48px; display: flex; align-items: center; justify-content: center; color: #C9C4E8; font-size: 16px; font-weight: 600; text-decoration: none">রিমাইন্ডার চালু করো</a>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { kind: 'win' };
+  }
+  renderVals() {
+    const win = this.state.kind === 'win';
+    const tab = (on) => 'min-height: 44px; border: 0; border-radius: 12px; font: 700 14px \'Hind Siliguri\', sans-serif; cursor: pointer; ' + (on ? 'background: #C8F26D; color: #13102B;' : 'background: transparent; color: #C9C4E8;');
+    return {
+      isWin: win,
+      isLost: !win,
+      winSel: win ? 'true' : 'false',
+      lostSel: win ? 'false' : 'true',
+      winTab: tab(win),
+      lostTab: tab(!win),
+      showWin: () => this.setState({ kind: 'win' }),
+      showLost: () => this.setState({ kind: 'lost' }),
+      week: ['শনি', 'রবি', 'সোম', 'মঙ্গ', 'বুধ', 'বৃহ', 'শুক্র']
+    };
+  }
+}
+</script>
+</body>
+</html>

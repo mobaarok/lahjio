@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Quiz with combo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Noto+Naskh+Arabic:wght@500;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #13102B; font-family: 'Hind Siliguri', sans-serif; color: #fff; display: flex; flex-direction: column; padding: 18px 20px 24px">
+
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="Main.dc.html" aria-label="কুইজ বন্ধ করো" style="width: 44px; height: 44px; flex: none; border-radius: 14px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #C9C4E8">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</a>
+<div role="img" aria-label="১০টা প্রশ্নের মধ্যে ৬ নম্বর" style="flex: 1; height: 14px; background: rgba(255,255,255,0.12); border-radius: 99px"><div style="width: 60%; height: 100%; background: #C8F26D; border-radius: 99px; box-shadow: inset 0 -3px 0 #9BC43F"></div></div>
+<div style="font: 700 15px 'Bricolage Grotesque', sans-serif; color: #C9C4E8">৬/১০</div>
+</div>
+
+<div style="margin-top: 18px; align-self: flex-start; display: flex; align-items: center; gap: 6px; background: #FF8A6B; color: #13102B; padding: 6px 14px 6px 10px; border-radius: 99px; box-shadow: 0 4px 0 #E0664A; font-size: 15px; font-weight: 700">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="#13102B" aria-hidden="true"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3 0-3-1-6 1-9.5z"></path></svg>
+৩ বার টানা ঠিক!
+</div>
+
+<h1 style="margin: 18px 0 14px; font-size: 22px; font-weight: 700; line-height: 1.3">এর মানে কী?</h1>
+
+<div style="display: flex; align-items: center; gap: 14px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 22px; padding: 14px">
+<button aria-label="শোনো" style="width: 64px; height: 64px; flex: none; border-radius: 50%; border: 0; background: #5145E5; box-shadow: 0 5px 0 #3A30B8; color: #fff; display: flex; align-items: center; justify-content: center">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zM16 8.5a5 5 0 0 1 0 7"></path></svg>
+</button>
+<div>
+<div style="font-size: 28px; font-weight: 700; line-height: 1.2">হালা ওয়াল্লাহ</div>
+<div lang="ar" dir="rtl" style="font: 700 20px 'Noto Naskh Arabic', serif; color: #B8B0FF; text-align: left">هلا والله</div>
+</div>
+</div>
+
+<div style="margin-top: 18px; display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{options}}" as="opt" hint-placeholder-count="4">
+<button onClick="{{opt.pick}}" aria-pressed="{{opt.pressed}}" style="{{opt.style}}">
+<span style="{{opt.keyStyle}}">{{opt.key}}</span>
+<span style="flex: 1; text-align: left">{{opt.label}}</span>
+</button>
+</sc-for>
+</div>
+
+<div style="flex: 1"></div>
+<sc-if value="{{notChecked}}" hint-placeholder-val="{{ true }}">
+<button onClick="{{check}}" style="{{checkStyle}}">চেক করো</button>
+</sc-if>
+
+<sc-if value="{{showRight}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; background: #C8F26D; color: #13102B; border-radius: 28px 28px 0 0; padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px">
+<span style="width: 40px; height: 40px; border-radius: 50%; background: #13102B; color: #C8F26D; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
+<div><div style="font-size: 20px; font-weight: 700">দারুণ! ৪ বার টানা</div><div style="font-size: 14px; font-weight: 500">পরিচিত কাউকে দেখে খুশি হলে বলে।</div></div>
+</div>
+<a href="QuizArabic.dc.html" style="min-height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: #13102B; box-shadow: 0 6px 0 #000; color: #C8F26D; font-size: 18px; font-weight: 700; text-decoration: none">চালিয়ে যাও</a>
+</div>
+</sc-if>
+
+<sc-if value="{{showWrong}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; background: #FF8A6B; color: #13102B; border-radius: 28px 28px 0 0; padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 14px">
+<div>
+<div style="font-size: 20px; font-weight: 700">প্রায় হয়েছে!</div>
+<div style="font-size: 15px; font-weight: 500">সঠিক উত্তর: আরে, স্বাগতম! খুব খুশি হলাম</div>
+</div>
+<button onClick="{{retry}}" style="min-height: 58px; border: 0; border-radius: 18px; background: #13102B; box-shadow: 0 6px 0 #000; color: #FF8A6B; font: 700 18px 'Hind Siliguri', sans-serif; cursor: pointer">আবার চেষ্টা করো</button>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { picked: null, checked: false };
+  }
+  renderVals() {
+    const { picked, checked } = this.state;
+    const opts = [
+      { id: 'a', key: '১', label: 'শুভ সকাল' },
+      { id: 'b', key: '২', label: 'আরে, স্বাগতম! খুব খুশি হলাম', right: true },
+      { id: 'c', key: '৩', label: 'আপনি কেমন আছেন?' },
+      { id: 'd', key: '৪', label: 'ধন্যবাদ' }
+    ];
+    const pickedRight = opts.some((o) => o.id === picked && o.right);
+    return {
+      options: opts.map((o) => {
+        const on = o.id === picked;
+        let look = 'background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.16); box-shadow: 0 4px 0 rgba(255,255,255,0.1); color: #fff;';
+        if (on) look = 'background: rgba(81,69,229,0.35); border: 2px solid #8E85FF; box-shadow: 0 4px 0 #5145E5; color: #fff;';
+        if (checked && o.right) look = 'background: #C8F26D; border: 2px solid #C8F26D; box-shadow: 0 4px 0 #9BC43F; color: #13102B;';
+        return {
+          ...o,
+          pressed: on ? 'true' : 'false',
+          pick: () => { if (!checked) this.setState({ picked: o.id }); },
+          style: 'min-height: 60px; display: flex; align-items: center; gap: 12px; padding: 8px 14px; border-radius: 18px; font: 600 17px \'Hind Siliguri\', sans-serif; cursor: pointer; ' + look,
+          keyStyle: 'width: 30px; height: 30px; flex: none; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 14px; border: 1.5px solid currentColor; opacity: 0.85;'
+        };
+      }),
+      notChecked: !checked,
+      showRight: checked && pickedRight,
+      showWrong: checked && !pickedRight,
+      check: () => { if (picked) this.setState({ checked: true }); },
+      retry: () => this.setState({ picked: null, checked: false }),
+      checkStyle: 'min-height: 58px; border: 0; border-radius: 18px; font: 700 18px \'Hind Siliguri\', sans-serif; cursor: pointer; ' +
+        (picked ? 'background: #C8F26D; color: #13102B; box-shadow: 0 6px 0 #9BC43F;' : 'background: rgba(255,255,255,0.1); color: #8F8AB0; box-shadow: none;')
+    };
+  }
+}
+</script>
+</body>
+</html>

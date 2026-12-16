@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Quiz: pick the Arabic</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Noto+Naskh+Arabic:wght@600;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; background: #13102B; font-family: 'Hind Siliguri', sans-serif; color: #fff; display: flex; flex-direction: column; padding: 18px 20px 24px">
+
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="Main.dc.html" aria-label="কুইজ বন্ধ করো" style="width: 44px; height: 44px; flex: none; border-radius: 14px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; color: #C9C4E8">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</a>
+<div role="img" aria-label="১০টা প্রশ্নের মধ্যে ৭ নম্বর" style="flex: 1; height: 14px; background: rgba(255,255,255,0.12); border-radius: 99px"><div style="width: 70%; height: 100%; background: #C8F26D; border-radius: 99px; box-shadow: inset 0 -3px 0 #9BC43F"></div></div>
+<div style="font: 700 15px 'Bricolage Grotesque', sans-serif; color: #C9C4E8">৭/১০</div>
+</div>
+
+<div style="margin-top: 22px; font-size: 15px; font-weight: 600; color: #C8F26D">আরবিটা বেছে নাও</div>
+<h1 style="margin: 6px 0 0; font-size: 30px; font-weight: 700; line-height: 1.25">শুভ সকাল</h1>
+
+<div style="margin-top: 22px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{options}}" as="o" hint-placeholder-count="4">
+<button onClick="{{o.pick}}" aria-pressed="{{o.pressed}}" style="{{o.style}}">
+<span lang="ar" dir="rtl" style="font: 700 24px/1.4 'Noto Naskh Arabic', serif">{{o.ar}}</span>
+<span style="font-size: 14px; font-weight: 600; opacity: 0.85">{{o.say}}</span>
+</button>
+</sc-for>
+</div>
+
+<div style="flex: 1"></div>
+<sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+<div style="{{barStyle}}">
+<div style="font-size: 18px; font-weight: 700">{{barTitle}}</div>
+<div style="font-size: 14px; font-weight: 500">উত্তরে বলে 'সাবাহ আন-নূর'।</div>
+</div>
+</sc-if>
+<a href="QuizListen.dc.html" style="{{nextStyle}}">{{nextLabel}}</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { picked: null };
+  }
+  renderVals() {
+    const picked = this.state.picked;
+    const opts = [
+      { id: 'a', ar: 'مساء الخير', say: 'মাসা আল-খেইর' },
+      { id: 'b', ar: 'صباح الخير', say: 'সাবাহ আল-খেইর', right: true },
+      { id: 'c', ar: 'أهلاً وسهلاً', say: 'আহলান ওয়া সাহলান' },
+      { id: 'd', ar: 'كيف حالك؟', say: 'কেইফ হালাক?' }
+    ];
+    const answered = picked !== null;
+    const gotIt = opts.some((o) => o.id === picked && o.right);
+    return {
+      options: opts.map((o) => {
+        let look = 'background: rgba(255,255,255,0.06); border: 2px solid rgba(255,255,255,0.16); box-shadow: 0 4px 0 rgba(255,255,255,0.1); color: #fff;';
+        if (answered && o.right) look = 'background: #C8F26D; border: 2px solid #C8F26D; box-shadow: 0 4px 0 #9BC43F; color: #13102B;';
+        else if (answered && o.id === picked) look = 'background: #FF8A6B; border: 2px solid #FF8A6B; box-shadow: 0 4px 0 #E0664A; color: #13102B;';
+        return {
+          ...o,
+          pressed: o.id === picked ? 'true' : 'false',
+          pick: () => { if (!answered) this.setState({ picked: o.id }); },
+          style: 'min-height: 112px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 10px; border-radius: 20px; font-family: \'Hind Siliguri\', sans-serif; cursor: pointer; ' + look
+        };
+      }),
+      answered,
+      barTitle: gotIt ? 'দারুণ!' : 'সঠিক: সাবাহ আল-খেইর',
+      barStyle: 'margin-bottom: 14px; border-radius: 20px; padding: 14px 16px; color: #13102B; ' + (gotIt ? 'background: #C8F26D;' : 'background: #FF8A6B;'),
+      nextLabel: answered ? 'চালিয়ে যাও' : 'একটা বেছে নাও',
+      nextStyle: 'min-height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; font-size: 18px; font-weight: 700; text-decoration: none; ' +
+        (answered ? 'background: #C8F26D; color: #13102B; box-shadow: 0 6px 0 #9BC43F;' : 'background: rgba(255,255,255,0.1); color: #8F8AB0; pointer-events: none;')
+    };
+  }
+}
+</script>
+</body>
+</html>

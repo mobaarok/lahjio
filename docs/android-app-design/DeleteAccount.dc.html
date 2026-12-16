@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Delete account</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; background: #F6F4EF; font-family: 'Hind Siliguri', sans-serif; color: #13102B; display: flex; flex-direction: column; padding: 18px 20px 24px">
+<div style="display: flex; align-items: center; gap: 10px">
+<a href="Settings.dc.html" aria-label="পেছনে যাও" style="width: 44px; height: 44px; flex: none; box-sizing: border-box; border-radius: 14px; border: 2px solid #E4E1D8; background: #fff; display: flex; align-items: center; justify-content: center; color: #13102B">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+</a>
+<h1 style="margin: 0; font-size: 24px; font-weight: 700">অ্যাকাউন্ট মুছে ফেলো</h1>
+</div>
+
+<div style="margin-top: 22px; width: 72px; height: 72px; border-radius: 24px; background: #FFE1D8; color: #B3401F; display: flex; align-items: center; justify-content: center">
+<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"></path></svg>
+</div>
+<h2 style="margin: 16px 0 6px; font-size: 22px; font-weight: 700; line-height: 1.3">সত্যিই মুছে ফেলবে?</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5B5770">অ্যাকাউন্ট সাথে সাথে বন্ধ হবে। যা মুছে যাবে:</p>
+
+<ul style="margin: 14px 0 0; padding: 14px 16px; list-style: none; background: #fff; border: 2px solid #E4E1D8; border-radius: 18px; display: flex; flex-direction: column; gap: 10px; font-size: 15px">
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #FF8A6B"></span>লগইন আর প্রোফাইল</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #FF8A6B"></span>অগ্রগতি, এক্সপি আর টানা দিন</li>
+<li style="display: flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; flex: none; border-radius: 50%; background: #FF8A6B"></span>লেসনের ফল আর পাঠানো মতামত</li>
+</ul>
+<p style="margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: #5B5770">৩০ দিনের মধ্যে সব স্থায়ীভাবে মুছে ফেলা হবে। এর আগে চাইলে ইমেইল করে ফিরিয়ে আনতে পারবে।</p>
+
+<button onClick="{{toggle}}" role="checkbox" aria-checked="{{checkedAttr}}" style="margin-top: 16px; min-height: 52px; display: flex; align-items: center; gap: 12px; padding: 0 4px; border: 0; background: transparent; font: 600 15px 'Hind Siliguri', sans-serif; color: #13102B; text-align: left; cursor: pointer">
+<span style="{{boxStyle}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></span>
+আমি বুঝেছি, এটা ফেরানো কঠিন
+</button>
+
+<div style="flex: 1"></div>
+<a href="Settings.dc.html" style="min-height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: #C8F26D; box-shadow: 0 6px 0 #9BC43F; color: #13102B; font-size: 17px; font-weight: 700; text-decoration: none">না, থাক</a>
+<a href="{{deleteHref}}" aria-disabled="{{disabledAttr}}" style="{{deleteStyle}}">অ্যাকাউন্ট মুছে ফেলো</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { ok: false };
+  }
+  renderVals() {
+    const ok = this.state.ok;
+    return {
+      toggle: () => this.setState({ ok: !ok }),
+      checkedAttr: ok ? 'true' : 'false',
+      disabledAttr: ok ? 'false' : 'true',
+      deleteHref: ok ? 'DeletedNotice.dc.html' : '#',
+      boxStyle: 'width: 28px; height: 28px; flex: none; box-sizing: border-box; border-radius: 8px; display: flex; align-items: center; justify-content: center; ' +
+        (ok ? 'background: #5145E5; color: #fff;' : 'border: 2px solid #CBC7BA; color: transparent; background: #fff;'),
+      deleteStyle: 'margin-top: 14px; min-height: 52px; display: flex; align-items: center; justify-content: center; border-radius: 18px; font-size: 16px; font-weight: 700; text-decoration: none; ' +
+        (ok ? 'border: 2px solid #B3401F; color: #B3401F; background: #fff;' : 'border: 2px solid #E4E1D8; color: #8A8699; background: transparent; pointer-events: none;')
+    };
+  }
+}
+</script>
+</body>
+</html>

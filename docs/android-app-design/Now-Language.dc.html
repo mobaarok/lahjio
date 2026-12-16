@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Pick a language</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Hind:wght@600&amp;family=Noto+Naskh+Arabic:wght@600&amp;family=Inter:wght@600&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; background: #F6F4EF; font-family: 'Hind Siliguri', sans-serif; color: #13102B; display: flex; flex-direction: column; padding: 20px 20px 24px">
+
+<div style="display: flex; align-items: center; gap: 12px">
+<a href="Now-Welcome.dc.html" aria-label="পেছনে যাও" style="width: 44px; height: 44px; flex: none; box-sizing: border-box; border-radius: 14px; border: 2px solid #E4E1D8; background: #fff; display: flex; align-items: center; justify-content: center; color: #13102B">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+</a>
+<div role="img" aria-label="ধাপ ১, মোট ৩" style="flex: 1; height: 14px; background: #E4E1D8; border-radius: 99px"><div style="width: 33%; height: 100%; background: #5145E5; border-radius: 99px; box-shadow: inset 0 -3px 0 #3A30B8"></div></div>
+</div>
+
+<h1 style="margin: 30px 0 4px; font-size: 28px; font-weight: 700; line-height: 1.2">অ্যাপ কোন ভাষায় চাও?</h1>
+<p style="margin: 0 0 20px; font-size: 15px; color: #5B5770">Choose your app language</p>
+
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{langs}}" as="l" hint-placeholder-count="4">
+<button onClick="{{l.pick}}" aria-pressed="{{l.pressed}}" style="{{l.style}}">
+<span style="{{l.badgeStyle}}">{{l.short}}</span>
+<span style="flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 2px">
+<span style="{{l.nameStyle}}">{{l.name}}</span>
+<span style="font: 500 13px 'Hind Siliguri', sans-serif; color: #5B5770">{{l.note}}</span>
+</span>
+<span style="{{l.radio}}"></span>
+</button>
+</sc-for>
+</div>
+
+<div style="flex: 1"></div>
+<a href="Now-Goal.dc.html" style="min-height: 58px; display: flex; align-items: center; justify-content: center; border-radius: 18px; background: #C8F26D; box-shadow: 0 6px 0 #9BC43F; color: #13102B; font-size: 18px; font-weight: 700; text-decoration: none">চালিয়ে যাও</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { picked: 'bn' };
+  }
+  renderVals() {
+    const langs = [
+      { id: 'bn', short: 'বা', name: 'বাংলা', note: 'পাঠ আর মানে বাংলায়', font: "'Hind Siliguri'" },
+      { id: 'en', short: 'En', name: 'English', note: 'Lessons and meanings in English', font: "'Inter'" },
+      { id: 'hi', short: 'हि', name: 'हिन्दी', note: 'পাঠ এখন ইংরেজিতে', font: "'Hind'" },
+      { id: 'ur', short: 'اُ', name: 'اردو', note: 'পাঠ এখন ইংরেজিতে', font: "'Noto Naskh Arabic'" }
+    ];
+    const picked = this.state.picked;
+    return {
+      langs: langs.map((l) => {
+        const on = l.id === picked;
+        return {
+          ...l,
+          pressed: on ? 'true' : 'false',
+          pick: () => this.setState({ picked: l.id }),
+          style: 'min-height: 72px; display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-radius: 20px; cursor: pointer; color: #13102B; text-align: left; ' +
+            (on ? 'background: #EEECFF; border: 2px solid #5145E5; box-shadow: 0 4px 0 #5145E5;' : 'background: #fff; border: 2px solid #E4E1D8; box-shadow: 0 4px 0 #E4E1D8;'),
+          badgeStyle: 'width: 44px; height: 44px; flex: none; border-radius: 14px; display: flex; align-items: center; justify-content: center; font: 600 18px ' + l.font + ', sans-serif; ' + (on ? 'background: #5145E5; color: #fff;' : 'background: #F6F4EF; color: #5145E5;'),
+          nameStyle: 'font: 600 18px ' + l.font + ', sans-serif;',
+          radio: 'width: 24px; height: 24px; flex: none; box-sizing: border-box; border-radius: 50%; ' + (on ? 'border: 7px solid #5145E5; background: #fff;' : 'border: 2px solid #CBC7BA;')
+        };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

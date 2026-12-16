@@ -19,6 +19,7 @@ same frontmatter), and add a line to this list.
 - [logo-smiling-face.md](logo-smiling-face.md): the classic smiling face (ت dots + ن bowl) is the logo and `public/icon.svg` since 2026-12-15
 - [landing-v3-redesign.md](landing-v3-redesign.md): the live v3 landing page, its real item ids, and the rule to keep the shared footer and Navbar
 - [v3-app-pages.md](v3-app-pages.md): the v3 look on every learner page (live 2026-12-15), how changes are checked, and the design rules
+- [android-app-design.md](android-app-design.md): Android app redesign canvas (game style); "ready now" vs "needs project updates" pages; files in `docs/android-app-design/`
 
 **Plans and history** (`CLAUDE.md` is the up-to-date source; audio status is in `AUDIO.md`)
 - [lahjio-startup.md](lahjio-startup.md): the startup idea
