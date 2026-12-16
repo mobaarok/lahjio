@@ -12,7 +12,7 @@ to update the other pages from the v3 artboards on https://claude.ai/artifact/34
 "Bold" design of 2026-12-05 (the old design before that is on `version1`).
 
 **Status (2026-12-15):** every artboard is built, deployed to https://lahjio.com and pushed to GitHub on
-`version2`, together with the accessibility fixes from `ux-audit.md`. Possible extra: a slow "0.7×" button in
+`version2`, together with the accessibility fixes (darker grey text, 44 px tap targets, labelled tabs). Possible extra: a slow "0.7×" button in
 quiz listen questions. Before any deploy, `git fetch` and check GitHub has nothing local lacks (on 2026-12-15 a
 deploy from a stale local `main` briefly dropped the phone-number feature from the live site).
 

@@ -12,4 +12,4 @@ New blog articles (from why-cant-i-understand-riyadh, 2026-12-09) don't need aud
 
 **Why:** the owner said "i dont need audio in this blog, and future blog also", so articles aren't limited to items with recordings.
 
-**How to apply:** no PHRASES/DIALOGUE markers or play.js in new articles; use `table-wrap` tables like `arabic-dialects`. Older articles keep their audio. The rule is also in BLOG-ARTICLES-PLAN.md. Related: [[white-dialect-content-rule]].
+**How to apply:** no PHRASES/DIALOGUE markers or play.js in new articles; use `table-wrap` tables like `arabic-dialects`. Older articles keep their audio. Related: [[white-dialect-content-rule]].

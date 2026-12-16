@@ -12,7 +12,7 @@ It replaced the old green "L with sound waves" icon.
 
 **Where it lives:** `public/icon.svg` (the only icon file in use: `index.html`, every blog and Learn page,
 `scripts/make-blog-index.mjs`, `scripts/make-guide-page.mjs` and `manifest.webmanifest` all point to it).
-`public/favicon.svg` is Vite's unused default logo; nothing links to it.
+Vite's unused default logo (`public/favicon.svg`) was removed on 2026-12-16.
 
 **Design source:** board "Smiling face variations" (`LogoFace.dc.html`, variation 1 "Classic") on the
 canvas https://claude.ai/artifact/34iscKSmiwAQvJxP13gFY9, page "Logo & social". That board also has

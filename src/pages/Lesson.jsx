@@ -18,8 +18,7 @@ import { prepareReplies } from "../lib/reply";
 import { buttonClass } from "../lib/styles";
 
 // A lesson counts as completed (and opens the next one) only with this quiz
-// score, or after the learner practises the questions they got wrong
-// (learning-audit.md, B7)
+// score, or after the learner practises the questions they got wrong.
 const PASS_MARK = 70;
 
 // A lesson has three stages: learn each item, take a quiz on every item, see
@@ -89,7 +88,7 @@ export default function Lesson() {
   }
 
   // Every item in the lesson is asked, so each one enters the review
-  // schedule (learning-audit.md, B3)
+  // schedule
   function startQuiz() {
     setQuestions(makeQuestions(items, content.items, items.length));
     setRound("main");

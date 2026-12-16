@@ -87,7 +87,7 @@ export function isDue(entry, now) {
 // - Right when the item is due (or new): up one box, next review after that box's days.
 // - Right before it is due: the box and the review date stay the same, only
 //   the count goes up. Otherwise a few quizzes in one afternoon could push a
-//   word to the 30-day box without any spacing (learning-audit.md, B2).
+//   word to the 30-day box without any spacing.
 export function nextEntry(entry, correct, now) {
   const box = entry?.box ?? 0;
   const due = !entry || (entry.next_review_at ?? 0) <= now;

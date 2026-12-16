@@ -7,7 +7,7 @@
 //
 // To add an article: write public/bn/blog/<slug>/index.html (Bangla) and
 // public/en/blog/<slug>/index.html (English), add it below, then run
-// npm run pages. The full writing plan is in BLOG-ARTICLES-PLAN.md.
+// npm run pages.
 
 // Topics, in the order they show in the top bar and on the index pages.
 // The id is the #anchor on the index page, such as /en/blog/#jobs.

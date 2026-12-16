@@ -74,7 +74,7 @@ export default function Practice() {
   }
 
   // A card marked "don't know" comes back once, RETRY_GAP cards later (or at
-  // the end), so the session ends with it seen again (learning-audit.md, B4).
+  // the end), so the session ends with it seen again.
   // The result counts first tries only; retries still save the answer.
   function mark(known) {
     const card = deck[index];

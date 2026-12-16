@@ -21,7 +21,7 @@ import { playWord } from "../lib/speak";
 //
 // A question answered wrong comes back once, RETRY_GAP questions later (or at
 // the end), with its answers in a new order, so the learner gets it right
-// before the quiz ends (learning-audit.md, B4).
+// before the quiz ends.
 const RETRY_GAP = 3;
 
 export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst = false, closeTo, onClose }) {
@@ -36,7 +36,7 @@ export default function QuizRunner({ questions, onAnswer, onFinish, arabicFirst 
   const answered = selectedId !== null;
   const isRight = selectedId === question.item.id;
   // "Listen" questions show no text until they're answered, so the learner
-  // has to listen (learning-audit.md, B1)
+  // has to listen
   const hideText = question.type === "listen" && !answered;
 
   // Listen and read questions play the word as soon as they appear.
