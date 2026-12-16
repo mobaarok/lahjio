@@ -3,6 +3,7 @@ import Icon from "./Icon";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Wordmark from "./Wordmark";
 import { useLocale } from "../hooks/useLocale";
+import { SHOW_WORDS_PAGE } from "../lib/features";
 import { blogUrl, deleteAccountUrl, guideUrl } from "../lib/staticPages";
 
 // Worked out once when the app loads, not while rendering (React purity rule)
@@ -10,7 +11,7 @@ const YEAR = new Date().getFullYear();
 
 const learnLinks = [
   { to: "/courses", key: "nav.courses" },
-  { to: "/words", key: "nav.words" },
+  ...(SHOW_WORDS_PAGE ? [{ to: "/words", key: "nav.words" }] : []),
   { to: "/practice", key: "nav.practice" },
   { to: "/quiz", key: "nav.quiz" },
 ];

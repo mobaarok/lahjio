@@ -11,6 +11,7 @@ import { useNow } from "../hooks/useNow";
 import { useProgress } from "../hooks/useProgress";
 import { shuffled } from "../lib/format";
 import { isDue, XP_CORRECT, XP_WRONG } from "../lib/progress";
+import { SHOW_WORDS_PAGE } from "../lib/features";
 import { buttonClass, chipClass } from "../lib/styles";
 
 const SESSION_SIZE = 20; // short sessions are easier to finish
@@ -137,7 +138,7 @@ export default function Practice() {
 
         {/* The Words library: every published word and phrase, with search.
             On phones this is the way to it (the tab bar has Conversations instead). */}
-        <Link
+        {SHOW_WORDS_PAGE && <Link
           to="/words"
           className="mt-4 flex items-center gap-4 rounded-3xl bg-ink p-5 text-white transition hover:bg-slate-800"
         >
@@ -151,7 +152,7 @@ export default function Practice() {
             </span>
           </span>
           <Icon name="right" className="size-6 text-lime rtl:rotate-180" />
-        </Link>
+        </Link>}
 
         <p className="mt-8 text-center text-slate-600">
           {t("practice.quizPrompt")}{" "}

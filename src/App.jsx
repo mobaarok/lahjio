@@ -5,6 +5,7 @@ import ProtectedRoute from "./components/ProtectedRoute";
 // Home (the landing page or the dashboard) is in the main file: most visitors
 // start there, and loading it separately would add a second wait.
 import Home from "./pages/Home";
+import { SHOW_WORDS_PAGE } from "./lib/features";
 
 // These pages download only when first opened, so the app starts faster.
 // Layout shows a spinner while they load.
@@ -65,7 +66,8 @@ export default function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
-        <Route path="/words" element={<Words />} />
+        {/* Hidden for now (lib/features.js): old links, like the blog's, open Courses */}
+        <Route path="/words" element={SHOW_WORDS_PAGE ? <Words /> : <Navigate to="/courses" replace />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/courses/:courseId" element={<Course />} />
         <Route path="/quiz" element={<Quiz />} />

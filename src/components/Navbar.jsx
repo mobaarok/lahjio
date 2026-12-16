@@ -6,6 +6,7 @@ import { useAuth } from "../hooks/useAuth";
 import { useLocale } from "../hooks/useLocale";
 import { useNow } from "../hooks/useNow";
 import { useProgress } from "../hooks/useProgress";
+import { SHOW_WORDS_PAGE } from "../lib/features";
 import { liveStreak } from "../lib/progress";
 import { learnUrl } from "../lib/staticPages";
 import { buttonClass } from "../lib/styles";
@@ -15,7 +16,7 @@ import { buttonClass } from "../lib/styles";
 const links = [
   { to: "/courses", key: "nav.courses" },
   { to: "/conversations", key: "nav.conversations" },
-  { to: "/words", key: "nav.words" },
+  ...(SHOW_WORDS_PAGE ? [{ to: "/words", key: "nav.words" }] : []),
   { to: "/practice", key: "nav.practice" },
   { to: "/progress", key: "nav.progress" },
 ];

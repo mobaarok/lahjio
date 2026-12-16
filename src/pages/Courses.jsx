@@ -7,6 +7,7 @@ import { useLocale } from "../hooks/useLocale";
 import { useProgress } from "../hooks/useProgress";
 import { completedCount, coursesForLocale } from "../lib/courses";
 import { pathSteps } from "../lib/path";
+import { SHOW_WORDS_PAGE } from "../lib/features";
 import { buttonClass, chipClass } from "../lib/styles";
 
 // The Courses page, built like the "Courses (learning path)" artboard of the
@@ -87,7 +88,11 @@ export default function Courses() {
     return (
       <EmptyState title={t("courses.soonTitle")}>
         {t("courses.soonText")}{" "}
-        <Link to="/words" className="font-semibold text-emerald-700">{t("nav.words")}</Link> ·{" "}
+        {SHOW_WORDS_PAGE && (
+          <>
+            <Link to="/words" className="font-semibold text-emerald-700">{t("nav.words")}</Link> ·{" "}
+          </>
+        )}
         <Link to="/practice" className="font-semibold text-emerald-700">{t("nav.practice")}</Link>
       </EmptyState>
     );

@@ -10,6 +10,7 @@ import { completedCount, courseToContinue, coursesForLocale, lessonStates, nextL
 import { dayKey } from "../lib/format";
 import { DEFAULT_DAILY_GOAL, isDue, liveStreak, todayCount } from "../lib/progress";
 import { guideUrl } from "../lib/staticPages";
+import { SHOW_WORDS_PAGE } from "../lib/features";
 import { buttonClass } from "../lib/styles";
 
 // The logged-in home page, built like the "Dashboard v3" artboard (desktop)
@@ -379,10 +380,12 @@ function WordOfDay({ item }) {
       <p className="font-medium text-slate-800">{meaningOf(item)}</p>
       {note && <p className="mt-2 rounded-2xl bg-white px-3.5 py-3 text-sm leading-relaxed text-slate-600">{note}</p>}
       {/* The Words library has no tab on phones, so it is linked here too */}
-      <Link to="/words" className="mt-1 inline-flex min-h-11 items-center gap-1 self-start font-bold text-coral-ink hover:underline">
-        {t("dashboard.allWords")}
-        <Icon name="right" className="size-4 rtl:rotate-180" />
-      </Link>
+      {SHOW_WORDS_PAGE && (
+        <Link to="/words" className="mt-1 inline-flex min-h-11 items-center gap-1 self-start font-bold text-coral-ink hover:underline">
+          {t("dashboard.allWords")}
+          <Icon name="right" className="size-4 rtl:rotate-180" />
+        </Link>
+      )}
     </div>
   );
 }
