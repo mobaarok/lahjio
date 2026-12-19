@@ -2,6 +2,7 @@
 // content-packs/english/ and review lists for the owner in docs/spoken-english/review/.
 //   - the pilot (phase 2): Starter + A1 units 1–3, in this file -> pilot-review.md
 //   - phase 3: A1 units 4–8 (units-a1.mjs) and A2 (units-a2.mjs) -> a1-a2-review.md
+//   - the student unit for the Fast track (units-student.mjs) -> student-review.md
 //
 //   node scripts/content-packs/english/pilot.mjs           build the files
 //   node scripts/content-packs/english/pilot.mjs --check   only check, write nothing
@@ -19,6 +20,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { A1_REST } from "./units-a1.mjs";
 import { A2 } from "./units-a2.mjs";
+import { STUDENT } from "./units-student.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const PACK_DIR = join(ROOT, "content-packs", "english");
@@ -350,6 +352,7 @@ const UNITS = [
   ...PILOT.map((u) => ({ ...u, review: "pilot-review.md" })),
   ...A1_REST.map((u) => ({ ...u, review: "a1-a2-review.md" })),
   ...A2.map((u) => ({ ...u, review: "a1-a2-review.md" })),
+  ...STUDENT.map((u) => ({ ...u, review: "student-review.md" })),
 ];
 
 // ---------------------------------------------------------------------------

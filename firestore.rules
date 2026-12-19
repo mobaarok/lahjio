@@ -94,6 +94,12 @@ service cloud.firestore {
       }
     }
 
+    // Spoken English conversations (lib/english/conversations.js)
+    match /en_conversations/{conversationId} {
+      allow read: if resource.data.status == "published" || isAdmin();
+      allow write: if isAdmin();
+    }
+
     // Content version number for the device cache
     match /meta/{docId} {
       allow read: if true;
@@ -221,6 +227,14 @@ service cloud.firestore {
         allow write: if isOwner(userId) && profileNotDeleted(userId);
       }
 
+      // Spoken English conversations: done, best score, last played
+      match /en_conversation_progress/{conversationId} {
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId) && profileNotDeleted(userId) &&
+          request.resource.data.keys().hasOnly(["status", "best_score", "last_played_at", "updated_at"]) &&
+          isCount(request.resource.data.get("best_score", 0), 100);
+      }
+
       // Spoken English final exams (lib/english/exam.js)
       match /en_exam_results/{examId} {
         allow read: if isOwner(userId);
@@ -271,6 +285,9 @@ service cloud.firestore {
       allow read: if isAdmin();
     }
     match /{path=**}/en_exam_results/{examId} {
+      allow read: if isAdmin();
+    }
+    match /{path=**}/en_conversation_progress/{conversationId} {
       allow read: if isAdmin();
     }
 

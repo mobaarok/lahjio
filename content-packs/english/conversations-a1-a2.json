@@ -1,0 +1,1484 @@
+{
+  "type": "english_conversations",
+  "name": "Spoken English · Conversations A1–A2",
+  "conversations": [
+    {
+      "id": "se-cv-a1-01",
+      "title_en": "Meeting someone new",
+      "title_bn": "নতুন কারো সাথে পরিচয়",
+      "scene_en": "At an English club in Dhaka, you meet Sarah for the first time.",
+      "scene_bn": "ঢাকার একটা ইংলিশ ক্লাবে প্রথমবার সারার সাথে দেখা।",
+      "level": "a1",
+      "order": 110,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a1-1"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Sarah",
+          "name_bn": "সারা",
+          "role_en": "Club member",
+          "role_bn": "ক্লাবের সদস্য",
+          "voice": "female"
+        },
+        {
+          "id": "b",
+          "name_en": "Rahim",
+          "name_bn": "রহিম",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "english": "Hi, how are you?",
+          "bangla": "হাই, কেমন আছো?",
+          "bn_helper": "হাই, হাউ আর ইউ?",
+          "item_ids": [
+            "se-a1-1-l5-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "english": "I'm fine, thank you. How about you?",
+          "bangla": "আমি ভালো আছি, ধন্যবাদ। তুমি কেমন আছো?",
+          "bn_helper": "আইম ফাইন, থ্যাংক ইউ হাউ অ্যাবাউট ইউ?",
+          "item_ids": [
+            "se-a1-1-l5-02",
+            "se-a1-1-l5-03"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "It's seven o'clock.",
+            "See you next week."
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "english": "Not bad. What's your name?",
+          "bangla": "খারাপ না। তোমার নাম কী?",
+          "bn_helper": "নট ব্যাড হোয়াটস ইউর নেইম?",
+          "item_ids": [
+            "se-a1-1-l5-04",
+            "se-a1-1-l1-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "english": "My name is Rahim.",
+          "bangla": "আমার নাম রহিম।",
+          "bn_helper": "মাই নেইম ইজ রহিম",
+          "item_ids": [
+            "se-a1-1-l1-02"
+          ],
+          "audio": "",
+          "note_bn": "\"Rahim\"-এর জায়গায় নিজের নাম বলো।",
+          "note_en": "Say your own name instead of \"Rahim\".",
+          "wrong_en": [
+            "I'm a student.",
+            "It's Monday."
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "english": "Nice to meet you. Where are you from?",
+          "bangla": "তোমার সাথে পরিচিত হয়ে ভালো লাগলো। তুমি কোথা থেকে এসেছ?",
+          "bn_helper": "নাইস টু মিট ইউ হোয়্যার আর ইউ ফ্রম?",
+          "item_ids": [
+            "se-a1-1-l1-04",
+            "se-a1-1-l2-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "english": "I'm from Bangladesh. And you?",
+          "bangla": "আমি বাংলাদেশ থেকে এসেছি। আর তুমি?",
+          "bn_helper": "আইম ফ্রম বাংলাদেশ অ্যান্ড ইউ?",
+          "item_ids": [
+            "se-a1-1-l2-02",
+            "se-a1-1-l1-06"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm hungry.",
+            "It's fifty taka."
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "english": "I'm from Canada. What do you do?",
+          "bangla": "আমি কানাডা থেকে এসেছি। তুমি কী করো?",
+          "bn_helper": "আইম ফ্রম ক্যানাডা। হোয়াট ডু ইউ ডু?",
+          "item_ids": [
+            "se-a1-1-l3-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "english": "I'm a student. I study at a university.",
+          "bangla": "আমি একজন ছাত্র। আমি একটা বিশ্ববিদ্যালয়ে পড়ি।",
+          "bn_helper": "আইম আ স্টুডেন্ট আই স্টাডি অ্যাট আ ইউনিভার্সিটি",
+          "item_ids": [
+            "se-a1-1-l3-02",
+            "se-a1-1-l3-03"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm fine, thank you.",
+            "Turn left."
+          ]
+        },
+        {
+          "id": "l9",
+          "speaker": "a",
+          "english": "See you later.",
+          "bangla": "পরে দেখা হবে।",
+          "bn_helper": "সি ইউ লেইটার",
+          "item_ids": [
+            "se-a1-1-l5-06"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l10",
+          "speaker": "b",
+          "english": "See you.",
+          "bangla": "আবার দেখা হবে।",
+          "bn_helper": "সি ইউ",
+          "item_ids": [
+            "se-starter-1-l1-08"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "How much is it?",
+            "I'm tired."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a1-02",
+      "title_en": "At a café",
+      "title_bn": "ক্যাফেতে",
+      "scene_en": "You order a tea at a small café and pay.",
+      "scene_bn": "ছোট একটা ক্যাফেতে চা অর্ডার করে দাম দিচ্ছ।",
+      "level": "a1",
+      "order": 120,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a1-3",
+        "se-a1-4"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Jamal",
+          "name_bn": "জামাল",
+          "role_en": "Café worker",
+          "role_bn": "ক্যাফের কর্মী",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_en": "Nadia",
+          "name_bn": "নাদিয়া",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "english": "Hi, what can I get you?",
+          "bangla": "হাই, তোমাকে কী দেবো?",
+          "bn_helper": "হাই, হোয়াট ক্যান আই গেট ইউ?",
+          "item_ids": [
+            "se-a1-4-l5-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "english": "Can I get a tea, please?",
+          "bangla": "একটা চা দেবে, প্লিজ?",
+          "bn_helper": "ক্যান আই গেট আ টি, প্লিজ?",
+          "item_ids": [
+            "se-a1-8-l4-05"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Where is the bank?",
+            "I'm a teacher."
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "english": "Sure. Anything else?",
+          "bangla": "অবশ্যই। আর কিছু?",
+          "bn_helper": "শিওর। এনিথিং এলস?",
+          "item_ids": [
+            "se-a1-8-l4-06"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "english": "No, that's it. How much is it?",
+          "bangla": "না, এটুকুই। কত হলো?",
+          "bn_helper": "নো, দ্যাটস ইট। হাউ মাচ ইজ ইট?",
+          "item_ids": [
+            "se-a1-8-l4-07"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Turn left.",
+            "Nice to meet you."
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "english": "It's fifty taka.",
+          "bangla": "এটা পঞ্চাশ টাকা।",
+          "bn_helper": "ইটস ফিফটি টাকা",
+          "item_ids": [
+            "se-a1-3-l2-02"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "english": "Here you are.",
+          "bangla": "এই নাও।",
+          "bn_helper": "হিয়ার ইউ আর",
+          "item_ids": [
+            "se-a1-3-l2-07"
+          ],
+          "audio": "",
+          "note_bn": "কিছু হাতে দেওয়ার সময় বলো।",
+          "note_en": "Say it when you hand something to someone.",
+          "wrong_en": [
+            "Sorry, I'm late.",
+            "It's Monday."
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "english": "Thank you.",
+          "bangla": "ধন্যবাদ।",
+          "bn_helper": "থ্যাংক ইউ",
+          "item_ids": [
+            "se-starter-1-l2-01"
+          ],
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a1-03",
+      "title_en": "Asking the way",
+      "title_bn": "রাস্তা জিজ্ঞেস করা",
+      "scene_en": "You need cash. You ask a man on the street for an ATM.",
+      "scene_bn": "তোমার টাকা তোলা দরকার। রাস্তায় একজনকে ATM কোথায় জিজ্ঞেস করছ।",
+      "level": "a1",
+      "order": 130,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a1-5"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Tanvir",
+          "name_bn": "তানভীর",
+          "role_en": "A man on the street",
+          "role_bn": "রাস্তার একজন",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_en": "Mitu",
+          "name_bn": "মিতু",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "b",
+          "english": "Excuse me.",
+          "bangla": "এই যে, শুনছেন?",
+          "bn_helper": "এক্সকিউজ মি",
+          "item_ids": [
+            "se-starter-1-l2-06"
+          ],
+          "audio": "",
+          "note_bn": "কারো মনোযোগ চাইতে, বা ভিড়ে জায়গা চাইতে বলো।",
+          "note_en": "To get someone's attention, or to get past people.",
+          "wrong_en": [
+            "Good night.",
+            "I'm bored."
+          ]
+        },
+        {
+          "id": "l2",
+          "speaker": "a",
+          "english": "Yes?",
+          "bangla": "জি, বলুন?",
+          "bn_helper": "ইয়েস?",
+          "item_ids": [],
+          "audio": ""
+        },
+        {
+          "id": "l3",
+          "speaker": "b",
+          "english": "Is there an ATM near here?",
+          "bangla": "এখানের কাছে কি কোনো এটিএম আছে?",
+          "bn_helper": "ইজ দেয়ার অ্যান এটিএম নিয়ার হিয়ার?",
+          "item_ids": [
+            "se-a1-5-l4-03"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I have a fever.",
+            "What's your name?"
+          ]
+        },
+        {
+          "id": "l4",
+          "speaker": "a",
+          "english": "Yes, there's one nearby.",
+          "bangla": "হ্যাঁ, কাছেই একটা আছে।",
+          "bn_helper": "ইয়েস, দেয়ারজ ওয়ান নিয়ারবাই",
+          "item_ids": [
+            "se-a1-5-l4-06"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l5",
+          "speaker": "b",
+          "english": "Is it far?",
+          "bangla": "এটা কি দূরে?",
+          "bn_helper": "ইজ ইট ফার?",
+          "item_ids": [
+            "se-a1-5-l2-05"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm fine, thank you.",
+            "Do you have children?"
+          ]
+        },
+        {
+          "id": "l6",
+          "speaker": "a",
+          "english": "It's not far. Go straight ahead.",
+          "bangla": "বেশি দূরে না। সোজা যাও।",
+          "bn_helper": "ইটস নট ফার গো স্ট্রেইট আহেড",
+          "item_ids": [
+            "se-a1-5-l2-06",
+            "se-a1-5-l3-03"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "english": "Turn left at the traffic light. It's on your right.",
+          "bangla": "সিগন্যালে বাঁয়ে ঘোরো। এটা তোমার ডান দিকে।",
+          "bn_helper": "টার্ন লেফট অ্যাট দ্য ট্র্যাফিক লাইট ইটস অন ইউর রাইট",
+          "item_ids": [
+            "se-a1-5-l3-04",
+            "se-a1-5-l3-05"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "english": "Thank you.",
+          "bangla": "ধন্যবাদ।",
+          "bn_helper": "থ্যাংক ইউ",
+          "item_ids": [
+            "se-starter-1-l2-01"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Turn right.",
+            "Call the police!"
+          ]
+        },
+        {
+          "id": "l9",
+          "speaker": "a",
+          "english": "You're welcome.",
+          "bangla": "স্বাগতম।",
+          "bn_helper": "ইউর ওয়েলকাম",
+          "item_ids": [
+            "se-starter-1-l2-03"
+          ],
+          "audio": "",
+          "note_bn": "কেউ ধন্যবাদ দিলে এভাবে উত্তর দাও।",
+          "note_en": "The answer when someone thanks you."
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a1-04",
+      "title_en": "Calling in sick",
+      "title_bn": "অসুস্থ, তাই ছুটি চাওয়া",
+      "scene_en": "You wake up with a fever. You call your manager before work.",
+      "scene_bn": "ঘুম থেকে উঠে দেখলে জ্বর। কাজের আগে ম্যানেজারকে ফোন করছ।",
+      "level": "a1",
+      "order": 140,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a1-7"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Mr. Hasan",
+          "name_bn": "হাসান সাহেব",
+          "role_en": "Your manager",
+          "role_bn": "তোমার ম্যানেজার",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_en": "Sakib",
+          "name_bn": "সাকিব",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "english": "Hello.",
+          "bangla": "হ্যালো।",
+          "bn_helper": "হ্যালো",
+          "item_ids": [
+            "se-starter-1-l1-01"
+          ],
+          "audio": "",
+          "note_bn": "যেকোনো সময়, যে কাউকে বলা যায়।",
+          "note_en": "Fine at any time, with anyone."
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "english": "Good morning. I'm sick today.",
+          "bangla": "সুপ্রভাত। আজ আমি অসুস্থ।",
+          "bn_helper": "গুড মর্নিং আইম সিক টুডে",
+          "item_ids": [
+            "se-starter-1-l1-03",
+            "se-a1-7-l5-01"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm happy.",
+            "It fits well."
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "english": "Oh no. What's wrong?",
+          "bangla": "ওহ না। কী হয়েছে?",
+          "bn_helper": "ও নো। হোয়াটস রং?",
+          "item_ids": [],
+          "audio": ""
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "english": "I have a fever. I don't feel well.",
+          "bangla": "আমার জ্বর। আমার শরীর ভালো লাগছে না।",
+          "bn_helper": "আই হ্যাভ আ ফিভার আই ডোন্ট ফিল ওয়েল",
+          "item_ids": [
+            "se-a1-7-l2-02",
+            "se-a1-7-l2-06"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm from Bangladesh.",
+            "I'm just looking."
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "english": "Do you need a day off?",
+          "bangla": "তোমার কি ছুটি লাগবে?",
+          "bn_helper": "ডু ইউ নিড আ ডে অফ?",
+          "item_ids": [],
+          "audio": ""
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "english": "Yes. I can't come to work today. I need to see a doctor.",
+          "bangla": "হ্যাঁ। আজ আমি কাজে আসতে পারবো না। আমাকে ডাক্তার দেখাতে হবে।",
+          "bn_helper": "ইয়েস আই ক্যান্ট কাম টু ওয়ার্ক টুডে আই নিড টু সি আ ডক্টর",
+          "item_ids": [
+            "se-starter-1-l3-01",
+            "se-a1-7-l5-02",
+            "se-a1-7-l5-04"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Turn right.",
+            "I'd like a cup of tea."
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "english": "OK. Get well soon.",
+          "bangla": "ঠিক আছে। তাড়াতাড়ি সুস্থ হয়ে ওঠো।",
+          "bn_helper": "ওকে। গেট ওয়েল সুন।",
+          "item_ids": [],
+          "audio": ""
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "english": "Thank you. I'll come in tomorrow.",
+          "bangla": "ধন্যবাদ। আমি কাল আসবো।",
+          "bn_helper": "থ্যাংক ইউ আইল কাম ইন টুমরো",
+          "item_ids": [
+            "se-starter-1-l2-01",
+            "se-a1-7-l5-05"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I don't eat meat.",
+            "How much is it?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a1-05",
+      "title_en": "Talking about family",
+      "title_bn": "পরিবার নিয়ে কথা",
+      "scene_en": "At lunch, you show a coworker a photo of your family.",
+      "scene_bn": "লাঞ্চের সময় এক সহকর্মীকে পরিবারের ছবি দেখাচ্ছ।",
+      "level": "a1",
+      "order": 150,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a1-2"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Mina",
+          "name_bn": "মিনা",
+          "role_en": "Your coworker",
+          "role_bn": "তোমার সহকর্মী",
+          "voice": "female"
+        },
+        {
+          "id": "b",
+          "name_en": "Sakib",
+          "name_bn": "সাকিব",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "b",
+          "english": "This is my family.",
+          "bangla": "এ আমার পরিবার।",
+          "bn_helper": "দিস ইজ মাই ফ্যামিলি",
+          "item_ids": [
+            "se-a1-2-l3-01"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm sad.",
+            "Where is the bank?"
+          ]
+        },
+        {
+          "id": "l2",
+          "speaker": "a",
+          "english": "How many people are in your family?",
+          "bangla": "তোমার পরিবারে কতজন মানুষ?",
+          "bn_helper": "হাউ মেনি পিপল আর ইন ইউর ফ্যামিলি?",
+          "item_ids": [
+            "se-a1-2-l3-07"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l3",
+          "speaker": "b",
+          "english": "There are five people in my family.",
+          "bangla": "আমার পরিবারে পাঁচজন মানুষ।",
+          "bn_helper": "দেয়ার আর ফাইভ পিপল ইন মাই ফ্যামিলি",
+          "item_ids": [
+            "se-a1-2-l5-01"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "It's seven o'clock.",
+            "I have a cold."
+          ]
+        },
+        {
+          "id": "l4",
+          "speaker": "a",
+          "english": "Do you have any brothers?",
+          "bangla": "তোমার কি কোনো ভাই আছে?",
+          "bn_helper": "ডু ইউ হ্যাভ এনি ব্রাদার্স?",
+          "item_ids": [
+            "se-a1-2-l3-02"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l5",
+          "speaker": "b",
+          "english": "Yes, I have two brothers. My brother lives in Chittagong.",
+          "bangla": "হ্যাঁ, আমার দুই ভাই আছে। আমার ভাই চট্টগ্রামে থাকে।",
+          "bn_helper": "ইয়েস, আই হ্যাভ টু ব্রাদার্স মাই ব্রাদার লিভস ইন চিটাগং",
+          "item_ids": [
+            "se-a1-2-l3-03",
+            "se-a1-2-l5-05"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "It's around the corner.",
+            "I'd like a cup of tea."
+          ]
+        },
+        {
+          "id": "l6",
+          "speaker": "a",
+          "english": "Who is this?",
+          "bangla": "এটা কে?",
+          "bn_helper": "হু ইজ দিস?",
+          "item_ids": [],
+          "audio": ""
+        },
+        {
+          "id": "l7",
+          "speaker": "b",
+          "english": "She is my sister. Her name is Nadia.",
+          "bangla": "সে আমার বোন। তার নাম নাদিয়া।",
+          "bn_helper": "শি ইজ মাই সিস্টার হার নেইম ইজ নাদিয়া",
+          "item_ids": [
+            "se-a1-2-l2-02",
+            "se-a1-2-l2-06"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "He is my brother.",
+            "I live in Dhaka."
+          ]
+        },
+        {
+          "id": "l8",
+          "speaker": "a",
+          "english": "You have a nice family.",
+          "bangla": "তোমার পরিবারটা খুব সুন্দর।",
+          "bn_helper": "ইউ হ্যাভ আ নাইস ফ্যামিলি।",
+          "item_ids": [],
+          "audio": ""
+        },
+        {
+          "id": "l9",
+          "speaker": "b",
+          "english": "Thank you. I love my family.",
+          "bangla": "ধন্যবাদ। আমি আমার পরিবারকে ভালোবাসি।",
+          "bn_helper": "থ্যাংক ইউ আই লাভ মাই ফ্যামিলি",
+          "item_ids": [
+            "se-starter-1-l2-01",
+            "se-a1-2-l5-07"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Sorry, I'm late.",
+            "Turn left."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a2-01",
+      "title_en": "Making weekend plans",
+      "title_bn": "উইকেন্ডের পরিকল্পনা",
+      "scene_en": "Your friend Tania calls to make a plan for Saturday.",
+      "scene_bn": "বান্ধবী তানিয়া শনিবারের পরিকল্পনা করতে ফোন করেছে।",
+      "level": "a2",
+      "order": 210,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a2-3"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Tania",
+          "name_bn": "তানিয়া",
+          "role_en": "Your friend",
+          "role_bn": "তোমার বান্ধবী",
+          "voice": "female"
+        },
+        {
+          "id": "b",
+          "name_en": "Rahim",
+          "name_bn": "রহিম",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "english": "Are you free on Saturday?",
+          "bangla": "শনিবারে তুমি কি ফ্রি?",
+          "bn_helper": "আর ইউ ফ্রি অন স্যাটারডে?",
+          "item_ids": [
+            "se-a2-3-l5-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "english": "Yes, why?",
+          "bangla": "হ্যাঁ, কেন?",
+          "bn_helper": "ইয়েস, হোয়াই?",
+          "item_ids": [
+            "se-a2-8-l4-06"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I went to the market.",
+            "I have a sore throat."
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "english": "Let's meet at the café. How about seven o'clock?",
+          "bangla": "চলো ক্যাফেতে দেখা করি। সাতটায় কেমন হয়?",
+          "bn_helper": "লেটস মিট অ্যাট দ্য ক্যাফে হাউ অ্যাবাউট সেভেন আ-ক্লক?",
+          "item_ids": [
+            "se-a2-3-l5-02",
+            "se-a2-3-l5-03"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "english": "Can we make it eight instead?",
+          "bangla": "আটটায় করা যায়?",
+          "bn_helper": "ক্যান উই মেইক ইট এইট ইনস্টেড?",
+          "item_ids": [
+            "se-a2-3-l5-05"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I lost my keys.",
+            "Once a week."
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "english": "That works for me. I'll call you later.",
+          "bangla": "আমার জন্য ঠিক আছে। আমি তোমাকে পরে ফোন করবো।",
+          "bn_helper": "দ্যাট ওয়ার্কস ফর মি আইল কল ইউ লেইটার",
+          "item_ids": [
+            "se-a2-3-l5-04",
+            "se-a2-3-l2-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "english": "Great! See you there.",
+          "bangla": "দারুণ! ওখানে দেখা হবে।",
+          "bn_helper": "গ্রেইট! সি ইউ দেয়ার",
+          "item_ids": [
+            "se-a2-3-l5-07"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I didn't go to work.",
+            "It's going to rain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a2-02",
+      "title_en": "At the doctor's",
+      "title_bn": "ডাক্তারের কাছে",
+      "scene_en": "You have had a fever for two days, so you see a doctor.",
+      "scene_bn": "দুই দিন ধরে জ্বর, তাই ডাক্তার দেখাতে গেছ।",
+      "level": "a2",
+      "order": 220,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a2-4"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Dr. Rahman",
+          "name_bn": "ডা. রহমান",
+          "role_en": "Doctor",
+          "role_bn": "ডাক্তার",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_en": "Nadia",
+          "name_bn": "নাদিয়া",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "english": "What seems to be the problem?",
+          "bangla": "সমস্যাটা কী?",
+          "bn_helper": "হোয়াট সিমজ টু বি দ্য প্রবলেম?",
+          "item_ids": [
+            "se-a2-4-l3-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "english": "I've had a fever for two days.",
+          "bangla": "দুই দিন ধরে আমার জ্বর।",
+          "bn_helper": "আইভ হ্যাড আ ফিভার ফর টু ডেজ",
+          "item_ids": [
+            "se-a2-4-l2-01"
+          ],
+          "audio": "",
+          "note_bn": "কতদিন ধরে বলতে \"I've had… for…\"; \"I have fever since two days\" ভুল।",
+          "note_en": "For how long: \"I've had… for…\"; \"I have fever since two days\" is wrong.",
+          "wrong_en": [
+            "I'd like to open a bank account.",
+            "I enjoy reading."
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "english": "Do you have any allergies?",
+          "bangla": "আপনার কি কোনো অ্যালার্জি আছে?",
+          "bn_helper": "ডু ইউ হ্যাভ এনি অ্যালার্জিজ?",
+          "item_ids": [
+            "se-a2-4-l3-03"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "english": "No, I don't.",
+          "bangla": "না, নেই।",
+          "bn_helper": "নো, আই ডোন্ট",
+          "item_ids": [
+            "se-a1-6-l3-03"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Twice a week.",
+            "It's done."
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "english": "Are you taking any medicine?",
+          "bangla": "আপনি কি কোনো ওষুধ খাচ্ছেন?",
+          "bn_helper": "আর ইউ টেইকিং এনি মেডিসিন?",
+          "item_ids": [
+            "se-a2-4-l3-04"
+          ],
+          "audio": "",
+          "note_bn": "ইংলিশে ওষুধ \"take\" করে, \"eat\" নয়।",
+          "note_en": "In English you take medicine; you don't \"eat\" it."
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "english": "No. I have a sore throat.",
+          "bangla": "না। আমার গলা ব্যথা।",
+          "bn_helper": "নো আই হ্যাভ আ সোর থ্রৌট",
+          "item_ids": [
+            "se-starter-1-l3-02",
+            "se-a2-4-l2-02"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm going to buy a laptop.",
+            "Next, please."
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "english": "Open your mouth, please.",
+          "bangla": "মুখ খুলুন, প্লিজ।",
+          "bn_helper": "ওপেন ইউর মাউথ, প্লিজ",
+          "item_ids": [
+            "se-a2-4-l3-05"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l8",
+          "speaker": "a",
+          "english": "You need some rest. Drink plenty of water.",
+          "bangla": "আপনার বিশ্রাম দরকার। প্রচুর পানি খান।",
+          "bn_helper": "ইউ নিড সাম রেস্ট ড্রিংক প্লেন্টি অফ ওয়াটার",
+          "item_ids": [
+            "se-a2-4-l5-04",
+            "se-a2-4-l5-05"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l9",
+          "speaker": "b",
+          "english": "Thank you, doctor.",
+          "bangla": "ধন্যবাদ, ডাক্তার সাহেব।",
+          "bn_helper": "থ্যাংক ইউ, ডক্টর",
+          "item_ids": [
+            "se-a2-4-l5-07"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Sign here, please.",
+            "I'm still working on it."
+          ]
+        },
+        {
+          "id": "l10",
+          "speaker": "a",
+          "english": "Come back if it gets worse.",
+          "bangla": "অবস্থা খারাপ হলে আবার আসুন।",
+          "bn_helper": "কাম ব্যাক ইফ ইট গেটস ওয়ার্স",
+          "item_ids": [
+            "se-a2-4-l5-06"
+          ],
+          "audio": ""
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a2-03",
+      "title_en": "Sending money at the bank",
+      "title_bn": "ব্যাংকে টাকা পাঠানো",
+      "scene_en": "You want to send money to your family from the bank counter.",
+      "scene_bn": "ব্যাংকের কাউন্টার থেকে পরিবারের কাছে টাকা পাঠাতে চাও।",
+      "level": "a2",
+      "order": 230,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a2-5"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Ms. Sultana",
+          "name_bn": "সুলতানা আপা",
+          "role_en": "Bank officer",
+          "role_bn": "ব্যাংক কর্মকর্তা",
+          "voice": "female"
+        },
+        {
+          "id": "b",
+          "name_en": "Karim",
+          "name_bn": "করিম",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "english": "Next, please. How can I help you?",
+          "bangla": "পরের জন, প্লিজ। কীভাবে সাহায্য করতে পারি?",
+          "bn_helper": "নেক্সট, প্লিজ হাউ ক্যান আই হেল্প ইউ?",
+          "item_ids": [
+            "se-a2-5-l5-01",
+            "se-a2-5-l5-02"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "english": "I want to send money.",
+          "bangla": "আমি টাকা পাঠাতে চাই।",
+          "bn_helper": "আই ওয়ান্ট টু সেন্ড মানি",
+          "item_ids": [
+            "se-a2-5-l1-02"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm calling about the meeting.",
+            "I feel dizzy."
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "english": "How much do you want to send?",
+          "bangla": "কত টাকা পাঠাতে চান?",
+          "bn_helper": "হাউ মাচ ডু ইউ ওয়ান্ট টু সেন্ড?",
+          "item_ids": [
+            "se-a2-5-l1-03"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "english": "Ten thousand taka.",
+          "bangla": "দশ হাজার টাকা।",
+          "bn_helper": "টেন থাউজ্যান্ড টাকা।",
+          "item_ids": [],
+          "audio": "",
+          "wrong_en": [
+            "Three times a month.",
+            "At four o'clock."
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "english": "Please fill out this form. Your ID card, please.",
+          "bangla": "এই ফর্মটা পূরণ করুন। আপনার আইডি কার্ডটা দিন, প্লিজ।",
+          "bn_helper": "প্লিজ ফিল আউট দিস ফর্ম ইউর আইডি কার্ড, প্লিজ",
+          "item_ids": [
+            "se-a2-5-l5-03",
+            "se-a2-5-l5-05"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l6",
+          "speaker": "b",
+          "english": "Here you are.",
+          "bangla": "এই যে, নিন।",
+          "bn_helper": "হিয়ার ইউ আর",
+          "item_ids": [
+            "se-a1-3-l2-07"
+          ],
+          "audio": "",
+          "note_bn": "কিছু হাতে দেওয়ার সময় বলো।",
+          "note_en": "Say it when you hand something to someone.",
+          "wrong_en": [
+            "Watch out!",
+            "I'm just looking."
+          ]
+        },
+        {
+          "id": "l7",
+          "speaker": "a",
+          "english": "Sign here, please.",
+          "bangla": "এখানে সই করুন, প্লিজ।",
+          "bn_helper": "সাইন হিয়ার, প্লিজ",
+          "item_ids": [
+            "se-a2-5-l5-04"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l8",
+          "speaker": "b",
+          "english": "How long will it take?",
+          "bangla": "কতক্ষণ লাগবে?",
+          "bn_helper": "হাউ লং উইল ইট টেইক?",
+          "item_ids": [
+            "se-a2-6-l4-03"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "How often do you exercise?",
+            "What did you do yesterday?"
+          ]
+        },
+        {
+          "id": "l9",
+          "speaker": "a",
+          "english": "It will take two days. Is there anything else?",
+          "bangla": "দুই দিন লাগবে। আর কিছু আছে?",
+          "bn_helper": "ইট উইল টেইক টু ডেজ ইজ দেয়ার এনিথিং এলস?",
+          "item_ids": [
+            "se-a2-5-l5-06",
+            "se-a2-5-l5-07"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l10",
+          "speaker": "b",
+          "english": "No. That's all, thanks.",
+          "bangla": "না। এটুকুই, ধন্যবাদ।",
+          "bn_helper": "নো দ্যাটস অল, থ্যাংকস",
+          "item_ids": [
+            "se-starter-1-l3-02",
+            "se-a1-4-l5-06"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Yes, I did.",
+            "Be careful!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a2-04",
+      "title_en": "A phone call to an office",
+      "title_bn": "অফিসে ফোন",
+      "scene_en": "You call a company to speak to Mr. Karim, but he is out.",
+      "scene_bn": "করিম সাহেবের সাথে কথা বলতে একটা অফিসে ফোন করেছ, কিন্তু উনি নেই।",
+      "level": "a2",
+      "order": 240,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a2-6"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Lisa",
+          "name_bn": "লিসা",
+          "role_en": "Receptionist",
+          "role_bn": "রিসেপশনিস্ট",
+          "voice": "female"
+        },
+        {
+          "id": "b",
+          "name_en": "Rahim",
+          "name_bn": "রহিম",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "male"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "a",
+          "english": "Hello?",
+          "bangla": "হ্যালো?",
+          "bn_helper": "হ্যালো?",
+          "item_ids": [
+            "se-a2-6-l5-01"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l2",
+          "speaker": "b",
+          "english": "Hello, can I speak to Mr. Karim?",
+          "bangla": "হ্যালো, করিম সাহেবের সাথে কথা বলতে পারি?",
+          "bn_helper": "হ্যালো, ক্যান আই স্পিক টু মিস্টার করিম?",
+          "item_ids": [
+            "se-a2-6-l1-01"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I have a toothache.",
+            "I'm going to study tonight."
+          ]
+        },
+        {
+          "id": "l3",
+          "speaker": "a",
+          "english": "Who's calling, please?",
+          "bangla": "কে বলছেন, প্লিজ?",
+          "bn_helper": "হুজ কলিং, প্লিজ?",
+          "item_ids": [
+            "se-a2-6-l1-02"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l4",
+          "speaker": "b",
+          "english": "This is Rahim from ABC Company.",
+          "bangla": "আমি এবিসি কোম্পানি থেকে রহিম বলছি।",
+          "bn_helper": "দিস ইজ রহিম ফ্রম এবিসি কোম্পানি",
+          "item_ids": [
+            "se-a2-6-l1-03"
+          ],
+          "audio": "",
+          "note_bn": "ফোনে নিজের পরিচয়: \"This is…\", \"I am…\" নয়।",
+          "note_en": "On the phone, say \"This is…\", not \"I am…\".",
+          "wrong_en": [
+            "Take a deep breath.",
+            "Once a week."
+          ]
+        },
+        {
+          "id": "l5",
+          "speaker": "a",
+          "english": "Hold on, please.",
+          "bangla": "একটু ধরুন, প্লিজ।",
+          "bn_helper": "হোল্ড অন, প্লিজ",
+          "item_ids": [
+            "se-a2-6-l1-04"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l6",
+          "speaker": "a",
+          "english": "Sorry. He's not here right now. Can I take a message?",
+          "bangla": "দুঃখিত। উনি এখন নেই। কোনো মেসেজ রাখবেন?",
+          "bn_helper": "সরি হিজ নট হিয়ার রাইট নাউ ক্যান আই টেইক আ মেসেজ?",
+          "item_ids": [
+            "se-starter-1-l2-05",
+            "se-a2-6-l1-05",
+            "se-a2-6-l1-06"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l7",
+          "speaker": "b",
+          "english": "I'll call back later.",
+          "bangla": "আমি পরে আবার ফোন করবো।",
+          "bn_helper": "আইল কল ব্যাক লেইটার",
+          "item_ids": [
+            "se-a2-6-l1-07"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I've run out of data.",
+            "Turn left."
+          ]
+        },
+        {
+          "id": "l8",
+          "speaker": "a",
+          "english": "OK. Thanks for calling.",
+          "bangla": "ঠিক আছে। ফোন করার জন্য ধন্যবাদ।",
+          "bn_helper": "ওকে থ্যাংকস ফর কলিং",
+          "item_ids": [
+            "se-starter-1-l3-03",
+            "se-a2-6-l5-06"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l9",
+          "speaker": "b",
+          "english": "Bye, take care.",
+          "bangla": "বাই, ভালো থাকবেন।",
+          "bn_helper": "বাই, টেইক কেয়ার",
+          "item_ids": [
+            "se-a2-6-l5-07"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "I'm hungry.",
+            "Do I need a prescription?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-cv-a2-05",
+      "title_en": "Asking your boss for a day off",
+      "title_bn": "বসের কাছে ছুটি চাওয়া",
+      "scene_en": "You need next Monday off. You talk to your boss.",
+      "scene_bn": "আগামী সোমবার ছুটি দরকার। বসের সাথে কথা বলছ।",
+      "level": "a2",
+      "order": 250,
+      "is_free": true,
+      "recommended_course_ids": [
+        "se-a2-7"
+      ],
+      "learner_speaker": "b",
+      "speakers": [
+        {
+          "id": "a",
+          "name_en": "Mr. Ahmed",
+          "name_bn": "আহমেদ সাহেব",
+          "role_en": "Your boss",
+          "role_bn": "তোমার বস",
+          "voice": "male"
+        },
+        {
+          "id": "b",
+          "name_en": "Nadia",
+          "name_bn": "নাদিয়া",
+          "role_en": "You",
+          "role_bn": "তুমি",
+          "voice": "female"
+        }
+      ],
+      "lines": [
+        {
+          "id": "l1",
+          "speaker": "b",
+          "english": "Do you have a minute?",
+          "bangla": "আপনার কি এক মিনিট সময় হবে?",
+          "bn_helper": "ডু ইউ হ্যাভ আ মিনিট?",
+          "item_ids": [
+            "se-a2-7-l2-06"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Wet floor",
+            "I slept well."
+          ]
+        },
+        {
+          "id": "l2",
+          "speaker": "a",
+          "english": "Sure. What is it?",
+          "bangla": "অবশ্যই। কী ব্যাপার?",
+          "bn_helper": "শিওর। হোয়াট ইজ ইট?",
+          "item_ids": [],
+          "audio": ""
+        },
+        {
+          "id": "l3",
+          "speaker": "b",
+          "english": "I'd like to take a day off.",
+          "bangla": "আমি একদিন ছুটি নিতে চাই।",
+          "bn_helper": "আইড লাইক টু টেইক আ ডে অফ",
+          "item_ids": [
+            "se-a2-7-l4-02"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Can I have the menu, please?",
+            "I'm bored."
+          ]
+        },
+        {
+          "id": "l4",
+          "speaker": "a",
+          "english": "When?",
+          "bangla": "কবে?",
+          "bn_helper": "হোয়েন?",
+          "item_ids": [],
+          "audio": ""
+        },
+        {
+          "id": "l5",
+          "speaker": "b",
+          "english": "Next Monday. I'll finish it today.",
+          "bangla": "আগামী সোমবার। আমি আজই এটা শেষ করবো।",
+          "bn_helper": "নেক্সট মানডে। আইল ফিনিশ ইট টুডে",
+          "item_ids": [
+            "se-a2-7-l4-05"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Last weekend.",
+            "I went to the gym."
+          ]
+        },
+        {
+          "id": "l6",
+          "speaker": "a",
+          "english": "OK. Send me the file.",
+          "bangla": "ঠিক আছে। আমাকে ফাইলটা পাঠাও।",
+          "bn_helper": "ওকে সেন্ড মি দ্য ফাইল",
+          "item_ids": [
+            "se-starter-1-l3-03",
+            "se-a2-7-l1-02"
+          ],
+          "audio": ""
+        },
+        {
+          "id": "l7",
+          "speaker": "b",
+          "english": "Don't worry, I'll do it.",
+          "bangla": "চিন্তা করবেন না, আমি করে দেবো।",
+          "bn_helper": "ডোন্ট ওয়ারি, আইল ডু ইট",
+          "item_ids": [
+            "se-a2-3-l2-03"
+          ],
+          "audio": "",
+          "wrong_en": [
+            "Is it far?",
+            "I have a cold."
+          ]
+        },
+        {
+          "id": "l8",
+          "speaker": "a",
+          "english": "Thank you.",
+          "bangla": "ধন্যবাদ।",
+          "bn_helper": "থ্যাংক ইউ",
+          "item_ids": [
+            "se-starter-1-l2-01"
+          ],
+          "audio": ""
+        }
+      ]
+    }
+  ]
+}

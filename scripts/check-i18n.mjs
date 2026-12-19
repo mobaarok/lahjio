@@ -19,6 +19,7 @@ const dynamicKeys = [
   ...["perfect", "great", "keepGoing"].map((k) => `english.praise.${k}`),
   ...["listening", "reply", "build", "speaking"].map((k) => `exam.section.${k}`),
   ...["reply", "gap", "meaning"].map((k) => `placement.prompt.${k}`),
+  ...["everyone", "student"].flatMap((k) => [`fast.version.${k}`, `fast.versionAbout.${k}`]),
   ...["ar-bn", "bn-ar", "listen"].flatMap((k) => [`quiz.prompt.${k}`, `quiz.type.${k}`]),
   ...["all", "word", "phrase"].map((k) => `type.${k}`),
   ...["beginner", "intermediate", "advanced"].map((k) => `level.${k}`),

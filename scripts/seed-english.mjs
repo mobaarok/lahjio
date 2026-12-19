@@ -22,6 +22,7 @@ let items = 0;
 let lessons = 0;
 for (const file of files) {
   const pack = JSON.parse(readFileSync(new URL(file, dir), "utf8"));
+  if (!pack.course) continue; // not a course pack (e.g. conversations)
   const { lessons: lessonList, id: courseId, ...course } = pack.course;
   for (const { id, ...item } of pack.items) {
     await setDoc(doc(db, "en_items", id), { ...item, status: "published", updated_at: serverTimestamp() });

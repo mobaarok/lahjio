@@ -1,20 +1,31 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import Icon from "../../components/Icon";
 import { useAuth } from "../../hooks/useAuth";
 import { useEnglish } from "../../hooks/useEnglish";
 import { useLocale } from "../../hooks/useLocale";
+import { FAST_VERSIONS, fastDayLessons, saveFastVersion, savedFastVersion } from "../../lib/english/fast";
 import { FAST_TRACK } from "../../lib/english/levels";
+import { chipClass } from "../../lib/styles";
 import { BackLink, FinalExamCard } from "./EnglishLevel";
 
 // The Fast track, "Speak in 30 days" (#/english/fast-track): one lesson a day,
 // in three blocks of ten, then a final exam. The days open one after another.
-// Each day is a normal lesson from the levels (FAST_TRACK.dayLessons), opened
-// with ?fast=1 so it isn't locked behind the lessons the Fast track skips.
+// Each day is a normal lesson (lib/english/fast.js), opened with ?fast=1 so
+// it isn't locked behind the lessons the Fast track skips. Two versions:
+// everyone, or students (four days swapped for class and interview lessons).
 // A lesson finished here also counts in its level, and the other way round.
 export default function EnglishFastTrack() {
   const { user } = useAuth();
   const { content, lessonProgress } = useEnglish();
   const { t, num, localized } = useLocale();
+  const [version, setVersion] = useState(savedFastVersion);
+  const dayLessons = fastDayLessons(version);
+
+  function chooseVersion(next) {
+    setVersion(next);
+    saveFastVersion(next);
+  }
 
   // Every published lesson by id, with its course
   const lessonById = {};
@@ -24,7 +35,7 @@ export default function EnglishFastTrack() {
     })
   );
   const isDone = (id) => lessonProgress[id]?.status === "completed";
-  const daysDone = FAST_TRACK.dayLessons.filter(isDone).length;
+  const daysDone = dayLessons.filter(isDone).length;
 
   return (
     <div className="space-y-6">
@@ -39,6 +50,18 @@ export default function EnglishFastTrack() {
         <p className="mt-4 font-semibold">{t("fast.progress", { done: num(daysDone), total: num(FAST_TRACK.days) })}</p>
       </section>
 
+      {/* Everyone or students: students get class, presentation and interview days */}
+      <div>
+        <div role="group" aria-label={t("fast.versionLabel")} className="flex flex-wrap gap-2">
+          {FAST_VERSIONS.map((id) => (
+            <button key={id} type="button" onClick={() => chooseVersion(id)} aria-pressed={version === id} className={chipClass(version === id)}>
+              {t(`fast.version.${id}`)}
+            </button>
+          ))}
+        </div>
+        <p className="mt-2 text-sm text-slate-600">{t(`fast.versionAbout.${version}`)}</p>
+      </div>
+
       {FAST_TRACK.blocks.map((block) => (
         <section key={block.from}>
           <div className="flex flex-wrap items-baseline gap-3">
@@ -49,12 +72,12 @@ export default function EnglishFastTrack() {
           </div>
           <p className="mt-1 text-slate-600">{localized(block, "about")}</p>
           <ol className="mt-3 grid gap-2.5 sm:grid-cols-2">
-            {FAST_TRACK.dayLessons.slice(block.from - 1, block.to).map((lessonId, i) => {
+            {dayLessons.slice(block.from - 1, block.to).map((lessonId, i) => {
               const day = block.from + i;
               const found = lessonById[lessonId];
               const done = isDone(lessonId);
               // A day opens when the day before is done
-              const open = Boolean(user) && Boolean(found) && (day === 1 || isDone(FAST_TRACK.dayLessons[day - 2]));
+              const open = Boolean(user) && Boolean(found) && (day === 1 || isDone(dayLessons[day - 2]));
               const inner = (
                 <>
                   <span

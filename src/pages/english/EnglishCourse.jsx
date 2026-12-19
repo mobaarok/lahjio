@@ -35,11 +35,11 @@ export default function EnglishCourse() {
   return (
     <div className="space-y-6">
       <Link
-        to={level ? `/english/levels/${level.id}` : "/english"}
+        to={level ? `/english/levels/${level.id}` : course.level === "fast" ? "/english/fast-track" : "/english"}
         className="inline-flex min-h-11 items-center gap-1.5 text-sm font-bold text-emerald-700"
       >
         <Icon name="left" className="size-4 rtl:rotate-180" />
-        {level ? `${level.cefr} · ${localized(level, "name")}` : t("english.backToLevels")}
+        {level ? `${level.cefr} · ${localized(level, "name")}` : course.level === "fast" ? t("nav.fastTrack") : t("english.backToLevels")}
       </Link>
 
       <section className="rounded-[32px] bg-ink p-6 text-white sm:p-10">

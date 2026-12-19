@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import CourseSwitch from "../../components/CourseSwitch";
+import TodayCard from "../../components/english/TodayCard";
 import Icon from "../../components/Icon";
+import { useAuth } from "../../hooks/useAuth";
 import { useEnglish } from "../../hooks/useEnglish";
 import { useLocale } from "../../hooks/useLocale";
 import { FAST_TRACK, LEVELS } from "../../lib/english/levels";
@@ -11,6 +13,7 @@ import { buttonClass } from "../../lib/styles";
 // lessons say how many units are open; the rest say "coming soon".
 export default function EnglishHome() {
   const { t, num } = useLocale();
+  const { user } = useAuth();
   const { content } = useEnglish();
   const courses = content?.courses ?? [];
   const hasLessons = courses.length > 0;
@@ -37,6 +40,9 @@ export default function EnglishHome() {
           </p>
         )}
       </section>
+
+      {/* ---------- Today: lesson, review, speaking (logged-in learners) ---------- */}
+      {user && hasLessons && <TodayCard />}
 
       {/* ---------- Fast track ---------- */}
       <section className="flex flex-wrap items-center justify-between gap-5 rounded-[28px] bg-emerald-600 p-6 text-white sm:p-8">

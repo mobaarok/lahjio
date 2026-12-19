@@ -109,3 +109,63 @@ export async function setEnglishCourseStatus(course, status) {
   }
   await bumpEnglishVersion();
 }
+
+// ---------- Conversations (en_conversations, lib/english/conversations.js) ----------
+// Pack shape: { type: "english_conversations", name, conversations: [...] },
+// made by scripts/content-packs/english/conversations.mjs.
+
+// Problems with a conversations pack (empty list = fine)
+export function checkEnglishConversationPack(pack) {
+  const problems = [];
+  if (pack?.type !== "english_conversations") problems.push('This is not a Spoken English conversations pack ("type": "english_conversations").');
+  const list = pack?.conversations;
+  if (!Array.isArray(list) || list.length === 0) problems.push("The pack has no conversations.");
+  (list ?? []).forEach((c) => {
+    const name = c?.id ?? "?";
+    if (!c?.id || !c.title_en || !c.title_bn || !c.level) problems.push(`Conversation ${name} needs an id, titles and a level.`);
+    if (!Array.isArray(c?.lines) || c.lines.length === 0) problems.push(`Conversation ${name} has no lines.`);
+    (c?.lines ?? []).forEach((line) => {
+      if (!line.id || !line.speaker || !line.english || !line.bangla) problems.push(`Conversation ${name}, line ${line.id ?? "?"}: needs id, speaker, english and bangla.`);
+    });
+  });
+  return problems;
+}
+
+// Every English conversation, any status (for the admin list)
+export async function listEnglishConversations() {
+  const snap = await getDocs(collection(db, "en_conversations"));
+  return snap.docs.map((d) => ({ id: d.id, ...d.data() })).sort(byOrder);
+}
+
+// Adds new conversations as drafts and replaces ones that are still drafts.
+// Published or archived conversations are left alone (send one back to draft
+// first to replace it). Returns { added, replaced, skipped }.
+export async function importEnglishConversations(pack, existing) {
+  const statusById = Object.fromEntries(existing.map((c) => [c.id, c.status]));
+  const result = { added: 0, replaced: 0, skipped: 0 };
+  const batch = writeBatch(db);
+  pack.conversations.forEach(({ id, ...conversation }) => {
+    const status = statusById[id];
+    if (status && status !== "draft") {
+      result.skipped++;
+      return;
+    }
+    if (status) result.replaced++;
+    else result.added++;
+    // Not merged: a replaced draft must not keep lines the new file removed
+    batch.set(doc(db, "en_conversations", id), { ...conversation, status: "draft", updated_at: serverTimestamp() });
+  });
+  if (result.added + result.replaced > 0) {
+    await batch.commit();
+    await bumpEnglishVersion();
+  }
+  return result;
+}
+
+// published | draft | archived. Items the lines use belong to courses, which
+// are published on their own; a word that isn't published yet just isn't
+// shown as a chip.
+export async function setEnglishConversationStatus(conversationId, status) {
+  await setDoc(doc(db, "en_conversations", conversationId), { status, updated_at: serverTimestamp() }, { merge: true });
+  await bumpEnglishVersion();
+}

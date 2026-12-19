@@ -14,6 +14,7 @@ import { useNow } from "../../hooks/useNow";
 import { lessonStates } from "../../lib/courses";
 import { liveStreak, XP_CORRECT, XP_LESSON } from "../../lib/english/progress";
 import { makeEnglishQuestions } from "../../lib/english/quiz";
+import { markToday } from "../../lib/english/today";
 import { buttonClass } from "../../lib/styles";
 
 // Below this quiz score the lesson isn't completed yet (same as Arabic)
@@ -94,7 +95,10 @@ export default function EnglishLesson() {
     setScore(finalScore);
     setMistakes(wrong);
     const percent = Math.round((finalScore / items.length) * 100);
-    if (percent >= PASS_MARK) completeLesson(course.id, lesson.id, percent);
+    if (percent >= PASS_MARK) {
+      completeLesson(course.id, lesson.id, percent);
+      markToday("lesson"); // ticks the lesson on the Today card
+    }
     setStage("done");
   }
 

@@ -16,8 +16,9 @@ import { buttonClass } from "../../lib/styles";
 // 4. optionally, checks it with the speech check (SpeechCheck.jsx).
 // Without a microphone (or if the learner says no), it's listen and repeat:
 // they say it aloud themself.
-// onFinish() when every item is done.
-export default function SpeakPractice({ items, closeTo, onFinish }) {
+// onFinish() when every item is done. finishLabel: the last button's text
+// (in a lesson the quiz comes next, so by default "Start the quiz").
+export default function SpeakPractice({ items, closeTo, onFinish, finishLabel }) {
   const { t, num } = useLocale();
   const [index, setIndex] = useState(0);
   const item = items[index];
@@ -45,7 +46,7 @@ export default function SpeakPractice({ items, closeTo, onFinish }) {
         onClick={isLast ? onFinish : () => setIndex(index + 1)}
         className={buttonClass("go", "lg", "mt-5 w-full short:mt-3")}
       >
-        {isLast ? t("lesson.startQuiz") : t("speak.next")}
+        {isLast ? (finishLabel ?? t("lesson.startQuiz")) : t("speak.next")}
         <Icon name="right" className="size-5 rtl:rotate-180" />
       </button>
     </>

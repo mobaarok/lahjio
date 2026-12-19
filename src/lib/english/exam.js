@@ -9,6 +9,7 @@
 // possible 24 hours after the last try; the best score is kept.
 import { shuffled } from "../format";
 import { makeEnglishQuestions } from "./quiz";
+import { fastDayLessons, savedFastVersion } from "./fast";
 import { FAST_TRACK, LEVELS } from "./levels";
 
 export const EXAM_PASS = 70;
@@ -22,11 +23,12 @@ export function examInfo(examId) {
   return level ? { id: examId, questions: level.exam, level } : null;
 }
 
-// The lessons an exam covers: a level's published courses, or the Fast track days
+// The lessons an exam covers: a level's published courses, or the Fast track
+// days (of the version the learner chose: everyone or student)
 export function examLessons(examId, content) {
   if (examId === "fast_track") {
     const byId = Object.fromEntries(content.courses.flatMap((c) => c.lessons.map((l) => [l.id, { ...l, course_id: c.id }])));
-    return FAST_TRACK.dayLessons.map((id) => byId[id]).filter(Boolean);
+    return fastDayLessons(savedFastVersion()).map((id) => byId[id]).filter(Boolean);
   }
   return content.courses.filter((c) => c.level === examId).flatMap((c) => c.lessons);
 }
@@ -34,7 +36,7 @@ export function examLessons(examId, content) {
 // Whether every unit of the level (or every Fast track day) is published.
 // Until then the exam can't open: it would test only part of the level.
 export function examComplete(examId, content) {
-  if (examId === "fast_track") return examLessons(examId, content).length === FAST_TRACK.dayLessons.length;
+  if (examId === "fast_track") return examLessons(examId, content).length === FAST_TRACK.days;
   const info = examInfo(examId);
   return content.courses.filter((c) => c.level === examId).length === info.level.units.length;
 }

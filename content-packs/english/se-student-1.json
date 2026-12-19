@@ -1,0 +1,344 @@
+{
+  "type": "english",
+  "name": "Spoken English · Speaking for students",
+  "course": {
+    "id": "se-student-1",
+    "title_en": "Speaking for students",
+    "title_bn": "শিক্ষার্থীদের জন্য ইংলিশ",
+    "description_en": "Speak up in class, talk with classmates, present yourself and answer interview questions.",
+    "description_bn": "ক্লাসে কথা বলা, সহপাঠীদের সাথে আলোচনা, নিজেকে উপস্থাপন আর ইন্টারভিউয়ের প্রশ্নের উত্তর।",
+    "level": "fast",
+    "cefr": "a2",
+    "unit": 1,
+    "order": 500,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-student-1-l1",
+        "title_en": "In class",
+        "title_bn": "ক্লাসে",
+        "order": 10,
+        "item_ids": [
+          "se-student-1-l1-01",
+          "se-student-1-l1-02",
+          "se-student-1-l1-03",
+          "se-student-1-l1-04",
+          "se-student-1-l1-05",
+          "se-student-1-l1-06",
+          "se-student-1-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-student-1-l2",
+        "title_en": "Talking with classmates",
+        "title_bn": "সহপাঠীদের সাথে কথা",
+        "order": 20,
+        "item_ids": [
+          "se-student-1-l2-01",
+          "se-student-1-l2-02",
+          "se-student-1-l2-03",
+          "se-student-1-l2-04",
+          "se-student-1-l2-05",
+          "se-student-1-l2-06",
+          "se-student-1-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-student-1-l3",
+        "title_en": "Presenting yourself",
+        "title_bn": "নিজেকে উপস্থাপন",
+        "order": 30,
+        "item_ids": [
+          "se-student-1-l3-01",
+          "se-student-1-l3-02",
+          "se-student-1-l3-03",
+          "se-student-1-l3-04",
+          "se-student-1-l3-05",
+          "se-student-1-l3-06",
+          "se-student-1-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-student-1-l4",
+        "title_en": "Admission and scholarship interviews",
+        "title_bn": "ভর্তি ও স্কলারশিপের ইন্টারভিউ",
+        "order": 40,
+        "item_ids": [
+          "se-student-1-l4-01",
+          "se-student-1-l4-02",
+          "se-student-1-l4-03",
+          "se-student-1-l4-04",
+          "se-student-1-l4-05",
+          "se-student-1-l4-06",
+          "se-student-1-l4-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-student-1-l1-01",
+      "type": "phrase",
+      "english": "Excuse me, sir, I have a question.",
+      "bangla": "মাফ করবেন স্যার, আমার একটা প্রশ্ন আছে",
+      "bn_helper": "এক্সকিউজ মি, সার, আই হ্যাভ আ কোয়েশ্চন",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l1-02",
+      "type": "phrase",
+      "english": "Could you explain that again, please?",
+      "bangla": "আরেকবার বুঝিয়ে বলবেন, প্লিজ?",
+      "bn_helper": "কুড ইউ এক্সপ্লেইন দ্যাট আগেইন, প্লিজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l1-03",
+      "type": "phrase",
+      "english": "What does this word mean?",
+      "bangla": "এই শব্দটার মানে কী?",
+      "bn_helper": "হোয়াট ডাজ দিস ওয়ার্ড মিন?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l1-04",
+      "type": "phrase",
+      "english": "Can I go to the restroom?",
+      "bangla": "আমি কি ওয়াশরুমে যেতে পারি?",
+      "bn_helper": "ক্যান আই গো টু দ্য রেস্টরুম?",
+      "note_bn": "আমেরিকায় স্কুল-অফিসে টয়লেটকে বলে \"restroom\"।",
+      "note_en": "Americans say \"restroom\" for a toilet at school or work.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l1-05",
+      "type": "phrase",
+      "english": "When is the assignment due?",
+      "bangla": "অ্যাসাইনমেন্ট জমা দেওয়ার শেষ দিন কবে?",
+      "bn_helper": "হোয়েন ইজ দ্য অ্যাসাইনমেন্ট ডিউ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l1-06",
+      "type": "phrase",
+      "english": "Sorry, I forgot my homework.",
+      "bangla": "দুঃখিত, আমি হোমওয়ার্ক আনতে ভুলে গেছি",
+      "bn_helper": "সরি, আই ফরগট মাই হোমওয়ার্ক",
+      "note_bn": "homework-এ \"a\" বা -s লাগে না: my homework, \"homeworks\" নয়।",
+      "note_en": "homework takes no \"a\" or -s: my homework, not \"homeworks\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l1-07",
+      "type": "phrase",
+      "english": "I didn't catch that.",
+      "bangla": "আমি কথাটা ধরতে পারিনি",
+      "bn_helper": "আই ডিডন্ট ক্যাচ দ্যাট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l2-01",
+      "type": "phrase",
+      "english": "What do you think?",
+      "bangla": "তোমার কী মনে হয়?",
+      "bn_helper": "হোয়াট ডু ইউ থিংক?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l2-02",
+      "type": "phrase",
+      "english": "I think we should start with the first part.",
+      "bangla": "আমার মনে হয় আমাদের প্রথম অংশ দিয়ে শুরু করা উচিত",
+      "bn_helper": "আই থিংক উই শুড স্টার্ট উইথ দ্য ফার্স্ট পার্ট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l2-03",
+      "type": "phrase",
+      "english": "I agree with you.",
+      "bangla": "আমি তোমার সাথে একমত",
+      "bn_helper": "আই অ্যাগ্রি উইথ ইউ",
+      "note_bn": "বলো \"I agree\", \"I am agree\" নয়।",
+      "note_en": "Say \"I agree\", not \"I am agree\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l2-04",
+      "type": "phrase",
+      "english": "That's a good idea.",
+      "bangla": "এটা ভালো বুদ্ধি",
+      "bn_helper": "দ্যাটস আ গুড আইডিয়া",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l2-05",
+      "type": "phrase",
+      "english": "Can you share your notes?",
+      "bangla": "তোমার নোটগুলো শেয়ার করবে?",
+      "bn_helper": "ক্যান ইউ শেয়ার ইউর নৌটস?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l2-06",
+      "type": "phrase",
+      "english": "Let's divide the work.",
+      "bangla": "চলো কাজটা ভাগ করে নিই",
+      "bn_helper": "লেটস ডিভাইড দ্য ওয়ার্ক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l2-07",
+      "type": "phrase",
+      "english": "I'll do the slides.",
+      "bangla": "আমি স্লাইডগুলো বানাবো",
+      "bn_helper": "আইল ডু দ্য স্লাইডস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l3-01",
+      "type": "phrase",
+      "english": "Good morning, everyone.",
+      "bangla": "সবাইকে শুভ সকাল",
+      "bn_helper": "গুড মর্নিং, এভ্রিওয়ান",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l3-02",
+      "type": "phrase",
+      "english": "Today I'm going to talk about climate change.",
+      "bangla": "আজ আমি জলবায়ু পরিবর্তন নিয়ে কথা বলবো",
+      "bn_helper": "টুডে আইম গোয়িং টু টক অ্যাবাউট ক্লাইমেট চেইঞ্জ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l3-03",
+      "type": "phrase",
+      "english": "First, I'll explain the problem.",
+      "bangla": "প্রথমে আমি সমস্যাটা বোঝাবো",
+      "bn_helper": "ফার্স্ট, আইল এক্সপ্লেইন দ্য প্রবলেম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l3-04",
+      "type": "phrase",
+      "english": "Next, let's look at some examples.",
+      "bangla": "এরপর চলো কিছু উদাহরণ দেখি",
+      "bn_helper": "নেক্সট, লেটস লুক অ্যাট সাম এগজাম্পলস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l3-05",
+      "type": "phrase",
+      "english": "To sum up, it affects all of us.",
+      "bangla": "সংক্ষেপে বললে, এটা আমাদের সবাইকে প্রভাবিত করে",
+      "bn_helper": "টু সাম আপ, ইট অ্যাফেক্টস অল অফ আস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l3-06",
+      "type": "phrase",
+      "english": "Thank you for listening.",
+      "bangla": "শোনার জন্য ধন্যবাদ",
+      "bn_helper": "থ্যাংক ইউ ফর লিসনিং",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l3-07",
+      "type": "phrase",
+      "english": "Does anyone have any questions?",
+      "bangla": "কারো কোনো প্রশ্ন আছে?",
+      "bn_helper": "ডাজ এনিওয়ান হ্যাভ এনি কোয়েশ্চনস?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l4-01",
+      "type": "phrase",
+      "english": "Tell me about yourself.",
+      "bangla": "নিজের সম্পর্কে বলো",
+      "bn_helper": "টেল মি অ্যাবাউট ইউরসেলফ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l4-02",
+      "type": "phrase",
+      "english": "I'm in my second year of computer science.",
+      "bangla": "আমি কম্পিউটার সায়েন্সে দ্বিতীয় বর্ষে পড়ি",
+      "bn_helper": "আইম ইন মাই সেকেন্ড ইয়ার অফ কম্পিউটার সায়েন্স",
+      "note_bn": "\"Myself Rahim\" বলো না: বলো \"I'm Rahim\" বা \"My name is Rahim\"।",
+      "note_en": "Don't say \"Myself Rahim\": say \"I'm Rahim\" or \"My name is Rahim\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l4-03",
+      "type": "phrase",
+      "english": "Why do you want to study here?",
+      "bangla": "তুমি এখানে কেন পড়তে চাও?",
+      "bn_helper": "হোয়াই ডু ইউ ওয়ান্ট টু স্টাডি হিয়ার?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l4-04",
+      "type": "phrase",
+      "english": "I want to improve my skills in research.",
+      "bangla": "আমি গবেষণায় আমার দক্ষতা বাড়াতে চাই",
+      "bn_helper": "আই ওয়ান্ট টু ইমপ্রুভ মাই স্কিলস ইন রিসার্চ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l4-05",
+      "type": "phrase",
+      "english": "My strength is that I work hard.",
+      "bangla": "আমার শক্তির দিক হলো আমি পরিশ্রমী",
+      "bn_helper": "মাই স্ট্রেংথ ইজ দ্যাট আই ওয়ার্ক হার্ড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l4-06",
+      "type": "phrase",
+      "english": "In five years, I hope to be a software engineer.",
+      "bangla": "পাঁচ বছর পরে আমি একজন সফটওয়্যার ইঞ্জিনিয়ার হতে চাই",
+      "bn_helper": "ইন ফাইভ ইয়ার্স, আই হোপ টু বি আ সফটওয়্যার ইঞ্জিনিয়ার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-student-1-l4-07",
+      "type": "phrase",
+      "english": "Thank you for this opportunity.",
+      "bangla": "এই সুযোগের জন্য ধন্যবাদ",
+      "bn_helper": "থ্যাংক ইউ ফর দিস অপরচুনিটি",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}
