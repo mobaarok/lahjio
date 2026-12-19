@@ -1,0 +1,157 @@
+<!doctype html>
+<!--
+  Lahjio Spoken English: the public landing page at https://lahjio.com/spoken-english/
+  Plain HTML (like the blog and Learn pages) so Google can read it. The course
+  itself is inside the app at /#/english. Bangla first; "English" switches the
+  text (or open /spoken-english/#en). Plan: docs/spoken-english/GUIDELINE.md.
+  Rules: no invented numbers or reviews; say "CEFR-aligned", never "certified".
+-->
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>স্পোকেন ইংলিশ শিখুন, CEFR লেভেল অনুযায়ী · Lahjio Spoken English</title>
+    <meta name="description" content="লাহজিও স্পোকেন ইংলিশ: বাংলায় বুঝিয়ে, ধাপে ধাপে ইংলিশ বলা শেখো। বিগিনার থেকে সাবলীল, CEFR লেভেল মেনে। ৩০ দিনের ফাস্ট ট্র্যাক, ফাইনাল পরীক্ষা আর সার্টিফিকেট। এখন বিনামূল্যে।" />
+    <meta name="theme-color" content="#3a2ef0" />
+    <link rel="canonical" href="https://lahjio.com/spoken-english/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lahjio Spoken English · স্পোকেন ইংলিশ শিখুন" />
+    <meta property="og:description" content="বাংলায় বুঝিয়ে, ধাপে ধাপে ইংলিশ বলা শেখো। বিগিনার থেকে সাবলীল, CEFR লেভেল মেনে।" />
+    <meta property="og:url" content="https://lahjio.com/spoken-english/" />
+    <meta property="og:locale" content="bn_BD" />
+    <meta property="og:image" content="https://lahjio.com/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="stylesheet" href="/site-layout.css" />
+    <style>
+      :root {
+        --ink: #13102b;
+        --paper: #f6f4ef;
+        --brand: #5145e5;
+        --lime: #c8f26d;
+        --lilac: #e9e7fd;
+        --text: #26242b;
+        --muted: #514d57;
+        --line: #e4e0d8;
+        --font: "Inter", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+        --display: "Bricolage Grotesque", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--paper); color: var(--text); font-family: var(--font); line-height: 1.6; }
+      main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+      h1, h2, h3 { font-family: var(--display); color: var(--ink); line-height: 1.15; margin: 0; }
+      .hero { background: var(--ink); color: #fff; border-radius: 32px; padding: 40px 28px; }
+      .hero h1 { color: #fff; font-size: clamp(32px, 6vw, 56px); margin-top: 8px; }
+      .hero p { color: #d8d5ee; font-size: 18px; max-width: 640px; }
+      .label { color: var(--lime); font-weight: 700; font-size: 14px; margin: 0; }
+      .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 28px; border-radius: 18px; font-weight: 700; font-size: 16px; text-decoration: none; }
+      .btn-go { background: var(--lime); color: var(--ink); }
+      .btn-line { border: 1px solid rgba(255, 255, 255, 0.4); color: #fff; margin-inline-start: 8px; }
+      .actions { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; }
+      section { margin-top: 40px; }
+      section > h2 { font-size: clamp(24px, 4vw, 32px); }
+      section > p { color: var(--muted); margin-top: 4px; }
+      .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin: 16px 0 0; padding: 0; list-style: none; }
+      .card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 20px; }
+      .card h3 { font-size: 20px; margin-top: 8px; }
+      .card p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+      .cefr { display: inline-block; background: var(--lilac); color: var(--brand); font-family: var(--display); font-weight: 800; font-size: 14px; border-radius: 8px; padding: 2px 10px; }
+      .fast { background: var(--brand); color: #fff; border-radius: 28px; padding: 32px 28px; }
+      .fast h2 { color: #fff; }
+      .fast p { color: #e3e0ff; max-width: 640px; }
+      .note { font-size: 14px; color: var(--muted); margin-top: 32px; }
+      .lang-toggle { position: absolute; top: 18px; inset-inline-end: 16px; }
+      [data-lang="en"] { display: none; }
+      body.en [data-lang="bn"] { display: none; }
+      body.en [data-lang="en"] { display: revert; }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="sh-wrap">
+        <div class="sh-brand"><a class="sh-logo" href="/" aria-label="Lahjio">lahjio<span>.</span></a><a class="sh-blog" href="/spoken-english/">Spoken English</a></div>
+        <div class="sh-actions">
+          <a class="sh-lang" href="#en" id="lang-link" lang="en">English</a>
+          <a class="sh-login" href="/#/login"><span data-lang="bn">লগইন</span><span data-lang="en">Log in</span></a>
+          <a class="sh-start" href="/#/english"><span data-lang="bn">শুরু করো</span><span data-lang="en">Start</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ---------- Hero ---------- -->
+      <div class="hero">
+        <p class="label">Lahjio Spoken English</p>
+        <h1 data-lang="bn">আত্মবিশ্বাসের সাথে ইংলিশ বলো</h1>
+        <h1 data-lang="en" lang="en">Speak English with confidence</h1>
+        <p data-lang="bn">স্কুলে বছরের পর বছর গ্রামার পড়েও কথা বলতে আটকে যাও? এখানে শুরু থেকেই কথা বলা: বাংলায় বুঝিয়ে, অডিও শুনে, নিজে বলে। বিগিনার থেকে সাবলীল পর্যন্ত, CEFR লেভেল মেনে।</p>
+        <p data-lang="en" lang="en">Studied grammar for years but still get stuck when you speak? Here you speak from day one: explained in Bangla, with audio, saying it yourself. From beginner to fluent, following the CEFR levels.</p>
+        <div class="actions">
+          <a class="btn btn-go" href="/#/english"><span data-lang="bn">ফ্রি শুরু করো</span><span data-lang="en">Start free</span></a>
+        </div>
+      </div>
+
+      <!-- ---------- Fast track ---------- -->
+      <section class="fast">
+        <p class="label" data-lang="bn">ফাস্ট ট্র্যাক</p>
+        <p class="label" data-lang="en" lang="en">Fast track</p>
+        <h2 data-lang="bn">৩০ দিনে কথা বলা শুরু করো</h2>
+        <h2 data-lang="en" lang="en">Start speaking in 30 days</h2>
+        <p data-lang="bn">তাড়া আছে? প্রতিদিন ১৫–২০ মিনিটের ৩০টি লেসন: সবচেয়ে দরকারি কথা, প্রতিদিনের বাক্যের ছাঁচ আর একটি ছোট কথোপকথন। শেষে একটি ফাইনাল পরীক্ষা।</p>
+        <p data-lang="en" lang="en">In a hurry? 30 lessons of 15–20 minutes a day: the most useful phrases, everyday sentence patterns and a short conversation. A final exam at the end.</p>
+      </section>
+
+      <!-- ---------- Levels ---------- -->
+      <section>
+        <h2 data-lang="bn">ছয়টি লেভেল, প্রথম শব্দ থেকে সাবলীল</h2>
+        <h2 data-lang="en" lang="en">Six levels, from first words to fluent</h2>
+        <p data-lang="bn">প্রতিটি লেভেলের শেষে ফাইনাল পরীক্ষা। পাস করলে Lahjio সার্টিফিকেট।</p>
+        <p data-lang="en" lang="en">Each level ends with a final exam. Pass it to get a Lahjio certificate.</p>
+        <ol class="grid">
+          <li class="card"><span class="cefr">Pre-A1</span><h3 data-lang="bn">শুরু</h3><h3 data-lang="en" lang="en">Starter</h3><p data-lang="bn">হ্যালো, থ্যাংক ইউ, সংখ্যা, "ধীরে বলুন, প্লিজ"।</p><p data-lang="en" lang="en">Hello, thank you, numbers, "Slowly, please".</p></li>
+          <li class="card"><span class="cefr">A1</span><h3 data-lang="bn">বিগিনার</h3><h3 data-lang="en" lang="en">Beginner</h3><p data-lang="bn">নিজের ও পরিবারের কথা, কেনাকাটা, রাস্তা জিজ্ঞেস করা।</p><p data-lang="en" lang="en">About you and your family, shopping, asking the way.</p></li>
+          <li class="card"><span class="cefr">A2</span><h3 data-lang="bn">এলিমেন্টারি</h3><h3 data-lang="en" lang="en">Elementary</h3><p data-lang="bn">রুটিন, গতকাল, পরিকল্পনা, ডাক্তার, ব্যাংক, ফোনে কথা।</p><p data-lang="en" lang="en">Routine, yesterday, plans, the doctor, the bank, phone calls.</p></li>
+          <li class="card"><span class="cefr">B1</span><h3 data-lang="bn">ইন্টারমিডিয়েট</h3><h3 data-lang="en" lang="en">Intermediate</h3><p data-lang="bn">গল্প বলা, মতামত, চাকরির ইন্টারভিউ, অফিস, পড়াশোনা ও অনলাইন কাজ।</p><p data-lang="en" lang="en">Stories, opinions, job interviews, office, study and online work.</p></li>
+          <li class="card"><span class="cefr">B2</span><h3 data-lang="bn">আপার ইন্টারমিডিয়েট</h3><h3 data-lang="en" lang="en">Upper intermediate</h3><p data-lang="bn">স্বাভাবিক, সাবলীল কথা: প্রেজেন্টেশন, দরদাম, দ্রুত ইংলিশ বোঝা।</p><p data-lang="en" lang="en">Natural, fluent talk: presenting, negotiating, understanding fast English.</p></li>
+          <li class="card"><span class="cefr">C1</span><h3 data-lang="bn">অ্যাডভান্সড</h3><h3 data-lang="en" lang="en">Advanced</h3><p data-lang="bn">কাজ ও পড়াশোনার জন্য নিখুঁত ইংলিশ, বিতর্ক আর মিটিং।</p><p data-lang="en" lang="en">Precise English for work and study, debates and meetings.</p></li>
+        </ol>
+      </section>
+
+      <!-- ---------- How it works ---------- -->
+      <section>
+        <h2 data-lang="bn">কীভাবে শেখাবে</h2>
+        <h2 data-lang="en" lang="en">How it works</h2>
+        <ul class="grid">
+          <li class="card"><h3 data-lang="bn">আগে কথা বলা</h3><h3 data-lang="en" lang="en">Speaking first</h3><p data-lang="bn">প্রতিটি লেসন শেষ হয় জোরে বলে। শুনে বলো, নিজের গলা রেকর্ড করে মিলিয়ে দেখো।</p><p data-lang="en" lang="en">Every lesson ends with you speaking aloud. Listen and repeat, record yourself and compare.</p></li>
+          <li class="card"><h3 data-lang="bn">বাংলায় সাহায্য</h3><h3 data-lang="en" lang="en">Help in Bangla</h3><p data-lang="bn">শুরুতে বাংলা অর্থ আর বাংলা অক্ষরে উচ্চারণ, ধীরে ধীরে কমে যায়।</p><p data-lang="en" lang="en">Bangla meanings and pronunciation in Bangla letters at first, slowly fading out.</p></li>
+          <li class="card"><h3 data-lang="bn">মনে থাকে</h3><h3 data-lang="en" lang="en">It sticks</h3><p data-lang="bn">ঠিক সময়ে রিভিউ (স্পেসড রিপিটিশন) আর নিজেকে পরীক্ষা, যাতে শেখা কথা ভুলে না যাও।</p><p data-lang="en" lang="en">Reviews at the right time (spaced repetition) and testing yourself, so you don't forget.</p></li>
+          <li class="card"><h3 data-lang="bn">আসল কথোপকথন</h3><h3 data-lang="en" lang="en">Real conversations</h3><p data-lang="bn">ক্লাস, অফিস, দোকান, ইন্টারভিউ: শোনো, পড়ো, তারপর নিজে উত্তর দাও।</p><p data-lang="en" lang="en">Class, office, shop, interview: listen, read, then reply yourself.</p></li>
+        </ul>
+      </section>
+
+      <section>
+        <a class="btn btn-go" href="/#/english"><span data-lang="bn">লেভেলগুলো দেখো</span><span data-lang="en">See the levels</span></a>
+        <p class="note" data-lang="bn">লেসনগুলো এখন লেখা হচ্ছে, প্রথমগুলো শিগগিরই আসছে। কোর্সটি CEFR লেভেল মেনে সাজানো; এটি কোনো অফিসিয়াল পরীক্ষা নয়। এখন সব বিনামূল্যে।</p>
+        <p class="note" data-lang="en" lang="en">The lessons are being written now; the first ones are coming soon. The course follows the CEFR levels; it is not an official exam. Everything is free for now.</p>
+      </section>
+    </main>
+
+    <script>
+      // Bangla first; "English" (or #en in the address) shows the English text
+      function showLanguage(english) {
+        document.body.classList.toggle("en", english);
+        document.documentElement.lang = english ? "en" : "bn";
+        var link = document.getElementById("lang-link");
+        link.textContent = english ? "বাংলা" : "English";
+        link.lang = english ? "bn" : "en";
+        link.href = english ? "#bn" : "#en";
+      }
+      showLanguage(location.hash === "#en");
+      window.addEventListener("hashchange", function () {
+        showLanguage(location.hash === "#en");
+      });
+    </script>
+  </body>
+</html>

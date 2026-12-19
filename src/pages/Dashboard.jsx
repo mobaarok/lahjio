@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import AudioButton from "../components/AudioButton";
+import CourseSwitch from "../components/CourseSwitch";
 import Icon from "../components/Icon";
 import { Alert, Spinner } from "../components/ui";
 import { useContent } from "../hooks/useContent";
@@ -112,6 +113,8 @@ function PhoneTop({ name, xp, done, goal, roomForCard }) {
   const { t, num } = useLocale();
   return (
     <div className={`-mx-4 -mt-6 rounded-b-[32px] bg-ink px-5 pt-5 text-white lg:hidden ${roomForCard ? "pb-24" : "pb-7"}`}>
+      {/* The course switch (Saudi Arabic or Spoken English); the top bar has no room on phones */}
+      <CourseSwitch onDark className="mb-5" />
       <div className="flex items-start justify-between gap-3">
         <h1 className="text-2xl leading-snug font-extrabold">{t("dashboard.greeting", { name })}</h1>
         <span className="mt-0.5 shrink-0 rounded-xl bg-midnight-card px-3 py-2 text-sm font-bold whitespace-nowrap text-on-brand">

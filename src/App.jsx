@@ -27,6 +27,10 @@ const EditProfile = lazy(() => import("./pages/EditProfile"));
 const Privacy = lazy(() => import("./pages/Privacy"));
 const Terms = lazy(() => import("./pages/Terms"));
 const GuideRedirect = lazy(() => import("./pages/GuideRedirect"));
+// Lahjio Spoken English (docs/spoken-english/GUIDELINE.md)
+const EnglishHome = lazy(() => import("./pages/english/EnglishHome"));
+const EnglishLevel = lazy(() => import("./pages/english/EnglishLevel"));
+const EnglishFastTrack = lazy(() => import("./pages/english/EnglishFastTrack"));
 
 const AdminLayout = lazy(() => import("./pages/admin/AdminLayout"));
 const AdminItems = lazy(() => import("./pages/admin/AdminItems"));
@@ -76,6 +80,10 @@ export default function App() {
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/terms" element={<Terms />} />
         <Route path="/guide" element={<GuideRedirect />} />
+        {/* Lahjio Spoken English: open to everyone, like Courses */}
+        <Route path="/english" element={<EnglishHome />} />
+        <Route path="/english/levels/:levelId" element={<EnglishLevel />} />
+        <Route path="/english/fast-track" element={<EnglishFastTrack />} />
 
         {/* Needs a login */}
         <Route path="/courses/:courseId/lessons/:lessonId" element={loggedIn(<LessonPage />)} />

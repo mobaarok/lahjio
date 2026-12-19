@@ -1,16 +1,24 @@
 import { NavLink } from "react-router-dom";
 import Icon from "./Icon";
 import { useLocale } from "../hooks/useLocale";
+import { useTrack } from "../hooks/useTrack";
 
 // App-style tab bar, only shown on phones and tablets.
 // The Words library opens from the Practice page and the dashboard.
 // `label` is the short name shown under the icon (it must fit a fifth of a
 // small phone); `key` is the full name read out by screen readers.
-const tabs = [
+const arabicTabs = [
   { to: "/", key: "nav.home", icon: "home", end: true },
   { to: "/courses", key: "nav.courses", icon: "book" },
   { to: "/conversations", key: "nav.conversations", label: "nav.conversationsShort", icon: "chat" },
   { to: "/practice", key: "nav.practice", icon: "cards" },
+  { to: "/account", key: "nav.profile", icon: "user" },
+];
+
+// Lahjio Spoken English; Practice and Talk tabs come with its lessons
+const englishTabs = [
+  { to: "/english", key: "nav.home", icon: "home", end: true },
+  { to: "/english/fast-track", key: "nav.fastTrack", icon: "flame" },
   { to: "/account", key: "nav.profile", icon: "user" },
 ];
 
@@ -19,6 +27,7 @@ const tabs = [
 // The open tab is a lime pill.
 export default function BottomNav() {
   const { t } = useLocale();
+  const tabs = useTrack() === "english" ? englishTabs : arabicTabs;
 
   return (
     <nav

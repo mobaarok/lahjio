@@ -12,6 +12,8 @@ const languages = { bn, en, hi, ur };
 // Keys built from variables in the code, e.g. t(`level.${course.level}`)
 const dynamicKeys = [
   "meta.title",
+  // Course switch (components/CourseSwitch.jsx)
+  ...["arabic", "english"].flatMap((k) => [`track.${k}`, `track.${k}Short`]),
   ...["ar-bn", "bn-ar", "listen"].flatMap((k) => [`quiz.prompt.${k}`, `quiz.type.${k}`]),
   ...["all", "word", "phrase"].map((k) => `type.${k}`),
   ...["beginner", "intermediate", "advanced"].map((k) => `level.${k}`),

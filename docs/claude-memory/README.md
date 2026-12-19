@@ -23,3 +23,5 @@ same frontmatter), and add a line to this list.
 
 **Plans and history** (`CLAUDE.md` is the up-to-date source; audio status is in `AUDIO.md`)
 - [lahjio-startup.md](lahjio-startup.md): the startup idea
+- [../spoken-english/GUIDELINE.md](../spoken-english/GUIDELINE.md): plan for a separate Spoken English course (CEFR A1–B2) at `/spoken-english/`; drafted 2026-12-19, not built, owner's decisions pending
+- [spoken-english-audience.md](spoken-english-audience.md): Spoken English is for anyone in Bangladesh, not the Saudi expats
