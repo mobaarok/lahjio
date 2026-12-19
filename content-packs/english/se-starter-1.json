@@ -1,0 +1,471 @@
+{
+  "type": "english",
+  "name": "Spoken English · First words",
+  "course": {
+    "id": "se-starter-1",
+    "title_en": "First words",
+    "title_bn": "প্রথম শব্দ",
+    "description_en": "Hello, thank you, yes and no, numbers 1–10, and what to say when you don't understand.",
+    "description_bn": "হ্যালো, থ্যাংক ইউ, হ্যাঁ-না, ১–১০ সংখ্যা, আর না বুঝলে কী বলবে।",
+    "level": "starter",
+    "cefr": "pre_a1",
+    "unit": 1,
+    "order": 10,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-starter-1-l1",
+        "title_en": "Hello and goodbye",
+        "title_bn": "হ্যালো আর বিদায়",
+        "order": 10,
+        "item_ids": [
+          "se-starter-1-l1-01",
+          "se-starter-1-l1-02",
+          "se-starter-1-l1-03",
+          "se-starter-1-l1-04",
+          "se-starter-1-l1-05",
+          "se-starter-1-l1-06",
+          "se-starter-1-l1-07",
+          "se-starter-1-l1-08"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-starter-1-l2",
+        "title_en": "Thank you, sorry, please, excuse me",
+        "title_bn": "থ্যাংক ইউ, সরি, প্লিজ, এক্সকিউজ মি",
+        "order": 20,
+        "item_ids": [
+          "se-starter-1-l2-01",
+          "se-starter-1-l2-02",
+          "se-starter-1-l2-03",
+          "se-starter-1-l2-04",
+          "se-starter-1-l2-05",
+          "se-starter-1-l2-06",
+          "se-starter-1-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-starter-1-l3",
+        "title_en": "Yes, no, OK, I don't know",
+        "title_bn": "হ্যাঁ, না, ঠিক আছে, জানি না",
+        "order": 30,
+        "item_ids": [
+          "se-starter-1-l3-01",
+          "se-starter-1-l3-02",
+          "se-starter-1-l3-03",
+          "se-starter-1-l3-04",
+          "se-starter-1-l3-05",
+          "se-starter-1-l3-06",
+          "se-starter-1-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-starter-1-l4",
+        "title_en": "Numbers 1–10",
+        "title_bn": "সংখ্যা ১–১০",
+        "order": 40,
+        "item_ids": [
+          "se-starter-1-l4-01",
+          "se-starter-1-l4-02",
+          "se-starter-1-l4-03",
+          "se-starter-1-l4-04",
+          "se-starter-1-l4-05",
+          "se-starter-1-l4-06",
+          "se-starter-1-l4-07",
+          "se-starter-1-l4-08",
+          "se-starter-1-l4-09",
+          "se-starter-1-l4-10"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-starter-1-l5",
+        "title_en": "When you don't understand",
+        "title_bn": "যখন বুঝতে পারো না",
+        "order": 50,
+        "item_ids": [
+          "se-starter-1-l5-01",
+          "se-starter-1-l5-02",
+          "se-starter-1-l5-03",
+          "se-starter-1-l5-04",
+          "se-starter-1-l5-05",
+          "se-starter-1-l5-06",
+          "se-starter-1-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-starter-1-l1-01",
+      "type": "phrase",
+      "english": "Hello.",
+      "bangla": "হ্যালো / নমস্কার / আসসালামু আলাইকুম",
+      "bn_helper": "হ্যালো",
+      "note_bn": "যেকোনো সময়, যে কাউকে বলা যায়।",
+      "note_en": "Fine at any time, with anyone.",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l1-02",
+      "type": "phrase",
+      "english": "Hi.",
+      "bangla": "হাই (বন্ধুদের সাথে)",
+      "bn_helper": "হাই",
+      "note_bn": "বন্ধু আর পরিচিতদের সাথে। অফিসে বড়দের সাথে \"Hello\" বলা ভালো।",
+      "note_en": "For friends and people you know. With seniors at work, \"Hello\" is safer.",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l1-03",
+      "type": "phrase",
+      "english": "Good morning.",
+      "bangla": "সুপ্রভাত (সকালে)",
+      "bn_helper": "গুড মর্নিং",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l1-04",
+      "type": "phrase",
+      "english": "Good afternoon.",
+      "bangla": "শুভ দুপুর (দুপুর ১২টার পর)",
+      "bn_helper": "গুড আফটারনুন",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l1-05",
+      "type": "phrase",
+      "english": "Good evening.",
+      "bangla": "শুভ সন্ধ্যা",
+      "bn_helper": "গুড ইভনিং",
+      "note_bn": "দেখা হলে বলে। বিদায় নেওয়ার সময় রাতে বলে \"Good night\"।",
+      "note_en": "Said when you meet. When you leave at night, say \"Good night\".",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l1-06",
+      "type": "phrase",
+      "english": "Good night.",
+      "bangla": "শুভ রাত্রি (বিদায় বা ঘুমানোর আগে)",
+      "bn_helper": "গুড নাইট",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l1-07",
+      "type": "phrase",
+      "english": "Goodbye.",
+      "bangla": "বিদায়",
+      "bn_helper": "গুডবাই",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l1-08",
+      "type": "phrase",
+      "english": "See you.",
+      "bangla": "আবার দেখা হবে",
+      "bn_helper": "সি ইউ",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l2-01",
+      "type": "phrase",
+      "english": "Thank you.",
+      "bangla": "ধন্যবাদ",
+      "bn_helper": "থ্যাংক ইউ",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l2-02",
+      "type": "phrase",
+      "english": "Thanks a lot.",
+      "bangla": "অনেক ধন্যবাদ",
+      "bn_helper": "থ্যাংকস আ লট",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l2-03",
+      "type": "phrase",
+      "english": "You're welcome.",
+      "bangla": "স্বাগতম (ধন্যবাদের উত্তরে)",
+      "bn_helper": "ইউর ওয়েলকাম",
+      "note_bn": "কেউ ধন্যবাদ দিলে এভাবে উত্তর দাও।",
+      "note_en": "The answer when someone thanks you.",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l2-04",
+      "type": "phrase",
+      "english": "Please.",
+      "bangla": "প্লিজ / দয়া করে",
+      "bn_helper": "প্লিজ",
+      "note_bn": "চাওয়ার সময় শেষে যোগ করো: \"Water, please.\" এতে কথা ভদ্র শোনায়।",
+      "note_en": "Add it when you ask for something: \"Water, please.\" It sounds polite.",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l2-05",
+      "type": "phrase",
+      "english": "Sorry.",
+      "bangla": "দুঃখিত",
+      "bn_helper": "সরি",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l2-06",
+      "type": "phrase",
+      "english": "Excuse me.",
+      "bangla": "এক্সকিউজ মি / শুনছেন? / একটু সরুন",
+      "bn_helper": "এক্সকিউজ মি",
+      "note_bn": "কারো মনোযোগ চাইতে, বা ভিড়ে জায়গা চাইতে বলো।",
+      "note_en": "To get someone's attention, or to get past people.",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l2-07",
+      "type": "phrase",
+      "english": "No problem.",
+      "bangla": "কোনো সমস্যা নেই",
+      "bn_helper": "নো প্রবলেম",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l3-01",
+      "type": "phrase",
+      "english": "Yes.",
+      "bangla": "হ্যাঁ",
+      "bn_helper": "ইয়েস",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l3-02",
+      "type": "phrase",
+      "english": "No.",
+      "bangla": "না",
+      "bn_helper": "নো",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l3-03",
+      "type": "phrase",
+      "english": "OK.",
+      "bangla": "ঠিক আছে",
+      "bn_helper": "ওকে",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l3-04",
+      "type": "phrase",
+      "english": "Sure.",
+      "bangla": "অবশ্যই / নিশ্চয়ই",
+      "bn_helper": "শিওর",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l3-05",
+      "type": "phrase",
+      "english": "Of course.",
+      "bangla": "অবশ্যই",
+      "bn_helper": "অফ কোর্স",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l3-06",
+      "type": "phrase",
+      "english": "Maybe.",
+      "bangla": "হয়তো",
+      "bn_helper": "মেইবি",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l3-07",
+      "type": "phrase",
+      "english": "I don't know.",
+      "bangla": "আমি জানি না",
+      "bn_helper": "আই ডোন্ট নো",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-01",
+      "type": "word",
+      "english": "one",
+      "bangla": "এক (১)",
+      "bn_helper": "ওয়ান",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-02",
+      "type": "word",
+      "english": "two",
+      "bangla": "দুই (২)",
+      "bn_helper": "টু",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-03",
+      "type": "word",
+      "english": "three",
+      "bangla": "তিন (৩)",
+      "bn_helper": "থ্রি",
+      "note_bn": "\"th\" বলতে জিভের আগা দাঁতের মাঝে হালকা রাখো: \"থ্রি\", \"ট্রি\" নয়।",
+      "note_en": "For \"th\", put your tongue lightly between your teeth: \"three\", not \"tree\".",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-04",
+      "type": "word",
+      "english": "four",
+      "bangla": "চার (৪)",
+      "bn_helper": "ফোর",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-05",
+      "type": "word",
+      "english": "five",
+      "bangla": "পাঁচ (৫)",
+      "bn_helper": "ফাইভ",
+      "note_bn": "\"v\" বলতে ওপরের দাঁত নিচের ঠোঁটে রাখো: \"ফাইভ\", \"ফাইব\" নয়।",
+      "note_en": "For \"v\", put your top teeth on your bottom lip: \"five\", not \"fibe\".",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-06",
+      "type": "word",
+      "english": "six",
+      "bangla": "ছয় (৬)",
+      "bn_helper": "সিক্স",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-07",
+      "type": "word",
+      "english": "seven",
+      "bangla": "সাত (৭)",
+      "bn_helper": "সেভেন",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-08",
+      "type": "word",
+      "english": "eight",
+      "bangla": "আট (৮)",
+      "bn_helper": "এইট",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-09",
+      "type": "word",
+      "english": "nine",
+      "bangla": "নয় (৯)",
+      "bn_helper": "নাইন",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l4-10",
+      "type": "word",
+      "english": "ten",
+      "bangla": "দশ (১০)",
+      "bn_helper": "টেন",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l5-01",
+      "type": "phrase",
+      "english": "I don't understand.",
+      "bangla": "আমি বুঝতে পারছি না",
+      "bn_helper": "আই ডোন্ট আন্ডারস্ট্যান্ড",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l5-02",
+      "type": "phrase",
+      "english": "Again, please.",
+      "bangla": "আবার বলো, প্লিজ",
+      "bn_helper": "আগেইন, প্লিজ",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l5-03",
+      "type": "phrase",
+      "english": "Slowly, please.",
+      "bangla": "ধীরে বলো, প্লিজ",
+      "bn_helper": "স্লোলি, প্লিজ",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l5-04",
+      "type": "phrase",
+      "english": "Can you repeat that?",
+      "bangla": "আবার বলতে পারবে?",
+      "bn_helper": "ক্যান ইউ রিপিট দ্যাট?",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l5-05",
+      "type": "phrase",
+      "english": "What does this mean?",
+      "bangla": "এর মানে কী?",
+      "bn_helper": "হোয়াট ডাজ দিস মিন?",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l5-06",
+      "type": "phrase",
+      "english": "How do you say this in English?",
+      "bangla": "এটা ইংলিশে কীভাবে বলে?",
+      "bn_helper": "হাউ ডু ইউ সে দিস ইন ইংলিশ?",
+      "cefr": "pre_a1",
+      "audio": ""
+    },
+    {
+      "id": "se-starter-1-l5-07",
+      "type": "phrase",
+      "english": "I speak a little English.",
+      "bangla": "আমি একটু ইংলিশ বলতে পারি",
+      "bn_helper": "আই স্পিক আ লিটল ইংলিশ",
+      "cefr": "pre_a1",
+      "audio": ""
+    }
+  ]
+}

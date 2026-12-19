@@ -1,0 +1,435 @@
+{
+  "type": "english",
+  "name": "Spoken English · Numbers, money and time",
+  "course": {
+    "id": "se-a1-3",
+    "title_en": "Numbers, money and time",
+    "title_bn": "সংখ্যা, টাকা ও সময়",
+    "description_en": "Bigger numbers, prices in taka, telling the time, days and dates.",
+    "description_bn": "বড় সংখ্যা, টাকায় দাম, সময় বলা, দিন আর তারিখ।",
+    "level": "a1",
+    "cefr": "a1",
+    "unit": 3,
+    "order": 40,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a1-3-l1",
+        "title_en": "Numbers 11–100",
+        "title_bn": "সংখ্যা ১১–১০০",
+        "order": 10,
+        "item_ids": [
+          "se-a1-3-l1-01",
+          "se-a1-3-l1-02",
+          "se-a1-3-l1-03",
+          "se-a1-3-l1-04",
+          "se-a1-3-l1-05",
+          "se-a1-3-l1-06",
+          "se-a1-3-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-3-l2",
+        "title_en": "Prices",
+        "title_bn": "দাম",
+        "order": 20,
+        "item_ids": [
+          "se-a1-3-l2-01",
+          "se-a1-3-l2-02",
+          "se-a1-3-l2-03",
+          "se-a1-3-l2-04",
+          "se-a1-3-l2-05",
+          "se-a1-3-l2-06",
+          "se-a1-3-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-3-l3",
+        "title_en": "What time is it?",
+        "title_bn": "কয়টা বাজে?",
+        "order": 30,
+        "item_ids": [
+          "se-a1-3-l3-01",
+          "se-a1-3-l3-02",
+          "se-a1-3-l3-03",
+          "se-a1-3-l3-04",
+          "se-a1-3-l3-05",
+          "se-a1-3-l3-06",
+          "se-a1-3-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-3-l4",
+        "title_en": "Days of the week",
+        "title_bn": "সপ্তাহের দিন",
+        "order": 40,
+        "item_ids": [
+          "se-a1-3-l4-01",
+          "se-a1-3-l4-02",
+          "se-a1-3-l4-03",
+          "se-a1-3-l4-04",
+          "se-a1-3-l4-05",
+          "se-a1-3-l4-06",
+          "se-a1-3-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-3-l5",
+        "title_en": "Dates and phone numbers",
+        "title_bn": "তারিখ আর ফোন নম্বর",
+        "order": 50,
+        "item_ids": [
+          "se-a1-3-l5-01",
+          "se-a1-3-l5-02",
+          "se-a1-3-l5-03",
+          "se-a1-3-l5-04",
+          "se-a1-3-l5-05",
+          "se-a1-3-l5-06",
+          "se-a1-3-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a1-3-l1-01",
+      "type": "word",
+      "english": "eleven",
+      "bangla": "এগারো (১১)",
+      "bn_helper": "ইলেভেন",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l1-02",
+      "type": "word",
+      "english": "twelve",
+      "bangla": "বারো (১২)",
+      "bn_helper": "টুয়েলভ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l1-03",
+      "type": "word",
+      "english": "fifteen",
+      "bangla": "পনেরো (১৫)",
+      "bn_helper": "ফিফটিন",
+      "note_bn": "-teen শেষে জোর দাও: fifTEEN। -ty শুরুতে: FIFty (৫০)।",
+      "note_en": "Stress the end of -teen: fifTEEN. With -ty, stress the start: FIFty (50).",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l1-04",
+      "type": "word",
+      "english": "twenty",
+      "bangla": "বিশ (২০)",
+      "bn_helper": "টুয়েন্টি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l1-05",
+      "type": "word",
+      "english": "thirty",
+      "bangla": "ত্রিশ (৩০)",
+      "bn_helper": "থার্টি",
+      "note_bn": "thirteen (১৩) আর thirty (৩০) আলাদা করে শোনো।",
+      "note_en": "Listen for the difference between thirteen (13) and thirty (30).",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l1-06",
+      "type": "word",
+      "english": "fifty",
+      "bangla": "পঞ্চাশ (৫০)",
+      "bn_helper": "ফিফটি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l1-07",
+      "type": "phrase",
+      "english": "one hundred",
+      "bangla": "একশো (১০০)",
+      "bn_helper": "ওয়ান হান্ড্রেড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l2-01",
+      "type": "phrase",
+      "english": "How much is it?",
+      "bangla": "এটার দাম কত?",
+      "bn_helper": "হাউ মাচ ইজ ইট?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l2-02",
+      "type": "phrase",
+      "english": "It's fifty taka.",
+      "bangla": "এটা পঞ্চাশ টাকা",
+      "bn_helper": "ইটস ফিফটি টাকা",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l2-03",
+      "type": "phrase",
+      "english": "That's too expensive.",
+      "bangla": "এটা অনেক দামি",
+      "bn_helper": "দ্যাটস টু এক্সপেনসিভ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l2-04",
+      "type": "phrase",
+      "english": "Can you give me a discount?",
+      "bangla": "একটু কম রাখতে পারবে?",
+      "bn_helper": "ক্যান ইউ গিভ মি আ ডিসকাউন্ট?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l2-05",
+      "type": "phrase",
+      "english": "OK, I'll take it.",
+      "bangla": "ঠিক আছে, আমি এটা নেবো",
+      "bn_helper": "ওকে, আইল টেইক ইট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l2-06",
+      "type": "phrase",
+      "english": "Do you have change?",
+      "bangla": "তোমার কাছে ভাংতি আছে?",
+      "bn_helper": "ডু ইউ হ্যাভ চেইঞ্জ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l2-07",
+      "type": "phrase",
+      "english": "Here you are.",
+      "bangla": "এই নাও",
+      "bn_helper": "হিয়ার ইউ আর",
+      "note_bn": "কিছু হাতে দেওয়ার সময় বলো।",
+      "note_en": "Say it when you hand something to someone.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l3-01",
+      "type": "phrase",
+      "english": "What time is it?",
+      "bangla": "কয়টা বাজে?",
+      "bn_helper": "হোয়াট টাইম ইজ ইট?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l3-02",
+      "type": "phrase",
+      "english": "It's seven o'clock.",
+      "bangla": "সাতটা বাজে",
+      "bn_helper": "ইটস সেভেন আ-ক্লক",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l3-03",
+      "type": "phrase",
+      "english": "It's nine thirty.",
+      "bangla": "সাড়ে নয়টা বাজে",
+      "bn_helper": "ইটস নাইন থার্টি",
+      "note_bn": "\"half past nine\"-ও বলা যায়; আমেরিকায় \"nine thirty\" বেশি চলে।",
+      "note_en": "\"half past nine\" also works; Americans usually say \"nine thirty\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l3-04",
+      "type": "phrase",
+      "english": "It's a quarter to five.",
+      "bangla": "পাঁচটা বাজতে পনেরো মিনিট বাকি",
+      "bn_helper": "ইটস আ কোয়ার্টার টু ফাইভ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l3-05",
+      "type": "phrase",
+      "english": "What time does it start?",
+      "bangla": "এটা কয়টায় শুরু?",
+      "bn_helper": "হোয়াট টাইম ডাজ ইট স্টার্ট?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l3-06",
+      "type": "phrase",
+      "english": "It starts at ten.",
+      "bangla": "দশটায় শুরু",
+      "bn_helper": "ইট স্টার্টস অ্যাট টেন",
+      "note_bn": "সময়ের আগে \"at\": at ten, at 7:30।",
+      "note_en": "Use \"at\" before a time: at ten, at 7:30.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l3-07",
+      "type": "phrase",
+      "english": "Sorry, I'm late.",
+      "bangla": "দুঃখিত, আমার দেরি হয়ে গেছে",
+      "bn_helper": "সরি, আইম লেইট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l4-01",
+      "type": "phrase",
+      "english": "What day is it today?",
+      "bangla": "আজ কী বার?",
+      "bn_helper": "হোয়াট ডে ইজ ইট টুডে?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l4-02",
+      "type": "phrase",
+      "english": "It's Monday.",
+      "bangla": "আজ সোমবার",
+      "bn_helper": "ইটস মানডে",
+      "note_bn": "দিনের নাম বড় হাতের অক্ষরে শুরু: Monday, Friday।",
+      "note_en": "Day names start with a capital letter: Monday, Friday.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l4-03",
+      "type": "word",
+      "english": "today",
+      "bangla": "আজ",
+      "bn_helper": "টুডে",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l4-04",
+      "type": "word",
+      "english": "tomorrow",
+      "bangla": "আগামীকাল",
+      "bn_helper": "টুমরো",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l4-05",
+      "type": "word",
+      "english": "yesterday",
+      "bangla": "গতকাল",
+      "bn_helper": "ইয়েস্টারডে",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l4-06",
+      "type": "phrase",
+      "english": "I'm free on Friday.",
+      "bangla": "শুক্রবারে আমি ফ্রি",
+      "bn_helper": "আইম ফ্রি অন ফ্রাইডে",
+      "note_bn": "দিনের আগে \"on\": on Friday, on Monday।",
+      "note_en": "Use \"on\" before a day: on Friday, on Monday.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l4-07",
+      "type": "phrase",
+      "english": "See you next week.",
+      "bangla": "আগামী সপ্তাহে দেখা হবে",
+      "bn_helper": "সি ইউ নেক্সট উইক",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l5-01",
+      "type": "phrase",
+      "english": "What's the date today?",
+      "bangla": "আজ কত তারিখ?",
+      "bn_helper": "হোয়াটস দ্য ডেইট টুডে?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l5-02",
+      "type": "phrase",
+      "english": "It's May fifth.",
+      "bangla": "আজ ৫ মে",
+      "bn_helper": "ইটস মে ফিফথ",
+      "note_bn": "তারিখ বলতে fifth, tenth, twenty-first এভাবে বলো।",
+      "note_en": "For dates say fifth, tenth, twenty-first.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l5-03",
+      "type": "phrase",
+      "english": "When is your birthday?",
+      "bangla": "তোমার জন্মদিন কবে?",
+      "bn_helper": "হোয়েন ইজ ইউর বার্থডে?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l5-04",
+      "type": "phrase",
+      "english": "My birthday is in June.",
+      "bangla": "আমার জন্মদিন জুন মাসে",
+      "bn_helper": "মাই বার্থডে ইজ ইন জুন",
+      "note_bn": "মাসের আগে \"in\": in June। তারিখের আগে \"on\": on June 5th।",
+      "note_en": "\"in\" before a month: in June. \"on\" before a date: on June 5th.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l5-05",
+      "type": "phrase",
+      "english": "What's your phone number?",
+      "bangla": "তোমার ফোন নম্বর কত?",
+      "bn_helper": "হোয়াটস ইউর ফোন নাম্বার?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l5-06",
+      "type": "phrase",
+      "english": "My number is 01712 345678.",
+      "bangla": "আমার নম্বর ০১৭১২ ৩৪৫৬৭৮",
+      "bn_helper": "মাই নাম্বার ইজ জিরো ওয়ান সেভেন ওয়ান টু, থ্রি ফোর ফাইভ সিক্স সেভেন এইট",
+      "note_bn": "ফোন নম্বর এক এক অঙ্ক করে বলো। 0 কে \"zero\" বা \"oh\" বলে।",
+      "note_en": "Say phone numbers one digit at a time. 0 is \"zero\" or \"oh\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-3-l5-07",
+      "type": "phrase",
+      "english": "Could you spell that?",
+      "bangla": "বানানটা বলতে পারবে?",
+      "bn_helper": "কুড ইউ স্পেল দ্যাট?",
+      "cefr": "a1",
+      "audio": ""
+    }
+  ]
+}

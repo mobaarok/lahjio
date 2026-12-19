@@ -28,8 +28,34 @@ export async function playWord(word, { rate = 1 } = {}) {
     }
   }
 
-  // 2. Fallback: no audio file, or it failed, so use Web Speech
+  // 2. Fallback: no audio file, or it failed, so use Web Speech.
+  // Spoken English items have no Arabic: they use an American English voice.
+  if (!word.arabic && word.english) return speakEnglish(word.english, undefined, rate);
   return speakArabic(word.arabic, undefined, rate);
+}
+
+// The phone's American English voice, for Spoken English items without an
+// audio file. Same idea as speakArabic below.
+export function speakEnglish(text, onEnd, rate = 1) {
+  if (!("speechSynthesis" in window)) return false;
+
+  const voices = window.speechSynthesis.getVoices();
+  const englishVoices = voices.filter((v) => v.lang.toLowerCase().startsWith("en"));
+  const voice = englishVoices.find((v) => v.lang.toLowerCase() === "en-us") ?? englishVoices[0];
+  if (voices.length > 0 && !voice) return false;
+
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = "en-US";
+  utterance.rate = 0.9 * rate; // a little slower for learners
+  if (voice) utterance.voice = voice;
+  if (onEnd) {
+    utterance.onend = onEnd;
+    utterance.onerror = onEnd;
+  }
+
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(utterance);
+  return true;
 }
 
 // onEnd (optional) runs when the phone's voice has finished, or failed.
@@ -90,7 +116,9 @@ export function playToEnd(word) {
     timer = setTimeout(finish, 15000);
 
     const speak = () => {
-      if (!done && !speakArabic(word.arabic, finish)) finish();
+      if (done) return;
+      const ok = !word.arabic && word.english ? speakEnglish(word.english, finish) : speakArabic(word.arabic, finish);
+      if (!ok) finish();
     };
 
     if (word.audio) {

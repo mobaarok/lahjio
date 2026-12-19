@@ -9,6 +9,7 @@ import { useMatch } from "react-router-dom";
 // It is on:
 // - on the lesson page (learn cards, quiz, reply and results), by its address
 // - on a conversation (its three steps and results), by its address
+// - on a Spoken English lesson, by its address
 // - while a page says so with useFocusSession(true): a Quiz or Practice
 //   session and its results (their start screens keep the menus)
 
@@ -41,6 +42,7 @@ export function useFocusSession(active) {
 export function useFocusMode() {
   const onLessonPage = Boolean(useMatch("/courses/:courseId/lessons/:lessonId"));
   const onConversation = Boolean(useMatch("/conversations/:conversationId"));
+  const onEnglishLesson = Boolean(useMatch("/english/courses/:courseId/lessons/:lessonId"));
   const inSession = useSyncExternalStore(subscribe, () => sessionOn);
-  return onLessonPage || onConversation || inSession;
+  return onLessonPage || onConversation || onEnglishLesson || inSession;
 }

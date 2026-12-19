@@ -19,13 +19,18 @@ const PRAISE = {
 
 // mistakes: items answered wrong (optional), shown under "Look again"
 // subtitle: e.g. the lesson's title (optional)
-export default function ResultScreen({ title, subtitle, score, total, xp, mistakes = [], children }) {
+// Spoken English passes its own words (the Arabic course uses the defaults):
+//   praise: { big, small } instead of the Saudi phrase
+//   streak: its own streak instead of the Arabic one
+//   mistakeRow(item): { big, small, side } for each "Look again" row
+export default function ResultScreen({ title, subtitle, score, total, xp, mistakes = [], praise: ownPraise, streak, mistakeRow, children }) {
   const { t, num, meaningOf, pronunciationOf } = useLocale();
   const { profile } = useProgress();
   const now = useNow();
   const percent = total > 0 ? Math.round((score / total) * 100) : 0;
   const level = percent === 100 ? "perfect" : percent >= 70 ? "great" : "keepGoing";
   const praise = PRAISE[level];
+  const praiseBig = ownPraise ? ownPraise.big : pronunciationOf(praise);
   // In a lesson (no top bar or tab bar) the screen fills the whole height
   const focus = useFocusMode();
 
@@ -54,10 +59,14 @@ export default function ResultScreen({ title, subtitle, score, total, xp, mistak
               </span>
             </div>
           </div>
-          <p className="mt-2 font-display text-3xl font-extrabold text-lime">{pronunciationOf(praise)}</p>
-          <p lang="ar" dir="rtl" className="-mt-1 font-arabic text-xl text-emerald-100">
-            {praise.arabic}
-          </p>
+          <p className="mt-2 font-display text-3xl font-extrabold text-lime">{praiseBig}</p>
+          {ownPraise ? (
+            ownPraise.small && <p className="-mt-1 text-xl text-emerald-100">{ownPraise.small}</p>
+          ) : (
+            <p lang="ar" dir="rtl" className="-mt-1 font-arabic text-xl text-emerald-100">
+              {praise.arabic}
+            </p>
+          )}
           <h1 className="text-3xl font-extrabold">{title}</h1>
           <p className="text-[15px] text-emerald-100">{subtitle ?? t(`result.${level}`)}</p>
         </div>
@@ -72,7 +81,7 @@ export default function ResultScreen({ title, subtitle, score, total, xp, mistak
         <div className="mx-auto flex max-w-md flex-col gap-3.5">
           <div className="grid grid-cols-3 gap-2.5">
             <Stat value={`+${num(xp)}`} label={t("result.xp")} className="text-emerald-600" />
-            <Stat value={num(liveStreak(profile, now))} label={t("stats.streak")} className="text-coral-ink" />
+            <Stat value={num(streak ?? liveStreak(profile, now))} label={t("stats.streak")} className="text-coral-ink" />
             <Stat value={`${num(score)}/${num(total)}`} label={t("result.correct")} className="text-ink" />
           </div>
 
@@ -83,17 +92,26 @@ export default function ResultScreen({ title, subtitle, score, total, xp, mistak
                 {t("result.lookAgain", { count: num(mistakes.length) })}
               </p>
               <ul className="divide-y divide-slate-100">
-                {mistakes.map((item) => (
-                  <li key={item.id} className="flex items-center justify-between gap-3 py-2">
-                    <span className="min-w-0">
-                      <span className="block font-display text-lg font-extrabold text-ink">{pronunciationOf(item)}</span>
-                      <span className="block text-[13px] text-slate-500">{meaningOf(item)}</span>
-                    </span>
-                    <span lang="ar" dir="rtl" className="shrink-0 font-arabic text-lg text-slate-600">
-                      {item.arabic}
-                    </span>
-                  </li>
-                ))}
+                {mistakes.map((item) =>
+                  mistakeRow ? (
+                    <li key={item.id} className="flex items-center justify-between gap-3 py-2">
+                      <span className="min-w-0">
+                        <span className="block font-display text-lg font-extrabold text-ink">{mistakeRow(item).big}</span>
+                        <span className="block text-[13px] text-slate-500">{mistakeRow(item).small}</span>
+                      </span>
+                    </li>
+                  ) : (
+                    <li key={item.id} className="flex items-center justify-between gap-3 py-2">
+                      <span className="min-w-0">
+                        <span className="block font-display text-lg font-extrabold text-ink">{pronunciationOf(item)}</span>
+                        <span className="block text-[13px] text-slate-500">{meaningOf(item)}</span>
+                      </span>
+                      <span lang="ar" dir="rtl" className="shrink-0 font-arabic text-lg text-slate-600">
+                        {item.arabic}
+                      </span>
+                    </li>
+                  )
+                )}
               </ul>
             </div>
           )}

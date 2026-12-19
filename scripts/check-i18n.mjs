@@ -14,6 +14,9 @@ const dynamicKeys = [
   "meta.title",
   // Course switch (components/CourseSwitch.jsx)
   ...["arabic", "english"].flatMap((k) => [`track.${k}`, `track.${k}Short`]),
+  // Spoken English quiz and results (components/english/EnglishQuiz.jsx, pages/english/EnglishLesson.jsx)
+  ...["meaning", "english", "listen"].map((k) => `englishQuiz.prompt.${k}`),
+  ...["perfect", "great", "keepGoing"].map((k) => `english.praise.${k}`),
   ...["ar-bn", "bn-ar", "listen"].flatMap((k) => [`quiz.prompt.${k}`, `quiz.type.${k}`]),
   ...["all", "word", "phrase"].map((k) => `type.${k}`),
   ...["beginner", "intermediate", "advanced"].map((k) => `level.${k}`),

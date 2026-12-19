@@ -23,7 +23,7 @@ and interview lessons (B1-5, B1-7). Exact day list to be written with the conten
 1. Hello and goodbye
 2. Thank you, sorry, please, excuse me
 3. Yes, no, OK, I don't know
-4. Numbers 1–20
+4. Numbers 1–10 (11–100 are in A1-3)
 5. "I don't understand", "Again, please", "Slowly, please"
 6. **Starter final exam** (about 25 questions)
 
@@ -46,7 +46,7 @@ and interview lessons (B1-5, B1-7). Exact day list to be written with the conten
 5. Talking about my family
 
 **A1-3. Numbers, money and time**
-1. Numbers 20–1,000
+1. Numbers 11–100
 2. Prices: How much is it? It's 50 taka
 3. What time is it? At 7 o'clock
 4. Days and months

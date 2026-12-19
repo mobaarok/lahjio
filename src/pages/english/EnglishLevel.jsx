@@ -1,13 +1,18 @@
 import { Link, Navigate, useParams } from "react-router-dom";
 import Icon from "../../components/Icon";
+import { useEnglish } from "../../hooks/useEnglish";
 import { useLocale } from "../../hooks/useLocale";
+import { completedCount } from "../../lib/courses";
+import { courseForUnit } from "../../lib/english/content";
 import { findLevel } from "../../lib/english/levels";
 
 // One level of Spoken English (#/english/levels/a1): its units in order and
-// the final exam at the end. Phase 1: units show "lessons coming soon".
+// the final exam at the end. A unit with a published course opens it and
+// shows the lessons done; the others say "coming soon".
 export default function EnglishLevel() {
   const { levelId } = useParams();
   const { t, num, localized } = useLocale();
+  const { content, lessonProgress } = useEnglish();
   const level = findLevel(levelId);
 
   // An unknown level (an old or mistyped link) goes back to the level list
@@ -24,23 +29,44 @@ export default function EnglishLevel() {
       </section>
 
       <ol className="space-y-3">
-        {level.units.map((unit, i) => (
-          <li
-            key={unit.id}
-            className="flex items-center gap-4 rounded-[22px] border border-slate-200 bg-white px-5 py-4"
-          >
-            <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-lilac font-display text-lg font-extrabold text-emerald-700">
-              {num(i + 1)}
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="block text-sm text-slate-500">{t("english.unit", { n: num(i + 1) })}</span>
-              <span className="block font-display text-lg font-extrabold text-ink">{localized(unit, "title")}</span>
-            </span>
-            <span className="shrink-0 rounded-full bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-600">
-              {t("english.soonBadge")}
-            </span>
-          </li>
-        ))}
+        {level.units.map((unit, i) => {
+          // While content loads (or fails), every unit shows as coming soon
+          const course = content ? courseForUnit(content.courses, level.id, i + 1) : null;
+          const done = course ? completedCount(course, lessonProgress) : 0;
+          const inner = (
+            <>
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-lilac font-display text-lg font-extrabold text-emerald-700">
+                {num(i + 1)}
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm text-slate-500">{t("english.unit", { n: num(i + 1) })}</span>
+                <span className="block font-display text-lg font-extrabold text-ink">{course ? localized(course, "title") : localized(unit, "title")}</span>
+              </span>
+              {course ? (
+                <span className="flex shrink-0 items-center gap-1 text-sm font-semibold text-slate-500">
+                  {t("courses.lessonsDone", { done: num(done), total: num(course.lessons.length) })}
+                  <Icon name="right" className="size-4 rtl:rotate-180" />
+                </span>
+              ) : (
+                <span className="shrink-0 rounded-full bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-600">
+                  {t("english.soonBadge")}
+                </span>
+              )}
+            </>
+          );
+          const rowClass = "flex items-center gap-4 rounded-[22px] border border-slate-200 bg-white px-5 py-4";
+          return (
+            <li key={unit.id}>
+              {course ? (
+                <Link to={`/english/courses/${course.id}`} className={`${rowClass} transition hover:border-ink`}>
+                  {inner}
+                </Link>
+              ) : (
+                <div className={rowClass}>{inner}</div>
+              )}
+            </li>
+          );
+        })}
       </ol>
 
       <FinalExamCard questions={level.exam} />

@@ -19,6 +19,7 @@ const tabs = [
   { to: "/admin/admins", label: "Admins" },
   { to: "/admin/feedback", label: "Feedback" },
   { to: "/admin/import", label: "Import" },
+  { to: "/admin/english", label: "English" },
 ];
 
 export default function AdminLayout() {

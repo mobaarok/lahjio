@@ -1,0 +1,409 @@
+{
+  "type": "english",
+  "name": "Spoken English · Me and you",
+  "course": {
+    "id": "se-a1-1",
+    "title_en": "Me and you",
+    "title_bn": "আমি আর তুমি",
+    "description_en": "Say your name, where you're from and what you do, and have your first short conversation.",
+    "description_bn": "নিজের নাম, কোথা থেকে এসেছ আর কী করো বলা, আর প্রথম ছোট কথোপকথন।",
+    "level": "a1",
+    "cefr": "a1",
+    "unit": 1,
+    "order": 20,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a1-1-l1",
+        "title_en": "My name is…",
+        "title_bn": "আমার নাম…",
+        "order": 10,
+        "item_ids": [
+          "se-a1-1-l1-01",
+          "se-a1-1-l1-02",
+          "se-a1-1-l1-03",
+          "se-a1-1-l1-04",
+          "se-a1-1-l1-05",
+          "se-a1-1-l1-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-1-l2",
+        "title_en": "Where are you from?",
+        "title_bn": "তুমি কোথা থেকে এসেছ?",
+        "order": 20,
+        "item_ids": [
+          "se-a1-1-l2-01",
+          "se-a1-1-l2-02",
+          "se-a1-1-l2-03",
+          "se-a1-1-l2-04",
+          "se-a1-1-l2-05",
+          "se-a1-1-l2-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-1-l3",
+        "title_en": "What do you do?",
+        "title_bn": "তুমি কী করো?",
+        "order": 30,
+        "item_ids": [
+          "se-a1-1-l3-01",
+          "se-a1-1-l3-02",
+          "se-a1-1-l3-03",
+          "se-a1-1-l3-04",
+          "se-a1-1-l3-05",
+          "se-a1-1-l3-06",
+          "se-a1-1-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-1-l4",
+        "title_en": "I am, you are, he is, she is",
+        "title_bn": "আমি, তুমি, সে: am, are, is",
+        "order": 40,
+        "item_ids": [
+          "se-a1-1-l4-01",
+          "se-a1-1-l4-02",
+          "se-a1-1-l4-03",
+          "se-a1-1-l4-04",
+          "se-a1-1-l4-05",
+          "se-a1-1-l4-06",
+          "se-a1-1-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-1-l5",
+        "title_en": "A first conversation",
+        "title_bn": "প্রথম কথোপকথন",
+        "order": 50,
+        "item_ids": [
+          "se-a1-1-l5-01",
+          "se-a1-1-l5-02",
+          "se-a1-1-l5-03",
+          "se-a1-1-l5-04",
+          "se-a1-1-l5-05",
+          "se-a1-1-l5-06"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a1-1-l1-01",
+      "type": "phrase",
+      "english": "What's your name?",
+      "bangla": "তোমার নাম কী?",
+      "bn_helper": "হোয়াটস ইউর নেইম?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l1-02",
+      "type": "phrase",
+      "english": "My name is Rahim.",
+      "bangla": "আমার নাম রহিম",
+      "bn_helper": "মাই নেইম ইজ রহিম",
+      "note_bn": "\"Rahim\"-এর জায়গায় নিজের নাম বলো।",
+      "note_en": "Say your own name instead of \"Rahim\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l1-03",
+      "type": "phrase",
+      "english": "I'm Nadia.",
+      "bangla": "আমি নাদিয়া",
+      "bn_helper": "আইম নাদিয়া",
+      "note_bn": "\"I'm\" মানে \"I am\"। কথায় সবাই ছোট রূপটাই বলে।",
+      "note_en": "\"I'm\" is short for \"I am\". In speech, everyone uses the short form.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l1-04",
+      "type": "phrase",
+      "english": "Nice to meet you.",
+      "bangla": "তোমার সাথে পরিচিত হয়ে ভালো লাগলো",
+      "bn_helper": "নাইস টু মিট ইউ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l1-05",
+      "type": "phrase",
+      "english": "Nice to meet you too.",
+      "bangla": "তোমার সাথে পরিচিত হয়েও ভালো লাগলো",
+      "bn_helper": "নাইস টু মিট ইউ টু",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l1-06",
+      "type": "phrase",
+      "english": "And you?",
+      "bangla": "আর তুমি?",
+      "bn_helper": "অ্যান্ড ইউ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l2-01",
+      "type": "phrase",
+      "english": "Where are you from?",
+      "bangla": "তুমি কোথা থেকে এসেছ? / তোমার বাড়ি কোথায়?",
+      "bn_helper": "হোয়্যার আর ইউ ফ্রম?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l2-02",
+      "type": "phrase",
+      "english": "I'm from Bangladesh.",
+      "bangla": "আমি বাংলাদেশ থেকে এসেছি",
+      "bn_helper": "আইম ফ্রম বাংলাদেশ",
+      "note_bn": "বলো \"I'm from…\", \"I am coming from…\" নয়।",
+      "note_en": "Say \"I'm from…\", not \"I am coming from…\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l2-03",
+      "type": "phrase",
+      "english": "I'm Bangladeshi.",
+      "bangla": "আমি বাংলাদেশি",
+      "bn_helper": "আইম বাংলাদেশি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l2-04",
+      "type": "phrase",
+      "english": "Where do you live?",
+      "bangla": "তুমি কোথায় থাকো?",
+      "bn_helper": "হোয়্যার ডু ইউ লিভ?",
+      "note_bn": "প্রশ্নে \"do\" লাগে: \"Where you live?\" ভুল।",
+      "note_en": "Questions need \"do\": \"Where you live?\" is wrong.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l2-05",
+      "type": "phrase",
+      "english": "I live in Dhaka.",
+      "bangla": "আমি ঢাকায় থাকি",
+      "bn_helper": "আই লিভ ইন ঢাকা",
+      "note_bn": "\"live\"-এর \"v\" ঠোঁটে দাঁত রেখে বলো, \"লিব\" নয়।",
+      "note_en": "Say the \"v\" in \"live\" with teeth on your lip, not \"lib\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l2-06",
+      "type": "phrase",
+      "english": "Which city are you from?",
+      "bangla": "তুমি কোন শহর থেকে এসেছ?",
+      "bn_helper": "হুইচ সিটি আর ইউ ফ্রম?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l3-01",
+      "type": "phrase",
+      "english": "What do you do?",
+      "bangla": "তুমি কী করো? (কী কাজ বা পড়াশোনা)",
+      "bn_helper": "হোয়াট ডু ইউ ডু?",
+      "note_bn": "এটা কাজ বা পেশা জানতে চাওয়া, এই মুহূর্তে কী করছ তা নয়।",
+      "note_en": "This asks about your job or studies, not what you are doing right now.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l3-02",
+      "type": "phrase",
+      "english": "I'm a student.",
+      "bangla": "আমি একজন ছাত্র / ছাত্রী",
+      "bn_helper": "আইম আ স্টুডেন্ট",
+      "note_bn": "পেশার আগে \"a\" লাগে: \"I'm student\" নয়, \"I'm a student\"।",
+      "note_en": "Jobs need \"a\": not \"I'm student\" but \"I'm a student\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l3-03",
+      "type": "phrase",
+      "english": "I study at a university.",
+      "bangla": "আমি একটা বিশ্ববিদ্যালয়ে পড়ি",
+      "bn_helper": "আই স্টাডি অ্যাট আ ইউনিভার্সিটি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l3-04",
+      "type": "phrase",
+      "english": "I'm a teacher.",
+      "bangla": "আমি একজন শিক্ষক",
+      "bn_helper": "আইম আ টিচার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l3-05",
+      "type": "phrase",
+      "english": "I work in an office.",
+      "bangla": "আমি একটা অফিসে কাজ করি",
+      "bn_helper": "আই ওয়ার্ক ইন অ্যান অফিস",
+      "note_bn": "স্বরধ্বনির আগে \"an\": an office, an engineer।",
+      "note_en": "Before a vowel sound use \"an\": an office, an engineer.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l3-06",
+      "type": "phrase",
+      "english": "I'm a freelancer.",
+      "bangla": "আমি একজন ফ্রিল্যান্সার",
+      "bn_helper": "আইম আ ফ্রিল্যান্সার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l3-07",
+      "type": "phrase",
+      "english": "I'm looking for a job.",
+      "bangla": "আমি চাকরি খুঁজছি",
+      "bn_helper": "আইম লুকিং ফর আ জব",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l4-01",
+      "type": "phrase",
+      "english": "I am happy.",
+      "bangla": "আমি খুশি",
+      "bn_helper": "আই অ্যাম হ্যাপি",
+      "note_bn": "I-এর সাথে am, he/she/it-এর সাথে is, you/we/they-এর সাথে are।",
+      "note_en": "am with I, is with he/she/it, are with you/we/they.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l4-02",
+      "type": "phrase",
+      "english": "You are right.",
+      "bangla": "তুমি ঠিক বলেছ",
+      "bn_helper": "ইউ আর রাইট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l4-03",
+      "type": "phrase",
+      "english": "He is my friend.",
+      "bangla": "সে (ছেলে) আমার বন্ধু",
+      "bn_helper": "হি ইজ মাই ফ্রেন্ড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l4-04",
+      "type": "phrase",
+      "english": "She is a doctor.",
+      "bangla": "সে (মেয়ে) একজন ডাক্তার",
+      "bn_helper": "শি ইজ আ ডক্টর",
+      "note_bn": "\"She\" বলতে \"শ\", \"সি\" নয়। \"see\" মানে দেখা।",
+      "note_en": "Say \"she\" with \"sh\", not \"see\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l4-05",
+      "type": "phrase",
+      "english": "We are students.",
+      "bangla": "আমরা ছাত্রছাত্রী",
+      "bn_helper": "উই আর স্টুডেন্টস",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l4-06",
+      "type": "phrase",
+      "english": "They are busy.",
+      "bangla": "তারা ব্যস্ত",
+      "bn_helper": "দেয় আর বিজি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l4-07",
+      "type": "phrase",
+      "english": "It is hot today.",
+      "bangla": "আজ গরম",
+      "bn_helper": "ইট ইজ হট টুডে",
+      "note_bn": "আবহাওয়া বলতে \"It\" দিয়ে শুরু করো: It's hot, It's raining।",
+      "note_en": "Weather starts with \"It\": It's hot, It's raining.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l5-01",
+      "type": "phrase",
+      "english": "Hi, how are you?",
+      "bangla": "হাই, কেমন আছো?",
+      "bn_helper": "হাই, হাউ আর ইউ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l5-02",
+      "type": "phrase",
+      "english": "I'm fine, thank you.",
+      "bangla": "আমি ভালো আছি, ধন্যবাদ",
+      "bn_helper": "আইম ফাইন, থ্যাংক ইউ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l5-03",
+      "type": "phrase",
+      "english": "How about you?",
+      "bangla": "তুমি কেমন আছো? / আর তোমার?",
+      "bn_helper": "হাউ অ্যাবাউট ইউ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l5-04",
+      "type": "phrase",
+      "english": "Not bad.",
+      "bangla": "খারাপ না / মোটামুটি",
+      "bn_helper": "নট ব্যাড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l5-05",
+      "type": "phrase",
+      "english": "This is my friend Karim.",
+      "bangla": "এ আমার বন্ধু করিম",
+      "bn_helper": "দিস ইজ মাই ফ্রেন্ড করিম",
+      "note_bn": "কাউকে পরিচয় করাতে \"This is…\" বলো।",
+      "note_en": "Introduce someone with \"This is…\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-1-l5-06",
+      "type": "phrase",
+      "english": "See you later.",
+      "bangla": "পরে দেখা হবে",
+      "bn_helper": "সি ইউ লেইটার",
+      "cefr": "a1",
+      "audio": ""
+    }
+  ]
+}

@@ -18,6 +18,7 @@
     "emulators": "node scripts/emulators.mjs",
     "seed:emulators": "node scripts/seed-emulators.mjs",
     "seed:learners": "node scripts/seed-learners.mjs",
+    "seed:english": "node scripts/seed-english.mjs",
     "backup": "node scripts/backup-firebase.mjs",
     "backup:emulators": "node --env-file=scripts/emulators.env scripts/backup-firebase.mjs",
     "restore": "node scripts/restore-firebase.mjs",

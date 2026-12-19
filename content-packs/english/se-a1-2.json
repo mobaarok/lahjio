@@ -1,0 +1,447 @@
+{
+  "type": "english",
+  "name": "Spoken English · Family and people",
+  "course": {
+    "id": "se-a1-2",
+    "title_en": "Family and people",
+    "title_bn": "পরিবার ও মানুষ",
+    "description_en": "Family words, he or she, talking about your family and describing people.",
+    "description_bn": "পরিবারের শব্দ, he না she, নিজের পরিবারের কথা বলা আর মানুষের বর্ণনা।",
+    "level": "a1",
+    "cefr": "a1",
+    "unit": 2,
+    "order": 30,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a1-2-l1",
+        "title_en": "Family words",
+        "title_bn": "পরিবারের শব্দ",
+        "order": 10,
+        "item_ids": [
+          "se-a1-2-l1-01",
+          "se-a1-2-l1-02",
+          "se-a1-2-l1-03",
+          "se-a1-2-l1-04",
+          "se-a1-2-l1-05",
+          "se-a1-2-l1-06",
+          "se-a1-2-l1-07",
+          "se-a1-2-l1-08"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-2-l2",
+        "title_en": "He or she?",
+        "title_bn": "He না she?",
+        "order": 20,
+        "item_ids": [
+          "se-a1-2-l2-01",
+          "se-a1-2-l2-02",
+          "se-a1-2-l2-03",
+          "se-a1-2-l2-04",
+          "se-a1-2-l2-05",
+          "se-a1-2-l2-06",
+          "se-a1-2-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-2-l3",
+        "title_en": "Do you have…?",
+        "title_bn": "তোমার কি… আছে?",
+        "order": 30,
+        "item_ids": [
+          "se-a1-2-l3-01",
+          "se-a1-2-l3-02",
+          "se-a1-2-l3-03",
+          "se-a1-2-l3-04",
+          "se-a1-2-l3-05",
+          "se-a1-2-l3-06",
+          "se-a1-2-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-2-l4",
+        "title_en": "Describing people",
+        "title_bn": "মানুষের বর্ণনা",
+        "order": 40,
+        "item_ids": [
+          "se-a1-2-l4-01",
+          "se-a1-2-l4-02",
+          "se-a1-2-l4-03",
+          "se-a1-2-l4-04",
+          "se-a1-2-l4-05",
+          "se-a1-2-l4-06",
+          "se-a1-2-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-2-l5",
+        "title_en": "Talking about my family",
+        "title_bn": "আমার পরিবারের কথা",
+        "order": 50,
+        "item_ids": [
+          "se-a1-2-l5-01",
+          "se-a1-2-l5-02",
+          "se-a1-2-l5-03",
+          "se-a1-2-l5-04",
+          "se-a1-2-l5-05",
+          "se-a1-2-l5-06",
+          "se-a1-2-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a1-2-l1-01",
+      "type": "word",
+      "english": "mother",
+      "bangla": "মা",
+      "bn_helper": "মাদার",
+      "note_bn": "কথায় অনেকে বলে \"mom\" (মম)।",
+      "note_en": "In everyday talk many people say \"mom\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l1-02",
+      "type": "word",
+      "english": "father",
+      "bangla": "বাবা",
+      "bn_helper": "ফাদার",
+      "note_bn": "কথায় অনেকে বলে \"dad\" (ড্যাড)।",
+      "note_en": "In everyday talk many people say \"dad\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l1-03",
+      "type": "word",
+      "english": "brother",
+      "bangla": "ভাই",
+      "bn_helper": "ব্রাদার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l1-04",
+      "type": "word",
+      "english": "sister",
+      "bangla": "বোন",
+      "bn_helper": "সিস্টার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l1-05",
+      "type": "word",
+      "english": "husband",
+      "bangla": "স্বামী",
+      "bn_helper": "হাজব্যান্ড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l1-06",
+      "type": "word",
+      "english": "wife",
+      "bangla": "স্ত্রী",
+      "bn_helper": "ওয়াইফ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l1-07",
+      "type": "word",
+      "english": "son",
+      "bangla": "ছেলে (সন্তান)",
+      "bn_helper": "সান",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l1-08",
+      "type": "word",
+      "english": "daughter",
+      "bangla": "মেয়ে (সন্তান)",
+      "bn_helper": "ডটার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l2-01",
+      "type": "phrase",
+      "english": "He is my brother.",
+      "bangla": "সে আমার ভাই",
+      "bn_helper": "হি ইজ মাই ব্রাদার",
+      "note_bn": "বাংলায় \"সে\" ছেলে-মেয়ে দুজনের জন্যই। ইংলিশে ছেলে হলে he, মেয়ে হলে she।",
+      "note_en": "Bangla \"সে\" is for both. In English: he for a man, she for a woman.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l2-02",
+      "type": "phrase",
+      "english": "She is my sister.",
+      "bangla": "সে আমার বোন",
+      "bn_helper": "শি ইজ মাই সিস্টার",
+      "note_bn": "মেয়েদের জন্য সবসময় she। ভুল করে he বলা খুব সাধারণ ভুল।",
+      "note_en": "Always she for a woman. Saying he by mistake is very common.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l2-03",
+      "type": "phrase",
+      "english": "Where is he?",
+      "bangla": "সে (ছেলে) কোথায়?",
+      "bn_helper": "হোয়্যার ইজ হি?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l2-04",
+      "type": "phrase",
+      "english": "Where is she?",
+      "bangla": "সে (মেয়ে) কোথায়?",
+      "bn_helper": "হোয়্যার ইজ শি?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l2-05",
+      "type": "phrase",
+      "english": "His name is Sakib.",
+      "bangla": "তার (ছেলের) নাম সাকিব",
+      "bn_helper": "হিজ নেইম ইজ সাকিব",
+      "note_bn": "ছেলের জিনিস his, মেয়ের জিনিস her।",
+      "note_en": "his for a man's, her for a woman's.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l2-06",
+      "type": "phrase",
+      "english": "Her name is Nadia.",
+      "bangla": "তার (মেয়ের) নাম নাদিয়া",
+      "bn_helper": "হার নেইম ইজ নাদিয়া",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l2-07",
+      "type": "phrase",
+      "english": "He is very busy.",
+      "bangla": "সে (ছেলে) খুব ব্যস্ত",
+      "bn_helper": "হি ইজ ভেরি বিজি",
+      "note_bn": "\"very\"-এর \"v\" ঠোঁটে দাঁত রেখে, \"ভেরি\"; \"বেরি\" নয়।",
+      "note_en": "Say \"very\" with a real \"v\", not \"berry\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l3-01",
+      "type": "phrase",
+      "english": "This is my family.",
+      "bangla": "এ আমার পরিবার",
+      "bn_helper": "দিস ইজ মাই ফ্যামিলি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l3-02",
+      "type": "phrase",
+      "english": "Do you have any brothers?",
+      "bangla": "তোমার কি কোনো ভাই আছে?",
+      "bn_helper": "ডু ইউ হ্যাভ এনি ব্রাদার্স?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l3-03",
+      "type": "phrase",
+      "english": "Yes, I have two brothers.",
+      "bangla": "হ্যাঁ, আমার দুই ভাই আছে",
+      "bn_helper": "ইয়েস, আই হ্যাভ টু ব্রাদার্স",
+      "note_bn": "একের বেশি হলে শেষে -s: one brother, two brothers।",
+      "note_en": "More than one gets -s: one brother, two brothers.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l3-04",
+      "type": "phrase",
+      "english": "No, I don't have a sister.",
+      "bangla": "না, আমার কোনো বোন নেই",
+      "bn_helper": "নো, আই ডোন্ট হ্যাভ আ সিস্টার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l3-05",
+      "type": "phrase",
+      "english": "Do you have children?",
+      "bangla": "তোমার কি ছেলেমেয়ে আছে?",
+      "bn_helper": "ডু ইউ হ্যাভ চিলড্রেন?",
+      "note_bn": "child এর বহুবচন children, \"childs\" নয়।",
+      "note_en": "The plural of child is children, not \"childs\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l3-06",
+      "type": "phrase",
+      "english": "I have one son.",
+      "bangla": "আমার একটা ছেলে আছে",
+      "bn_helper": "আই হ্যাভ ওয়ান সান",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l3-07",
+      "type": "phrase",
+      "english": "How many people are in your family?",
+      "bangla": "তোমার পরিবারে কতজন মানুষ?",
+      "bn_helper": "হাউ মেনি পিপল আর ইন ইউর ফ্যামিলি?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l4-01",
+      "type": "word",
+      "english": "tall",
+      "bangla": "লম্বা",
+      "bn_helper": "টল",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l4-02",
+      "type": "word",
+      "english": "short",
+      "bangla": "খাটো",
+      "bn_helper": "শর্ট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l4-03",
+      "type": "word",
+      "english": "young",
+      "bangla": "অল্পবয়সী",
+      "bn_helper": "ইয়াং",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l4-04",
+      "type": "word",
+      "english": "old",
+      "bangla": "বয়স্ক / পুরনো",
+      "bn_helper": "ওল্ড",
+      "note_bn": "মানুষের জন্য \"older\" বা \"elderly\" বেশি ভদ্র।",
+      "note_en": "For people, \"older\" or \"elderly\" is more polite.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l4-05",
+      "type": "word",
+      "english": "kind",
+      "bangla": "দয়ালু",
+      "bn_helper": "কাইন্ড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l4-06",
+      "type": "word",
+      "english": "friendly",
+      "bangla": "মিশুক / বন্ধুসুলভ",
+      "bn_helper": "ফ্রেন্ডলি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l4-07",
+      "type": "word",
+      "english": "smart",
+      "bangla": "বুদ্ধিমান / স্মার্ট",
+      "bn_helper": "স্মার্ট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l5-01",
+      "type": "phrase",
+      "english": "There are five people in my family.",
+      "bangla": "আমার পরিবারে পাঁচজন মানুষ",
+      "bn_helper": "দেয়ার আর ফাইভ পিপল ইন মাই ফ্যামিলি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l5-02",
+      "type": "phrase",
+      "english": "I live with my parents.",
+      "bangla": "আমি বাবা-মায়ের সাথে থাকি",
+      "bn_helper": "আই লিভ উইথ মাই পেরেন্টস",
+      "note_bn": "parents মানে বাবা-মা দুজন।",
+      "note_en": "parents means mother and father.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l5-03",
+      "type": "phrase",
+      "english": "My father is a businessman.",
+      "bangla": "আমার বাবা একজন ব্যবসায়ী",
+      "bn_helper": "মাই ফাদার ইজ আ বিজনেসম্যান",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l5-04",
+      "type": "phrase",
+      "english": "My mother is a homemaker.",
+      "bangla": "আমার মা গৃহিণী",
+      "bn_helper": "মাই মাদার ইজ আ হোমমেকার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l5-05",
+      "type": "phrase",
+      "english": "My brother lives in Chittagong.",
+      "bangla": "আমার ভাই চট্টগ্রামে থাকে",
+      "bn_helper": "মাই ব্রাদার লিভস ইন চিটাগং",
+      "note_bn": "he/she-এর পরে ক্রিয়ায় -s: he lives, she works।",
+      "note_en": "After he/she the verb gets -s: he lives, she works.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l5-06",
+      "type": "phrase",
+      "english": "I'm the youngest.",
+      "bangla": "আমি সবার ছোট",
+      "bn_helper": "আইম দ্য ইয়াংগেস্ট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-2-l5-07",
+      "type": "phrase",
+      "english": "I love my family.",
+      "bangla": "আমি আমার পরিবারকে ভালোবাসি",
+      "bn_helper": "আই লাভ মাই ফ্যামিলি",
+      "cefr": "a1",
+      "audio": ""
+    }
+  ]
+}

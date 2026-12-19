@@ -31,6 +31,10 @@ const GuideRedirect = lazy(() => import("./pages/GuideRedirect"));
 const EnglishHome = lazy(() => import("./pages/english/EnglishHome"));
 const EnglishLevel = lazy(() => import("./pages/english/EnglishLevel"));
 const EnglishFastTrack = lazy(() => import("./pages/english/EnglishFastTrack"));
+const EnglishCourse = lazy(() => import("./pages/english/EnglishCourse"));
+const EnglishLesson = lazy(() => import("./pages/english/EnglishLesson"));
+// Loads English content and progress for the English pages only
+const EnglishProvider = lazy(() => import("./context/EnglishContext").then((m) => ({ default: m.EnglishProvider })));
 
 const AdminLayout = lazy(() => import("./pages/admin/AdminLayout"));
 const AdminItems = lazy(() => import("./pages/admin/AdminItems"));
@@ -46,11 +50,18 @@ const AdminImport = lazy(() => import("./pages/admin/AdminImport"));
 const AdminAnalytics = lazy(() => import("./pages/admin/AdminAnalytics"));
 const AdminUsers = lazy(() => import("./pages/admin/AdminUsers"));
 const AdminAdmins = lazy(() => import("./pages/admin/AdminAdmins"));
+const AdminEnglish = lazy(() => import("./pages/admin/AdminEnglish"));
 
 // A new key per lesson resets the lesson's state when moving to the next one
 function LessonPage() {
   const { lessonId } = useParams();
   return <Lesson key={lessonId} />;
+}
+
+// The same for Spoken English lessons
+function EnglishLessonPage() {
+  const { lessonId } = useParams();
+  return <EnglishLesson key={lessonId} />;
 }
 
 // The same for conversations, so "Next conversation" starts fresh
@@ -81,9 +92,13 @@ export default function App() {
         <Route path="/terms" element={<Terms />} />
         <Route path="/guide" element={<GuideRedirect />} />
         {/* Lahjio Spoken English: open to everyone, like Courses */}
-        <Route path="/english" element={<EnglishHome />} />
-        <Route path="/english/levels/:levelId" element={<EnglishLevel />} />
-        <Route path="/english/fast-track" element={<EnglishFastTrack />} />
+        <Route element={<EnglishProvider />}>
+          <Route path="/english" element={<EnglishHome />} />
+          <Route path="/english/levels/:levelId" element={<EnglishLevel />} />
+          <Route path="/english/fast-track" element={<EnglishFastTrack />} />
+          <Route path="/english/courses/:courseId" element={<EnglishCourse />} />
+          <Route path="/english/courses/:courseId/lessons/:lessonId" element={loggedIn(<EnglishLessonPage />)} />
+        </Route>
 
         {/* Needs a login */}
         <Route path="/courses/:courseId/lessons/:lessonId" element={loggedIn(<LessonPage />)} />
@@ -117,6 +132,7 @@ export default function App() {
           <Route path="analytics" element={<AdminAnalytics />} />
           <Route path="users" element={<AdminUsers />} />
           <Route path="admins" element={<AdminAdmins />} />
+          <Route path="english" element={<AdminEnglish />} />
         </Route>
 
         <Route path="*" element={<NotFound />} />

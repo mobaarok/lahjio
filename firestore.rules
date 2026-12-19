@@ -76,6 +76,24 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // ---------- Lahjio Spoken English (docs/spoken-english/GUIDELINE.md) ----------
+    // Separate collections, so the Arabic app and the Android app never see
+    // English content. The same published/admin rule as the Arabic content.
+    match /en_items/{itemId} {
+      allow read: if resource.data.status == "published" || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /en_courses/{courseId} {
+      allow read: if resource.data.status == "published" || isAdmin();
+      allow write: if isAdmin();
+
+      match /lessons/{lessonId} {
+        allow read: if resource.data.status == "published" || isAdmin();
+        allow write: if isAdmin();
+      }
+    }
+
     // Content version number for the device cache
     match /meta/{docId} {
       allow read: if true;
@@ -191,6 +209,37 @@ service cloud.firestore {
         allow read: if isOwner(userId);
         allow write: if isOwner(userId) && profileNotDeleted(userId);
       }
+
+      // Spoken English progress, kept apart from the Arabic progress
+      match /en_progress/{itemId} {
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId) && profileNotDeleted(userId);
+      }
+
+      match /en_lesson_progress/{lessonId} {
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId) && profileNotDeleted(userId);
+      }
+
+      // Spoken English XP, streak and daily goal: one document, en_stats/summary.
+      // The same fields and limits as the Arabic numbers on users/{uid}.
+      match /en_stats/{docId} {
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId) && profileNotDeleted(userId) &&
+          docId == "summary" &&
+          request.resource.data.keys().hasOnly([
+            "xp", "current_streak", "longest_streak", "last_active_date",
+            "today_key", "today_count", "daily_goal", "last_active_at", "created_at"
+          ]) &&
+          isCount(request.resource.data.get("xp", 0),
+            (resource == null ? 0 : resource.data.get("xp", 0)) + 1000) &&
+          isCount(request.resource.data.get("current_streak", 0), 100000) &&
+          isCount(request.resource.data.get("longest_streak", 0), 100000) &&
+          isCount(request.resource.data.get("today_count", 0), 100000) &&
+          isCount(request.resource.data.get("daily_goal", 1), 1000) &&
+          (!("last_active_date" in request.resource.data) || isDay(request.resource.data.last_active_date)) &&
+          (!("today_key" in request.resource.data) || isDay(request.resource.data.today_key));
+      }
     }
 
     // Admin > Analytics reads every learner's progress at once
@@ -202,6 +251,12 @@ service cloud.firestore {
       allow read: if isAdmin();
     }
     match /{path=**}/conversation_progress/{conversationId} {
+      allow read: if isAdmin();
+    }
+    match /{path=**}/en_progress/{itemId} {
+      allow read: if isAdmin();
+    }
+    match /{path=**}/en_lesson_progress/{lessonId} {
       allow read: if isAdmin();
     }
 
