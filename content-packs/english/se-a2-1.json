@@ -1,0 +1,393 @@
+{
+  "type": "english",
+  "name": "Spoken English · Daily routine",
+  "course": {
+    "id": "se-a2-1",
+    "title_en": "Daily routine",
+    "title_bn": "প্রতিদিনের রুটিন",
+    "description_en": "How often you do things, your routine, free time and hobbies.",
+    "description_bn": "কোন কাজ কত ঘনঘন করো, তোমার রুটিন, অবসর আর শখ।",
+    "level": "a2",
+    "cefr": "a2",
+    "unit": 1,
+    "order": 100,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a2-1-l1",
+        "title_en": "Always, usually, sometimes, never",
+        "title_bn": "সবসময়, সাধারণত, মাঝে মাঝে, কখনো না",
+        "order": 10,
+        "item_ids": [
+          "se-a2-1-l1-01",
+          "se-a2-1-l1-02",
+          "se-a2-1-l1-03",
+          "se-a2-1-l1-04",
+          "se-a2-1-l1-05",
+          "se-a2-1-l1-06",
+          "se-a2-1-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-1-l2",
+        "title_en": "Routine verbs",
+        "title_bn": "রুটিনের ক্রিয়া",
+        "order": 20,
+        "item_ids": [
+          "se-a2-1-l2-01",
+          "se-a2-1-l2-02",
+          "se-a2-1-l2-03",
+          "se-a2-1-l2-04",
+          "se-a2-1-l2-05",
+          "se-a2-1-l2-06",
+          "se-a2-1-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-1-l3",
+        "title_en": "How often…?",
+        "title_bn": "কত ঘনঘন…?",
+        "order": 30,
+        "item_ids": [
+          "se-a2-1-l3-01",
+          "se-a2-1-l3-02",
+          "se-a2-1-l3-03",
+          "se-a2-1-l3-04",
+          "se-a2-1-l3-05",
+          "se-a2-1-l3-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-1-l4",
+        "title_en": "Free time and hobbies",
+        "title_bn": "অবসর ও শখ",
+        "order": 40,
+        "item_ids": [
+          "se-a2-1-l4-01",
+          "se-a2-1-l4-02",
+          "se-a2-1-l4-03",
+          "se-a2-1-l4-04",
+          "se-a2-1-l4-05",
+          "se-a2-1-l4-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-1-l5",
+        "title_en": "My week",
+        "title_bn": "আমার সপ্তাহ",
+        "order": 50,
+        "item_ids": [
+          "se-a2-1-l5-01",
+          "se-a2-1-l5-02",
+          "se-a2-1-l5-03",
+          "se-a2-1-l5-04",
+          "se-a2-1-l5-05",
+          "se-a2-1-l5-06"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a2-1-l1-01",
+      "type": "phrase",
+      "english": "I always drink tea in the morning.",
+      "bangla": "আমি সবসময় সকালে চা খাই",
+      "bn_helper": "আই অলওয়েজ ড্রিংক টি ইন দ্য মর্নিং",
+      "note_bn": "always, usually, never বসে ক্রিয়ার আগে: I always drink।",
+      "note_en": "always, usually, never go before the verb: I always drink.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l1-02",
+      "type": "phrase",
+      "english": "I usually take the bus.",
+      "bangla": "আমি সাধারণত বাসে যাই",
+      "bn_helper": "আই ইউজুয়ালি টেইক দ্য বাস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l1-03",
+      "type": "phrase",
+      "english": "I sometimes cook dinner.",
+      "bangla": "আমি মাঝে মাঝে রাতের খাবার রান্না করি",
+      "bn_helper": "আই সামটাইমজ কুক ডিনার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l1-04",
+      "type": "phrase",
+      "english": "I never smoke.",
+      "bangla": "আমি কখনো সিগারেট খাই না",
+      "bn_helper": "আই নেভার স্মৌক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l1-05",
+      "type": "phrase",
+      "english": "How often do you exercise?",
+      "bangla": "তুমি কত ঘনঘন ব্যায়াম করো?",
+      "bn_helper": "হাউ অফেন ডু ইউ এক্সারসাইজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l1-06",
+      "type": "phrase",
+      "english": "Once a week.",
+      "bangla": "সপ্তাহে একবার",
+      "bn_helper": "ওয়ান্স আ উইক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l1-07",
+      "type": "phrase",
+      "english": "Every day.",
+      "bangla": "প্রতিদিন",
+      "bn_helper": "এভ্রি ডে",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l2-01",
+      "type": "phrase",
+      "english": "wake up",
+      "bangla": "ঘুম ভাঙা",
+      "bn_helper": "ওয়েইক আপ",
+      "note_bn": "wake up মানে চোখ খোলা; get up মানে বিছানা ছেড়ে ওঠা।",
+      "note_en": "wake up = open your eyes; get up = get out of bed.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l2-02",
+      "type": "phrase",
+      "english": "get up",
+      "bangla": "বিছানা ছেড়ে ওঠা",
+      "bn_helper": "গেট আপ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l2-03",
+      "type": "phrase",
+      "english": "brush my teeth",
+      "bangla": "দাঁত মাজা",
+      "bn_helper": "ব্রাশ মাই টিথ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l2-04",
+      "type": "phrase",
+      "english": "have lunch",
+      "bangla": "দুপুরের খাবার খাওয়া",
+      "bn_helper": "হ্যাভ লাঞ্চ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l2-05",
+      "type": "phrase",
+      "english": "go to work",
+      "bangla": "কাজে যাওয়া",
+      "bn_helper": "গো টু ওয়ার্ক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l2-06",
+      "type": "phrase",
+      "english": "come home",
+      "bangla": "বাসায় আসা",
+      "bn_helper": "কাম হোম",
+      "note_bn": "\"come home\", \"come to home\" নয়।",
+      "note_en": "\"come home\", not \"come to home\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l2-07",
+      "type": "phrase",
+      "english": "go to bed",
+      "bangla": "শুতে যাওয়া",
+      "bn_helper": "গো টু বেড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l3-01",
+      "type": "phrase",
+      "english": "How often do you go to the gym?",
+      "bangla": "তুমি কত ঘনঘন জিমে যাও?",
+      "bn_helper": "হাউ অফেন ডু ইউ গো টু দ্য জিম?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l3-02",
+      "type": "phrase",
+      "english": "Twice a week.",
+      "bangla": "সপ্তাহে দুবার",
+      "bn_helper": "টোয়াইস আ উইক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l3-03",
+      "type": "phrase",
+      "english": "Three times a month.",
+      "bangla": "মাসে তিনবার",
+      "bn_helper": "থ্রি টাইমজ আ মান্থ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l3-04",
+      "type": "phrase",
+      "english": "Almost every day.",
+      "bangla": "প্রায় প্রতিদিন",
+      "bn_helper": "অলমৌস্ট এভ্রি ডে",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l3-05",
+      "type": "phrase",
+      "english": "Not very often.",
+      "bangla": "খুব একটা না",
+      "bn_helper": "নট ভেরি অফেন",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l3-06",
+      "type": "phrase",
+      "english": "How often do you visit your family?",
+      "bangla": "তুমি কত ঘনঘন পরিবারের কাছে যাও?",
+      "bn_helper": "হাউ অফেন ডু ইউ ভিজিট ইউর ফ্যামিলি?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l4-01",
+      "type": "phrase",
+      "english": "What do you do in your free time?",
+      "bangla": "অবসরে তুমি কী করো?",
+      "bn_helper": "হোয়াট ডু ইউ ডু ইন ইউর ফ্রি টাইম?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l4-02",
+      "type": "phrase",
+      "english": "I like playing cricket.",
+      "bangla": "আমি ক্রিকেট খেলতে পছন্দ করি",
+      "bn_helper": "আই লাইক প্লেয়িং ক্রিকেট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l4-03",
+      "type": "phrase",
+      "english": "I enjoy reading.",
+      "bangla": "আমি পড়তে ভালোবাসি",
+      "bn_helper": "আই এনজয় রিডিং",
+      "note_bn": "enjoy-এর পরে -ing: I enjoy reading, \"enjoy to read\" নয়।",
+      "note_en": "After enjoy use -ing: I enjoy reading, not \"enjoy to read\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l4-04",
+      "type": "phrase",
+      "english": "I love watching movies.",
+      "bangla": "আমি সিনেমা দেখতে খুব ভালোবাসি",
+      "bn_helper": "আই লাভ ওয়াচিং মুভিজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l4-05",
+      "type": "phrase",
+      "english": "I spend time with my friends.",
+      "bangla": "আমি বন্ধুদের সাথে সময় কাটাই",
+      "bn_helper": "আই স্পেন্ড টাইম উইথ মাই ফ্রেন্ডস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l4-06",
+      "type": "phrase",
+      "english": "Do you have any hobbies?",
+      "bangla": "তোমার কি কোনো শখ আছে?",
+      "bn_helper": "ডু ইউ হ্যাভ এনি হবিজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l5-01",
+      "type": "phrase",
+      "english": "On weekdays, I work from nine to five.",
+      "bangla": "কাজের দিনে আমি নয়টা থেকে পাঁচটা কাজ করি",
+      "bn_helper": "অন উইকডেজ, আই ওয়ার্ক ফ্রম নাইন টু ফাইভ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l5-02",
+      "type": "phrase",
+      "english": "On Fridays, I visit my parents.",
+      "bangla": "শুক্রবারে আমি বাবা-মায়ের কাছে যাই",
+      "bn_helper": "অন ফ্রাইডেজ, আই ভিজিট মাই পেরেন্টস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l5-03",
+      "type": "phrase",
+      "english": "On weekends, I relax.",
+      "bangla": "ছুটির দিনে আমি বিশ্রাম নিই",
+      "bn_helper": "অন উইকেন্ডস, আই রিল্যাক্স",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l5-04",
+      "type": "phrase",
+      "english": "I'm busy this week.",
+      "bangla": "এই সপ্তাহে আমি ব্যস্ত",
+      "bn_helper": "আইম বিজি দিস উইক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l5-05",
+      "type": "phrase",
+      "english": "I have a lot of work.",
+      "bangla": "আমার অনেক কাজ",
+      "bn_helper": "আই হ্যাভ আ লট অফ ওয়ার্ক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-1-l5-06",
+      "type": "phrase",
+      "english": "What are your plans for the weekend?",
+      "bangla": "ছুটির দিনে তোমার কী পরিকল্পনা?",
+      "bn_helper": "হোয়াট আর ইউর প্ল্যানস ফর দ্য উইকেন্ড?",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "type": "english",
+  "name": "Spoken English · Shopping and food",
+  "course": {
+    "id": "se-a1-4",
+    "title_en": "Shopping and food",
+    "title_bn": "কেনাকাটা ও খাবার",
+    "description_en": "Ask for what you want, order food and drink, and shop for clothes.",
+    "description_bn": "যা চাও তা চাওয়া, খাবার-পানীয় অর্ডার করা আর কাপড় কেনা।",
+    "level": "a1",
+    "cefr": "a1",
+    "unit": 4,
+    "order": 50,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a1-4-l1",
+        "title_en": "I want… / I'd like…",
+        "title_bn": "আমি চাই…",
+        "order": 10,
+        "item_ids": [
+          "se-a1-4-l1-01",
+          "se-a1-4-l1-02",
+          "se-a1-4-l1-03",
+          "se-a1-4-l1-04",
+          "se-a1-4-l1-05",
+          "se-a1-4-l1-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-4-l2",
+        "title_en": "Can I have…? Food and drink",
+        "title_bn": "আমাকে কি… দেবে? খাবার ও পানীয়",
+        "order": 20,
+        "item_ids": [
+          "se-a1-4-l2-01",
+          "se-a1-4-l2-02",
+          "se-a1-4-l2-03",
+          "se-a1-4-l2-04",
+          "se-a1-4-l2-05",
+          "se-a1-4-l2-06",
+          "se-a1-4-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-4-l3",
+        "title_en": "Big, small, this one, that one",
+        "title_bn": "বড়, ছোট, এটা, ওটা",
+        "order": 30,
+        "item_ids": [
+          "se-a1-4-l3-01",
+          "se-a1-4-l3-02",
+          "se-a1-4-l3-03",
+          "se-a1-4-l3-04",
+          "se-a1-4-l3-05",
+          "se-a1-4-l3-06",
+          "se-a1-4-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-4-l4",
+        "title_en": "In a shop",
+        "title_bn": "দোকানে",
+        "order": 40,
+        "item_ids": [
+          "se-a1-4-l4-01",
+          "se-a1-4-l4-02",
+          "se-a1-4-l4-03",
+          "se-a1-4-l4-04",
+          "se-a1-4-l4-05",
+          "se-a1-4-l4-06",
+          "se-a1-4-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-4-l5",
+        "title_en": "Ordering at a café",
+        "title_bn": "ক্যাফেতে অর্ডার",
+        "order": 50,
+        "item_ids": [
+          "se-a1-4-l5-01",
+          "se-a1-4-l5-02",
+          "se-a1-4-l5-03",
+          "se-a1-4-l5-04",
+          "se-a1-4-l5-05",
+          "se-a1-4-l5-06",
+          "se-a1-4-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a1-4-l1-01",
+      "type": "phrase",
+      "english": "I want some water.",
+      "bangla": "আমি একটু পানি চাই",
+      "bn_helper": "আই ওয়ান্ট সাম ওয়াটার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l1-02",
+      "type": "phrase",
+      "english": "I'd like a cup of tea.",
+      "bangla": "আমি এক কাপ চা নিতে চাই",
+      "bn_helper": "আইড লাইক আ কাপ অফ টি",
+      "note_bn": "\"I'd like\" মানে \"I would like\", \"I want\"-এর চেয়ে ভদ্র।",
+      "note_en": "\"I'd like\" (I would like) is more polite than \"I want\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l1-03",
+      "type": "phrase",
+      "english": "I want to buy a shirt.",
+      "bangla": "আমি একটা শার্ট কিনতে চাই",
+      "bn_helper": "আই ওয়ান্ট টু বাই আ শার্ট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l1-04",
+      "type": "phrase",
+      "english": "What would you like?",
+      "bangla": "তুমি কী নিতে চাও?",
+      "bn_helper": "হোয়াট উড ইউ লাইক?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l1-05",
+      "type": "phrase",
+      "english": "I'd like this one.",
+      "bangla": "আমি এটা নিতে চাই",
+      "bn_helper": "আইড লাইক দিস ওয়ান",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l1-06",
+      "type": "phrase",
+      "english": "Nothing else, thanks.",
+      "bangla": "আর কিছু না, ধন্যবাদ",
+      "bn_helper": "নাথিং এলস, থ্যাংকস",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l2-01",
+      "type": "phrase",
+      "english": "Can I have the menu, please?",
+      "bangla": "মেনুটা দেবে, প্লিজ?",
+      "bn_helper": "ক্যান আই হ্যাভ দ্য মেনু, প্লিজ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l2-02",
+      "type": "phrase",
+      "english": "Can I have some water, please?",
+      "bangla": "একটু পানি দেবে, প্লিজ?",
+      "bn_helper": "ক্যান আই হ্যাভ সাম ওয়াটার, প্লিজ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l2-03",
+      "type": "word",
+      "english": "rice",
+      "bangla": "ভাত / চাল",
+      "bn_helper": "রাইস",
+      "note_bn": "\"rice\" বলতে শেষে \"স\", \"রাইচ\" নয়।",
+      "note_en": "\"rice\" ends with an \"s\" sound.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l2-04",
+      "type": "word",
+      "english": "chicken",
+      "bangla": "মুরগি",
+      "bn_helper": "চিকেন",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l2-05",
+      "type": "word",
+      "english": "fish",
+      "bangla": "মাছ",
+      "bn_helper": "ফিশ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l2-06",
+      "type": "word",
+      "english": "coffee",
+      "bangla": "কফি",
+      "bn_helper": "কফি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l2-07",
+      "type": "phrase",
+      "english": "Can I have the check, please?",
+      "bangla": "বিলটা দেবে, প্লিজ?",
+      "bn_helper": "ক্যান আই হ্যাভ দ্য চেক, প্লিজ?",
+      "note_bn": "আমেরিকায় রেস্টুরেন্টের বিলকে বলে \"check\"; \"bill\"-ও বোঝে।",
+      "note_en": "In America a restaurant bill is the \"check\"; \"bill\" is understood too.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l3-01",
+      "type": "word",
+      "english": "big",
+      "bangla": "বড়",
+      "bn_helper": "বিগ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l3-02",
+      "type": "word",
+      "english": "small",
+      "bangla": "ছোট",
+      "bn_helper": "স্মল",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l3-03",
+      "type": "phrase",
+      "english": "this one",
+      "bangla": "এটা",
+      "bn_helper": "দিস ওয়ান",
+      "note_bn": "কাছের জিনিস this, দূরের জিনিস that।",
+      "note_en": "this for something near, that for something farther away.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l3-04",
+      "type": "phrase",
+      "english": "that one",
+      "bangla": "ওটা",
+      "bn_helper": "দ্যাট ওয়ান",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l3-05",
+      "type": "word",
+      "english": "these",
+      "bangla": "এগুলো",
+      "bn_helper": "দিজ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l3-06",
+      "type": "word",
+      "english": "those",
+      "bangla": "ওগুলো",
+      "bn_helper": "দৌজ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l3-07",
+      "type": "phrase",
+      "english": "Do you have a bigger one?",
+      "bangla": "এর চেয়ে বড়টা আছে?",
+      "bn_helper": "ডু ইউ হ্যাভ আ বিগার ওয়ান?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l4-01",
+      "type": "phrase",
+      "english": "Do you have this in blue?",
+      "bangla": "এটা নীল রঙে আছে?",
+      "bn_helper": "ডু ইউ হ্যাভ দিস ইন ব্লু?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l4-02",
+      "type": "phrase",
+      "english": "What size is this?",
+      "bangla": "এটা কোন সাইজ?",
+      "bn_helper": "হোয়াট সাইজ ইজ দিস?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l4-03",
+      "type": "phrase",
+      "english": "Can I try it on?",
+      "bangla": "আমি কি এটা পরে দেখতে পারি?",
+      "bn_helper": "ক্যান আই ট্রাই ইট অন?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l4-04",
+      "type": "phrase",
+      "english": "It's too small.",
+      "bangla": "এটা খুব ছোট",
+      "bn_helper": "ইটস টু স্মল",
+      "note_bn": "\"too\" মানে দরকারের চেয়ে বেশি: too small, too expensive।",
+      "note_en": "\"too\" means more than you want: too small, too expensive.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l4-05",
+      "type": "phrase",
+      "english": "It fits well.",
+      "bangla": "এটা ঠিকঠাক ফিট হয়েছে",
+      "bn_helper": "ইট ফিটস ওয়েল",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l4-06",
+      "type": "phrase",
+      "english": "I'm just looking.",
+      "bangla": "আমি শুধু দেখছি",
+      "bn_helper": "আইম জাস্ট লুকিং",
+      "note_bn": "দোকানদার সাহায্য করতে এলে, কিছু কিনতে না চাইলে বলো।",
+      "note_en": "Say it when a shop assistant offers help and you're only browsing.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l4-07",
+      "type": "phrase",
+      "english": "Where can I pay?",
+      "bangla": "কোথায় টাকা দেবো?",
+      "bn_helper": "হোয়্যার ক্যান আই পে?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l5-01",
+      "type": "phrase",
+      "english": "Hi, what can I get you?",
+      "bangla": "হাই, তোমাকে কী দেবো?",
+      "bn_helper": "হাই, হোয়াট ক্যান আই গেট ইউ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l5-02",
+      "type": "phrase",
+      "english": "I'll have a coffee, please.",
+      "bangla": "আমি একটা কফি নেবো, প্লিজ",
+      "bn_helper": "আইল হ্যাভ আ কফি, প্লিজ",
+      "note_bn": "অর্ডার করতে \"I'll have…\" খুব স্বাভাবিক।",
+      "note_en": "\"I'll have…\" is the natural way to order.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l5-03",
+      "type": "phrase",
+      "english": "For here or to go?",
+      "bangla": "এখানে খাবে, নাকি নিয়ে যাবে?",
+      "bn_helper": "ফর হিয়ার অর টু গো?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l5-04",
+      "type": "phrase",
+      "english": "To go, please.",
+      "bangla": "নিয়ে যাবো, প্লিজ",
+      "bn_helper": "টু গো, প্লিজ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l5-05",
+      "type": "phrase",
+      "english": "Anything else?",
+      "bangla": "আর কিছু?",
+      "bn_helper": "এনিথিং এলস?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l5-06",
+      "type": "phrase",
+      "english": "That's all, thanks.",
+      "bangla": "এটুকুই, ধন্যবাদ",
+      "bn_helper": "দ্যাটস অল, থ্যাংকস",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-4-l5-07",
+      "type": "phrase",
+      "english": "How much is that?",
+      "bangla": "ওটার দাম কত?",
+      "bn_helper": "হাউ মাচ ইজ দ্যাট?",
+      "cefr": "a1",
+      "audio": ""
+    }
+  ]
+}

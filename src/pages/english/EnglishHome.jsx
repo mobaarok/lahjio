@@ -53,8 +53,16 @@ export default function EnglishHome() {
 
       {/* ---------- Levels ---------- */}
       <section>
-        <h2 className="text-2xl font-extrabold text-ink sm:text-[28px]">{t("english.levelsTitle")}</h2>
-        <p className="mt-1 text-slate-600">{t("english.levelsIntro")}</p>
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h2 className="text-2xl font-extrabold text-ink sm:text-[28px]">{t("english.levelsTitle")}</h2>
+            <p className="mt-1 text-slate-600">{t("english.levelsIntro")}</p>
+          </div>
+          {/* For learners who already know some English */}
+          <Link to="/english/placement" className={buttonClass("secondary", "md")}>
+            {t("placement.link")}
+          </Link>
+        </div>
         <ol className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {LEVELS.map((level) => (
             <li key={level.id}>

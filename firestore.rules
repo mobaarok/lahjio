@@ -221,6 +221,17 @@ service cloud.firestore {
         allow write: if isOwner(userId) && profileNotDeleted(userId);
       }
 
+      // Spoken English final exams (lib/english/exam.js)
+      match /en_exam_results/{examId} {
+        allow read: if isOwner(userId);
+        allow write: if isOwner(userId) && profileNotDeleted(userId) &&
+          request.resource.data.keys().hasOnly([
+            "best_score", "section_scores", "self_rated", "passed", "attempts",
+            "last_taken_at", "passed_at", "updated_at"
+          ]) &&
+          isCount(request.resource.data.get("best_score", 0), 100);
+      }
+
       // Spoken English XP, streak and daily goal: one document, en_stats/summary.
       // The same fields and limits as the Arabic numbers on users/{uid}.
       match /en_stats/{docId} {
@@ -257,6 +268,9 @@ service cloud.firestore {
       allow read: if isAdmin();
     }
     match /{path=**}/en_lesson_progress/{lessonId} {
+      allow read: if isAdmin();
+    }
+    match /{path=**}/en_exam_results/{examId} {
       allow read: if isAdmin();
     }
 

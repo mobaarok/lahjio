@@ -3,9 +3,10 @@
 //   users/{uid}/en_progress/{itemId}          spaced repetition, one per item
 //   users/{uid}/en_lesson_progress/{lessonId} course_id, status, best_score
 //   users/{uid}/en_stats/summary              xp, streak, daily goal...
+//   users/{uid}/en_exam_results/{examId}      final exams (lib/english/exam.js)
 // The maths (review boxes, streak, XP) is the same as the Arabic course's,
 // so it comes from lib/progress.js.
-import { collection, doc, getDoc, getDocs, increment, serverTimestamp, Timestamp, writeBatch } from "firebase/firestore";
+import { collection, doc, getDoc, getDocs, increment, serverTimestamp, setDoc, Timestamp, writeBatch } from "firebase/firestore";
 import { db } from "../../firebase";
 
 export { nextEntry, nextProfile, liveStreak, todayCount, XP_CORRECT, XP_WRONG, XP_LESSON } from "../progress";
@@ -14,10 +15,11 @@ const toMillis = (value) => value?.toMillis?.() ?? null;
 const statsRef = (uid) => doc(db, "users", uid, "en_stats", "summary");
 
 export async function loadEnglishProgress(uid) {
-  const [progress, lessons, stats] = await Promise.all([
+  const [progress, lessons, stats, exams] = await Promise.all([
     getDocs(collection(db, "users", uid, "en_progress")),
     getDocs(collection(db, "users", uid, "en_lesson_progress")),
     getDoc(statsRef(uid)),
+    getDocs(collection(db, "users", uid, "en_exam_results")),
   ]);
 
   const progressMap = {};
@@ -38,7 +40,19 @@ export async function loadEnglishProgress(uid) {
     lessonMap[d.id] = { course_id: data.course_id, status: data.status, best_score: data.best_score ?? 0 };
   });
 
-  return { progress: progressMap, lessonProgress: lessonMap, stats: stats.exists() ? stats.data() : null };
+  const examMap = {};
+  exams.forEach((d) => {
+    const data = d.data();
+    examMap[d.id] = {
+      best_score: data.best_score ?? 0,
+      passed: data.passed === true,
+      attempts: data.attempts ?? 0,
+      last_taken_at: toMillis(data.last_taken_at),
+      passed_at: toMillis(data.passed_at),
+    };
+  });
+
+  return { progress: progressMap, lessonProgress: lessonMap, examResults: examMap, stats: stats.exists() ? stats.data() : null };
 }
 
 // The stats document after a change. XP uses increment() so two open tabs
@@ -69,6 +83,25 @@ export async function saveEnglishAnswer(uid, itemId, entry, oldStats, newStats, 
   );
   batch.set(statsRef(uid), statsWrite(oldStats, newStats, xpGained), { merge: true });
   await batch.commit();
+}
+
+// A finished final exam: the best score is kept, attempts counted, and the
+// time saved for the 24-hour retake rule
+export function saveExamResult(uid, examId, result) {
+  return setDoc(
+    doc(db, "users", uid, "en_exam_results", examId),
+    {
+      best_score: result.best_score,
+      section_scores: result.section_scores,
+      self_rated: result.self_rated,
+      passed: result.passed,
+      attempts: increment(1),
+      last_taken_at: serverTimestamp(),
+      ...(result.newlyPassed ? { passed_at: serverTimestamp() } : {}),
+      updated_at: serverTimestamp(),
+    },
+    { merge: true }
+  );
 }
 
 export async function saveEnglishLesson(uid, courseId, lessonId, bestScore, oldStats, newStats, xpGained) {

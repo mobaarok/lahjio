@@ -1,0 +1,148 @@
+{
+  "type": "english",
+  "name": "Spoken English · A1 review",
+  "course": {
+    "id": "se-a1-8",
+    "title_en": "A1 review",
+    "title_bn": "A1 রিভিউ",
+    "description_en": "Practise everything from A1 again, then two real conversations. Then take the A1 final exam.",
+    "description_bn": "A1-এর সব আবার অনুশীলন, তারপর দুটো আসল কথোপকথন। এরপর A1 ফাইনাল পরীক্ষা।",
+    "level": "a1",
+    "cefr": "a1",
+    "unit": 8,
+    "order": 90,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a1-8-l1",
+        "title_en": "Review: me, family, numbers",
+        "title_bn": "রিভিউ: আমি, পরিবার, সংখ্যা",
+        "order": 10,
+        "item_ids": [
+          "se-a1-1-l1-01",
+          "se-a1-1-l2-02",
+          "se-a1-1-l3-02",
+          "se-a1-2-l2-02",
+          "se-a1-2-l3-03",
+          "se-a1-3-l2-01",
+          "se-a1-3-l3-01",
+          "se-a1-3-l5-05"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-8-l2",
+        "title_en": "Review: shopping and places",
+        "title_bn": "রিভিউ: কেনাকাটা ও জায়গা",
+        "order": 20,
+        "item_ids": [
+          "se-a1-4-l1-02",
+          "se-a1-4-l2-07",
+          "se-a1-4-l4-03",
+          "se-a1-5-l2-01",
+          "se-a1-5-l3-01",
+          "se-a1-5-l4-03",
+          "se-a1-5-l5-01"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-8-l3",
+        "title_en": "Review: my day and feelings",
+        "title_bn": "রিভিউ: আমার দিন ও অনুভূতি",
+        "order": 30,
+        "item_ids": [
+          "se-a1-6-l1-01",
+          "se-a1-6-l2-01",
+          "se-a1-6-l3-04",
+          "se-a1-6-l4-01",
+          "se-a1-7-l1-01",
+          "se-a1-7-l2-01",
+          "se-a1-7-l4-02"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-8-l4",
+        "title_en": "Two real conversations",
+        "title_bn": "দুটো আসল কথোপকথন",
+        "order": 40,
+        "item_ids": [
+          "se-a1-8-l4-01",
+          "se-a1-8-l4-02",
+          "se-a1-8-l4-03",
+          "se-a1-8-l4-04",
+          "se-a1-8-l4-05",
+          "se-a1-8-l4-06",
+          "se-a1-8-l4-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a1-8-l4-01",
+      "type": "phrase",
+      "english": "Excuse me, is this seat free?",
+      "bangla": "শুনছেন, এই সিটটা কি খালি?",
+      "bn_helper": "এক্সকিউজ মি, ইজ দিস সিট ফ্রি?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-8-l4-02",
+      "type": "phrase",
+      "english": "Yes, please sit down.",
+      "bangla": "হ্যাঁ, বসুন প্লিজ",
+      "bn_helper": "ইয়েস, প্লিজ সিট ডাউন",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-8-l4-03",
+      "type": "phrase",
+      "english": "Are you a student here?",
+      "bangla": "তুমি কি এখানকার ছাত্র?",
+      "bn_helper": "আর ইউ আ স্টুডেন্ট হিয়ার?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-8-l4-04",
+      "type": "phrase",
+      "english": "No, I work nearby.",
+      "bangla": "না, আমি কাছেই কাজ করি",
+      "bn_helper": "নো, আই ওয়ার্ক নিয়ারবাই",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-8-l4-05",
+      "type": "phrase",
+      "english": "Can I get a tea, please?",
+      "bangla": "একটা চা দেবে, প্লিজ?",
+      "bn_helper": "ক্যান আই গেট আ টি, প্লিজ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-8-l4-06",
+      "type": "phrase",
+      "english": "Sure. Anything else?",
+      "bangla": "অবশ্যই। আর কিছু?",
+      "bn_helper": "শিওর। এনিথিং এলস?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-8-l4-07",
+      "type": "phrase",
+      "english": "No, that's it. How much is it?",
+      "bangla": "না, এটুকুই। কত হলো?",
+      "bn_helper": "নো, দ্যাটস ইট। হাউ মাচ ইজ ইট?",
+      "cefr": "a1",
+      "audio": ""
+    }
+  ]
+}

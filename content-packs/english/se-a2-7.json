@@ -1,0 +1,391 @@
+{
+  "type": "english",
+  "name": "Spoken English · At work",
+  "course": {
+    "id": "se-a2-7",
+    "title_en": "At work",
+    "title_bn": "কাজের জায়গায়",
+    "description_en": "Understand instructions, ask politely, ask for help, talk to your boss and read safety signs.",
+    "description_bn": "নির্দেশ বোঝা, ভদ্রভাবে চাওয়া, সাহায্য চাওয়া, বসের সাথে কথা আর সতর্কবার্তা।",
+    "level": "a2",
+    "cefr": "a2",
+    "unit": 7,
+    "order": 160,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a2-7-l1",
+        "title_en": "Understanding instructions",
+        "title_bn": "নির্দেশ বোঝা",
+        "order": 10,
+        "item_ids": [
+          "se-a2-7-l1-01",
+          "se-a2-7-l1-02",
+          "se-a2-7-l1-03",
+          "se-a2-7-l1-04",
+          "se-a2-7-l1-05",
+          "se-a2-7-l1-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-7-l2",
+        "title_en": "Could you…? Can I…?",
+        "title_bn": "তুমি কি…? আমি কি…?",
+        "order": 20,
+        "item_ids": [
+          "se-a2-7-l2-01",
+          "se-a2-7-l2-02",
+          "se-a2-7-l2-03",
+          "se-a2-7-l2-04",
+          "se-a2-7-l2-05",
+          "se-a2-7-l2-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-7-l3",
+        "title_en": "Asking for help, saying it's done",
+        "title_bn": "সাহায্য চাওয়া, কাজ শেষ বলা",
+        "order": 30,
+        "item_ids": [
+          "se-a2-7-l3-01",
+          "se-a2-7-l3-02",
+          "se-a2-7-l3-03",
+          "se-a2-7-l3-04",
+          "se-a2-7-l3-05",
+          "se-a2-7-l3-06",
+          "se-a2-7-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-7-l4",
+        "title_en": "Talking to the boss",
+        "title_bn": "বসের সাথে কথা",
+        "order": 40,
+        "item_ids": [
+          "se-a2-7-l4-01",
+          "se-a2-7-l4-02",
+          "se-a2-7-l4-03",
+          "se-a2-7-l4-04",
+          "se-a2-7-l4-05",
+          "se-a2-7-l4-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-7-l5",
+        "title_en": "Safety words and warnings",
+        "title_bn": "সতর্কবার্তা",
+        "order": 50,
+        "item_ids": [
+          "se-a2-7-l5-01",
+          "se-a2-7-l5-02",
+          "se-a2-7-l5-03",
+          "se-a2-7-l5-04",
+          "se-a2-7-l5-05",
+          "se-a2-7-l5-06",
+          "se-a2-7-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a2-7-l1-01",
+      "type": "phrase",
+      "english": "Please finish this by Friday.",
+      "bangla": "শুক্রবারের মধ্যে এটা শেষ কোরো, প্লিজ",
+      "bn_helper": "প্লিজ ফিনিশ দিস বাই ফ্রাইডে",
+      "note_bn": "\"by Friday\" মানে শুক্রবারের মধ্যে, তার পরে নয়।",
+      "note_en": "\"by Friday\" means no later than Friday.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l1-02",
+      "type": "phrase",
+      "english": "Send me the file.",
+      "bangla": "আমাকে ফাইলটা পাঠাও",
+      "bn_helper": "সেন্ড মি দ্য ফাইল",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l1-03",
+      "type": "phrase",
+      "english": "Check this again.",
+      "bangla": "এটা আবার দেখো",
+      "bn_helper": "চেক দিস আগেইন",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l1-04",
+      "type": "phrase",
+      "english": "Put it on my desk.",
+      "bangla": "এটা আমার টেবিলে রাখো",
+      "bn_helper": "পুট ইট অন মাই ডেস্ক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l1-05",
+      "type": "phrase",
+      "english": "Don't forget the meeting.",
+      "bangla": "মিটিংয়ের কথা ভুলো না",
+      "bn_helper": "ডোন্ট ফরগেট দ্য মিটিং",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l1-06",
+      "type": "phrase",
+      "english": "Let me know when you're done.",
+      "bangla": "শেষ হলে আমাকে জানিও",
+      "bn_helper": "লেট মি নৌ হোয়েন ইউয়ার ডান",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l2-01",
+      "type": "phrase",
+      "english": "Could you help me with this?",
+      "bangla": "এটায় একটু সাহায্য করবে?",
+      "bn_helper": "কুড ইউ হেল্প মি উইথ দিস?",
+      "note_bn": "\"Could you…?\" \"Can you…?\"-এর চেয়ে একটু বেশি ভদ্র।",
+      "note_en": "\"Could you…?\" is a little more polite than \"Can you…?\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l2-02",
+      "type": "phrase",
+      "english": "Can I ask you something?",
+      "bangla": "তোমাকে একটা কথা জিজ্ঞেস করতে পারি?",
+      "bn_helper": "ক্যান আই আস্ক ইউ সামথিং?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l2-03",
+      "type": "phrase",
+      "english": "Could you send me the details?",
+      "bangla": "বিস্তারিত আমাকে পাঠাবে?",
+      "bn_helper": "কুড ইউ সেন্ড মি দ্য ডিটেইলস?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l2-04",
+      "type": "phrase",
+      "english": "Would you mind waiting a minute?",
+      "bangla": "এক মিনিট অপেক্ষা করবে, কিছু মনে না করলে?",
+      "bn_helper": "উড ইউ মাইন্ড ওয়েইটিং আ মিনিট?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l2-05",
+      "type": "phrase",
+      "english": "Could you explain that again?",
+      "bangla": "আবার একটু বুঝিয়ে বলবে?",
+      "bn_helper": "কুড ইউ এক্সপ্লেইন দ্যাট আগেইন?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l2-06",
+      "type": "phrase",
+      "english": "Do you have a minute?",
+      "bangla": "তোমার কি এক মিনিট সময় হবে?",
+      "bn_helper": "ডু ইউ হ্যাভ আ মিনিট?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l3-01",
+      "type": "phrase",
+      "english": "I'm not sure how to do this.",
+      "bangla": "এটা কীভাবে করবো বুঝতে পারছি না",
+      "bn_helper": "আইম নট শিওর হাউ টু ডু দিস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l3-02",
+      "type": "phrase",
+      "english": "Can you show me how?",
+      "bangla": "কীভাবে করতে হয় দেখিয়ে দেবে?",
+      "bn_helper": "ক্যান ইউ শৌ মি হাউ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l3-03",
+      "type": "phrase",
+      "english": "I need some help.",
+      "bangla": "আমার একটু সাহায্য দরকার",
+      "bn_helper": "আই নিড সাম হেল্প",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l3-04",
+      "type": "phrase",
+      "english": "I've finished.",
+      "bangla": "আমার শেষ হয়েছে",
+      "bn_helper": "আইভ ফিনিশট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l3-05",
+      "type": "phrase",
+      "english": "It's done.",
+      "bangla": "কাজটা হয়ে গেছে",
+      "bn_helper": "ইটস ডান",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l3-06",
+      "type": "phrase",
+      "english": "What should I do next?",
+      "bangla": "এরপর কী করবো?",
+      "bn_helper": "হোয়াট শুড আই ডু নেক্সট?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l3-07",
+      "type": "phrase",
+      "english": "I'm still working on it.",
+      "bangla": "আমি এখনো এটা করছি",
+      "bn_helper": "আইম স্টিল ওয়ার্কিং অন ইট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l4-01",
+      "type": "phrase",
+      "english": "Sorry I'm late. The traffic was bad.",
+      "bangla": "দেরির জন্য দুঃখিত। খুব জ্যাম ছিল",
+      "bn_helper": "সরি আইম লেইট। দ্য ট্র্যাফিক ওয়াজ ব্যাড",
+      "note_bn": "ঢাকার জ্যামকে ইংলিশে \"traffic\" বা \"traffic jam\" বলে।",
+      "note_en": "Dhaka's \"jam\" is \"traffic\" or a \"traffic jam\" in English.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l4-02",
+      "type": "phrase",
+      "english": "I'd like to take a day off.",
+      "bangla": "আমি একদিন ছুটি নিতে চাই",
+      "bn_helper": "আইড লাইক টু টেইক আ ডে অফ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l4-03",
+      "type": "phrase",
+      "english": "Can I work from home tomorrow?",
+      "bangla": "কাল কি বাসা থেকে কাজ করতে পারি?",
+      "bn_helper": "ক্যান আই ওয়ার্ক ফ্রম হোম টুমরো?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l4-04",
+      "type": "phrase",
+      "english": "I can stay late today.",
+      "bangla": "আজ আমি দেরি পর্যন্ত থাকতে পারবো",
+      "bn_helper": "আই ক্যান স্টে লেইট টুডে",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l4-05",
+      "type": "phrase",
+      "english": "I'll finish it today.",
+      "bangla": "আমি আজই এটা শেষ করবো",
+      "bn_helper": "আইল ফিনিশ ইট টুডে",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l4-06",
+      "type": "phrase",
+      "english": "Is it OK if I leave at four?",
+      "bangla": "চারটায় চলে গেলে কি ঠিক আছে?",
+      "bn_helper": "ইজ ইট ওকে ইফ আই লিভ অ্যাট ফোর?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l5-01",
+      "type": "phrase",
+      "english": "Be careful!",
+      "bangla": "সাবধান!",
+      "bn_helper": "বি কেয়ারফুল!",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l5-02",
+      "type": "phrase",
+      "english": "Watch out!",
+      "bangla": "সাবধান! / দেখে!",
+      "bn_helper": "ওয়াচ আউট!",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l5-03",
+      "type": "phrase",
+      "english": "Don't touch that.",
+      "bangla": "ওটা ছুঁয়ো না",
+      "bn_helper": "ডোন্ট টাচ দ্যাট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l5-04",
+      "type": "phrase",
+      "english": "Wear your helmet.",
+      "bangla": "হেলমেট পরো",
+      "bn_helper": "ওয়্যার ইউর হেলমেট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l5-05",
+      "type": "phrase",
+      "english": "Wet floor",
+      "bangla": "ভেজা মেঝে (সাবধানে হাঁটুন)",
+      "bn_helper": "ওয়েট ফ্লোর",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l5-06",
+      "type": "phrase",
+      "english": "No entry",
+      "bangla": "প্রবেশ নিষেধ",
+      "bn_helper": "নো এন্ট্রি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-7-l5-07",
+      "type": "phrase",
+      "english": "Emergency exit",
+      "bangla": "জরুরি বহির্গমন",
+      "bn_helper": "ইমার্জেন্সি এক্সিট",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}

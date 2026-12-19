@@ -1,11 +1,13 @@
-// Lahjio Spoken English: the pilot content (Phase 2), Starter + A1 units 1–3.
-// Builds one content pack per unit in content-packs/english/ and a review list
-// for the owner in docs/spoken-english/review/pilot-review.md.
+// Lahjio Spoken English content: builds one content pack per unit in
+// content-packs/english/ and review lists for the owner in docs/spoken-english/review/.
+//   - the pilot (phase 2): Starter + A1 units 1–3, in this file -> pilot-review.md
+//   - phase 3: A1 units 4–8 (units-a1.mjs) and A2 (units-a2.mjs) -> a1-a2-review.md
 //
 //   node scripts/content-packs/english/pilot.mjs           build the files
 //   node scripts/content-packs/english/pilot.mjs --check   only check, write nothing
 //
-// Each item row is [english, bangla, bn_helper, note_bn?, note_en?]:
+// Each item row is [english, bangla, bn_helper, note_bn?, note_en?], or an
+// item id (a string) to reuse an item from an earlier unit (review lessons):
 // - english: American English (owner's choice, 2026-12-19)
 // - bangla: the meaning, in the app's friendly "তুমি" style
 // - bn_helper: how to say it, in Bangla letters (shown at A1, faded later)
@@ -15,16 +17,18 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { A1_REST } from "./units-a1.mjs";
+import { A2 } from "./units-a2.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "..");
 const PACK_DIR = join(ROOT, "content-packs", "english");
-const REVIEW_FILE = join(ROOT, "docs", "spoken-english", "review", "pilot-review.md");
+const REVIEW_DIR = join(ROOT, "docs", "spoken-english", "review");
 const CHECK = process.argv.includes("--check");
 
 // ---------------------------------------------------------------------------
 // Units (one course each). Lessons: [title_en, title_bn, rows]
 // ---------------------------------------------------------------------------
-const UNITS = [
+const PILOT = [
   {
     id: "se-starter-1",
     level: "starter",
@@ -341,6 +345,13 @@ const UNITS = [
   },
 ];
 
+// Every unit, in order, with the review list it belongs to
+const UNITS = [
+  ...PILOT.map((u) => ({ ...u, review: "pilot-review.md" })),
+  ...A1_REST.map((u) => ({ ...u, review: "a1-a2-review.md" })),
+  ...A2.map((u) => ({ ...u, review: "a1-a2-review.md" })),
+];
+
 // ---------------------------------------------------------------------------
 // Build
 // ---------------------------------------------------------------------------
@@ -349,6 +360,7 @@ const isPhrase = (english) => /[\s.?!,]/.test(english.trim());
 const keyOf = (english, bangla) => `${english.trim().toLowerCase()}|${bangla.trim()}`;
 
 const shared = new Map(); // english|bangla -> item id (first wins)
+const allIds = new Set(); // every item id made so far, for review-lesson references
 const packs = [];
 const problems = [];
 
@@ -357,6 +369,11 @@ for (const unit of UNITS) {
   const lessons = unit.lessons.map(([title_en, title_bn, rows], li) => {
     const lessonId = `${unit.id}-l${li + 1}`;
     const itemIds = rows.map((row, ri) => {
+      // A string is a reference to an item from an earlier unit
+      if (typeof row === "string") {
+        if (!allIds.has(row)) problems.push(`${lessonId} row ${ri + 1}: unknown item ${row}`);
+        return row;
+      }
       const [english, bangla, bn_helper, note_bn, note_en] = row;
       if (!english || !bangla || !bn_helper) problems.push(`${lessonId} row ${ri + 1}: missing a field`);
       if ((note_bn && !note_en) || (!note_bn && note_en)) problems.push(`${lessonId} row ${ri + 1}: note in one language only`);
@@ -364,6 +381,7 @@ for (const unit of UNITS) {
       if (shared.has(key)) return shared.get(key);
       const id = `${lessonId}-${pad(ri + 1)}`;
       shared.set(key, id);
+      allIds.add(id);
       items.push({
         id,
         type: isPhrase(english) ? "phrase" : "word",
@@ -381,6 +399,7 @@ for (const unit of UNITS) {
   });
 
   packs.push({
+    review: unit.review,
     file: `${unit.id}.json`,
     pack: {
       type: "english",
@@ -408,10 +427,11 @@ if (problems.length > 0) {
   process.exit(1);
 }
 
-// The review list for the owner: one table per lesson
-function reviewList() {
+// A review list for the owner: one table per lesson, for the packs of one list
+function reviewList(fileName) {
+  const listPacks = packs.filter((p) => p.review === fileName);
   const lines = [
-    "# Spoken English pilot: review list",
+    `# Spoken English: review list (${fileName.replace("-review.md", "")})`,
     "",
     "Made by `node scripts/content-packs/english/pilot.mjs` (don't edit here; fix the script and run it again).",
     "Check each row: is the English natural American English, is the Bangla meaning right,",
@@ -419,7 +439,7 @@ function reviewList() {
     "Mark problems by item id (for example \"se-a1-2-l3-04: Bangla should be…\").",
     "",
   ];
-  for (const { pack } of packs) {
+  for (const { pack } of listPacks) {
     const { course } = pack;
     const byId = Object.fromEntries(pack.items.map((i) => [i.id, i]));
     lines.push(`## ${course.title_en} · ${course.title_bn} (\`${course.id}\`, ${course.level.toUpperCase()})`, "");
@@ -436,9 +456,9 @@ function reviewList() {
       lines.push("");
     }
   }
-  const total = packs.reduce((sum, { pack }) => sum + pack.items.length, 0);
-  const lessonsCount = packs.reduce((sum, { pack }) => sum + pack.course.lessons.length, 0);
-  lines.splice(2, 0, `${packs.length} units, ${lessonsCount} lessons, ${total} items.`, "");
+  const total = listPacks.reduce((sum, { pack }) => sum + pack.items.length, 0);
+  const lessonsCount = listPacks.reduce((sum, { pack }) => sum + pack.course.lessons.length, 0);
+  lines.splice(2, 0, `${listPacks.length} units, ${lessonsCount} lessons, ${total} new items (rows marked "shared" reuse an earlier item).`, "");
   return lines.join("\n") + "\n";
 }
 
@@ -451,7 +471,7 @@ function findItem(id) {
 }
 
 const outputs = packs.map(({ file, pack }) => [join(PACK_DIR, file), JSON.stringify(pack, null, 2) + "\n"]);
-outputs.push([REVIEW_FILE, reviewList()]);
+for (const fileName of new Set(packs.map((p) => p.review))) outputs.push([join(REVIEW_DIR, fileName), reviewList(fileName)]);
 
 let changed = 0;
 for (const [path, text] of outputs) {

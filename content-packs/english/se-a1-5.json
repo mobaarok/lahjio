@@ -1,0 +1,401 @@
+{
+  "type": "english",
+  "name": "Spoken English · Where is it?",
+  "course": {
+    "id": "se-a1-5",
+    "title_en": "Where is it?",
+    "title_bn": "কোথায়?",
+    "description_en": "Places in the city, asking the way, and getting a rickshaw, CNG or Uber.",
+    "description_bn": "শহরের জায়গা, রাস্তা জিজ্ঞেস করা, আর রিকশা, সিএনজি বা উবার নেওয়া।",
+    "level": "a1",
+    "cefr": "a1",
+    "unit": 5,
+    "order": 60,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a1-5-l1",
+        "title_en": "Places in the city",
+        "title_bn": "শহরের জায়গা",
+        "order": 10,
+        "item_ids": [
+          "se-a1-5-l1-01",
+          "se-a1-5-l1-02",
+          "se-a1-5-l1-03",
+          "se-a1-5-l1-04",
+          "se-a1-5-l1-05",
+          "se-a1-5-l1-06",
+          "se-a1-5-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-5-l2",
+        "title_en": "Where is…?",
+        "title_bn": "…কোথায়?",
+        "order": 20,
+        "item_ids": [
+          "se-a1-5-l2-01",
+          "se-a1-5-l2-02",
+          "se-a1-5-l2-03",
+          "se-a1-5-l2-04",
+          "se-a1-5-l2-05",
+          "se-a1-5-l2-06",
+          "se-a1-5-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-5-l3",
+        "title_en": "Left, right, straight ahead",
+        "title_bn": "বাঁয়ে, ডানে, সোজা",
+        "order": 30,
+        "item_ids": [
+          "se-a1-5-l3-01",
+          "se-a1-5-l3-02",
+          "se-a1-5-l3-03",
+          "se-a1-5-l3-04",
+          "se-a1-5-l3-05",
+          "se-a1-5-l3-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-5-l4",
+        "title_en": "There is, there are",
+        "title_bn": "আছে: there is, there are",
+        "order": 40,
+        "item_ids": [
+          "se-a1-5-l4-01",
+          "se-a1-5-l4-02",
+          "se-a1-5-l4-03",
+          "se-a1-5-l4-04",
+          "se-a1-5-l4-05",
+          "se-a1-5-l4-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-5-l5",
+        "title_en": "Asking the way",
+        "title_bn": "রাস্তা জিজ্ঞেস করা",
+        "order": 50,
+        "item_ids": [
+          "se-a1-5-l5-01",
+          "se-a1-5-l5-02",
+          "se-a1-5-l5-03",
+          "se-a1-5-l5-04",
+          "se-a1-5-l5-05",
+          "se-a1-5-l5-06",
+          "se-a1-5-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a1-5-l1-01",
+      "type": "word",
+      "english": "bank",
+      "bangla": "ব্যাংক",
+      "bn_helper": "ব্যাংক",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l1-02",
+      "type": "word",
+      "english": "hospital",
+      "bangla": "হাসপাতাল",
+      "bn_helper": "হসপিটাল",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l1-03",
+      "type": "word",
+      "english": "market",
+      "bangla": "বাজার",
+      "bn_helper": "মার্কেট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l1-04",
+      "type": "phrase",
+      "english": "bus stop",
+      "bangla": "বাস স্টপ",
+      "bn_helper": "বাস স্টপ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l1-05",
+      "type": "word",
+      "english": "pharmacy",
+      "bangla": "ফার্মেসি / ওষুধের দোকান",
+      "bn_helper": "ফার্মেসি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l1-06",
+      "type": "word",
+      "english": "restaurant",
+      "bangla": "রেস্টুরেন্ট",
+      "bn_helper": "রেস্টরন্ট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l1-07",
+      "type": "phrase",
+      "english": "train station",
+      "bangla": "রেলস্টেশন",
+      "bn_helper": "ট্রেইন স্টেশন",
+      "note_bn": "\"station\" বলো \"স্টেশন\", শুরুতে \"ই\" যোগ করে \"ইস্টিশন\" নয়।",
+      "note_en": "Say \"station\", without an extra \"i\" sound at the start.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l2-01",
+      "type": "phrase",
+      "english": "Where is the bank?",
+      "bangla": "ব্যাংকটা কোথায়?",
+      "bn_helper": "হোয়্যার ইজ দ্য ব্যাংক?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l2-02",
+      "type": "phrase",
+      "english": "It's near the market.",
+      "bangla": "এটা বাজারের কাছে",
+      "bn_helper": "ইটস নিয়ার দ্য মার্কেট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l2-03",
+      "type": "phrase",
+      "english": "It's next to the school.",
+      "bangla": "এটা স্কুলের পাশে",
+      "bn_helper": "ইটস নেক্সট টু দ্য স্কুল",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l2-04",
+      "type": "phrase",
+      "english": "It's across from the hospital.",
+      "bangla": "এটা হাসপাতালের উল্টো দিকে",
+      "bn_helper": "ইটস অ্যাক্রস ফ্রম দ্য হসপিটাল",
+      "note_bn": "আমেরিকায় \"opposite\"-এর চেয়ে \"across from\" বেশি চলে।",
+      "note_en": "Americans usually say \"across from\" rather than \"opposite\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l2-05",
+      "type": "phrase",
+      "english": "Is it far?",
+      "bangla": "এটা কি দূরে?",
+      "bn_helper": "ইজ ইট ফার?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l2-06",
+      "type": "phrase",
+      "english": "It's not far.",
+      "bangla": "বেশি দূরে না",
+      "bn_helper": "ইটস নট ফার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l2-07",
+      "type": "phrase",
+      "english": "It's around the corner.",
+      "bangla": "মোড় ঘুরলেই",
+      "bn_helper": "ইটস অ্যারাউন্ড দ্য কর্নার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l3-01",
+      "type": "phrase",
+      "english": "Turn left.",
+      "bangla": "বাঁয়ে ঘোরো",
+      "bn_helper": "টার্ন লেফট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l3-02",
+      "type": "phrase",
+      "english": "Turn right.",
+      "bangla": "ডানে ঘোরো",
+      "bn_helper": "টার্ন রাইট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l3-03",
+      "type": "phrase",
+      "english": "Go straight ahead.",
+      "bangla": "সোজা যাও",
+      "bn_helper": "গো স্ট্রেইট আহেড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l3-04",
+      "type": "phrase",
+      "english": "Turn left at the traffic light.",
+      "bangla": "সিগন্যালে বাঁয়ে ঘোরো",
+      "bn_helper": "টার্ন লেফট অ্যাট দ্য ট্র্যাফিক লাইট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l3-05",
+      "type": "phrase",
+      "english": "It's on your right.",
+      "bangla": "এটা তোমার ডান দিকে",
+      "bn_helper": "ইটস অন ইউর রাইট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l3-06",
+      "type": "phrase",
+      "english": "Go past the bank.",
+      "bangla": "ব্যাংকটা পার হয়ে যাও",
+      "bn_helper": "গো পাস্ট দ্য ব্যাংক",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l4-01",
+      "type": "phrase",
+      "english": "There is a pharmacy near here.",
+      "bangla": "এখানের কাছে একটা ফার্মেসি আছে",
+      "bn_helper": "দেয়ার ইজ আ ফার্মেসি নিয়ার হিয়ার",
+      "note_bn": "একটা জিনিস হলে there is, অনেক হলে there are।",
+      "note_en": "One thing: there is. More than one: there are.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l4-02",
+      "type": "phrase",
+      "english": "There are two banks on this road.",
+      "bangla": "এই রাস্তায় দুটো ব্যাংক আছে",
+      "bn_helper": "দেয়ার আর টু ব্যাংকস অন দিস রোড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l4-03",
+      "type": "phrase",
+      "english": "Is there an ATM near here?",
+      "bangla": "এখানের কাছে কি কোনো এটিএম আছে?",
+      "bn_helper": "ইজ দেয়ার অ্যান এটিএম নিয়ার হিয়ার?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l4-04",
+      "type": "phrase",
+      "english": "There isn't a bus today.",
+      "bangla": "আজ কোনো বাস নেই",
+      "bn_helper": "দেয়ার ইজন্ট আ বাস টুডে",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l4-05",
+      "type": "phrase",
+      "english": "Are there any good restaurants here?",
+      "bangla": "এখানে কি ভালো কোনো রেস্টুরেন্ট আছে?",
+      "bn_helper": "আর দেয়ার এনি গুড রেস্টরন্টস হিয়ার?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l4-06",
+      "type": "phrase",
+      "english": "Yes, there's one nearby.",
+      "bangla": "হ্যাঁ, কাছেই একটা আছে",
+      "bn_helper": "ইয়েস, দেয়ারজ ওয়ান নিয়ারবাই",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l5-01",
+      "type": "phrase",
+      "english": "Excuse me, how do I get to Gulshan?",
+      "bangla": "শুনছেন, গুলশান কীভাবে যাবো?",
+      "bn_helper": "এক্সকিউজ মি, হাউ ডু আই গেট টু গুলশান?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l5-02",
+      "type": "phrase",
+      "english": "Take a rickshaw.",
+      "bangla": "একটা রিকশা নাও",
+      "bn_helper": "টেইক আ রিকশা",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l5-03",
+      "type": "phrase",
+      "english": "How long does it take?",
+      "bangla": "কতক্ষণ লাগে?",
+      "bn_helper": "হাউ লং ডাজ ইট টেইক?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l5-04",
+      "type": "phrase",
+      "english": "About ten minutes.",
+      "bangla": "প্রায় দশ মিনিট",
+      "bn_helper": "অ্যাবাউট টেন মিনিটস",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l5-05",
+      "type": "phrase",
+      "english": "Can you take me to Banani?",
+      "bangla": "আমাকে বনানী নিয়ে যাবে?",
+      "bn_helper": "ক্যান ইউ টেইক মি টু বনানী?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l5-06",
+      "type": "phrase",
+      "english": "How much to Mirpur?",
+      "bangla": "মিরপুর কত?",
+      "bn_helper": "হাউ মাচ টু মিরপুর?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-5-l5-07",
+      "type": "phrase",
+      "english": "Please stop here.",
+      "bangla": "এখানে থামো, প্লিজ",
+      "bn_helper": "প্লিজ স্টপ হিয়ার",
+      "cefr": "a1",
+      "audio": ""
+    }
+  ]
+}

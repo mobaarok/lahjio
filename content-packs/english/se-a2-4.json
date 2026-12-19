@@ -1,0 +1,399 @@
+{
+  "type": "english",
+  "name": "Spoken English · Doctor and pharmacy",
+  "course": {
+    "id": "se-a2-4",
+    "title_en": "Doctor and pharmacy",
+    "title_bn": "ডাক্তার ও ফার্মেসি",
+    "description_en": "Make an appointment, explain how you feel, understand the doctor and buy medicine.",
+    "description_bn": "সিরিয়াল নেওয়া, কেমন লাগছে বোঝানো, ডাক্তারের কথা বোঝা আর ওষুধ কেনা।",
+    "level": "a2",
+    "cefr": "a2",
+    "unit": 4,
+    "order": 130,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a2-4-l1",
+        "title_en": "Making an appointment",
+        "title_bn": "ডাক্তারের সিরিয়াল নেওয়া",
+        "order": 10,
+        "item_ids": [
+          "se-a2-4-l1-01",
+          "se-a2-4-l1-02",
+          "se-a2-4-l1-03",
+          "se-a2-4-l1-04",
+          "se-a2-4-l1-05",
+          "se-a2-4-l1-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-4-l2",
+        "title_en": "Describing symptoms",
+        "title_bn": "উপসর্গ বলা",
+        "order": 20,
+        "item_ids": [
+          "se-a2-4-l2-01",
+          "se-a2-4-l2-02",
+          "se-a2-4-l2-03",
+          "se-a2-4-l2-04",
+          "se-a2-4-l2-05",
+          "se-a2-4-l2-06",
+          "se-a2-4-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-4-l3",
+        "title_en": "The doctor's questions",
+        "title_bn": "ডাক্তারের প্রশ্ন",
+        "order": 30,
+        "item_ids": [
+          "se-a2-4-l3-01",
+          "se-a2-4-l3-02",
+          "se-a2-4-l3-03",
+          "se-a2-4-l3-04",
+          "se-a2-4-l3-05",
+          "se-a2-4-l3-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-4-l4",
+        "title_en": "At the pharmacy",
+        "title_bn": "ফার্মেসিতে",
+        "order": 40,
+        "item_ids": [
+          "se-a2-4-l4-01",
+          "se-a2-4-l4-02",
+          "se-a2-4-l4-03",
+          "se-a2-4-l4-04",
+          "se-a2-4-l4-05",
+          "se-a2-4-l4-06",
+          "se-a2-4-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-4-l5",
+        "title_en": "A visit to the clinic",
+        "title_bn": "ক্লিনিকে একদিন",
+        "order": 50,
+        "item_ids": [
+          "se-a2-4-l5-01",
+          "se-a2-4-l5-02",
+          "se-a2-4-l5-03",
+          "se-a2-4-l5-04",
+          "se-a2-4-l5-05",
+          "se-a2-4-l5-06",
+          "se-a2-4-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a2-4-l1-01",
+      "type": "phrase",
+      "english": "I'd like to make an appointment.",
+      "bangla": "আমি একটা অ্যাপয়েন্টমেন্ট নিতে চাই",
+      "bn_helper": "আইড লাইক টু মেইক অ্যান অ্যাপয়েন্টমেন্ট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l1-02",
+      "type": "phrase",
+      "english": "Is the doctor available today?",
+      "bangla": "ডাক্তার কি আজ আছেন?",
+      "bn_helper": "ইজ দ্য ডক্টর অ্যাভেইলেবল টুডে?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l1-03",
+      "type": "phrase",
+      "english": "Can I come tomorrow morning?",
+      "bangla": "আমি কি কাল সকালে আসতে পারি?",
+      "bn_helper": "ক্যান আই কাম টুমরো মর্নিং?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l1-04",
+      "type": "phrase",
+      "english": "Your appointment is at four.",
+      "bangla": "তোমার অ্যাপয়েন্টমেন্ট চারটায়",
+      "bn_helper": "ইউর অ্যাপয়েন্টমেন্ট ইজ অ্যাট ফোর",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l1-05",
+      "type": "phrase",
+      "english": "May I have your name, please?",
+      "bangla": "আপনার নামটা বলবেন, প্লিজ?",
+      "bn_helper": "মে আই হ্যাভ ইউর নেইম, প্লিজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l1-06",
+      "type": "phrase",
+      "english": "How much is the doctor's fee?",
+      "bangla": "ডাক্তারের ফি কত?",
+      "bn_helper": "হাউ মাচ ইজ দ্য ডক্টরস ফি?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l2-01",
+      "type": "phrase",
+      "english": "I've had a fever for two days.",
+      "bangla": "দুই দিন ধরে আমার জ্বর",
+      "bn_helper": "আইভ হ্যাড আ ফিভার ফর টু ডেজ",
+      "note_bn": "কতদিন ধরে বলতে \"I've had… for…\"; \"I have fever since two days\" ভুল।",
+      "note_en": "For how long: \"I've had… for…\"; \"I have fever since two days\" is wrong.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l2-02",
+      "type": "phrase",
+      "english": "I have a sore throat.",
+      "bangla": "আমার গলা ব্যথা",
+      "bn_helper": "আই হ্যাভ আ সোর থ্রৌট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l2-03",
+      "type": "phrase",
+      "english": "I've been coughing a lot.",
+      "bangla": "আমি অনেক কাশছি",
+      "bn_helper": "আইভ বিন কফিং আ লট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l2-04",
+      "type": "phrase",
+      "english": "My back hurts.",
+      "bangla": "আমার পিঠে ব্যথা",
+      "bn_helper": "মাই ব্যাক হার্টস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l2-05",
+      "type": "phrase",
+      "english": "I feel dizzy.",
+      "bangla": "আমার মাথা ঘোরাচ্ছে",
+      "bn_helper": "আই ফিল ডিজি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l2-06",
+      "type": "phrase",
+      "english": "I can't sleep at night.",
+      "bangla": "রাতে ঘুমাতে পারি না",
+      "bn_helper": "আই ক্যান্ট স্লিপ অ্যাট নাইট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l2-07",
+      "type": "phrase",
+      "english": "It hurts here.",
+      "bangla": "এখানে ব্যথা",
+      "bn_helper": "ইট হার্টস হিয়ার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l3-01",
+      "type": "phrase",
+      "english": "What seems to be the problem?",
+      "bangla": "সমস্যাটা কী?",
+      "bn_helper": "হোয়াট সিমজ টু বি দ্য প্রবলেম?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l3-02",
+      "type": "phrase",
+      "english": "How long have you felt like this?",
+      "bangla": "কতদিন ধরে এমন লাগছে?",
+      "bn_helper": "হাউ লং হ্যাভ ইউ ফেল্ট লাইক দিস?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l3-03",
+      "type": "phrase",
+      "english": "Do you have any allergies?",
+      "bangla": "আপনার কি কোনো অ্যালার্জি আছে?",
+      "bn_helper": "ডু ইউ হ্যাভ এনি অ্যালার্জিজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l3-04",
+      "type": "phrase",
+      "english": "Are you taking any medicine?",
+      "bangla": "আপনি কি কোনো ওষুধ খাচ্ছেন?",
+      "bn_helper": "আর ইউ টেইকিং এনি মেডিসিন?",
+      "note_bn": "ইংলিশে ওষুধ \"take\" করে, \"eat\" নয়।",
+      "note_en": "In English you take medicine; you don't \"eat\" it.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l3-05",
+      "type": "phrase",
+      "english": "Open your mouth, please.",
+      "bangla": "মুখ খুলুন, প্লিজ",
+      "bn_helper": "ওপেন ইউর মাউথ, প্লিজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l3-06",
+      "type": "phrase",
+      "english": "Take a deep breath.",
+      "bangla": "লম্বা করে শ্বাস নিন",
+      "bn_helper": "টেইক আ ডিপ ব্রেথ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l4-01",
+      "type": "phrase",
+      "english": "Do you have something for a headache?",
+      "bangla": "মাথাব্যথার জন্য কিছু আছে?",
+      "bn_helper": "ডু ইউ হ্যাভ সামথিং ফর আ হেডেইক?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l4-02",
+      "type": "phrase",
+      "english": "How many times a day?",
+      "bangla": "দিনে কয়বার?",
+      "bn_helper": "হাউ মেনি টাইমজ আ ডে?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l4-03",
+      "type": "phrase",
+      "english": "Take one tablet three times a day.",
+      "bangla": "দিনে তিনবার একটা করে ট্যাবলেট খান",
+      "bn_helper": "টেইক ওয়ান ট্যাবলেট থ্রি টাইমজ আ ডে",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l4-04",
+      "type": "phrase",
+      "english": "Before or after meals?",
+      "bangla": "খাওয়ার আগে না পরে?",
+      "bn_helper": "বিফোর অর আফটার মিলজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l4-05",
+      "type": "phrase",
+      "english": "After meals.",
+      "bangla": "খাওয়ার পরে",
+      "bn_helper": "আফটার মিলজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l4-06",
+      "type": "phrase",
+      "english": "Do I need a prescription?",
+      "bangla": "আমার কি প্রেসক্রিপশন লাগবে?",
+      "bn_helper": "ডু আই নিড আ প্রেসক্রিপশন?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l4-07",
+      "type": "phrase",
+      "english": "Are there any side effects?",
+      "bangla": "কোনো পার্শ্বপ্রতিক্রিয়া আছে?",
+      "bn_helper": "আর দেয়ার এনি সাইড ইফেক্টস?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l5-01",
+      "type": "phrase",
+      "english": "I'm here to see Dr. Rahman.",
+      "bangla": "আমি ডা. রহমানকে দেখাতে এসেছি",
+      "bn_helper": "আইম হিয়ার টু সি ডক্টর রহমান",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l5-02",
+      "type": "phrase",
+      "english": "Please wait a moment.",
+      "bangla": "একটু অপেক্ষা করুন, প্লিজ",
+      "bn_helper": "প্লিজ ওয়েইট আ মৌমেন্ট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l5-03",
+      "type": "phrase",
+      "english": "The doctor will see you now.",
+      "bangla": "ডাক্তার এখন আপনাকে দেখবেন",
+      "bn_helper": "দ্য ডক্টর উইল সি ইউ নাউ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l5-04",
+      "type": "phrase",
+      "english": "You need some rest.",
+      "bangla": "আপনার বিশ্রাম দরকার",
+      "bn_helper": "ইউ নিড সাম রেস্ট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l5-05",
+      "type": "phrase",
+      "english": "Drink plenty of water.",
+      "bangla": "প্রচুর পানি খান",
+      "bn_helper": "ড্রিংক প্লেন্টি অফ ওয়াটার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l5-06",
+      "type": "phrase",
+      "english": "Come back if it gets worse.",
+      "bangla": "অবস্থা খারাপ হলে আবার আসুন",
+      "bn_helper": "কাম ব্যাক ইফ ইট গেটস ওয়ার্স",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-4-l5-07",
+      "type": "phrase",
+      "english": "Thank you, doctor.",
+      "bangla": "ধন্যবাদ, ডাক্তার সাহেব",
+      "bn_helper": "থ্যাংক ইউ, ডক্টর",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}

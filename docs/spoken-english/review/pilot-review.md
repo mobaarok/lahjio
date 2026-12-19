@@ -1,6 +1,6 @@
-# Spoken English pilot: review list
+# Spoken English: review list (pilot)
 
-4 units, 20 lessons, 142 items.
+4 units, 20 lessons, 142 new items (rows marked "shared" reuse an earlier item).
 
 Made by `node scripts/content-packs/english/pilot.mjs` (don't edit here; fix the script and run it again).
 Check each row: is the English natural American English, is the Bangla meaning right,

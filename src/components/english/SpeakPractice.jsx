@@ -3,6 +3,7 @@ import AudioButton from "../AudioButton";
 import { CloseButton } from "../DarkStage";
 import Icon from "../Icon";
 import SlowAudioButton from "../SlowAudioButton";
+import SpeechCheck from "./SpeechCheck";
 import { useLocale } from "../../hooks/useLocale";
 import { buttonClass } from "../../lib/styles";
 
@@ -12,8 +13,9 @@ import { buttonClass } from "../../lib/styles";
 //   2. records themself saying it (the phone's microphone),
 //   3. plays their own voice next to the native one and compares.
 // The recording stays on the phone (a blob in memory) and is never uploaded.
+// 4. optionally, checks it with the speech check (SpeechCheck.jsx).
 // Without a microphone (or if the learner says no), it's listen and repeat:
-// they say it aloud and tap "I said it".
+// they say it aloud themself.
 // onFinish() when every item is done.
 export default function SpeakPractice({ items, closeTo, onFinish }) {
   const { t, num } = useLocale();
@@ -135,6 +137,7 @@ function SpeakCard({ item }) {
         </div>
       )}
       {state === "recorded" && <p className="text-sm text-slate-500">{t("speak.compare")}</p>}
+      <SpeechCheck text={item.english} />
     </div>
   );
 }

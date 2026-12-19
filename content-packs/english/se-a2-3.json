@@ -1,0 +1,403 @@
+{
+  "type": "english",
+  "name": "Spoken English · Plans",
+  "course": {
+    "id": "se-a2-3",
+    "title_en": "Plans",
+    "title_bn": "পরিকল্পনা",
+    "description_en": "Talk about the future with going to and will, invite people and make plans.",
+    "description_bn": "going to আর will দিয়ে ভবিষ্যতের কথা, দাওয়াত দেওয়া আর পরিকল্পনা করা।",
+    "level": "a2",
+    "cefr": "a2",
+    "unit": 3,
+    "order": 120,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a2-3-l1",
+        "title_en": "I'm going to…",
+        "title_bn": "আমি… করতে যাচ্ছি",
+        "order": 10,
+        "item_ids": [
+          "se-a2-3-l1-01",
+          "se-a2-3-l1-02",
+          "se-a2-3-l1-03",
+          "se-a2-3-l1-04",
+          "se-a2-3-l1-05",
+          "se-a2-3-l1-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-3-l2",
+        "title_en": "I'll…",
+        "title_bn": "আমি… করবো",
+        "order": 20,
+        "item_ids": [
+          "se-a2-3-l2-01",
+          "se-a2-3-l2-02",
+          "se-a2-3-l2-03",
+          "se-a2-3-l2-04",
+          "se-a2-3-l2-05",
+          "se-a2-3-l2-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-3-l3",
+        "title_en": "Tomorrow, next week, later",
+        "title_bn": "আগামীকাল, আগামী সপ্তাহ, পরে",
+        "order": 30,
+        "item_ids": [
+          "se-a2-3-l3-01",
+          "se-a2-3-l3-02",
+          "se-a2-3-l3-03",
+          "se-a2-3-l3-04",
+          "se-a2-3-l3-05",
+          "se-a2-3-l3-06",
+          "se-a2-3-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-3-l4",
+        "title_en": "Invitations",
+        "title_bn": "দাওয়াত",
+        "order": 40,
+        "item_ids": [
+          "se-a2-3-l4-01",
+          "se-a2-3-l4-02",
+          "se-a2-3-l4-03",
+          "se-a2-3-l4-04",
+          "se-a2-3-l4-05",
+          "se-a2-3-l4-06",
+          "se-a2-3-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-3-l5",
+        "title_en": "Making a plan with a friend",
+        "title_bn": "বন্ধুর সাথে পরিকল্পনা",
+        "order": 50,
+        "item_ids": [
+          "se-a2-3-l5-01",
+          "se-a2-3-l5-02",
+          "se-a2-3-l5-03",
+          "se-a2-3-l5-04",
+          "se-a2-3-l5-05",
+          "se-a2-3-l5-06",
+          "se-a2-3-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a2-3-l1-01",
+      "type": "phrase",
+      "english": "I'm going to study tonight.",
+      "bangla": "আজ রাতে আমি পড়বো",
+      "bn_helper": "আইম গোয়িং টু স্টাডি টুনাইট",
+      "note_bn": "আগে থেকে ঠিক করা পরিকল্পনা: going to।",
+      "note_en": "For plans you already made: going to.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l1-02",
+      "type": "phrase",
+      "english": "We're going to visit Sylhet.",
+      "bangla": "আমরা সিলেট বেড়াতে যাবো",
+      "bn_helper": "উইয়ার গোয়িং টু ভিজিট সিলেট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l1-03",
+      "type": "phrase",
+      "english": "She's going to start a new job.",
+      "bangla": "সে নতুন চাকরি শুরু করবে",
+      "bn_helper": "শিজ গোয়িং টু স্টার্ট আ নিউ জব",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l1-04",
+      "type": "phrase",
+      "english": "What are you going to do?",
+      "bangla": "তুমি কী করবে?",
+      "bn_helper": "হোয়াট আর ইউ গোয়িং টু ডু?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l1-05",
+      "type": "phrase",
+      "english": "I'm going to buy a laptop.",
+      "bangla": "আমি একটা ল্যাপটপ কিনবো",
+      "bn_helper": "আইম গোয়িং টু বাই আ ল্যাপটপ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l1-06",
+      "type": "phrase",
+      "english": "It's going to rain.",
+      "bangla": "বৃষ্টি হবে মনে হচ্ছে",
+      "bn_helper": "ইটস গোয়িং টু রেইন",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l2-01",
+      "type": "phrase",
+      "english": "I'll call you later.",
+      "bangla": "আমি তোমাকে পরে ফোন করবো",
+      "bn_helper": "আইল কল ইউ লেইটার",
+      "note_bn": "এই মুহূর্তে নেওয়া সিদ্ধান্ত বা প্রতিশ্রুতি: will (I'll)।",
+      "note_en": "For a decision or promise made right now: will (I'll).",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l2-02",
+      "type": "phrase",
+      "english": "I'll help you.",
+      "bangla": "আমি তোমাকে সাহায্য করবো",
+      "bn_helper": "আইল হেল্প ইউ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l2-03",
+      "type": "phrase",
+      "english": "Don't worry, I'll do it.",
+      "bangla": "চিন্তা কোরো না, আমি করে দেবো",
+      "bn_helper": "ডোন্ট ওয়ারি, আইল ডু ইট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l2-04",
+      "type": "phrase",
+      "english": "I'll be there in ten minutes.",
+      "bangla": "আমি দশ মিনিটে পৌঁছাবো",
+      "bn_helper": "আইল বি দেয়ার ইন টেন মিনিটস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l2-05",
+      "type": "phrase",
+      "english": "I think I'll stay home.",
+      "bangla": "মনে হয় আমি বাসায় থাকবো",
+      "bn_helper": "আই থিংক আইল স্টে হোম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l2-06",
+      "type": "phrase",
+      "english": "I won't be late.",
+      "bangla": "আমার দেরি হবে না",
+      "bn_helper": "আই ওন্ট বি লেইট",
+      "note_bn": "won't মানে will not।",
+      "note_en": "won't means will not.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l3-01",
+      "type": "phrase",
+      "english": "tomorrow morning",
+      "bangla": "আগামীকাল সকালে",
+      "bn_helper": "টুমরো মর্নিং",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l3-02",
+      "type": "word",
+      "english": "tonight",
+      "bangla": "আজ রাতে",
+      "bn_helper": "টুনাইট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l3-03",
+      "type": "phrase",
+      "english": "the day after tomorrow",
+      "bangla": "পরশু",
+      "bn_helper": "দ্য ডে আফটার টুমরো",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l3-04",
+      "type": "phrase",
+      "english": "next week",
+      "bangla": "আগামী সপ্তাহে",
+      "bn_helper": "নেক্সট উইক",
+      "note_bn": "next week, next month: আগে \"in\" বা \"on\" লাগে না।",
+      "note_en": "No \"in\" or \"on\" before next week or next month.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l3-05",
+      "type": "phrase",
+      "english": "next month",
+      "bangla": "আগামী মাসে",
+      "bn_helper": "নেক্সট মান্থ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l3-06",
+      "type": "phrase",
+      "english": "in two days",
+      "bangla": "দুই দিন পরে",
+      "bn_helper": "ইন টু ডেজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l3-07",
+      "type": "word",
+      "english": "later",
+      "bangla": "পরে",
+      "bn_helper": "লেইটার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l4-01",
+      "type": "phrase",
+      "english": "Do you want to come to my birthday party?",
+      "bangla": "আমার জন্মদিনের পার্টিতে আসবে?",
+      "bn_helper": "ডু ইউ ওয়ান্ট টু কাম টু মাই বার্থডে পার্টি?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l4-02",
+      "type": "phrase",
+      "english": "Would you like to have lunch with us?",
+      "bangla": "আমাদের সাথে দুপুরে খাবে?",
+      "bn_helper": "উড ইউ লাইক টু হ্যাভ লাঞ্চ উইথ আস?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l4-03",
+      "type": "phrase",
+      "english": "Sure, I'd love to!",
+      "bangla": "অবশ্যই, খুব খুশি হয়ে আসবো!",
+      "bn_helper": "শিওর, আইড লাভ টু!",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l4-04",
+      "type": "phrase",
+      "english": "Sorry, I can't. I'm busy.",
+      "bangla": "দুঃখিত, পারবো না। আমি ব্যস্ত",
+      "bn_helper": "সরি, আই ক্যান্ট। আইম বিজি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l4-05",
+      "type": "phrase",
+      "english": "Maybe next time.",
+      "bangla": "হয়তো পরের বার",
+      "bn_helper": "মেইবি নেক্সট টাইম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l4-06",
+      "type": "phrase",
+      "english": "What time should I come?",
+      "bangla": "আমি কয়টায় আসবো?",
+      "bn_helper": "হোয়াট টাইম শুড আই কাম?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l4-07",
+      "type": "phrase",
+      "english": "Thanks for inviting me.",
+      "bangla": "আমাকে দাওয়াত দেওয়ার জন্য ধন্যবাদ",
+      "bn_helper": "থ্যাংকস ফর ইনভাইটিং মি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l5-01",
+      "type": "phrase",
+      "english": "Are you free on Saturday?",
+      "bangla": "শনিবারে তুমি কি ফ্রি?",
+      "bn_helper": "আর ইউ ফ্রি অন স্যাটারডে?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l5-02",
+      "type": "phrase",
+      "english": "Let's meet at the café.",
+      "bangla": "চলো ক্যাফেতে দেখা করি",
+      "bn_helper": "লেটস মিট অ্যাট দ্য ক্যাফে",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l5-03",
+      "type": "phrase",
+      "english": "How about seven o'clock?",
+      "bangla": "সাতটায় কেমন হয়?",
+      "bn_helper": "হাউ অ্যাবাউট সেভেন আ-ক্লক?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l5-04",
+      "type": "phrase",
+      "english": "That works for me.",
+      "bangla": "আমার জন্য ঠিক আছে",
+      "bn_helper": "দ্যাট ওয়ার্কস ফর মি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l5-05",
+      "type": "phrase",
+      "english": "Can we make it eight instead?",
+      "bangla": "আটটায় করা যায়?",
+      "bn_helper": "ক্যান উই মেইক ইট এইট ইনস্টেড?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l5-06",
+      "type": "phrase",
+      "english": "Let me check and get back to you.",
+      "bangla": "আমি দেখে তোমাকে জানাচ্ছি",
+      "bn_helper": "লেট মি চেক অ্যান্ড গেট ব্যাক টু ইউ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-3-l5-07",
+      "type": "phrase",
+      "english": "See you there.",
+      "bangla": "ওখানে দেখা হবে",
+      "bn_helper": "সি ইউ দেয়ার",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}

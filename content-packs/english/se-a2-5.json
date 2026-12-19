@@ -1,0 +1,417 @@
+{
+  "type": "english",
+  "name": "Spoken English · Bank, bKash and mobile",
+  "course": {
+    "id": "se-a2-5",
+    "title_en": "Bank, bKash and mobile",
+    "title_bn": "ব্যাংক, বিকাশ ও মোবাইল",
+    "description_en": "Bank accounts, sending money, SIM cards and data, and sorting out problems.",
+    "description_bn": "ব্যাংক অ্যাকাউন্ট, টাকা পাঠানো, সিম কার্ড ও ডাটা, আর সমস্যার সমাধান।",
+    "level": "a2",
+    "cefr": "a2",
+    "unit": 5,
+    "order": 140,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a2-5-l1",
+        "title_en": "At the bank",
+        "title_bn": "ব্যাংকে",
+        "order": 10,
+        "item_ids": [
+          "se-a2-5-l1-01",
+          "se-a2-5-l1-02",
+          "se-a2-5-l1-03",
+          "se-a2-5-l1-04",
+          "se-a2-5-l1-05",
+          "se-a2-5-l1-06",
+          "se-a2-5-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-5-l2",
+        "title_en": "Numbers in real life",
+        "title_bn": "বাস্তবে সংখ্যা",
+        "order": 20,
+        "item_ids": [
+          "se-a2-5-l2-01",
+          "se-a2-5-l2-02",
+          "se-a2-5-l2-03",
+          "se-a2-5-l2-04",
+          "se-a2-5-l2-05",
+          "se-a2-5-l2-06",
+          "se-a2-5-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-5-l3",
+        "title_en": "SIM card and data",
+        "title_bn": "সিম কার্ড ও ডাটা",
+        "order": 30,
+        "item_ids": [
+          "se-a2-5-l3-01",
+          "se-a2-5-l3-02",
+          "se-a2-5-l3-03",
+          "se-a2-5-l3-04",
+          "se-a2-5-l3-05",
+          "se-a2-5-l3-06",
+          "se-a2-5-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-5-l4",
+        "title_en": "When something goes wrong",
+        "title_bn": "যখন কিছু গোলমাল হয়",
+        "order": 40,
+        "item_ids": [
+          "se-a2-5-l4-01",
+          "se-a2-5-l4-02",
+          "se-a2-5-l4-03",
+          "se-a2-5-l4-04",
+          "se-a2-5-l4-05",
+          "se-a2-5-l4-06",
+          "se-a2-5-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-5-l5",
+        "title_en": "At the bank counter",
+        "title_bn": "ব্যাংকের কাউন্টারে",
+        "order": 50,
+        "item_ids": [
+          "se-a2-5-l5-01",
+          "se-a2-5-l5-02",
+          "se-a2-5-l5-03",
+          "se-a2-5-l5-04",
+          "se-a2-5-l5-05",
+          "se-a2-5-l5-06",
+          "se-a2-5-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a2-5-l1-01",
+      "type": "phrase",
+      "english": "I'd like to open a bank account.",
+      "bangla": "আমি একটা ব্যাংক অ্যাকাউন্ট খুলতে চাই",
+      "bn_helper": "আইড লাইক টু ওপেন আ ব্যাংক অ্যাকাউন্ট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l1-02",
+      "type": "phrase",
+      "english": "I want to send money.",
+      "bangla": "আমি টাকা পাঠাতে চাই",
+      "bn_helper": "আই ওয়ান্ট টু সেন্ড মানি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l1-03",
+      "type": "phrase",
+      "english": "How much do you want to send?",
+      "bangla": "কত টাকা পাঠাতে চান?",
+      "bn_helper": "হাউ মাচ ডু ইউ ওয়ান্ট টু সেন্ড?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l1-04",
+      "type": "phrase",
+      "english": "I'd like to withdraw some money.",
+      "bangla": "আমি কিছু টাকা তুলতে চাই",
+      "bn_helper": "আইড লাইক টু উইথড্র সাম মানি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l1-05",
+      "type": "phrase",
+      "english": "I want to deposit this.",
+      "bangla": "আমি এটা জমা দিতে চাই",
+      "bn_helper": "আই ওয়ান্ট টু ডিপজিট দিস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l1-06",
+      "type": "phrase",
+      "english": "Can I check my balance?",
+      "bangla": "আমার ব্যালেন্স দেখতে পারি?",
+      "bn_helper": "ক্যান আই চেক মাই ব্যালেন্স?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l1-07",
+      "type": "phrase",
+      "english": "What documents do I need?",
+      "bangla": "কী কী কাগজ লাগবে?",
+      "bn_helper": "হোয়াট ডকুমেন্টস ডু আই নিড?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l2-01",
+      "type": "phrase",
+      "english": "five hundred",
+      "bangla": "পাঁচশো (৫০০)",
+      "bn_helper": "ফাইভ হান্ড্রেড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l2-02",
+      "type": "phrase",
+      "english": "one thousand",
+      "bangla": "এক হাজার (১,০০০)",
+      "bn_helper": "ওয়ান থাউজ্যান্ড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l2-03",
+      "type": "phrase",
+      "english": "ten thousand",
+      "bangla": "দশ হাজার (১০,০০০)",
+      "bn_helper": "টেন থাউজ্যান্ড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l2-04",
+      "type": "phrase",
+      "english": "one lakh",
+      "bangla": "এক লাখ (১,০০,০০০)",
+      "bn_helper": "ওয়ান হান্ড্রেড থাউজ্যান্ড",
+      "note_bn": "ইংলিশে লাখ নেই: এক লাখ = one hundred thousand (100,000)।",
+      "note_en": "English has no \"lakh\": one lakh = one hundred thousand (100,000).",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l2-05",
+      "type": "phrase",
+      "english": "account number",
+      "bangla": "অ্যাকাউন্ট নম্বর",
+      "bn_helper": "অ্যাকাউন্ট নাম্বার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l2-06",
+      "type": "phrase",
+      "english": "Please enter your PIN.",
+      "bangla": "আপনার পিন দিন",
+      "bn_helper": "প্লিজ এন্টার ইউর পিন",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l2-07",
+      "type": "phrase",
+      "english": "The total is two thousand five hundred taka.",
+      "bangla": "মোট দুই হাজার পাঁচশো টাকা",
+      "bn_helper": "দ্য টৌটাল ইজ টু থাউজ্যান্ড ফাইভ হান্ড্রেড টাকা",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l3-01",
+      "type": "phrase",
+      "english": "I need a new SIM card.",
+      "bangla": "আমার একটা নতুন সিম কার্ড লাগবে",
+      "bn_helper": "আই নিড আ নিউ সিম কার্ড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l3-02",
+      "type": "phrase",
+      "english": "I want to buy a data package.",
+      "bangla": "আমি একটা ডাটা প্যাকেজ কিনতে চাই",
+      "bn_helper": "আই ওয়ান্ট টু বাই আ ডেটা প্যাকেজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l3-03",
+      "type": "phrase",
+      "english": "How much is a 10 GB package?",
+      "bangla": "১০ জিবি প্যাকেজ কত?",
+      "bn_helper": "হাউ মাচ ইজ আ টেন জিবি প্যাকেজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l3-04",
+      "type": "phrase",
+      "english": "I've run out of data.",
+      "bangla": "আমার ডাটা শেষ হয়ে গেছে",
+      "bn_helper": "আইভ রান আউট অফ ডেটা",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l3-05",
+      "type": "phrase",
+      "english": "Can you recharge my phone?",
+      "bangla": "আমার ফোনে রিচার্জ করে দেবে?",
+      "bn_helper": "ক্যান ইউ রিচার্জ মাই ফোন?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l3-06",
+      "type": "phrase",
+      "english": "How long is it valid?",
+      "bangla": "এটার মেয়াদ কতদিন?",
+      "bn_helper": "হাউ লং ইজ ইট ভ্যালিড?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l3-07",
+      "type": "phrase",
+      "english": "Do you need my ID card?",
+      "bangla": "আমার আইডি কার্ড লাগবে?",
+      "bn_helper": "ডু ইউ নিড মাই আইডি কার্ড?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l4-01",
+      "type": "phrase",
+      "english": "My card doesn't work.",
+      "bangla": "আমার কার্ড কাজ করছে না",
+      "bn_helper": "মাই কার্ড ডাজন্ট ওয়ার্ক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l4-02",
+      "type": "phrase",
+      "english": "The ATM took my card.",
+      "bangla": "এটিএম আমার কার্ড আটকে দিয়েছে",
+      "bn_helper": "দ্য এটিএম টুক মাই কার্ড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l4-03",
+      "type": "phrase",
+      "english": "The money didn't arrive.",
+      "bangla": "টাকা এখনো পৌঁছায়নি",
+      "bn_helper": "দ্য মানি ডিডন্ট অ্যারাইভ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l4-04",
+      "type": "phrase",
+      "english": "I sent money to the wrong number.",
+      "bangla": "আমি ভুল নম্বরে টাকা পাঠিয়েছি",
+      "bn_helper": "আই সেন্ট মানি টু দ্য রং নাম্বার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l4-05",
+      "type": "phrase",
+      "english": "My phone isn't working.",
+      "bangla": "আমার ফোন কাজ করছে না",
+      "bn_helper": "মাই ফোন ইজন্ট ওয়ার্কিং",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l4-06",
+      "type": "phrase",
+      "english": "Can you check, please?",
+      "bangla": "একটু দেখবেন, প্লিজ?",
+      "bn_helper": "ক্যান ইউ চেক, প্লিজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l4-07",
+      "type": "phrase",
+      "english": "Who can I talk to about this?",
+      "bangla": "এ বিষয়ে কার সাথে কথা বলবো?",
+      "bn_helper": "হু ক্যান আই টক টু অ্যাবাউট দিস?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l5-01",
+      "type": "phrase",
+      "english": "Next, please.",
+      "bangla": "পরের জন, প্লিজ",
+      "bn_helper": "নেক্সট, প্লিজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l5-02",
+      "type": "phrase",
+      "english": "How can I help you?",
+      "bangla": "কীভাবে সাহায্য করতে পারি?",
+      "bn_helper": "হাউ ক্যান আই হেল্প ইউ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l5-03",
+      "type": "phrase",
+      "english": "Please fill out this form.",
+      "bangla": "এই ফর্মটা পূরণ করুন",
+      "bn_helper": "প্লিজ ফিল আউট দিস ফর্ম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l5-04",
+      "type": "phrase",
+      "english": "Sign here, please.",
+      "bangla": "এখানে সই করুন, প্লিজ",
+      "bn_helper": "সাইন হিয়ার, প্লিজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l5-05",
+      "type": "phrase",
+      "english": "Your ID card, please.",
+      "bangla": "আপনার আইডি কার্ডটা দিন, প্লিজ",
+      "bn_helper": "ইউর আইডি কার্ড, প্লিজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l5-06",
+      "type": "phrase",
+      "english": "It will take two days.",
+      "bangla": "দুই দিন লাগবে",
+      "bn_helper": "ইট উইল টেইক টু ডেজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-5-l5-07",
+      "type": "phrase",
+      "english": "Is there anything else?",
+      "bangla": "আর কিছু আছে?",
+      "bn_helper": "ইজ দেয়ার এনিথিং এলস?",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}

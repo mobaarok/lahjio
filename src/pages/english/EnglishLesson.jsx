@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useParams, useSearchParams } from "react-router-dom";
 import AudioButton from "../../components/AudioButton";
 import { CloseButton, DarkStage } from "../../components/DarkStage";
 import EnglishQuiz from "../../components/english/EnglishQuiz";
@@ -30,6 +30,10 @@ const HELPER_ALWAYS = ["starter", "a1"];
 //   done:  results; 70% or more completes the lesson and opens the next one
 export default function EnglishLesson() {
   const { courseId, lessonId } = useParams();
+  // Opened from the Fast track (?fast=1): not locked behind the lessons it
+  // skips, and "close" goes back to the Fast track
+  const [searchParams] = useSearchParams();
+  const fromFastTrack = searchParams.get("fast") === "1";
   const english = useEnglish();
   const { content, loading, error, progressLoading, lessonProgress, stats, recordAnswer, completeLesson } = english;
   const { t, num, localized } = useLocale();
@@ -61,8 +65,8 @@ export default function EnglishLesson() {
     );
   }
 
-  const backLink = `/english/courses/${course.id}`;
-  if (!lessonStates(course, lessonProgress)[lessonIndex].unlocked) {
+  const backLink = fromFastTrack ? "/english/fast-track" : `/english/courses/${course.id}`;
+  if (!fromFastTrack && !lessonStates(course, lessonProgress)[lessonIndex].unlocked) {
     return (
       <EmptyState title={t("lesson.lockedTitle")}>
         {t("lesson.lockedText")}{" "}
@@ -116,7 +120,7 @@ export default function EnglishLesson() {
         mistakes={mistakes}
         mistakeRow={(item) => ({ big: item.english, small: item.bangla })}
       >
-        {passed && next && (
+        {passed && next && !fromFastTrack && (
           <Link to={`/english/courses/${course.id}/lessons/${next.id}`} className={buttonClass("go", "lg")}>
             {t("dashboard.nextLesson", { title: localized(next, "title") })}
           </Link>

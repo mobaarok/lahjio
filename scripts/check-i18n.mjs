@@ -17,6 +17,8 @@ const dynamicKeys = [
   // Spoken English quiz and results (components/english/EnglishQuiz.jsx, pages/english/EnglishLesson.jsx)
   ...["meaning", "english", "listen"].map((k) => `englishQuiz.prompt.${k}`),
   ...["perfect", "great", "keepGoing"].map((k) => `english.praise.${k}`),
+  ...["listening", "reply", "build", "speaking"].map((k) => `exam.section.${k}`),
+  ...["reply", "gap", "meaning"].map((k) => `placement.prompt.${k}`),
   ...["ar-bn", "bn-ar", "listen"].flatMap((k) => [`quiz.prompt.${k}`, `quiz.type.${k}`]),
   ...["all", "word", "phrase"].map((k) => `type.${k}`),
   ...["beginner", "intermediate", "advanced"].map((k) => `level.${k}`),
@@ -31,7 +33,7 @@ const dynamicKeys = [
   ...["to_pronunciation", "to_meaning"].map((k) => `reply.prompt.${k}`),
   ...["listen", "read", "play"].flatMap((k) => [`conversation.step.${k}`, `conversation.hint.${k}`]),
   ...["free", "phone", "time"].flatMap((k) => [`landing.faq.${k}Q`, `landing.faq.${k}A`]),
-  ...["collect", "why", "where", "never", "delete", "contact"].flatMap((k) => [`privacy.${k}`, `privacy.${k}Text`]),
+  ...["collect", "why", "where", "speech", "never", "delete", "contact"].flatMap((k) => [`privacy.${k}`, `privacy.${k}Text`]),
   ...["use", "content", "account", "free", "changes", "contact"].flatMap((k) => [`terms.${k}`, `terms.${k}Text`]),
   // Learning guide (static page made by scripts/make-guide-page.mjs; the survey keys are no longer shown)
   ...["general", "arabic", "app", "survey"].flatMap((k) => [`guide.${k}.short`, `guide.${k}.title`, `guide.${k}.intro`]),

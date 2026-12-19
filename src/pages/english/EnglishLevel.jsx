@@ -69,7 +69,7 @@ export default function EnglishLevel() {
         })}
       </ol>
 
-      <FinalExamCard questions={level.exam} />
+      <FinalExamCard questions={level.exam} to={`/english/exams/${level.id}`} />
     </div>
   );
 }
@@ -85,11 +85,11 @@ export function BackLink() {
   );
 }
 
-// The final exam at the end of a level or of the Fast track
-export function FinalExamCard({ questions }) {
+// The final exam at the end of a level or of the Fast track; to: its page
+export function FinalExamCard({ questions, to }) {
   const { t, num } = useLocale();
   return (
-    <div className="flex items-start gap-4 rounded-[22px] border-2 border-dashed border-slate-300 bg-white px-5 py-4">
+    <Link to={to} className="flex items-start gap-4 rounded-[22px] border-2 border-dashed border-slate-300 bg-white px-5 py-4 transition hover:border-ink">
       <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl bg-lime text-ink">
         <Icon name="quiz" className="size-5" />
       </span>
@@ -99,6 +99,7 @@ export function FinalExamCard({ questions }) {
           {t("english.finalExamText", { count: num(questions), pass: num(70) })}
         </span>
       </span>
-    </div>
+      <Icon name="right" className="mt-3 size-5 shrink-0 text-slate-500 rtl:rotate-180" />
+    </Link>
   );
 }

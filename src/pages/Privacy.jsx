@@ -7,7 +7,7 @@ import { cardClass } from "../lib/styles";
 // Keep the "delete" section in step with public/bn/delete-account/ and
 // public/en/delete-account/ (Google Play links the old /delete-account/, which
 // sends visitors to one of them).
-const sections = ["collect", "why", "where", "never", "delete", "contact"];
+const sections = ["collect", "why", "where", "speech", "never", "delete", "contact"];
 
 export default function Privacy() {
   const { t, contentLocale } = useLocale();

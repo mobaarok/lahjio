@@ -1,0 +1,157 @@
+{
+  "type": "english",
+  "name": "Spoken English · A2 review",
+  "course": {
+    "id": "se-a2-8",
+    "title_en": "A2 review",
+    "title_bn": "A2 রিভিউ",
+    "description_en": "Practise everything from A2 again, then real conversations. Then take the A2 final exam.",
+    "description_bn": "A2-এর সব আবার অনুশীলন, তারপর আসল কথোপকথন। এরপর A2 ফাইনাল পরীক্ষা।",
+    "level": "a2",
+    "cefr": "a2",
+    "unit": 8,
+    "order": 170,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a2-8-l1",
+        "title_en": "Review: routine and the past",
+        "title_bn": "রিভিউ: রুটিন ও অতীত",
+        "order": 10,
+        "item_ids": [
+          "se-a2-1-l1-01",
+          "se-a2-1-l4-01",
+          "se-a2-2-l1-02",
+          "se-a2-2-l2-01",
+          "se-a2-2-l4-07",
+          "se-a2-2-l5-01",
+          "se-a2-2-l5-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-8-l2",
+        "title_en": "Review: plans and phone calls",
+        "title_bn": "রিভিউ: পরিকল্পনা ও ফোন",
+        "order": 20,
+        "item_ids": [
+          "se-a2-3-l1-04",
+          "se-a2-3-l2-01",
+          "se-a2-3-l4-03",
+          "se-a2-3-l5-01",
+          "se-a2-6-l1-01",
+          "se-a2-6-l2-01",
+          "se-a2-6-l5-02"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-8-l3",
+        "title_en": "Review: doctor, bank and work",
+        "title_bn": "রিভিউ: ডাক্তার, ব্যাংক ও কাজ",
+        "order": 30,
+        "item_ids": [
+          "se-a2-4-l2-01",
+          "se-a2-4-l4-02",
+          "se-a2-5-l1-02",
+          "se-a2-5-l4-01",
+          "se-a2-7-l2-01",
+          "se-a2-7-l3-04",
+          "se-a2-7-l4-02"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-8-l4",
+        "title_en": "Real conversations",
+        "title_bn": "আসল কথোপকথন",
+        "order": 40,
+        "item_ids": [
+          "se-a2-8-l4-01",
+          "se-a2-8-l4-02",
+          "se-a2-8-l4-03",
+          "se-a2-8-l4-04",
+          "se-a2-8-l4-05",
+          "se-a2-8-l4-06",
+          "se-a2-8-l4-07",
+          "se-a2-8-l4-08"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a2-8-l4-01",
+      "type": "phrase",
+      "english": "How was your day?",
+      "bangla": "তোমার দিন কেমন কাটলো?",
+      "bn_helper": "হাউ ওয়াজ ইউর ডে?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-8-l4-02",
+      "type": "phrase",
+      "english": "It was busy, but good.",
+      "bangla": "ব্যস্ত ছিল, তবে ভালো",
+      "bn_helper": "ইট ওয়াজ বিজি, বাট গুড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-8-l4-03",
+      "type": "phrase",
+      "english": "What did you do after work?",
+      "bangla": "কাজের পরে কী করলে?",
+      "bn_helper": "হোয়াট ডিড ইউ ডু আফটার ওয়ার্ক?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-8-l4-04",
+      "type": "phrase",
+      "english": "I went to the gym.",
+      "bangla": "আমি জিমে গিয়েছিলাম",
+      "bn_helper": "আই ওয়েন্ট টু দ্য জিম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-8-l4-05",
+      "type": "phrase",
+      "english": "Are you free tomorrow evening?",
+      "bangla": "কাল সন্ধ্যায় তুমি কি ফ্রি?",
+      "bn_helper": "আর ইউ ফ্রি টুমরো ইভনিং?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-8-l4-06",
+      "type": "phrase",
+      "english": "Yes, why?",
+      "bangla": "হ্যাঁ, কেন?",
+      "bn_helper": "ইয়েস, হোয়াই?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-8-l4-07",
+      "type": "phrase",
+      "english": "Let's have dinner together.",
+      "bangla": "চলো একসাথে রাতের খাবার খাই",
+      "bn_helper": "লেটস হ্যাভ ডিনার টুগেদার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-8-l4-08",
+      "type": "phrase",
+      "english": "Sounds great!",
+      "bangla": "দারুণ শোনাচ্ছে!",
+      "bn_helper": "সাউন্ডস গ্রেইট!",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}

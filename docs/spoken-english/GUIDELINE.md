@@ -364,7 +364,7 @@ Build and test one step at a time; the owner checks each step before the next.
 | **0. Decisions** | Owner answers section 12 | Answers saved in `docs/claude-memory/` |
 | **1. Skeleton** (built 2026-12-19, not deployed) | `#/english` routes, course switch, `public/spoken-english/` landing page, level list, empty states; tested in the emulators | Opens locally; Arabic app unchanged |
 | **2. Pilot content** (built 2026-12-19, not deployed; owner review and audio pending) | Pre-A1 + A1 units 1–3 (about 15 lessons, ~120 items) with audio; listen-and-repeat and record-and-compare | Owner and 5–10 testers finish A1 unit 1–3 |
-| **3. Full A1 + A2 + Fast track** | Rest of A1 and all of A2, conversations, speech check, placement test, and the **Fast track ("Speak in 30 days")** path picked from these lessons, shown next to the levels | A1, A2 and Fast track final exams work; a tester finishes the 30 days |
+| **3. Full A1 + A2 + Fast track** (built 2026-12-19, not deployed; English conversations and the 2 "answer the question" speaking tasks not built yet) | Rest of A1 and all of A2, conversations, speech check, placement test, and the **Fast track ("Speak in 30 days")** path picked from these lessons, shown next to the levels | A1, A2 and Fast track final exams work; a tester finishes the 30 days |
 | **4. B1 + B2** | B1 and B2 content, shadowing, fast-speech lessons | Learners pass the B2 final exam |
 | **5. Business** | Everything is free until then; the owner decides later which parts become paid (with the Phase 6 payments plan); AI conversation partner for paid users | Payments live, from a secure server |
 

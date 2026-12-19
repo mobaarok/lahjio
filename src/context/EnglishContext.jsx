@@ -9,12 +9,13 @@ import {
   nextProfile,
   saveEnglishAnswer,
   saveEnglishLesson,
+  saveExamResult,
   XP_CORRECT,
   XP_LESSON,
   XP_WRONG,
 } from "../lib/english/progress";
 
-const emptyProgress = { progress: {}, lessonProgress: {}, stats: null };
+const emptyProgress = { progress: {}, lessonProgress: {}, examResults: {}, stats: null };
 
 // Shared by every visit to the Spoken English pages, so content loads once
 let contentPromise = null;
@@ -101,6 +102,38 @@ export function EnglishProvider() {
     }
   }
 
+  // A finished final exam (score 0..100). Keeps the best score.
+  async function completeExam(examId, score, sectionScores, selfRated, passed) {
+    if (!ready) return;
+    const old = data.examResults[examId];
+    const result = {
+      best_score: Math.max(old?.best_score ?? 0, score),
+      section_scores: sectionScores,
+      self_rated: selfRated,
+      passed: passed || old?.passed === true,
+      newlyPassed: passed && old?.passed !== true,
+    };
+    const now = Date.now();
+    setData((prev) => ({
+      ...prev,
+      examResults: {
+        ...prev.examResults,
+        [examId]: {
+          best_score: result.best_score,
+          passed: result.passed,
+          attempts: (old?.attempts ?? 0) + 1,
+          last_taken_at: now,
+          passed_at: result.newlyPassed ? now : old?.passed_at ?? null,
+        },
+      },
+    }));
+    try {
+      await saveExamResult(user.uid, examId, result);
+    } catch {
+      setSaveError("error.lessonSave");
+    }
+  }
+
   const value = {
     ...content,
     progressLoading: Boolean(user) && !ready,
@@ -109,6 +142,7 @@ export function EnglishProvider() {
     ...current,
     recordAnswer,
     completeLesson,
+    completeExam,
   };
 
   return (

@@ -1,0 +1,407 @@
+{
+  "type": "english",
+  "name": "Spoken English · Phone calls",
+  "course": {
+    "id": "se-a2-6",
+    "title_en": "Phone calls",
+    "title_bn": "ফোনে কথা",
+    "description_en": "Start and end calls, ask people to repeat or spell, leave messages and order by phone.",
+    "description_bn": "ফোন শুরু ও শেষ করা, আবার বলতে বা বানান করতে বলা, মেসেজ রাখা আর ফোনে অর্ডার।",
+    "level": "a2",
+    "cefr": "a2",
+    "unit": 6,
+    "order": 150,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a2-6-l1",
+        "title_en": "Hello, can I speak to…?",
+        "title_bn": "হ্যালো, …-এর সাথে কথা বলতে পারি?",
+        "order": 10,
+        "item_ids": [
+          "se-a2-6-l1-01",
+          "se-a2-6-l1-02",
+          "se-a2-6-l1-03",
+          "se-a2-6-l1-04",
+          "se-a2-6-l1-05",
+          "se-a2-6-l1-06",
+          "se-a2-6-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-6-l2",
+        "title_en": "Can you say that again?",
+        "title_bn": "আবার বলবে?",
+        "order": 20,
+        "item_ids": [
+          "se-a2-6-l2-01",
+          "se-a2-6-l2-02",
+          "se-a2-6-l2-03",
+          "se-a2-6-l2-04",
+          "se-a2-6-l2-05",
+          "se-a2-6-l2-06",
+          "se-a2-6-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-6-l3",
+        "title_en": "Voice messages",
+        "title_bn": "ভয়েস মেসেজ",
+        "order": 30,
+        "item_ids": [
+          "se-a2-6-l3-01",
+          "se-a2-6-l3-02",
+          "se-a2-6-l3-03",
+          "se-a2-6-l3-04",
+          "se-a2-6-l3-05",
+          "se-a2-6-l3-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-6-l4",
+        "title_en": "Ordering by phone",
+        "title_bn": "ফোনে অর্ডার",
+        "order": 40,
+        "item_ids": [
+          "se-a2-6-l4-01",
+          "se-a2-6-l4-02",
+          "se-a2-6-l4-03",
+          "se-a2-6-l4-04",
+          "se-a2-6-l4-05",
+          "se-a2-6-l4-06",
+          "se-a2-6-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-6-l5",
+        "title_en": "A full phone call",
+        "title_bn": "পুরো একটা ফোনালাপ",
+        "order": 50,
+        "item_ids": [
+          "se-a2-6-l5-01",
+          "se-a2-6-l5-02",
+          "se-a2-6-l5-03",
+          "se-a2-6-l5-04",
+          "se-a2-6-l5-05",
+          "se-a2-6-l5-06",
+          "se-a2-6-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a2-6-l1-01",
+      "type": "phrase",
+      "english": "Hello, can I speak to Mr. Karim?",
+      "bangla": "হ্যালো, করিম সাহেবের সাথে কথা বলতে পারি?",
+      "bn_helper": "হ্যালো, ক্যান আই স্পিক টু মিস্টার করিম?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l1-02",
+      "type": "phrase",
+      "english": "Who's calling, please?",
+      "bangla": "কে বলছেন, প্লিজ?",
+      "bn_helper": "হুজ কলিং, প্লিজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l1-03",
+      "type": "phrase",
+      "english": "This is Rahim from ABC Company.",
+      "bangla": "আমি এবিসি কোম্পানি থেকে রহিম বলছি",
+      "bn_helper": "দিস ইজ রহিম ফ্রম এবিসি কোম্পানি",
+      "note_bn": "ফোনে নিজের পরিচয়: \"This is…\", \"I am…\" নয়।",
+      "note_en": "On the phone, say \"This is…\", not \"I am…\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l1-04",
+      "type": "phrase",
+      "english": "Hold on, please.",
+      "bangla": "একটু ধরুন, প্লিজ",
+      "bn_helper": "হোল্ড অন, প্লিজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l1-05",
+      "type": "phrase",
+      "english": "He's not here right now.",
+      "bangla": "উনি এখন নেই",
+      "bn_helper": "হিজ নট হিয়ার রাইট নাউ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l1-06",
+      "type": "phrase",
+      "english": "Can I take a message?",
+      "bangla": "কোনো মেসেজ রাখবেন?",
+      "bn_helper": "ক্যান আই টেইক আ মেসেজ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l1-07",
+      "type": "phrase",
+      "english": "I'll call back later.",
+      "bangla": "আমি পরে আবার ফোন করবো",
+      "bn_helper": "আইল কল ব্যাক লেইটার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l2-01",
+      "type": "phrase",
+      "english": "Sorry, can you say that again?",
+      "bangla": "দুঃখিত, আবার বলবে?",
+      "bn_helper": "সরি, ক্যান ইউ সে দ্যাট আগেইন?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l2-02",
+      "type": "phrase",
+      "english": "Could you speak a little louder?",
+      "bangla": "একটু জোরে বলবে?",
+      "bn_helper": "কুড ইউ স্পিক আ লিটল লাউডার?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l2-03",
+      "type": "phrase",
+      "english": "The line is bad.",
+      "bangla": "লাইন খারাপ",
+      "bn_helper": "দ্য লাইন ইজ ব্যাড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l2-04",
+      "type": "phrase",
+      "english": "Could you spell your name?",
+      "bangla": "তোমার নামের বানানটা বলবে?",
+      "bn_helper": "কুড ইউ স্পেল ইউর নেইম?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l2-05",
+      "type": "phrase",
+      "english": "It's R, A, H, I, M.",
+      "bangla": "আর, এ, এইচ, আই, এম",
+      "bn_helper": "ইটস আর, এই, এইচ, আই, এম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l2-06",
+      "type": "phrase",
+      "english": "Did you say fifteen or fifty?",
+      "bangla": "তুমি পনেরো বললে, নাকি পঞ্চাশ?",
+      "bn_helper": "ডিড ইউ সে ফিফটিন অর ফিফটি?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l2-07",
+      "type": "phrase",
+      "english": "Got it, thanks.",
+      "bangla": "বুঝেছি, ধন্যবাদ",
+      "bn_helper": "গট ইট, থ্যাংকস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l3-01",
+      "type": "phrase",
+      "english": "Hi, it's Nadia.",
+      "bangla": "হাই, আমি নাদিয়া",
+      "bn_helper": "হাই, ইটস নাদিয়া",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l3-02",
+      "type": "phrase",
+      "english": "I'm calling about the meeting.",
+      "bangla": "মিটিংয়ের ব্যাপারে ফোন করছি",
+      "bn_helper": "আইম কলিং অ্যাবাউট দ্য মিটিং",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l3-03",
+      "type": "phrase",
+      "english": "Please call me back.",
+      "bangla": "আমাকে আবার ফোন কোরো, প্লিজ",
+      "bn_helper": "প্লিজ কল মি ব্যাক",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l3-04",
+      "type": "phrase",
+      "english": "Sorry I missed your call.",
+      "bangla": "তোমার ফোন ধরতে পারিনি, দুঃখিত",
+      "bn_helper": "সরি আই মিসড ইউর কল",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l3-05",
+      "type": "phrase",
+      "english": "I'll send you a message.",
+      "bangla": "আমি তোমাকে একটা মেসেজ পাঠাবো",
+      "bn_helper": "আইল সেন্ড ইউ আ মেসেজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l3-06",
+      "type": "phrase",
+      "english": "Talk to you soon.",
+      "bangla": "শিগগিরই কথা হবে",
+      "bn_helper": "টক টু ইউ সুন",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l4-01",
+      "type": "phrase",
+      "english": "Hi, I'd like to order a pizza.",
+      "bangla": "হাই, আমি একটা পিৎজা অর্ডার করতে চাই",
+      "bn_helper": "হাই, আইড লাইক টু অর্ডার আ পিটসা",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l4-02",
+      "type": "phrase",
+      "english": "Can you deliver to Dhanmondi?",
+      "bangla": "ধানমন্ডিতে ডেলিভারি দেবেন?",
+      "bn_helper": "ক্যান ইউ ডেলিভার টু ধানমন্ডি?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l4-03",
+      "type": "phrase",
+      "english": "How long will it take?",
+      "bangla": "কতক্ষণ লাগবে?",
+      "bn_helper": "হাউ লং উইল ইট টেইক?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l4-04",
+      "type": "phrase",
+      "english": "My address is House 10, Road 5.",
+      "bangla": "আমার ঠিকানা বাড়ি ১০, রোড ৫",
+      "bn_helper": "মাই অ্যাড্রেস ইজ হাউস টেন, রৌড ফাইভ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l4-05",
+      "type": "phrase",
+      "english": "I need a car to the airport.",
+      "bangla": "এয়ারপোর্টে যেতে একটা গাড়ি লাগবে",
+      "bn_helper": "আই নিড আ কার টু দ্য এয়ারপোর্ট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l4-06",
+      "type": "phrase",
+      "english": "Where are you now?",
+      "bangla": "তুমি এখন কোথায়?",
+      "bn_helper": "হোয়্যার আর ইউ নাউ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l4-07",
+      "type": "phrase",
+      "english": "I'm waiting outside.",
+      "bangla": "আমি বাইরে অপেক্ষা করছি",
+      "bn_helper": "আইম ওয়েইটিং আউটসাইড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l5-01",
+      "type": "phrase",
+      "english": "Hello?",
+      "bangla": "হ্যালো?",
+      "bn_helper": "হ্যালো?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l5-02",
+      "type": "phrase",
+      "english": "Hi, is this a good time to talk?",
+      "bangla": "হাই, এখন কথা বলার সময় আছে?",
+      "bn_helper": "হাই, ইজ দিস আ গুড টাইম টু টক?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l5-03",
+      "type": "phrase",
+      "english": "Sure, go ahead.",
+      "bangla": "অবশ্যই, বলো",
+      "bn_helper": "শিওর, গো আহেড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l5-04",
+      "type": "phrase",
+      "english": "I just wanted to ask about tomorrow.",
+      "bangla": "আমি শুধু কালকের ব্যাপারে জিজ্ঞেস করতে চাচ্ছিলাম",
+      "bn_helper": "আই জাস্ট ওয়ান্টেড টু আস্ক অ্যাবাউট টুমরো",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l5-05",
+      "type": "phrase",
+      "english": "OK, no problem.",
+      "bangla": "ঠিক আছে, কোনো সমস্যা নেই",
+      "bn_helper": "ওকে, নো প্রবলেম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l5-06",
+      "type": "phrase",
+      "english": "Thanks for calling.",
+      "bangla": "ফোন করার জন্য ধন্যবাদ",
+      "bn_helper": "থ্যাংকস ফর কলিং",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-6-l5-07",
+      "type": "phrase",
+      "english": "Bye, take care.",
+      "bangla": "বাই, ভালো থেকো",
+      "bn_helper": "বাই, টেইক কেয়ার",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}

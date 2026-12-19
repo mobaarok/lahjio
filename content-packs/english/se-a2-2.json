@@ -1,0 +1,423 @@
+{
+  "type": "english",
+  "name": "Spoken English · Yesterday",
+  "course": {
+    "id": "se-a2-2",
+    "title_en": "Yesterday",
+    "title_bn": "গতকাল",
+    "description_en": "Talk about the past: regular and the most-used irregular verbs, questions and your weekend.",
+    "description_bn": "অতীতের কথা: নিয়মিত ও সবচেয়ে বেশি ব্যবহৃত অনিয়মিত ক্রিয়া, প্রশ্ন আর তোমার ছুটির দিন।",
+    "level": "a2",
+    "cefr": "a2",
+    "unit": 2,
+    "order": 110,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a2-2-l1",
+        "title_en": "I worked, I called",
+        "title_bn": "আমি কাজ করেছিলাম, ফোন করেছিলাম",
+        "order": 10,
+        "item_ids": [
+          "se-a2-2-l1-01",
+          "se-a2-2-l1-02",
+          "se-a2-2-l1-03",
+          "se-a2-2-l1-04",
+          "se-a2-2-l1-05",
+          "se-a2-2-l1-06",
+          "se-a2-2-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-2-l2",
+        "title_en": "I went, I saw, I ate",
+        "title_bn": "আমি গিয়েছিলাম, দেখেছিলাম, খেয়েছিলাম",
+        "order": 20,
+        "item_ids": [
+          "se-a2-2-l2-01",
+          "se-a2-2-l2-02",
+          "se-a2-2-l2-03",
+          "se-a2-2-l2-04",
+          "se-a2-2-l2-05",
+          "se-a2-2-l2-06",
+          "se-a2-2-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-2-l3",
+        "title_en": "More past verbs",
+        "title_bn": "আরো অতীত ক্রিয়া",
+        "order": 30,
+        "item_ids": [
+          "se-a2-2-l3-01",
+          "se-a2-2-l3-02",
+          "se-a2-2-l3-03",
+          "se-a2-2-l3-04",
+          "se-a2-2-l3-05",
+          "se-a2-2-l3-06",
+          "se-a2-2-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-2-l4",
+        "title_en": "Did you…? I didn't…",
+        "title_bn": "তুমি কি…? আমি… নি",
+        "order": 40,
+        "item_ids": [
+          "se-a2-2-l4-01",
+          "se-a2-2-l4-02",
+          "se-a2-2-l4-03",
+          "se-a2-2-l4-04",
+          "se-a2-2-l4-05",
+          "se-a2-2-l4-06",
+          "se-a2-2-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a2-2-l5",
+        "title_en": "My last weekend",
+        "title_bn": "আমার গত ছুটির দিন",
+        "order": 50,
+        "item_ids": [
+          "se-a2-2-l5-01",
+          "se-a2-2-l5-02",
+          "se-a2-2-l5-03",
+          "se-a2-2-l5-04",
+          "se-a2-2-l5-05",
+          "se-a2-2-l5-06",
+          "se-a2-2-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a2-2-l1-01",
+      "type": "phrase",
+      "english": "I worked late yesterday.",
+      "bangla": "গতকাল আমি দেরি পর্যন্ত কাজ করেছি",
+      "bn_helper": "আই ওয়ার্কট লেইট ইয়েস্টারডে",
+      "note_bn": "অতীতে বেশির ভাগ ক্রিয়ায় -ed: work → worked। এখানে -ed শোনায় \"ট\"।",
+      "note_en": "Most verbs add -ed for the past: work → worked. Here -ed sounds like \"t\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l1-02",
+      "type": "phrase",
+      "english": "I called my mother.",
+      "bangla": "আমি মাকে ফোন করেছি",
+      "bn_helper": "আই কলড মাই মাদার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l1-03",
+      "type": "phrase",
+      "english": "We watched a movie.",
+      "bangla": "আমরা একটা সিনেমা দেখেছি",
+      "bn_helper": "উই ওয়াচট আ মুভি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l1-04",
+      "type": "phrase",
+      "english": "She cooked biryani.",
+      "bangla": "সে বিরিয়ানি রান্না করেছে",
+      "bn_helper": "শি কুকট বিরিয়ানি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l1-05",
+      "type": "phrase",
+      "english": "I cleaned my room.",
+      "bangla": "আমি আমার ঘর পরিষ্কার করেছি",
+      "bn_helper": "আই ক্লিনড মাই রুম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l1-06",
+      "type": "phrase",
+      "english": "They played football.",
+      "bangla": "তারা ফুটবল খেলেছে",
+      "bn_helper": "দেয় প্লেইড ফুটবল",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l1-07",
+      "type": "phrase",
+      "english": "I walked to college.",
+      "bangla": "আমি হেঁটে কলেজে গিয়েছি",
+      "bn_helper": "আই ওয়াকট টু কলেজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l2-01",
+      "type": "phrase",
+      "english": "I went to the market.",
+      "bangla": "আমি বাজারে গিয়েছিলাম",
+      "bn_helper": "আই ওয়েন্ট টু দ্য মার্কেট",
+      "note_bn": "go-এর অতীত went, \"goed\" নয়। এগুলো মুখস্থ করতে হয়।",
+      "note_en": "The past of go is went, not \"goed\". These must be learned.",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l2-02",
+      "type": "phrase",
+      "english": "I saw my friend.",
+      "bangla": "আমি আমার বন্ধুকে দেখেছিলাম",
+      "bn_helper": "আই স মাই ফ্রেন্ড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l2-03",
+      "type": "phrase",
+      "english": "I ate lunch at home.",
+      "bangla": "আমি বাসায় দুপুরের খাবার খেয়েছি",
+      "bn_helper": "আই এইট লাঞ্চ অ্যাট হোম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l2-04",
+      "type": "phrase",
+      "english": "I had a long day.",
+      "bangla": "আমার দিনটা লম্বা ছিল",
+      "bn_helper": "আই হ্যাড আ লং ডে",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l2-05",
+      "type": "phrase",
+      "english": "I took a rickshaw.",
+      "bangla": "আমি একটা রিকশা নিয়েছিলাম",
+      "bn_helper": "আই টুক আ রিকশা",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l2-06",
+      "type": "phrase",
+      "english": "I bought a new phone.",
+      "bangla": "আমি একটা নতুন ফোন কিনেছি",
+      "bn_helper": "আই বট আ নিউ ফোন",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l2-07",
+      "type": "phrase",
+      "english": "I came home late.",
+      "bangla": "আমি দেরি করে বাসায় এসেছি",
+      "bn_helper": "আই কেইম হোম লেইট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l3-01",
+      "type": "phrase",
+      "english": "I got up early.",
+      "bangla": "আমি সকাল সকাল উঠেছিলাম",
+      "bn_helper": "আই গট আপ আর্লি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l3-02",
+      "type": "phrase",
+      "english": "I made tea.",
+      "bangla": "আমি চা বানিয়েছিলাম",
+      "bn_helper": "আই মেইড টি",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l3-03",
+      "type": "phrase",
+      "english": "I wrote an email.",
+      "bangla": "আমি একটা ইমেইল লিখেছি",
+      "bn_helper": "আই রৌট অ্যান ইমেইল",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l3-04",
+      "type": "phrase",
+      "english": "I met my cousin.",
+      "bangla": "আমি আমার কাজিনের সাথে দেখা করেছি",
+      "bn_helper": "আই মেট মাই কাজিন",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l3-05",
+      "type": "phrase",
+      "english": "I slept well.",
+      "bangla": "আমার ভালো ঘুম হয়েছে",
+      "bn_helper": "আই স্লেপ্ট ওয়েল",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l3-06",
+      "type": "phrase",
+      "english": "I forgot my bag.",
+      "bangla": "আমি আমার ব্যাগ ভুলে গেছি",
+      "bn_helper": "আই ফরগট মাই ব্যাগ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l3-07",
+      "type": "phrase",
+      "english": "I lost my keys.",
+      "bangla": "আমি আমার চাবি হারিয়ে ফেলেছি",
+      "bn_helper": "আই লস্ট মাই কিজ",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l4-01",
+      "type": "phrase",
+      "english": "Did you eat?",
+      "bangla": "তুমি খেয়েছ?",
+      "bn_helper": "ডিড ইউ ইট?",
+      "note_bn": "did-এর পরে ক্রিয়ার সাধারণ রূপ: Did you eat, \"Did you ate\" নয়।",
+      "note_en": "After did, use the base verb: Did you eat, not \"Did you ate\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l4-02",
+      "type": "phrase",
+      "english": "Yes, I did.",
+      "bangla": "হ্যাঁ, খেয়েছি",
+      "bn_helper": "ইয়েস, আই ডিড",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l4-03",
+      "type": "phrase",
+      "english": "No, I didn't.",
+      "bangla": "না, খাইনি",
+      "bn_helper": "নো, আই ডিডন্ট",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l4-04",
+      "type": "phrase",
+      "english": "Did you see the match?",
+      "bangla": "তুমি কি খেলাটা দেখেছ?",
+      "bn_helper": "ডিড ইউ সি দ্য ম্যাচ?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l4-05",
+      "type": "phrase",
+      "english": "I didn't go to work.",
+      "bangla": "আমি কাজে যাইনি",
+      "bn_helper": "আই ডিডন্ট গো টু ওয়ার্ক",
+      "note_bn": "didn't-এর পরেও সাধারণ রূপ: I didn't go, \"I didn't went\" নয়।",
+      "note_en": "After didn't, also the base verb: I didn't go, not \"I didn't went\".",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l4-06",
+      "type": "phrase",
+      "english": "I didn't have time.",
+      "bangla": "আমার সময় ছিল না",
+      "bn_helper": "আই ডিডন্ট হ্যাভ টাইম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l4-07",
+      "type": "phrase",
+      "english": "What did you do yesterday?",
+      "bangla": "গতকাল তুমি কী করেছ?",
+      "bn_helper": "হোয়াট ডিড ইউ ডু ইয়েস্টারডে?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l5-01",
+      "type": "phrase",
+      "english": "What did you do last weekend?",
+      "bangla": "গত ছুটির দিনে তুমি কী করেছ?",
+      "bn_helper": "হোয়াট ডিড ইউ ডু লাস্ট উইকেন্ড?",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l5-02",
+      "type": "phrase",
+      "english": "I stayed at home.",
+      "bangla": "আমি বাসায় ছিলাম",
+      "bn_helper": "আই স্টেইড অ্যাট হোম",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l5-03",
+      "type": "phrase",
+      "english": "I visited my grandparents.",
+      "bangla": "আমি দাদা-দাদি / নানা-নানির কাছে গিয়েছিলাম",
+      "bn_helper": "আই ভিজিটেড মাই গ্র্যান্ডপেরেন্টস",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l5-04",
+      "type": "phrase",
+      "english": "We went to Cox's Bazar.",
+      "bangla": "আমরা কক্সবাজার গিয়েছিলাম",
+      "bn_helper": "উই ওয়েন্ট টু কক্সেস বাজার",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l5-05",
+      "type": "phrase",
+      "english": "It was fun.",
+      "bangla": "খুব মজা হয়েছিল",
+      "bn_helper": "ইট ওয়াজ ফান",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l5-06",
+      "type": "phrase",
+      "english": "It was really relaxing.",
+      "bangla": "খুব আরামদায়ক ছিল",
+      "bn_helper": "ইট ওয়াজ রিয়েলি রিল্যাক্সিং",
+      "cefr": "a2",
+      "audio": ""
+    },
+    {
+      "id": "se-a2-2-l5-07",
+      "type": "phrase",
+      "english": "How was your weekend?",
+      "bangla": "তোমার ছুটির দিন কেমন কাটলো?",
+      "bn_helper": "হাউ ওয়াজ ইউর উইকেন্ড?",
+      "cefr": "a2",
+      "audio": ""
+    }
+  ]
+}

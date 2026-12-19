@@ -119,6 +119,20 @@ export const LEVELS = [
 export const FAST_TRACK = {
   days: 30,
   exam: 25,
+  // The lesson for each day, in order (ids from the content packs; a day whose
+  // lesson isn't published yet shows "coming soon"). Picked from
+  // docs/spoken-english/OUTLINE.md: the most useful lessons for speaking soon.
+  dayLessons: [
+    // Days 1–10: first conversations
+    "se-starter-1-l1", "se-starter-1-l2", "se-starter-1-l5", "se-a1-1-l1", "se-a1-1-l2",
+    "se-a1-1-l3", "se-a1-1-l5", "se-a1-2-l3", "se-a1-3-l2", "se-a1-4-l2",
+    // Days 11–20: everyday life
+    "se-a1-3-l3", "se-a1-5-l2", "se-a1-5-l5", "se-a1-6-l1", "se-a1-6-l3",
+    "se-a1-7-l1", "se-a1-7-l4", "se-a2-1-l1", "se-a2-2-l1", "se-a2-2-l2",
+    // Days 21–30: getting things done
+    "se-a2-2-l5", "se-a2-3-l1", "se-a2-3-l4", "se-a2-4-l2", "se-a2-5-l1",
+    "se-a2-6-l1", "se-a2-6-l2", "se-a2-7-l2", "se-a2-7-l3", "se-a2-8-l4",
+  ],
   blocks: [
     {
       from: 1,

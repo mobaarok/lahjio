@@ -1,0 +1,417 @@
+{
+  "type": "english",
+  "name": "Spoken English · Feelings and health",
+  "course": {
+    "id": "se-a1-7",
+    "title_en": "Feelings and health",
+    "title_bn": "অনুভূতি ও স্বাস্থ্য",
+    "description_en": "Say how you feel, what hurts, ask for help in an emergency, and call in sick.",
+    "description_bn": "কেমন লাগছে, কোথায় ব্যথা বলা, বিপদে সাহায্য চাওয়া আর অসুস্থতার ছুটি চাওয়া।",
+    "level": "a1",
+    "cefr": "a1",
+    "unit": 7,
+    "order": 80,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a1-7-l1",
+        "title_en": "I'm tired, hungry, happy",
+        "title_bn": "আমি ক্লান্ত, ক্ষুধার্ত, খুশি",
+        "order": 10,
+        "item_ids": [
+          "se-a1-7-l1-01",
+          "se-a1-7-l1-02",
+          "se-a1-7-l1-03",
+          "se-a1-7-l1-04",
+          "se-a1-7-l1-05",
+          "se-a1-7-l1-06",
+          "se-a1-7-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-7-l2",
+        "title_en": "My head hurts",
+        "title_bn": "আমার মাথা ব্যথা",
+        "order": 20,
+        "item_ids": [
+          "se-a1-7-l2-01",
+          "se-a1-7-l2-02",
+          "se-a1-7-l2-03",
+          "se-a1-7-l2-04",
+          "se-a1-7-l2-05",
+          "se-a1-7-l2-06",
+          "se-a1-7-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-7-l3",
+        "title_en": "The body",
+        "title_bn": "শরীরের অঙ্গ",
+        "order": 30,
+        "item_ids": [
+          "se-a1-7-l3-01",
+          "se-a1-7-l3-02",
+          "se-a1-7-l3-03",
+          "se-a1-7-l3-04",
+          "se-a1-7-l3-05",
+          "se-a1-7-l3-06",
+          "se-a1-7-l3-07",
+          "se-a1-7-l3-08"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-7-l4",
+        "title_en": "Help! It's an emergency",
+        "title_bn": "সাহায্য! জরুরি অবস্থা",
+        "order": 40,
+        "item_ids": [
+          "se-a1-7-l4-01",
+          "se-a1-7-l4-02",
+          "se-a1-7-l4-03",
+          "se-a1-7-l4-04",
+          "se-a1-7-l4-05",
+          "se-a1-7-l4-06",
+          "se-a1-7-l4-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-7-l5",
+        "title_en": "Calling in sick",
+        "title_bn": "অসুস্থতার কথা জানানো",
+        "order": 50,
+        "item_ids": [
+          "se-a1-7-l5-01",
+          "se-a1-7-l5-02",
+          "se-a1-7-l5-03",
+          "se-a1-7-l5-04",
+          "se-a1-7-l5-05",
+          "se-a1-7-l5-06"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a1-7-l1-01",
+      "type": "phrase",
+      "english": "I'm tired.",
+      "bangla": "আমি ক্লান্ত",
+      "bn_helper": "আইম টায়ার্ড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l1-02",
+      "type": "phrase",
+      "english": "I'm hungry.",
+      "bangla": "আমার খিদে পেয়েছে",
+      "bn_helper": "আইম হাংগ্রি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l1-03",
+      "type": "phrase",
+      "english": "I'm thirsty.",
+      "bangla": "আমার পিপাসা পেয়েছে",
+      "bn_helper": "আইম থার্স্টি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l1-04",
+      "type": "phrase",
+      "english": "I'm happy.",
+      "bangla": "আমি খুশি",
+      "bn_helper": "আইম হ্যাপি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l1-05",
+      "type": "phrase",
+      "english": "I'm sad.",
+      "bangla": "আমার মন খারাপ",
+      "bn_helper": "আইম স্যাড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l1-06",
+      "type": "phrase",
+      "english": "I'm bored.",
+      "bangla": "আমার বিরক্ত লাগছে / একঘেয়ে লাগছে",
+      "bn_helper": "আইম বোর্ড",
+      "note_bn": "\"I'm bored\" মানে তোমার একঘেয়ে লাগছে। \"I'm boring\" মানে তুমি নিজেই বিরক্তিকর!",
+      "note_en": "\"I'm bored\" = you feel bored. \"I'm boring\" = you are a boring person!",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l1-07",
+      "type": "phrase",
+      "english": "I'm worried.",
+      "bangla": "আমি চিন্তিত",
+      "bn_helper": "আইম ওয়ারিড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l2-01",
+      "type": "phrase",
+      "english": "My head hurts.",
+      "bangla": "আমার মাথা ব্যথা করছে",
+      "bn_helper": "মাই হেড হার্টস",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l2-02",
+      "type": "phrase",
+      "english": "I have a fever.",
+      "bangla": "আমার জ্বর",
+      "bn_helper": "আই হ্যাভ আ ফিভার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l2-03",
+      "type": "phrase",
+      "english": "I have a cold.",
+      "bangla": "আমার ঠান্ডা লেগেছে",
+      "bn_helper": "আই হ্যাভ আ কোল্ড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l2-04",
+      "type": "phrase",
+      "english": "I have a stomachache.",
+      "bangla": "আমার পেট ব্যথা",
+      "bn_helper": "আই হ্যাভ আ স্টামাকেইক",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l2-05",
+      "type": "phrase",
+      "english": "I have a toothache.",
+      "bangla": "আমার দাঁত ব্যথা",
+      "bn_helper": "আই হ্যাভ আ টুথেইক",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l2-06",
+      "type": "phrase",
+      "english": "I don't feel well.",
+      "bangla": "আমার শরীর ভালো লাগছে না",
+      "bn_helper": "আই ডোন্ট ফিল ওয়েল",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l2-07",
+      "type": "phrase",
+      "english": "I feel sick.",
+      "bangla": "আমার অসুস্থ লাগছে / বমি বমি লাগছে",
+      "bn_helper": "আই ফিল সিক",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l3-01",
+      "type": "word",
+      "english": "head",
+      "bangla": "মাথা",
+      "bn_helper": "হেড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l3-02",
+      "type": "word",
+      "english": "eye",
+      "bangla": "চোখ",
+      "bn_helper": "আই",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l3-03",
+      "type": "word",
+      "english": "ear",
+      "bangla": "কান",
+      "bn_helper": "ইয়ার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l3-04",
+      "type": "word",
+      "english": "nose",
+      "bangla": "নাক",
+      "bn_helper": "নৌজ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l3-05",
+      "type": "word",
+      "english": "mouth",
+      "bangla": "মুখ (মুখগহ্বর)",
+      "bn_helper": "মাউথ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l3-06",
+      "type": "word",
+      "english": "hand",
+      "bangla": "হাত",
+      "bn_helper": "হ্যান্ড",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l3-07",
+      "type": "word",
+      "english": "leg",
+      "bangla": "পা",
+      "bn_helper": "লেগ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l3-08",
+      "type": "word",
+      "english": "back",
+      "bangla": "পিঠ",
+      "bn_helper": "ব্যাক",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l4-01",
+      "type": "phrase",
+      "english": "Help!",
+      "bangla": "বাঁচাও! / সাহায্য করো!",
+      "bn_helper": "হেল্প!",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l4-02",
+      "type": "phrase",
+      "english": "Can you help me?",
+      "bangla": "তুমি কি আমাকে সাহায্য করতে পারবে?",
+      "bn_helper": "ক্যান ইউ হেল্প মি?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l4-03",
+      "type": "phrase",
+      "english": "It's an emergency.",
+      "bangla": "এটা জরুরি",
+      "bn_helper": "ইটস অ্যান ইমার্জেন্সি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l4-04",
+      "type": "phrase",
+      "english": "Call an ambulance!",
+      "bangla": "অ্যাম্বুলেন্স ডাকো!",
+      "bn_helper": "কল অ্যান অ্যাম্বুলেন্স!",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l4-05",
+      "type": "phrase",
+      "english": "Call the police!",
+      "bangla": "পুলিশ ডাকো!",
+      "bn_helper": "কল দ্য পুলিস!",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l4-06",
+      "type": "phrase",
+      "english": "I need a doctor.",
+      "bangla": "আমার ডাক্তার দরকার",
+      "bn_helper": "আই নিড আ ডক্টর",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l4-07",
+      "type": "phrase",
+      "english": "Are you OK?",
+      "bangla": "তুমি ঠিক আছো?",
+      "bn_helper": "আর ইউ ওকে?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l5-01",
+      "type": "phrase",
+      "english": "I'm sick today.",
+      "bangla": "আজ আমি অসুস্থ",
+      "bn_helper": "আইম সিক টুডে",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l5-02",
+      "type": "phrase",
+      "english": "I can't come to work today.",
+      "bangla": "আজ আমি কাজে আসতে পারবো না",
+      "bn_helper": "আই ক্যান্ট কাম টু ওয়ার্ক টুডে",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l5-03",
+      "type": "phrase",
+      "english": "I can't come to class today.",
+      "bangla": "আজ আমি ক্লাসে আসতে পারবো না",
+      "bn_helper": "আই ক্যান্ট কাম টু ক্লাস টুডে",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l5-04",
+      "type": "phrase",
+      "english": "I need to see a doctor.",
+      "bangla": "আমাকে ডাক্তার দেখাতে হবে",
+      "bn_helper": "আই নিড টু সি আ ডক্টর",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l5-05",
+      "type": "phrase",
+      "english": "I'll come in tomorrow.",
+      "bangla": "আমি কাল আসবো",
+      "bn_helper": "আইল কাম ইন টুমরো",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-7-l5-06",
+      "type": "phrase",
+      "english": "Sorry for the short notice.",
+      "bangla": "হঠাৎ জানানোর জন্য দুঃখিত",
+      "bn_helper": "সরি ফর দ্য শর্ট নৌটিস",
+      "cefr": "a1",
+      "audio": ""
+    }
+  ]
+}

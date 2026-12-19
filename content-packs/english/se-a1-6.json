@@ -1,0 +1,421 @@
+{
+  "type": "english",
+  "name": "Spoken English · My day",
+  "course": {
+    "id": "se-a1-6",
+    "title_en": "My day",
+    "title_bn": "আমার দিন",
+    "description_en": "Talk about what you do every day: I work, he works, do you…?, I don't…",
+    "description_bn": "প্রতিদিন কী করো তা বলা: I work, he works, do you…?, I don't…",
+    "level": "a1",
+    "cefr": "a1",
+    "unit": 6,
+    "order": 70,
+    "is_free": true,
+    "lessons": [
+      {
+        "id": "se-a1-6-l1",
+        "title_en": "I work, I eat, I sleep",
+        "title_bn": "আমি কাজ করি, খাই, ঘুমাই",
+        "order": 10,
+        "item_ids": [
+          "se-a1-6-l1-01",
+          "se-a1-6-l1-02",
+          "se-a1-6-l1-03",
+          "se-a1-6-l1-04",
+          "se-a1-6-l1-05",
+          "se-a1-6-l1-06",
+          "se-a1-6-l1-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-6-l2",
+        "title_en": "He works, she lives",
+        "title_bn": "সে কাজ করে, সে থাকে",
+        "order": 20,
+        "item_ids": [
+          "se-a1-6-l2-01",
+          "se-a1-6-l2-02",
+          "se-a1-6-l2-03",
+          "se-a1-6-l2-04",
+          "se-a1-6-l2-05",
+          "se-a1-6-l2-06",
+          "se-a1-6-l2-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-6-l3",
+        "title_en": "Do you…? Does he…?",
+        "title_bn": "তুমি কি…? সে কি…?",
+        "order": 30,
+        "item_ids": [
+          "se-a1-6-l3-01",
+          "se-a1-6-l3-02",
+          "se-a1-6-l3-03",
+          "se-a1-6-l3-04",
+          "se-a1-6-l3-05",
+          "se-a1-6-l3-06",
+          "se-a1-6-l3-07"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-6-l4",
+        "title_en": "I don't…, he doesn't…",
+        "title_bn": "আমি… না, সে… না",
+        "order": 40,
+        "item_ids": [
+          "se-a1-6-l4-01",
+          "se-a1-6-l4-02",
+          "se-a1-6-l4-03",
+          "se-a1-6-l4-04",
+          "se-a1-6-l4-05",
+          "se-a1-6-l4-06"
+        ],
+        "is_free": true
+      },
+      {
+        "id": "se-a1-6-l5",
+        "title_en": "My normal day",
+        "title_bn": "আমার সাধারণ দিন",
+        "order": 50,
+        "item_ids": [
+          "se-a1-6-l5-01",
+          "se-a1-6-l5-02",
+          "se-a1-6-l5-03",
+          "se-a1-6-l5-04",
+          "se-a1-6-l5-05",
+          "se-a1-6-l5-06",
+          "se-a1-6-l5-07"
+        ],
+        "is_free": true
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "se-a1-6-l1-01",
+      "type": "phrase",
+      "english": "I work every day.",
+      "bangla": "আমি প্রতিদিন কাজ করি",
+      "bn_helper": "আই ওয়ার্ক এভ্রি ডে",
+      "note_bn": "রোজ যা করো তা বলতে ক্রিয়ার সাধারণ রূপ: I work, \"I am working\" নয়।",
+      "note_en": "For things you do every day, use the simple form: I work, not \"I am working\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l1-02",
+      "type": "phrase",
+      "english": "I eat breakfast at eight.",
+      "bangla": "আমি আটটায় নাশতা করি",
+      "bn_helper": "আই ইট ব্রেকফাস্ট অ্যাট এইট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l1-03",
+      "type": "phrase",
+      "english": "I go to college.",
+      "bangla": "আমি কলেজে যাই",
+      "bn_helper": "আই গো টু কলেজ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l1-04",
+      "type": "phrase",
+      "english": "I drink tea in the morning.",
+      "bangla": "আমি সকালে চা খাই",
+      "bn_helper": "আই ড্রিংক টি ইন দ্য মর্নিং",
+      "note_bn": "ইংলিশে চা \"drink\" করে, \"eat\" নয়।",
+      "note_en": "In English you drink tea; you don't \"eat\" it.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l1-05",
+      "type": "phrase",
+      "english": "I take the bus.",
+      "bangla": "আমি বাসে যাই",
+      "bn_helper": "আই টেইক দ্য বাস",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l1-06",
+      "type": "phrase",
+      "english": "I watch TV at night.",
+      "bangla": "আমি রাতে টিভি দেখি",
+      "bn_helper": "আই ওয়াচ টিভি অ্যাট নাইট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l1-07",
+      "type": "phrase",
+      "english": "I sleep at eleven.",
+      "bangla": "আমি এগারোটায় ঘুমাই",
+      "bn_helper": "আই স্লিপ অ্যাট ইলেভেন",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l2-01",
+      "type": "phrase",
+      "english": "He works in a bank.",
+      "bangla": "সে একটা ব্যাংকে কাজ করে",
+      "bn_helper": "হি ওয়ার্কস ইন আ ব্যাংক",
+      "note_bn": "he/she/it-এর পরে ক্রিয়ায় -s লাগে: he works। \"He work\" ভুল।",
+      "note_en": "After he/she/it the verb gets -s: he works. \"He work\" is wrong.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l2-02",
+      "type": "phrase",
+      "english": "She lives in Sylhet.",
+      "bangla": "সে সিলেটে থাকে",
+      "bn_helper": "শি লিভস ইন সিলেট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l2-03",
+      "type": "phrase",
+      "english": "My father reads the newspaper.",
+      "bangla": "আমার বাবা খবরের কাগজ পড়েন",
+      "bn_helper": "মাই ফাদার রিডস দ্য নিউজপেপার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l2-04",
+      "type": "phrase",
+      "english": "She goes to school.",
+      "bangla": "সে স্কুলে যায়",
+      "bn_helper": "শি গৌজ টু স্কুল",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l2-05",
+      "type": "phrase",
+      "english": "He watches cricket.",
+      "bangla": "সে ক্রিকেট দেখে",
+      "bn_helper": "হি ওয়াচেজ ক্রিকেট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l2-06",
+      "type": "phrase",
+      "english": "My mother cooks every day.",
+      "bangla": "আমার মা প্রতিদিন রান্না করেন",
+      "bn_helper": "মাই মাদার কুকস এভ্রি ডে",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l2-07",
+      "type": "phrase",
+      "english": "He has a car.",
+      "bangla": "তার একটা গাড়ি আছে",
+      "bn_helper": "হি হ্যাজ আ কার",
+      "note_bn": "he/she-এর সাথে have হয়ে যায় has: he has, \"he haves\" নয়।",
+      "note_en": "With he/she, have becomes has: he has, not \"he haves\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l3-01",
+      "type": "phrase",
+      "english": "Do you work here?",
+      "bangla": "তুমি কি এখানে কাজ করো?",
+      "bn_helper": "ডু ইউ ওয়ার্ক হিয়ার?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l3-02",
+      "type": "phrase",
+      "english": "Yes, I do.",
+      "bangla": "হ্যাঁ, করি",
+      "bn_helper": "ইয়েস, আই ডু",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l3-03",
+      "type": "phrase",
+      "english": "No, I don't.",
+      "bangla": "না, করি না",
+      "bn_helper": "নো, আই ডোন্ট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l3-04",
+      "type": "phrase",
+      "english": "Does she speak English?",
+      "bangla": "সে কি ইংলিশ বলে?",
+      "bn_helper": "ডাজ শি স্পিক ইংলিশ?",
+      "note_bn": "does দিয়ে প্রশ্নে ক্রিয়ায় আর -s লাগে না: Does she speak, \"speaks\" নয়।",
+      "note_en": "After does, the verb has no -s: Does she speak, not \"speaks\".",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l3-05",
+      "type": "phrase",
+      "english": "Yes, she does.",
+      "bangla": "হ্যাঁ, বলে",
+      "bn_helper": "ইয়েস, শি ডাজ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l3-06",
+      "type": "phrase",
+      "english": "Do you like rice?",
+      "bangla": "তুমি কি ভাত পছন্দ করো?",
+      "bn_helper": "ডু ইউ লাইক রাইস?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l3-07",
+      "type": "phrase",
+      "english": "What time do you get up?",
+      "bangla": "তুমি কয়টায় ঘুম থেকে ওঠো?",
+      "bn_helper": "হোয়াট টাইম ডু ইউ গেট আপ?",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l4-01",
+      "type": "phrase",
+      "english": "I don't eat meat.",
+      "bangla": "আমি মাংস খাই না",
+      "bn_helper": "আই ডোন্ট ইট মিট",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l4-02",
+      "type": "phrase",
+      "english": "He doesn't work on Fridays.",
+      "bangla": "সে শুক্রবারে কাজ করে না",
+      "bn_helper": "হি ডাজন্ট ওয়ার্ক অন ফ্রাইডেজ",
+      "note_bn": "he/she-এর সাথে doesn't, আর ক্রিয়ায় -s নেই: he doesn't work।",
+      "note_en": "With he/she use doesn't, and no -s on the verb: he doesn't work.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l4-03",
+      "type": "phrase",
+      "english": "She doesn't like coffee.",
+      "bangla": "সে কফি পছন্দ করে না",
+      "bn_helper": "শি ডাজন্ট লাইক কফি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l4-04",
+      "type": "phrase",
+      "english": "We don't have time.",
+      "bangla": "আমাদের সময় নেই",
+      "bn_helper": "উই ডোন্ট হ্যাভ টাইম",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l4-05",
+      "type": "phrase",
+      "english": "They don't live here.",
+      "bangla": "তারা এখানে থাকে না",
+      "bn_helper": "দেয় ডোন্ট লিভ হিয়ার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l4-06",
+      "type": "phrase",
+      "english": "It doesn't matter.",
+      "bangla": "কিছু যায় আসে না / সমস্যা নেই",
+      "bn_helper": "ইট ডাজন্ট ম্যাটার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l5-01",
+      "type": "phrase",
+      "english": "I get up at six.",
+      "bangla": "আমি ছয়টায় ঘুম থেকে উঠি",
+      "bn_helper": "আই গেট আপ অ্যাট সিক্স",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l5-02",
+      "type": "phrase",
+      "english": "I take a shower.",
+      "bangla": "আমি গোসল করি",
+      "bn_helper": "আই টেইক আ শাওয়ার",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l5-03",
+      "type": "phrase",
+      "english": "I have breakfast.",
+      "bangla": "আমি নাশতা করি",
+      "bn_helper": "আই হ্যাভ ব্রেকফাস্ট",
+      "note_bn": "খাবার বলতে \"have\" খুব চলে: have breakfast, have lunch।",
+      "note_en": "\"have\" is common with meals: have breakfast, have lunch.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l5-04",
+      "type": "phrase",
+      "english": "I leave home at eight.",
+      "bangla": "আমি আটটায় বাসা থেকে বের হই",
+      "bn_helper": "আই লিভ হোম অ্যাট এইট",
+      "note_bn": "leave (লিভ, লম্বা ই) মানে চলে যাওয়া; live (লিভ, ছোট ই) মানে থাকা।",
+      "note_en": "leave (long \"ee\") means go away; live (short \"i\") means stay.",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l5-05",
+      "type": "phrase",
+      "english": "I come back at five.",
+      "bangla": "আমি পাঁচটায় ফিরে আসি",
+      "bn_helper": "আই কাম ব্যাক অ্যাট ফাইভ",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l5-06",
+      "type": "phrase",
+      "english": "I have dinner with my family.",
+      "bangla": "আমি পরিবারের সাথে রাতের খাবার খাই",
+      "bn_helper": "আই হ্যাভ ডিনার উইথ মাই ফ্যামিলি",
+      "cefr": "a1",
+      "audio": ""
+    },
+    {
+      "id": "se-a1-6-l5-07",
+      "type": "phrase",
+      "english": "I go to bed at eleven.",
+      "bangla": "আমি এগারোটায় শুতে যাই",
+      "bn_helper": "আই গো টু বেড অ্যাট ইলেভেন",
+      "cefr": "a1",
+      "audio": ""
+    }
+  ]
+}

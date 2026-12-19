@@ -33,6 +33,8 @@ const EnglishLevel = lazy(() => import("./pages/english/EnglishLevel"));
 const EnglishFastTrack = lazy(() => import("./pages/english/EnglishFastTrack"));
 const EnglishCourse = lazy(() => import("./pages/english/EnglishCourse"));
 const EnglishLesson = lazy(() => import("./pages/english/EnglishLesson"));
+const EnglishExam = lazy(() => import("./pages/english/EnglishExam"));
+const EnglishPlacement = lazy(() => import("./pages/english/EnglishPlacement"));
 // Loads English content and progress for the English pages only
 const EnglishProvider = lazy(() => import("./context/EnglishContext").then((m) => ({ default: m.EnglishProvider })));
 
@@ -98,6 +100,8 @@ export default function App() {
           <Route path="/english/fast-track" element={<EnglishFastTrack />} />
           <Route path="/english/courses/:courseId" element={<EnglishCourse />} />
           <Route path="/english/courses/:courseId/lessons/:lessonId" element={loggedIn(<EnglishLessonPage />)} />
+          <Route path="/english/exams/:examId" element={loggedIn(<EnglishExam />)} />
+          <Route path="/english/placement" element={<EnglishPlacement />} />
         </Route>
 
         {/* Needs a login */}
