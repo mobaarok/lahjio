@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-WkwZ5CU-.js";import{g as t}from"./react-BdOZWl1M.js";var n=e(t(),1),r=(0,n.createContext)(null);function i(){let e=(0,n.useContext)(r);if(e===null)throw Error(`useEnglish must be used inside <EnglishProvider>`);return e}export{i as n,r as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-WkwZ5CU-.js";import{g as t,t as n}from"./react-BdOZWl1M.js";import{D as r,nt as i,z as a}from"./index-CpRIYEeI.js";var o=e(t(),1),s=n();function c(){let{contentLocale:e}=i();return(0,o.useEffect)(()=>{window.location.replace(a(e))},[e]),(0,s.jsx)(r,{})}export{c as default};
