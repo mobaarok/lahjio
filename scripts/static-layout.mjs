@@ -213,6 +213,9 @@ for (const file of htmlFiles(PUBLIC)) {
   if (readFileSync(file, "utf8").includes('http-equiv="refresh"')) continue;
   // The "page not found" page (public/404.html) has its own small design
   if (relative(PUBLIC, file) === "404.html") continue;
+  // The Spoken English landing page (public/spoken-english/) has its own design and
+  // text; the shared footer is about Saudi Arabic, so it stays out
+  if (relative(PUBLIC, file).startsWith("spoken-english")) continue;
   let html = readFileSync(file, "utf8").replace(OLD_START, START).replace(OLD_CSS_LINK, CSS_LINK);
   const lang = /<html lang="en"/.test(html) ? "en" : "bn";
 
